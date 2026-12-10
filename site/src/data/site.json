@@ -1,10 +1,10 @@
 {
  "meta": {
-  "sha": "d9bd6dd6dffeec62f3b50e99c6e85372edc868f8",
-  "commitDate": "2026-12-10T19:51:23+01:00",
+  "sha": "369722fd6cd45cc5061e4341ce62b8891445246b",
+  "commitDate": "2026-12-10T22:16:45+01:00",
   "cutoff": "2026-12-10",
-  "builtAt": "2026-12-10T18:59:12+00:00",
-  "blob": "https://github.com/srpnt/leanlaw/blob/d9bd6dd6dffeec62f3b50e99c6e85372edc868f8/lean/",
+  "builtAt": "2026-12-10T21:30:42+00:00",
+  "blob": "https://github.com/srpnt/leanlaw/blob/369722fd6cd45cc5061e4341ce62b8891445246b/lean/",
   "warnings": []
  },
  "census": {
