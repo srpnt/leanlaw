@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import { route } from '../i18n';
+---
+<Base lang="hr" page="404" title="404">
+  <section class="block prose">
+    <h1>Stranica nije pronađena</h1>
+    <p><a href={route('home', 'hr')}>Natrag na početnu</a> · <span lang="en">Page not found — <a href={route('home', 'en')}>back to home</a></span></p>
+  </section>
+</Base>

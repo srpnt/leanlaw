@@ -1,0 +1,30 @@
+---
+/** Stacked bars per year, rendered at build time. Hover = native <title> tooltip (no JS). */
+import { type Lang, t } from '../../i18n';
+interface Props { data: { y: number; b: number; c: number; i: number }[]; lang: Lang }
+const { data, lang } = Astro.props;
+const k = t(lang).data.kinds;
+const KEYS = [['b', 'var(--c-blue)'], ['c', 'var(--c-sky)'], ['i', 'var(--c-gold)']] as const;
+const W = 1000, H = 320, m = { l: 44, r: 6, t: 10, b: 30 };
+const max = Math.max(...data.map((d) => d.b + d.c + d.i));
+const step = max > 400 ? 100 : 50, top = Math.ceil(max / step) * step;
+const bw = (W - m.l - m.r) / data.length;
+const y = (v: number) => H - m.b - (v / top) * (H - m.t - m.b);
+const ticks = Array.from({ length: top / step + 1 }, (_, i) => i * step);
+---
+<div class="legend">{KEYS.map(([key, c]) => <span><i style={`background:${c}`}></i>{k[key]}</span>)}</div>
+<svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={t(lang).data.timeline}>
+  {ticks.map((v) => <g><line x1={m.l} x2={W - m.r} y1={y(v)} y2={y(v)} stroke="#eee" /><text x={m.l - 8} y={y(v) + 4} text-anchor="end" class="ax">{v}</text></g>)}
+  {data.map((d, i) => {
+    let acc = 0;
+    return (
+      <g class="col">
+        <title>{`${d.y}\n${k.b}: ${d.b}\n${k.c}: ${d.c}\n${k.i}: ${d.i}`}</title>
+        <rect x={m.l + i * bw} y={m.t} width={bw} height={H - m.t - m.b} fill="transparent" />
+        {KEYS.map(([key, c]) => { const v = d[key]; if (!v) return null; const r = <rect x={m.l + i * bw + 1} width={Math.max(1, bw - 2)} y={y(acc + v)} height={y(acc) - y(acc + v)} fill={c} />; acc += v; return r; })}
+        {d.y % 5 === 0 && <text x={m.l + i * bw + bw / 2} y={H - 9} text-anchor="middle" class="ax">{d.y}</text>}
+      </g>
+    );
+  })}
+</svg>
+<style>svg{width:100%;height:auto;display:block}.ax{font-size:12px;fill:#888}.col:hover rect:not([fill=transparent]){opacity:.8}</style>

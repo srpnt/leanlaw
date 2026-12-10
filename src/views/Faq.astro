@@ -1,0 +1,40 @@
+---
+/** One markdown file per question: src/content/faq/<lang>/NN-slug.md with frontmatter `q`. */
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config';
+import { type Lang, t } from '../i18n';
+const { lang } = Astro.props as { lang: Lang };
+const s = t(lang).faq;
+const all = import.meta.glob<{ frontmatter: { q: string }; Content: any; compiledContent: () => string | Promise<string> }>('../content/faq/*/*.md', { eager: true });
+const items = Object.entries(all).filter(([p]) => p.includes(`/faq/${lang}/`)).sort(([a], [b]) => a.localeCompare(b))
+  .map(([p, m]) => ({ id: p.split('/').pop()!.replace(/^\d+-|\.md$/g, ''), ...m }));
+const answers = await Promise.all(items.map((i) => i.compiledContent()));
+const jsonLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: items.map((i, n) => ({ '@type': 'Question', name: i.frontmatter.q,
+  acceptedAnswer: { '@type': 'Answer', text: answers[n].replace(/<[^>]+>/g, '').trim() } })) };
+---
+<Base lang={lang} page="faq" title={s.title} description={s.lede}>
+  <section class="block prose">
+    <h1>{s.title}</h1>
+    <p class="lede">{s.lede} <a href={SITE.issues}>GitHub</a></p>
+    <ol class="toc">{items.map((i) => <li><a href={`#${i.id}`}>{i.frontmatter.q}</a></li>)}</ol>
+    {items.map((i) => (
+      <details id={i.id}>
+        <summary>{i.frontmatter.q}</summary>
+        <div class="a"><i.Content /></div>
+      </details>
+    ))}
+  </section>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <script>
+    const open = () => { const el = location.hash && document.getElementById(location.hash.slice(1)); if (el instanceof HTMLDetailsElement) el.open = true; };
+    addEventListener('hashchange', open); open();
+  </script>
+</Base>
+<style>
+  .toc{columns:2;gap:30px;font-size:15px;padding-left:20px;margin-bottom:28px}
+  .toc li{break-inside:avoid;margin:3px 0}
+  details{border-top:1px solid var(--line);padding:12px 0}
+  summary{font-weight:600;font-size:18px;cursor:pointer;list-style-position:outside}
+  .a{padding:4px 0 0}
+  @media (max-width:760px){.toc{columns:1}}
+</style>

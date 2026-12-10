@@ -1,0 +1,65 @@
+---
+import { type Lang, t } from '../i18n';
+import { STRUCTURE, LATER } from '../lib/labels';
+import { type Finding, isMissing } from '../lib/data';
+interface Props { items: Finding[]; lang: Lang; limit?: number; filters?: boolean }
+const { items, lang, limit, filters = true } = Astro.props;
+const s = t(lang).findings;
+const evLabel = (e: Finding['evidence'][number]) => {
+  const m = e.url.match(/eli\/\w+\/(\d{4})\/(\d+)\//);
+  const nn = m ? `NN ${m[2]}/${m[1]}` : '';
+  return e.provision?.startsWith('NN') ? e.provision : [nn, e.provision].filter(Boolean).join(', ') || 'izvor';
+};
+const sorted = [...items].sort((a, b) => Number(isMissing(b)) - Number(isMissing(a)) || (LATER[a.later]?.tone === 'open' ? -1 : 1));
+const shown = limit ? sorted.filter(isMissing).slice(0, limit) : sorted;
+const nMissing = items.filter(isMissing).length;
+---
+<div class="findings" data-mode="missing">
+  {filters && (
+    <div class="filters" role="group">
+      <button class="pill" data-set="missing" aria-pressed="true">{s.filterMissing} · {nMissing}</button>
+      <button class="pill" data-set="all" aria-pressed="false">{s.filterAll} · {items.length}</button>
+    </div>
+  )}
+  <div class="card list">
+    {shown.map((f) => {
+      const st = STRUCTURE[f.structure], lt = LATER[f.later];
+      const tone = isMissing(f) && lt?.tone === 'open' ? 'open' : lt?.tone === 'fixed' ? 'fixed' : 'gone';
+      return (
+        <article class="find" data-missing={String(isMissing(f))} id={f.id}>
+          <div>
+            <a class="law" href={f.eli} target="_blank" rel="noopener">{f.law}</a><br />
+            <span class="ref">{f.source} → {f.target}</span>
+            <span class="meta"> · {st?.[lang] ?? f.structure}{f.candidate && ` · ${s.likely} ${f.candidate}`}</span>
+          </div>
+          <span class={`tag ${tone}`}>{lt?.[lang] ?? f.later}</span>
+          <p class="why">{f.reason}</p>
+          {f.evidence.length > 0 && <div class="ev">{f.evidence.map((e) => <div><a href={e.url} target="_blank" rel="noopener">{evLabel(e)}</a>{e.note && ` — ${e.note}`}</div>)}</div>}
+        </article>
+      );
+    })}
+  </div>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('.findings').forEach((root) => {
+    root.querySelectorAll<HTMLButtonElement>('[data-set]').forEach((b) =>
+      b.addEventListener('click', () => {
+        root.dataset.mode = b.dataset.set!;
+        root.querySelectorAll('[data-set]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      }));
+  });
+</script>
+<style>
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .findings[data-mode=missing] .find[data-missing=false]{display:none}
+  .find{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}
+  .find:first-child{border-top:0;padding-top:0}
+  .law{font-weight:600;color:inherit}
+  .ref{font-family:ui-monospace,Menlo,monospace;font-size:13.5px}
+  .meta{color:var(--mute);font-size:13px}
+  .why{color:var(--mute);font-size:14px;grid-column:1/-1;margin:2px 0}
+  .ev{font-size:13px;grid-column:1/-1}
+  .tag{font-size:12px;border-radius:3px;padding:2px 8px;height:max-content;white-space:nowrap}
+  .fixed{background:#e6f3ea;color:var(--c-green)}.open{background:#fdf0f1;color:var(--c-red)}.gone{background:#eef0f3;color:#555}
+  @media (max-width:760px){.find{grid-template-columns:minmax(0,1fr)}.tag{justify-self:start;white-space:normal}}
+</style>

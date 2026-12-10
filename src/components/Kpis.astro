@@ -1,0 +1,15 @@
+---
+import { type Lang, fmt } from '../i18n';
+interface Props { items: { n: number | null | undefined; label: string }[]; lang: Lang }
+const { items, lang } = Astro.props;
+---
+<div class="kpis">
+  {items.map((k) => <div class="kpi"><div class="n">{k.n == null ? '—' : fmt(k.n, lang)}</div><div class="l">{k.label}</div></div>)}
+</div>
+<style>
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#333844;border-radius:var(--radius);overflow:hidden}
+  .kpi{background:var(--dark2);padding:16px 18px;color:#fff}
+  .n{font-size:30px;font-weight:700;letter-spacing:-.02em}
+  .l{font-size:13px;color:#aab;line-height:1.35}
+  @media (max-width:760px){.kpis{grid-template-columns:1fr 1fr}}
+</style>
