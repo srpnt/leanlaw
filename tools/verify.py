@@ -94,6 +94,7 @@ def verify(project, scratch):
         ("generate", "--check"),
         ("generate_kernel", "--check"),
         ("check_lean_source",),
+        ("build_counts", "--check"),
     ]
     for tool, *args in checks:
         subprocess.run([sys.executable, "-B", f"tools/{tool}.py", *args], cwd=project, check=True)

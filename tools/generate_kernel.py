@@ -272,7 +272,7 @@ def write_or_check(files, counts, check_only):
                     p.write_text(text, encoding="utf-8")
     expected = {str(Path(r)) for r in files if r.startswith("CroatianLaw/K")}
     extra = [str(p.relative_to(ROOT)) for p in (ROOT / "CroatianLaw/K").rglob("*.lean")
-             if str(p.relative_to(ROOT)) not in expected and p.name != "Text.lean"]  # Text.lean: tools/text_lints.py if (ROOT / "CroatianLaw/K").exists() else []
+             if str(p.relative_to(ROOT)) not in expected and p.name not in ("Text.lean", "Ceased.lean")]  # written by text_lints.py / cites_ceased.py if (ROOT / "CroatianLaw/K").exists() else []
     if check_only and (stale or extra):
         raise SystemExit("Kernel files out of date: " + ", ".join(stale + extra))
     for e in extra:

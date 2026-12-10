@@ -1,0 +1,3 @@
+statutes in force with text: 691
+paragraphs with a reference: 57860
+seed: 20261210

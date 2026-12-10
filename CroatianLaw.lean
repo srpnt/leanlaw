@@ -8,3 +8,4 @@ import CroatianLaw.Kernel
 import CroatianLaw.K
 import CroatianLaw.TextRules
 import CroatianLaw.K.Text
+import CroatianLaw.K.Ceased
