@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import SearchApp from '../components/SearchApp.astro';
+import { type Lang, t, fmt } from '../i18n';
+import { D } from '../lib/data';
+const { lang } = Astro.props as { lang: Lang };
+const s = t(lang).search;
+---
+<Base lang={lang} page="search" title={s.title} description={s.lede}>
+  <PageHead eyebrow={D.census ? `${fmt(D.census.records, lang)} ${lang === 'hr' ? 'zapisa' : 'records'}` : undefined} title={s.title} lede={s.lede} />
+  <section class="block"><SearchApp lang={lang} /></section>
+</Base>

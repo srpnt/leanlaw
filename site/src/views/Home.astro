@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+import Kpis from '../components/Kpis.astro';
+import Section from '../components/Section.astro';
+import Funnel from '../components/charts/Funnel.astro';
+import FindingsList from '../components/FindingsList.astro';
+import ProvenCard from '../components/ProvenCard.astro';
+import Badge from '../components/Badge.astro';
+import { type Lang, t, route, fmtDate } from '../i18n';
+import { D, funnel, missing, repoFile, confirmedCount } from '../lib/data';
+import { funnelSteps } from '../lib/charts';
+const { lang } = Astro.props as { lang: Lang };
+const s = t(lang), h = s.home;
+---
+<Base lang={lang} page="home" hero>
+  <section class="hero">
+    <div class="eyebrow">{h.eyebrow}</div>
+    <h1>{h.title}</h1>
+    <p class="lede">{h.lede}</p>
+    <p class="ctas">
+      <a class="btn" href={route('data', lang)}>{h.ctaData} <span aria-hidden="true">→</span></a>
+      <a class="btn ghost" href={route('method', lang)}>{h.ctaMethod}</a>
+    </p>
+    <Kpis lang={lang} items={[
+      { n: D.census?.records, label: h.kpi.records },
+      { n: D.counts?.kernel?.citations ?? funnel?.checked, label: h.kpi.checked },
+      { n: D.findings ? confirmedCount() : null, label: h.kpi.missing, accent: true },
+      { n: D.counts?.lean?.theorems ?? D.lean?.theorems, label: h.kpi.theorems },
+    ]} />
+    <p class="asof tab">{s.dataAt} {fmtDate(D.meta.cutoff, lang)}</p>
+  </section>
+
+  <Section lang={lang} title={h.whyTitle} n="01">
+    <ol class="why">{h.why.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ol>
+  </Section>
+
+  <Section lang={lang} n="02" title={s.data.refs} lede={s.data.refsLede} ready={!!funnel}>
+    <div class="card">{funnel && <Funnel lang={lang} steps={funnelSteps(funnel, lang)} note={s.data.funnelNote} />}</div>
+    <Fragment slot="note"><Badge kind="lean" lang={lang} href={repoFile('CheckNational.lean')} label="CheckNational.lean" /> {s.data.refsSrc}</Fragment>
+  </Section>
+
+  <Section lang={lang} n="03" title={h.highlights} ready={missing.length > 0}>
+    <FindingsList lang={lang} limit={5} filters={false} />
+    <p class="more"><a href={route('findings', lang)}>{s.nav.findings} <span aria-hidden="true">→</span></a></p>
+  </Section>
+
+  <Section lang={lang} n="04" title={s.proven.title}><ProvenCard lang={lang} /></Section>
+</Base>
+<style>
+  .hero{padding:var(--sp-9) 0 0}
+  .hero h1{max-width:16ch;font-size:clamp(40px,6.4vw,72px);font-variation-settings:"opsz" 72}
+  .hero .lede{font-size:clamp(18px,1.6vw,20px);max-width:58ch}
+  .ctas{margin:var(--sp-6) 0 var(--sp-8);display:flex;gap:10px;flex-wrap:wrap}
+  .asof{font-size:12.5px;color:var(--mute);margin:var(--sp-3) 0 0}
+  .why{list-style:none;margin:var(--sp-2) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-6);counter-reset:w}
+  .why li{counter-increment:w}
+  .why h3{margin:0 0 var(--sp-2);font-size:21px}
+  .why h3::before{content:counter(w,upper-roman) ".";display:block;font:500 12px/1 var(--mono);color:var(--faint);margin-bottom:var(--sp-3)}
+  .why p{margin:0;color:var(--ink-2);font-size:15.5px}
+  .more{margin:var(--sp-4) 0 0;font-weight:600;font-size:15px}
+  .more a{text-decoration:none}.more a:hover{text-decoration:underline}
+  @media (max-width:760px){.hero{padding-top:var(--sp-7)}.why{grid-template-columns:1fr;gap:var(--sp-5)}.ctas{margin-bottom:var(--sp-7)}}
+</style>

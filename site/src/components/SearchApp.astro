@@ -1,0 +1,72 @@
+---
+/** Client-side title search over public/data/search.json (~1 MB, loaded on demand). */
+import { type Lang, t, url } from '../i18n';
+import { CLASS_TABLE, GROUPS } from '../lib/labels';
+const { lang } = Astro.props as { lang: Lang };
+const s = t(lang).search;
+const kinds = t(lang).data.kinds;
+const cfg = { lang, src: url('/data/search.json'), classes: CLASS_TABLE, groups: GROUPS,
+  i18n: { showing: s.showing('{n}', '{m}'), loading: s.loading } };
+---
+<div class="search" data-cfg={JSON.stringify(cfg)}>
+  <div class="box"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m13 13 5 5" stroke="currentColor" stroke-width="1.6"/></svg><input type="search" placeholder={s.placeholder} aria-label={s.title} autofocus /></div>
+  <div class="filters" role="group">
+    <button class="pill" data-kind="" aria-pressed="true">{s.all}</button>
+    <button class="pill" data-kind="b" aria-pressed="false">{kinds.b}</button>
+    <button class="pill" data-kind="c" aria-pressed="false">{kinds.c}</button>
+    <button class="pill" data-kind="i" aria-pressed="false">{kinds.i}</button>
+  </div>
+  <div class="card res"><table><tbody></tbody></table><p class="count">{s.loading}</p></div>
+</div>
+<script>
+  type Row = [string, number | null, number, string, string];
+  const root = document.querySelector<HTMLElement>('.search')!;
+  const cfg = JSON.parse(root.dataset.cfg!);
+  const input = root.querySelector('input')!, tbody = root.querySelector('tbody')!, count = root.querySelector('.count')!;
+  const norm = (x: string) => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+  const fmt = (n: number) => n.toLocaleString(cfg.lang === 'hr' ? 'hr-HR' : 'en-GB');
+  const esc = (x: string) => x.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+  let rows: (Row & { n?: string })[] = [], classes: string[] = [], kind = '';
+  const params = new URLSearchParams(location.search);
+  input.value = params.get('q') ?? '';
+  function render() {
+    const q = norm(input.value.trim()), terms = q.split(/\s+/).filter(Boolean);
+    const hits = rows.filter((r) => (!kind || r[4] === kind) && terms.every((t) => (r.n ??= norm(r[0])).includes(t)));
+    const lim = q ? 60 : 15;
+    tbody.innerHTML = hits.slice(0, lim).map((r) => {
+      const c = classes[r[2]], [g, hr] = cfg.classes[c] ?? ['other', c];
+      return `<tr><td class="y">${r[1] ?? ''}</td><td><a href="${esc(r[3])}" target="_blank" rel="noopener">${esc(r[0])}</a></td>
+        <td class="s"><i style="background:${cfg.groups[g].color}"></i>${esc(cfg.lang === 'hr' ? hr : c)}</td></tr>`;
+    }).join('');
+    count.textContent = cfg.i18n.showing.replace('{n}', fmt(Math.min(lim, hits.length))).replace('{m}', fmt(hits.length));
+    const u = new URL(location.href); q ? u.searchParams.set('q', input.value.trim()) : u.searchParams.delete('q');
+    history.replaceState(null, '', u);
+  }
+  fetch(cfg.src).then((r) => r.json()).then((d) => {
+    classes = d.classes;
+    rows = d.rows.sort((a: Row, b: Row) => (b[1] ?? 0) - (a[1] ?? 0));
+    render();
+  });
+  let timer: number;
+  input.addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(render, 120); });
+  root.querySelectorAll<HTMLButtonElement>('[data-kind]').forEach((b) => b.addEventListener('click', () => {
+    kind = b.dataset.kind!; root.querySelectorAll('[data-kind]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); render();
+  }));
+</script>
+<style>
+  .box{position:relative}
+  .box svg{position:absolute;left:16px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:var(--mute)}
+  input{width:100%;font:400 18px/1.2 var(--sans);padding:16px 16px 16px 46px;border:1px solid var(--rule);border-radius:var(--radius);background:var(--white);color:var(--ink)}
+  input:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px color-mix(in srgb,var(--ink) 8%,transparent)}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin:var(--sp-3) 0 var(--sp-4)}
+  .res{padding:0 var(--sp-5)}
+  .search :global(table){width:100%;border-collapse:collapse;font-size:15px}
+  .search :global(td){padding:12px 8px 12px 0;border-top:1px solid var(--rule-2);vertical-align:baseline}
+  .search :global(tr:first-child td){border-top:0}
+  .search :global(td a){color:var(--ink);text-decoration:none}.search :global(td a:hover){text-decoration:underline;text-decoration-color:var(--accent)}
+  .search :global(td.y){color:var(--mute);width:56px;font:500 13px var(--mono)}
+  .search :global(td.s){width:32%;font-size:13px;color:var(--ink-2)}
+  .search :global(td.s i){display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;vertical-align:1px}
+  .count{font-size:13px;color:var(--mute);border-top:1px solid var(--rule-2);margin:0;padding:12px 0}
+  @media (max-width:760px){.search :global(td.s){display:none}.res{padding:0 var(--sp-4)}}
+</style>

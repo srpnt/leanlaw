@@ -1,0 +1,45 @@
+---
+/** Stacked bars per year, rendered at build time. Hover = native <title> tooltip (no JS). */
+import { type Lang, t, fmt } from '../../i18n';
+interface Props { data: { y: number; b: number; c: number; i: number }[]; lang: Lang }
+const { data, lang } = Astro.props;
+const k = t(lang).data.kinds;
+const KEYS = [['b', 'var(--c-blue)'], ['c', 'var(--c-sky)'], ['i', 'var(--c-gold)']] as const;
+const W = 1000, H = 330, m = { l: 40, r: 4, t: 26, b: 30 };
+const tot = (d: (typeof data)[number]) => d.b + d.c + d.i;
+const max = Math.max(...data.map(tot));
+const peak = data.find((d) => tot(d) === max)!;
+const step = max > 400 ? 100 : 50, top = Math.ceil(max / step) * step;
+const bw = (W - m.l - m.r) / data.length, gap = Math.min(3, bw * 0.22);
+const x = (i: number) => m.l + i * bw;
+const y = (v: number) => H - m.b - (v / top) * (H - m.t - m.b);
+const ticks = Array.from({ length: top / step + 1 }, (_, i) => i * step);
+const pi = data.indexOf(peak);
+---
+<div class="legend">{KEYS.map(([key, c]) => <span><i style={`background:${c}`}></i>{k[key]}</span>)}</div>
+<svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={t(lang).data.timeline}>
+  {ticks.map((v) => <g><line x1={m.l} x2={W - m.r} y1={y(v)} y2={y(v)} class={v === 0 ? 'base' : 'grid'} />{v > 0 && <text x={m.l - 8} y={y(v) + 4} text-anchor="end" class="ax">{v}</text>}</g>)}
+  {data.map((d, i) => {
+    let acc = 0;
+    return (
+      <g class="col">
+        <title>{`${d.y}\n${k.b}: ${d.b}\n${k.c}: ${d.c}\n${k.i}: ${d.i}`}</title>
+        <rect x={x(i)} y={m.t} width={bw} height={H - m.t - m.b} fill="transparent" />
+        {KEYS.map(([key, c]) => { const v = d[key]; if (!v) return null; const r = <rect x={x(i) + gap / 2} width={Math.max(1, bw - gap)} y={y(acc + v)} height={y(acc) - y(acc + v) - (acc ? 0 : 0)} fill={c} />; acc += v; return r; })}
+        {d.y % 5 === 0 && <text x={x(i) + bw / 2} y={H - 9} text-anchor="middle" class="ax">{d.y}</text>}
+      </g>
+    );
+  })}
+  <g class="anno">
+    <line x1={x(pi) + bw / 2} x2={x(pi) + bw / 2} y1={y(max) - 4} y2={y(max) - 14} />
+    <text x={x(pi) + bw / 2} y={y(max) - 18} text-anchor={pi > data.length * 0.8 ? 'end' : 'middle'}>{peak.y} · {fmt(max, lang)}</text>
+  </g>
+</svg>
+<style>
+  svg{width:100%;height:auto;display:block;overflow:visible}
+  .ax{font:12px var(--sans);fill:var(--mute);font-variant-numeric:tabular-nums}
+  .grid{stroke:var(--rule-2)}.base{stroke:var(--ink);stroke-width:1}
+  .col:hover rect:not([fill=transparent]){filter:brightness(.88)}
+  .anno line{stroke:var(--ink)}.anno text{font:600 12px var(--sans);fill:var(--ink)}
+  @media (max-width:600px){.ax,.anno text{font-size:20px}}
+</style>

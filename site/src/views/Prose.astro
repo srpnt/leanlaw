@@ -1,0 +1,37 @@
+---
+/** Renders src/content/pages/<lang>/<slug>.md with a sticky table of contents built from its h2s. */
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import ProvenCard from '../components/ProvenCard.astro';
+import { type Lang, type RouteKey } from '../i18n';
+interface Props { lang: Lang; page: RouteKey; slug: string; proven?: boolean }
+const { lang, page, slug, proven = false } = Astro.props;
+type Md = { frontmatter: { title: string; description?: string; eyebrow?: string }; Content: any; getHeadings: () => { depth: number; slug: string; text: string }[] };
+const docs = import.meta.glob<Md>('../content/pages/*/*.md', { eager: true });
+const doc = docs[`../content/pages/${lang}/${slug}.md`];
+if (!doc) throw new Error(`missing content/pages/${lang}/${slug}.md`);
+const { Content, frontmatter } = doc;
+const heads = doc.getHeadings().filter((h) => h.depth === 2);
+---
+<Base lang={lang} page={page} title={frontmatter.title} description={frontmatter.description}>
+  <PageHead eyebrow={frontmatter.eyebrow} title={frontmatter.title} lede={frontmatter.description} />
+  <div class="layout">
+    {heads.length > 2 && (
+      <aside><nav aria-label={lang === 'hr' ? 'Sadržaj' : 'Contents'}><div class="h">{lang === 'hr' ? 'Sadržaj' : 'Contents'}</div>
+        <ol>{heads.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav></aside>
+    )}
+    <article class="prose"><Content /></article>
+  </div>
+  {proven && <section class="block"><ProvenCard lang={lang} /></section>}
+</Base>
+<style>
+  .layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:var(--sp-8);padding-top:var(--sp-7)}
+  .layout:not(:has(aside)){grid-template-columns:minmax(0,1fr)}
+  aside nav{position:sticky;top:96px}
+  .h{font:600 12px/1 var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--mute);margin-bottom:var(--sp-3)}
+  aside ol{list-style:none;margin:0;padding:0;font-size:14px;border-left:1px solid var(--rule)}
+  aside li a{display:block;padding:5px 0 5px 14px;color:var(--ink-2);text-decoration:none;margin-left:-1px;border-left:1px solid transparent}
+  aside li a:hover{color:var(--ink);border-left-color:var(--accent)}
+  .prose :global(h2:first-child){border-top:0;padding-top:0;margin-top:0}
+  @media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr);gap:var(--sp-5)}aside{display:none}}
+</style>

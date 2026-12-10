@@ -1,0 +1,105 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Section from '../components/Section.astro';
+import Badge from '../components/Badge.astro';
+import Timeline from '../components/charts/Timeline.astro';
+import Donut from '../components/charts/Donut.astro';
+import HBars from '../components/charts/HBars.astro';
+import Funnel from '../components/charts/Funnel.astro';
+import ProvenCard from '../components/ProvenCard.astro';
+import TierBar from '../components/charts/TierBar.astro';
+import KeptApart from '../components/KeptApart.astro';
+import { type Lang, t, fmt, fmtDate } from '../i18n';
+import { D, funnel, repoFile, items } from '../lib/data';
+import { GROUPS, GROUP_ORDER, classGroup, className, DISPOSITION } from '../lib/labels';
+import { funnelSteps } from '../lib/charts';
+const { lang } = Astro.props as { lang: Lang };
+const s = t(lang), d = s.data;
+const c = D.census;
+const groupTotals = GROUP_ORDER.map((g) => ({ key: g, label: GROUPS[g][lang], color: GROUPS[g].color,
+  n: (c?.classes ?? []).filter((x) => classGroup(x.name) === g).reduce((a, x) => a + x.n, 0) }));
+const toc = [['timeline', d.timeline], ['status', d.status], ['amended', d.amended], ['references', d.refs], ['text', d.text], ['tiers', d.tiers], ['kept', d.kept]];
+const T = D.counts?.text;
+const tierCounts = { proved: 0, mechanical: 0, reading: 0 } as Record<'proved' | 'mechanical' | 'reading', number>;
+for (const i of items(lang)) if (i.confirmed) tierCounts[i.tier]++;
+const cv = D.ceased?.verdicts ?? {};
+const kr = d.keptRows;
+const kept = [
+  { label: kr.deferred[0], n: D.references?.internal.deferred, note: kr.deferred[1] },
+  { label: kr.layout[0], n: D.references?.internal.layoutOnly, note: kr.layout[1] },
+  { label: kr.format[0], n: (D.findings ?? []).length - (funnel?.missing ?? 0), note: kr.format[1] },
+  { label: kr.repeal[0], n: cv.repeal_clause, note: kr.repeal[1] },
+  { label: kr.transitional[0], n: (cv.transitional ?? 0) + (cv.historical_reference ?? 0), note: kr.transitional[1] },
+  { label: kr.stale[0], n: cv.stale_candidate, note: kr.stale[1] },
+  { label: kr.conflict[0], n: cv.target_status_conflict, note: kr.conflict[1] },
+];
+const textRows = T ? (['date', 'wording', 'deadline'] as const).map((k) => {
+  const src = { date: T.impossible_date, wording: T.repeated_word, deadline: T.deadline_passed }[k];
+  return { k, found: src.found, yes: src.judged?.yes ?? 0, unsure: src.judged?.uncertain ?? 0 };
+}) : [];
+---
+<Base lang={lang} page="data" title={d.title} description={d.lede}>
+  <PageHead eyebrow={`${s.dataAt} ${fmtDate(D.meta.cutoff, lang)}`} title={d.title} lede={d.lede}>
+    <ol class="toc">{toc.map(([id, label], i) => <li><a href={`#${id}`}><span class="tab">{String(i + 1).padStart(2, '0')}</span>{label}</a></li>)}</ol>
+  </PageHead>
+
+  <Section lang={lang} n="01" id="timeline" title={d.timeline} lede={d.timelineLede} ready={!!c}>
+    <div class="card">{c && <Timeline lang={lang} data={c.timeline} />}</div>
+    <Fragment slot="note"><Badge kind="heuristic" lang={lang} /> {d.kindNote}</Fragment>
+  </Section>
+
+  <Section lang={lang} n="02" id="status" title={d.status} lede={d.statusLede} ready={!!c}>
+    <div class="grid2">
+      <div class="card"><Donut lang={lang} parts={groupTotals} center={fmt(groupTotals[0].n, lang)} centerLabel={GROUPS.inforce[lang].toLowerCase()} /></div>
+      <div class="card"><HBars lang={lang} items={(c?.classes ?? []).slice(0, 12).map((x) => ({ label: className(x.name, lang), n: x.n, color: GROUPS[classGroup(x.name)].color }))} /></div>
+    </div>
+    <Fragment slot="note"><Badge kind="lean" lang={lang} href={repoFile('CroatianLaw/Cutoff.lean')} label={lang === 'hr' ? 'Popis učitan u Leanu' : 'Census parsed in Lean'} /> <Badge kind="review" lang={lang} /> {d.statusNote}</Fragment>
+  </Section>
+
+  <Section lang={lang} n="03" id="amended" title={d.amended} lede={d.amendedLede} ready={!!D.mostAmended}>
+    <div class="card">{D.mostAmended && <HBars rank lang={lang} items={D.mostAmended.items.map((x) => ({ label: x.title, sub: `${x.year} · ${DISPOSITION[x.disposition]?.[lang] ?? x.disposition}`, n: x.n, href: x.url }))} />}</div>
+    <Fragment slot="note"><Badge kind="script" lang={lang} /> {d.amendedNote}</Fragment>
+  </Section>
+
+  <Section lang={lang} n="04" id="references" title={d.refs} lede={d.refsLede} ready={!!funnel}>
+    <div class="card">{funnel && <Funnel lang={lang} steps={funnelSteps(funnel, lang)} note={d.funnelNote} />}</div>
+    <Fragment slot="note"><Badge kind="lean" lang={lang} href={repoFile('CheckNational.lean')} label="CheckNational.lean" /> {d.refsSrc}</Fragment>
+  </Section>
+
+  <Section lang={lang} n="05" id="text" title={d.text} lede={d.textLede} ready={!!T}>
+    <div class="card"><table class="tt">
+      <thead><tr>{d.textCols.map((c, i) => <th class={i === 1 || i === 2 ? 'n' : ''}>{c}</th>)}</tr></thead>
+      <tbody>{textRows.map((r) => <tr><td>{d.textRows[r.k]}</td><td class="n tab">{fmt(r.found, lang)}</td><td class="n tab"><b>{fmt(r.yes, lang)}</b>{r.unsure ? <span class="u"> + {r.unsure} ?</span> : null}</td><td class="how">{d.textHow[r.k]}</td></tr>)}</tbody>
+    </table>
+    {T && <p class="scope tab">{lang === 'hr' ? `Pregledano objava službenog dijela s čitljivim tekstom: ${fmt(T.publications_scanned, lang)}. Nemogućih datuma u zakonima: ${T.impossible_date.by_cohort?.statute ?? 0}.` : `Official-part publications with readable text scanned: ${fmt(T.publications_scanned, lang)}. Impossible dates in statutes: ${T.impossible_date.by_cohort?.statute ?? 0}.`}</p>}
+    </div>
+    <Fragment slot="note"><Badge kind="review" lang={lang} href={repoFile('results/text/judgments.tsv')} /> {d.textNote}</Fragment>
+  </Section>
+
+  <Section lang={lang} n="06" id="tiers" title={d.tiers} lede={d.tiersLede} ready={!!D.findings}>
+    <div class="card"><TierBar lang={lang} counts={tierCounts} /></div>
+  </Section>
+
+  <Section lang={lang} n="07" id="kept" title={d.kept} lede={d.keptLede} ready={!!D.references}>
+    <div class="card"><KeptApart lang={lang} rows={kept} /></div>
+    <Fragment slot="note"><Badge kind="review" lang={lang} href={repoFile('results/cites-ceased-judgments.tsv')} /> {d.textNote}</Fragment>
+  </Section>
+
+  <Section lang={lang} n="08" title={s.proven.title}><ProvenCard lang={lang} /></Section>
+</Base>
+<style>
+  .toc{list-style:none;margin:var(--sp-6) 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:14.5px}
+  .toc a{text-decoration:none;color:var(--ink-2);display:inline-flex;gap:8px;align-items:baseline}
+  .toc a:hover{color:var(--ink)}
+  .toc span{font:500 11px var(--mono);color:var(--accent)}
+  .tt{width:100%;border-collapse:collapse;font-size:14.5px}
+  .tt th{font:600 12px/1 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--mute);text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--ink)}
+  .tt td{padding:12px 12px 12px 0;border-top:1px solid var(--rule-2)}
+  .tt tbody tr:first-child td{border-top:0}
+  .tt .n{text-align:right;white-space:nowrap}
+  .tt b{font:600 18px var(--serif)}.u{color:var(--mute);font-size:13px}
+  .tt .how{color:var(--ink-2)}
+  .scope{font-size:13px;color:var(--mute);margin:var(--sp-4) 0 0}
+  @media (max-width:760px){.tt .how{display:none}}
+</style>

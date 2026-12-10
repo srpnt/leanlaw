@@ -1,0 +1,2406 @@
+{
+ "meta": {
+  "sha": "7b19120e6d70f1a7ae38cc8dba98d68dcdefe68c",
+  "commitDate": "2026-12-10T17:58:37+01:00",
+  "cutoff": "2026-12-10",
+  "builtAt": "2026-12-10T16:59:51+00:00",
+  "blob": "https://github.com/sime443/lean-croatian-law/blob/7b19120e6d70f1a7ae38cc8dba98d68dcdefe68c/",
+  "warnings": []
+ },
+ "census": {
+  "records": 7112,
+  "classes": [
+   {
+    "name": "Catalogue cessation or inactive status",
+    "n": 2583
+   },
+   {
+    "name": "Change publication; consult its own provisions",
+    "n": 1960
+   },
+   {
+    "name": "Listed current with commencement or adoption evidence",
+    "n": 1733
+   },
+   {
+    "name": "Partial or conditional scope",
+    "n": 162
+   },
+   {
+    "name": "Edition, correction or publication pointer",
+    "n": 144
+   },
+   {
+    "name": "Documented repeal or expiry",
+    "n": 124
+   },
+   {
+    "name": "Transitional or historical application",
+    "n": 80
+   },
+   {
+    "name": "Court record or parliamentary standing orders",
+    "n": 76
+   },
+   {
+    "name": "Commencement evidenced; continuing force open",
+    "n": 52
+   },
+   {
+    "name": "Interpretation, correction or edition",
+    "n": 34
+   },
+   {
+    "name": "Related document",
+    "n": 30
+   },
+   {
+    "name": "Statutory adoption repealed or narrowed",
+    "n": 23
+   },
+   {
+    "name": "Individual status requires review",
+    "n": 20
+   },
+   {
+    "name": "Earlier budget; identified later or case-specific effects",
+    "n": 17
+   },
+   {
+    "name": "Publication annulled by Constitutional Court",
+    "n": 14
+   },
+   {
+    "name": "Other type of instrument",
+    "n": 13
+   },
+   {
+    "name": "Future or unfulfilled commencement",
+    "n": 11
+   },
+   {
+    "name": "Separate provision in a change to an older statute",
+    "n": 10
+   },
+   {
+    "name": "Constitutional amendment or founding instrument",
+    "n": 9
+   },
+   {
+    "name": "Documented repeal or supersession",
+    "n": 4
+   },
+   {
+    "name": "Listed current; verify commencement",
+    "n": 3
+   },
+   {
+    "name": "Historical constitutional transition",
+    "n": 2
+   },
+   {
+    "name": "In force at cutoff; later repeal scheduled",
+    "n": 2
+   },
+   {
+    "name": "Commencement barred and uncommenced statute deleted",
+    "n": 1
+   },
+   {
+    "name": "Constitution",
+    "n": 1
+   },
+   {
+    "name": "In force as amended",
+    "n": 1
+   },
+   {
+    "name": "Levy period ended; formal status open",
+    "n": 1
+   },
+   {
+    "name": "Recorded cessation date is the amendment's commencement",
+    "n": 1
+   },
+   {
+    "name": "Statutory repeal following interim suspension",
+    "n": 1
+   }
+  ],
+  "timeline": [
+   {
+    "y": 1990,
+    "b": 88,
+    "c": 119,
+    "i": 0
+   },
+   {
+    "y": 1991,
+    "b": 219,
+    "c": 108,
+    "i": 0
+   },
+   {
+    "y": 1992,
+    "b": 68,
+    "c": 115,
+    "i": 1
+   },
+   {
+    "y": 1993,
+    "b": 79,
+    "c": 124,
+    "i": 12
+   },
+   {
+    "y": 1994,
+    "b": 60,
+    "c": 78,
+    "i": 19
+   },
+   {
+    "y": 1995,
+    "b": 58,
+    "c": 68,
+    "i": 24
+   },
+   {
+    "y": 1996,
+    "b": 62,
+    "c": 91,
+    "i": 32
+   },
+   {
+    "y": 1997,
+    "b": 49,
+    "c": 58,
+    "i": 42
+   },
+   {
+    "y": 1998,
+    "b": 40,
+    "c": 67,
+    "i": 28
+   },
+   {
+    "y": 1999,
+    "b": 58,
+    "c": 94,
+    "i": 24
+   },
+   {
+    "y": 2000,
+    "b": 34,
+    "c": 111,
+    "i": 24
+   },
+   {
+    "y": 2001,
+    "b": 58,
+    "c": 120,
+    "i": 49
+   },
+   {
+    "y": 2002,
+    "b": 34,
+    "c": 82,
+    "i": 49
+   },
+   {
+    "y": 2003,
+    "b": 85,
+    "c": 91,
+    "i": 47
+   },
+   {
+    "y": 2004,
+    "b": 42,
+    "c": 83,
+    "i": 38
+   },
+   {
+    "y": 2005,
+    "b": 34,
+    "c": 72,
+    "i": 47
+   },
+   {
+    "y": 2006,
+    "b": 34,
+    "c": 57,
+    "i": 47
+   },
+   {
+    "y": 2007,
+    "b": 58,
+    "c": 87,
+    "i": 59
+   },
+   {
+    "y": 2008,
+    "b": 68,
+    "c": 100,
+    "i": 47
+   },
+   {
+    "y": 2009,
+    "b": 57,
+    "c": 128,
+    "i": 52
+   },
+   {
+    "y": 2010,
+    "b": 46,
+    "c": 93,
+    "i": 42
+   },
+   {
+    "y": 2011,
+    "b": 52,
+    "c": 154,
+    "i": 56
+   },
+   {
+    "y": 2012,
+    "b": 47,
+    "c": 127,
+    "i": 33
+   },
+   {
+    "y": 2013,
+    "b": 116,
+    "c": 195,
+    "i": 40
+   },
+   {
+    "y": 2014,
+    "b": 52,
+    "c": 137,
+    "i": 30
+   },
+   {
+    "y": 2015,
+    "b": 39,
+    "c": 96,
+    "i": 21
+   },
+   {
+    "y": 2016,
+    "b": 25,
+    "c": 57,
+    "i": 15
+   },
+   {
+    "y": 2017,
+    "b": 44,
+    "c": 70,
+    "i": 23
+   },
+   {
+    "y": 2018,
+    "b": 90,
+    "c": 131,
+    "i": 26
+   },
+   {
+    "y": 2019,
+    "b": 46,
+    "c": 167,
+    "i": 32
+   },
+   {
+    "y": 2020,
+    "b": 33,
+    "c": 98,
+    "i": 16
+   },
+   {
+    "y": 2021,
+    "b": 27,
+    "c": 61,
+    "i": 16
+   },
+   {
+    "y": 2022,
+    "b": 39,
+    "c": 144,
+    "i": 4
+   },
+   {
+    "y": 2023,
+    "b": 39,
+    "c": 91,
+    "i": 16
+   },
+   {
+    "y": 2024,
+    "b": 28,
+    "c": 77,
+    "i": 14
+   },
+   {
+    "y": 2025,
+    "b": 36,
+    "c": 74,
+    "i": 13
+   },
+   {
+    "y": 2026,
+    "b": 33,
+    "c": 58,
+    "i": 13
+   }
+  ],
+  "series": [
+   [
+    "NN",
+    5768
+   ],
+   [
+    "NN-MU",
+    1054
+   ],
+   [
+    "catalogue",
+    140
+   ],
+   [
+    "Federal predecessor",
+    94
+   ],
+   [
+    "Sl. l. SFRJ",
+    34
+   ],
+   [
+    "Historical bibliography",
+    12
+   ],
+   [
+    "NN (historic)",
+    8
+   ],
+   [
+    "Sl. l. FNRJ",
+    2
+   ]
+  ]
+ },
+ "mostAmended": {
+  "ledgerSize": 944,
+  "items": [
+   {
+    "title": "Zakon o obvezama i pravima državnih dužnosnika",
+    "year": "1998",
+    "n": 28,
+    "disposition": "published_partial_cessation_clause",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2606281"
+   },
+   {
+    "title": "Zakon o plaćama sudaca i drugih pravosudnih dužnosnika",
+    "year": "1999",
+    "n": 27,
+    "disposition": "published_partial_cessation_clause",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2606613"
+   },
+   {
+    "title": "Zakon o prodaji stanova na kojima postoji stanarsko pravo",
+    "year": "1991",
+    "n": 23,
+    "disposition": "catalogue_indicates_active",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2601347"
+   },
+   {
+    "title": "Zakon o porezu na dodanu vrijednost",
+    "year": "2013",
+    "n": 19,
+    "disposition": "published_partial_cessation_clause",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2625922"
+   },
+   {
+    "title": "Zakon o parničnom postupku",
+    "year": "1977",
+    "n": 19,
+    "disposition": "published_partial_cessation_clause",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2676915"
+   },
+   {
+    "title": "Zakon o trgovačkim društvima",
+    "year": "1993",
+    "n": 17,
+    "disposition": "published_partial_cessation_clause",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2603085"
+   },
+   {
+    "title": "Zakon o porezu na dobit",
+    "year": "2004",
+    "n": 17,
+    "disposition": "catalogue_indicates_active",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2613135"
+   },
+   {
+    "title": "Zakon o zaštiti i očuvanju kulturnih dobara",
+    "year": "1999",
+    "n": 16,
+    "disposition": "excluded_repealed",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2607051"
+   },
+   {
+    "title": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi",
+    "year": "2008",
+    "n": 15,
+    "disposition": "published_partial_cessation_clause",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2617990"
+   },
+   {
+    "title": "Zakon o kaznenom postupku",
+    "year": "2008",
+    "n": 15,
+    "disposition": "published_partial_cessation_clause",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2618577"
+   },
+   {
+    "title": "Zakon o sudskom registru",
+    "year": "1995",
+    "n": 14,
+    "disposition": "catalogue_indicates_active",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2603833"
+   },
+   {
+    "title": "Zakon o vlasništvu i drugim stvarnim pravima",
+    "year": "1996",
+    "n": 14,
+    "disposition": "published_partial_cessation_clause",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2604950"
+   },
+   {
+    "title": "Zakon o doprinosima",
+    "year": "2008",
+    "n": 14,
+    "disposition": "catalogue_indicates_active",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2617927"
+   },
+   {
+    "title": "Zakon o izborima zastupnika u Hrvatski državni sabor",
+    "year": "1999",
+    "n": 13,
+    "disposition": "published_partial_cessation_clause",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2607325"
+   },
+   {
+    "title": "Zakon o lokalnoj i područnoj (regionalnoj) samoupravi",
+    "year": "2001",
+    "n": 13,
+    "disposition": "catalogue_indicates_active",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2608740"
+   },
+   {
+    "title": "Zakon o sigurnosti prometa na cestama",
+    "year": "2008",
+    "n": 13,
+    "disposition": "published_partial_cessation_clause",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2617747"
+   },
+   {
+    "title": "Zakon o cestama",
+    "year": "2011",
+    "n": 12,
+    "disposition": "published_partial_cessation_clause",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2622923"
+   },
+   {
+    "title": "Zakon o zaštiti vojnih i civilnih invalida rata",
+    "year": "1992",
+    "n": 11,
+    "disposition": "partial_application_supported",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2602072"
+   },
+   {
+    "title": "Zakon o naknadi za imovinu oduzetu za vrijeme jugoslavenske komunističke vladavine",
+    "year": "1996",
+    "n": 11,
+    "disposition": "published_partial_cessation_clause",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2604960"
+   },
+   {
+    "title": "Zakon o trgovini",
+    "year": "2008",
+    "n": 11,
+    "disposition": "published_partial_cessation_clause",
+    "url": "https://sredisnjikatalogrh.gov.hr/api/search/2617993"
+   }
+  ]
+ },
+ "references": {
+  "internal": {
+   "present": 55398,
+   "flagged": 1442,
+   "deferred": 71695,
+   "layoutOnly": 1408
+  },
+  "cohorts": {
+   "modern": {
+    "review": 43818,
+    "present": 38676,
+    "missing_paragraph": 30
+   },
+   "legacy": {
+    "total": 18134,
+    "present": 16722,
+    "flagged": 1412,
+    "layoutOnly": 1408,
+    "deferred": 27877
+   }
+  },
+  "crossStatute": {
+   "target_outside_title_issue_match": 209,
+   "target_index_incomplete": 5,
+   "address_in_cited_original": 221,
+   "address_absent_from_explicit_original_index": 8
+  }
+ },
+ "findings": [
+  {
+   "id": "nn-2016-115-2522-a70-b1-c118",
+   "law": "Zakon o administrativnoj suradnji u području poreza",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/115/2522",
+   "source": "čl. 70.",
+   "target": "čl. 26. st. 1.",
+   "structure": "jedini_stavak_bez_broja",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Uvodna rečenica čl. 26. i nabrajanje opisuju financijske podatke. Točka 7. sama se poziva na druge točke istoga stavka.",
+   "candidate": null,
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/106/2066",
+     "provision": "čl. 6.",
+     "note": "Izmijenjena je točka 1. čl. 26."
+    },
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/146/2167",
+     "provision": "čl. 12.",
+     "note": "U istom članku dodane su točke od 8. do 12."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2016-120-2608-a4-b18-c215",
+   "law": "Zakon o uspostavi infrastrukture za alternativna goriva",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/120/2608",
+   "source": "čl. 4. st. 10.",
+   "target": "čl. 11. st. 2.",
+   "structure": "naveden_drugi_postoji_samo_jedan_stavak",
+   "later": "izričito_promijenjena_uputa",
+   "reason": "Članak 4. st. 10. govori o izradi izvješća. Članak 11. u izvorniku samo određuje tijelo upravnog nadzora.",
+   "candidate": "čl. 10. st. 2.",
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/63/909",
+     "provision": "čl. 4., 9. i 10.",
+     "note": "Nova odredba čl. 4. st. 10. izričito upućuje na čl. 10. st. 2. Istodobno je dobio nov tekst i čl. 11., uključujući novi st. 2. o inspekcijskom nadzoru."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2017-101-2319-a55-b1-c167",
+   "law": "Zakon o međunarodnom privatnom pravu",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/101/2319",
+   "source": "čl. 55.",
+   "target": "čl. 1. st. 2.",
+   "structure": "naveden_stavak_postoji_točka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Članak 1. ima uvod i tri točke. Točka 2. uređuje nadležnost, istu temu kao čl. 55. Tekst čl. 55. izričito navodi domaći zakon.",
+   "candidate": "čl. 1. t. 2.",
+   "evidence": [],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2017-121-2758-a169-b12-c74",
+   "law": "Zakon o hrvatskim braniteljima iz Domovinskog rata i članovima njihovih obitelji",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/121/2758",
+   "source": "čl. 169. st. 2.",
+   "target": "čl. 169. st. 5.",
+   "structure": "broj_izvan_niza_označenih_stavaka",
+   "later": "izričito_promijenjena_uputa",
+   "reason": "Članak 169. izvorno ima tri označena stavka. Programi i projekti iz st. 2. obrađeni su u st. 1.",
+   "candidate": "čl. 169. st. 1.",
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/84/1556",
+     "provision": "čl. 60.",
+     "note": "U čl. 169. st. 2. broj 5 zamijenjen je brojem 1. Istim člankom uveden je novi st. 5. s drugom materijom."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2018-21-419-a289-b20-c129",
+   "law": "Zakon o alternativnim investicijskim fondovima",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/21/419",
+   "source": "čl. 289. st. 1.",
+   "target": "čl. 207. st. 7.",
+   "structure": "broj_izvan_niza_označenih_stavaka",
+   "later": "ciljni_stavak_dodan_pa_ponovno_izmijenjen",
+   "reason": "Čl. 289. st. 1. t. 19. kažnjava nepostupanje po pravilniku. U izvornoj objavi ovlaštenje za taj pravilnik sadržava čl. 207. st. 6.",
+   "candidate": "izvorna objava: čl. 207. st. 6.",
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/126/2527",
+     "provision": "čl. 48.",
+     "note": "U novom tekstu čl. 207. st. 7. sadržava ovlaštenje za pravilnik na koji upućuje prekršajna odredba."
+    },
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/110/1928",
+     "provision": "čl. 70.",
+     "note": "Čl. 207. ponovno je zamijenjen. Sada ima četiri stavka, a ovlast za pravilnik nalazi se u st. 4. u okviru promijenjenog režima."
+    },
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/83/1300",
+     "provision": "čl. 30. i 46.",
+     "note": "Promijenjeni su čl. 207. st. 1. t. 1. i iznosi kazni u čl. 289."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2018-52-1024-a66-b1-c288",
+   "law": "Zakon o istraživanju i eksploataciji ugljikovodika",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/52/1024",
+   "source": "čl. 66.",
+   "target": "čl. 45. st. 1.",
+   "structure": "jedini_stavak_bez_broja",
+   "later": "prestao_važiti_osnovni_zakon",
+   "reason": "Članak 45. u jednom stavku s točkama određuje sadržaj rješenja za eksploatacijsko polje. Članak 66. spominje upravo to rješenje.",
+   "candidate": null,
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/30/647",
+     "provision": "čl. 21.",
+     "note": "Ponovno je objavljen čl. 45. s uvodom i popisom sadržaja rješenja."
+    },
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/114/1367",
+     "provision": "čl. 196. i 197.",
+     "note": "Novi zakon određuje prestanak važenja zakona iz NN 52/2018 sa svim dvjema izmjenama, od osmoga dana od objave novog zakona."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2018-52-1024-a192-b15-c28",
+   "law": "Zakon o istraživanju i eksploataciji ugljikovodika",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/52/1024",
+   "source": "čl. 192. st. 1.",
+   "target": "čl. 123. st. 1.",
+   "structure": "jedini_stavak_bez_broja",
+   "later": "prestao_važiti_osnovni_zakon",
+   "reason": "Čl. 192. st. 1. t. 14. traži predaju podataka. Uvod i točke čl. 123. navode vrste podataka.",
+   "candidate": null,
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/30/647",
+     "provision": "čl. 52. i 77.",
+     "note": "Promijenjeno je nabrajanje u čl. 123. i druge točke čl. 192. st. 1."
+    },
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/114/1367",
+     "provision": "čl. 196. i 197.",
+     "note": "Novi zakon određuje prestanak važenja zakona iz NN 52/2018 sa svim dvjema izmjenama, od osmoga dana od objave novog zakona."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2018-52-1024-a193-b12-c28",
+   "law": "Zakon o istraživanju i eksploataciji ugljikovodika",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/52/1024",
+   "source": "čl. 193. st. 1.",
+   "target": "čl. 196. st. 7.",
+   "structure": "broj_izvan_niza_označenih_stavaka",
+   "later": "prestao_važiti_osnovni_zakon",
+   "reason": "Čl. 193. st. 1. t. 11. opisuje dostavu podataka o naftno-rudarskim objektima. Obveza, adresat i rok nalaze se u čl. 195. st. 7. Čl. 196. završava st. 5.",
+   "candidate": "čl. 195. st. 7.",
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/30/647",
+     "provision": "čl. 78.",
+     "note": "Izmjene se odnose na druge dvije točke čl. 193. st. 1., točke 5. i 6."
+    },
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/114/1367",
+     "provision": "čl. 196. i 197.",
+     "note": "Novi zakon određuje prestanak važenja zakona iz NN 52/2018 sa svim dvjema izmjenama, od osmoga dana od objave novog zakona."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2018-66-1330-a188-b4-c60",
+   "law": "Zakon o platnom prometu",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/66/1330",
+   "source": "čl. 188. st. 1.",
+   "target": "čl. 156. st. 5.",
+   "structure": "broj_izvan_niza_označenih_stavaka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Čl. 188. st. 1. t. 3. spominje dostavu dokumentacije HNB-u. U čl. 156. nema petog stavka. Čl. 158. st. 5. uređuje dodatnu dokumentaciju koju HNB traži tijekom odlučivanja o odobrenju. Krug adresata i fazu postupka valja posebno provjeriti.",
+   "candidate": "mogući trag: čl. 158. st. 5.",
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/114/1685",
+     "provision": "čl. 29.",
+     "note": "U čl. 188. izmijenjeni su iznosi kazni."
+    },
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/136/2243",
+     "provision": "čl. 15.",
+     "note": "U čl. 156. izmijenjen je st. 2. t. 2."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2019-25-491-a62-b9-c101",
+   "law": "Zakon o izboru vijeća i predstavnika nacionalnih manjina",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/25/491",
+   "source": "čl. 62. st. 9.",
+   "target": "čl. 61. st. 2.",
+   "structure": "naveden_drugi_postoji_samo_jedan_stavak",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Čl. 61. ima jednu rečenicu o biraču koji glasa uz pomoć druge osobe. Čl. 62. st. 9. uređuje upis posebnih oblika glasovanja u zapisnik. Drugi stavak čl. 61. nedostaje.",
+   "candidate": "sadržajno moguć čl. 61. u cjelini",
+   "evidence": [],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2019-127-2557-a5-b4-c196",
+   "law": "Zakon o provedbi Uredbe (EU) br. 2019/788 Europskog parlamenta i Vijeća od 17. travnja 2019. godine o europskoj građanskoj inicijativi",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/127/2557",
+   "source": "čl. 5.",
+   "target": "čl. 5. st. 1.",
+   "structure": "više_neoznačenih_odlomaka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "U čl. 5. nalaze se četiri neoznačena prozna odlomka. Četvrti odlomak poziva se na rok za izdavanje potvrde određen u prvom.",
+   "candidate": null,
+   "evidence": [],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2020-85-1593-a37-b2-c124",
+   "law": "Zakon o ustrojstvu i djelokrugu tijela državne uprave",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/85/1593",
+   "source": "čl. 37.",
+   "target": "čl. 37. st. 1.",
+   "structure": "više_neoznačenih_odlomaka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Čl. 37. ima dva neoznačena odlomka. U drugom se rok veže uz stupanje na snagu uredbi iz prvoga.",
+   "candidate": null,
+   "evidence": [],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2020-85-1593-a38-b9-c219",
+   "law": "Zakon o ustrojstvu i djelokrugu tijela državne uprave",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/85/1593",
+   "source": "čl. 38.",
+   "target": "čl. 37. st. 2.",
+   "structure": "više_neoznačenih_odlomaka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "U devetom odlomku čl. 38. spomenut je raspored prema pravilnicima. Drugi odlomak čl. 37. uređuje njihovo donošenje.",
+   "candidate": null,
+   "evidence": [],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2020-85-1593-a38-b10-c133",
+   "law": "Zakon o ustrojstvu i djelokrugu tijela državne uprave",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/85/1593",
+   "source": "čl. 38.",
+   "target": "čl. 37. st. 2.",
+   "structure": "više_neoznačenih_odlomaka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "U desetom odlomku čl. 38. rok za raspored računa se od stupanja na snagu pravilnika iz drugog odlomka čl. 37.",
+   "candidate": null,
+   "evidence": [],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2020-85-1593-a39-b2-c18",
+   "law": "Zakon o ustrojstvu i djelokrugu tijela državne uprave",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/85/1593",
+   "source": "čl. 39.",
+   "target": "čl. 39. st. 1.",
+   "structure": "više_neoznačenih_odlomaka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Drugi od tri odlomka čl. 39. identificira glavne tajnike kojima prema prvom odlomku prestaje mandat.",
+   "candidate": null,
+   "evidence": [],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2020-85-1593-a39-b2-c224",
+   "law": "Zakon o ustrojstvu i djelokrugu tijela državne uprave",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/85/1593",
+   "source": "čl. 39.",
+   "target": "čl. 37. st. 2.",
+   "structure": "više_neoznačenih_odlomaka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Drugi odlomak čl. 39. poziva se na pravilnik o rasporedu. Drugi odlomak čl. 37. propisuje donošenje pravilnika o unutarnjem redu.",
+   "candidate": null,
+   "evidence": [],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2020-146-2826-a22-b20-c152",
+   "law": "Zakon o prisilnoj likvidaciji kreditnih institucija",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/146/2826",
+   "source": "čl. 22. st. 12.",
+   "target": "čl. 20. st. 4.",
+   "structure": "naveden_stavak_postoji_točka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Čl. 20. ima uvod i četiri točke. U točki 4. izričito se nalaže otvaranje ili određivanje transakcijskog računa, a čl. 22. st. 12. govori o sredstvima na računu.",
+   "candidate": "čl. 20. t. 4.",
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/27/401",
+     "provision": "čl. 3.",
+     "note": "U čl. 22. izmijenjen je stavak 7."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2020-146-2827-a145-b2-c55",
+   "law": "Zakon o sanaciji kreditnih institucija i investicijskih društava",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/146/2827",
+   "source": "čl. 145. st. 2.",
+   "target": "čl. 124. st. 1.",
+   "structure": "jedini_stavak_bez_broja",
+   "later": "izričito_promijenjena_uputa",
+   "reason": "Članak 124. ima jedan odlomak o naknadi razlike u gubitku u sanaciji. Pokretanje prekršajnog postupka u čl. 145. upućivalo je na članak druge tematike.",
+   "candidate": "čl. 143. st. 1.",
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/27/400",
+     "provision": "čl. 41.",
+     "note": "U čl. 145. st. 2. izričito je zamijenjen broj članka 124 brojem 143. Oznaka prvog stavka je zadržana. Čl. 143. st. 1. propisuje prekršaje."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2021-84-1554-a164-b55-c164",
+   "law": "Zakon o gospodarenju otpadom",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/84/1554",
+   "source": "čl. 164. st. 1.",
+   "target": "čl. 67. st. 1.",
+   "structure": "jedini_stavak_bez_broja",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Čl. 164. st. 1. t. 54. upućuje na kriterij količine otpada. Čl. 67. taj kriterij utvrđuje u uvodu i dvjema točkama.",
+   "candidate": null,
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/142/1953",
+     "provision": "izreka odluke Ustavnog suda",
+     "note": "Ukida se čl. 72. st. 4. Zakona o gospodarenju otpadom."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2021-111-1940-a112-b33-c65",
+   "law": "Zakon o tržištu električne energije",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/111/1940",
+   "source": "čl. 112. st. 1.",
+   "target": "čl. 52. st. 38.",
+   "structure": "broj_izvan_niza_označenih_stavaka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Čl. 52. izvorno ima 35 stavaka. Pravila o upravljanju zagušenjima u distribucijskom sustavu uređuju st. 31.–34. Stavak 32. izričito govori o prethodnoj suglasnosti Agencije na pravila.",
+   "candidate": "čl. 52. st. 32., u vezi sa st. 31.–34.",
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/114/1369",
+     "provision": "čl. 16. i 26.",
+     "note": "Dodan je st. 36. u čl. 52. Izmjene čl. 112. odnose se na druge odredbe."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2021-138-2272-a30-b13-c78",
+   "law": "Zakon o obnovljivim izvorima energije i visokoučinkovitoj kogeneraciji",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/138/2272",
+   "source": "čl. 30. st. 1.",
+   "target": "čl. 58. st. 11.",
+   "structure": "broj_izvan_niza_označenih_stavaka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Čl. 30. st. 1. t. 12. govori o operatorovu planiranju proizvodnje za EKO bilančnu grupu. Čl. 58. ima četiri stavka, dok čl. 59. st. 12. izričito propisuje tu obvezu.",
+   "candidate": "čl. 59. st. 12.",
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/83/1298",
+     "provision": "čl. 4.",
+     "note": "Dodan je zaseban čl. 58.a."
+    },
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/78/1017",
+     "provision": "čl. 15.",
+     "note": "U čl. 59. st. 8. izmijenjena je oznaka valute."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2021-138-2272-a44-b5-c65",
+   "law": "Zakon o obnovljivim izvorima energije i visokoučinkovitoj kogeneraciji",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/138/2272",
+   "source": "čl. 44. st. 1.",
+   "target": "čl. 58. st. 7.",
+   "structure": "broj_izvan_niza_označenih_stavaka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Čl. 44. st. 1. t. 4. uređuje plaćanje troškova uravnoteženja EKO bilančne grupe. Izvori plaćanja i udio članova nalaze se u čl. 59. st. 7.",
+   "candidate": "čl. 59. st. 7.",
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/83/1298",
+     "provision": "čl. 4.",
+     "note": "Dodan je zaseban čl. 58.a."
+    },
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/78/1017",
+     "provision": "čl. 15.",
+     "note": "U čl. 59. st. 8. izmijenjena je oznaka valute."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2024-36-566-a17-b8-c270",
+   "law": "Zakon o načinu izvršenja presuda Europskog suda za ljudska prava u skupini predmeta Statileo protiv Hrvatske (broj zahtjeva: 12027/10 i dr.) i Odluke Ustavnog suda Republike Hrvatske broj: U-I-3242/2018 i dr.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/566",
+   "source": "čl. 17. st. 3.",
+   "target": "čl. 1. st. 1.",
+   "structure": "jedini_stavak_bez_broja",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Jedini odlomak čl. 1. određuje sudske odluke čije se izvršenje uređuje zakonom. Navođenje prvog stavka omogućuje identifikaciju tog odlomka.",
+   "candidate": null,
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/47/803",
+     "provision": "čl. 1. i 2.",
+     "note": "Pravilnik uređuje registar stanova i upućuje na odluke iz čl. 1. Zakona. Riječ je o provedbenom propisu."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2024-36-566-a35-b2-c450",
+   "law": "Zakon o načinu izvršenja presuda Europskog suda za ljudska prava u skupini predmeta Statileo protiv Hrvatske (broj zahtjeva: 12027/10 i dr.) i Odluke Ustavnog suda Republike Hrvatske broj: U-I-3242/2018 i dr.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/566",
+   "source": "čl. 35. st. 2.",
+   "target": "čl. 1. st. 1.",
+   "structure": "jedini_stavak_bez_broja",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Jedini odlomak čl. 1. određuje sudske odluke čije se izvršenje uređuje zakonom. Navođenje prvog stavka omogućuje identifikaciju tog odlomka.",
+   "candidate": null,
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/47/803",
+     "provision": "čl. 1. i 2.",
+     "note": "Pravilnik uređuje registar stanova i upućuje na odluke iz čl. 1. Zakona. Riječ je o provedbenom propisu."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2024-36-566-a47-b3-c309",
+   "law": "Zakon o načinu izvršenja presuda Europskog suda za ljudska prava u skupini predmeta Statileo protiv Hrvatske (broj zahtjeva: 12027/10 i dr.) i Odluke Ustavnog suda Republike Hrvatske broj: U-I-3242/2018 i dr.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/566",
+   "source": "čl. 47. st. 3.",
+   "target": "čl. 1. st. 1.",
+   "structure": "jedini_stavak_bez_broja",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Jedini odlomak čl. 1. određuje sudske odluke čije se izvršenje uređuje zakonom. Navođenje prvog stavka omogućuje identifikaciju tog odlomka.",
+   "candidate": null,
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/47/803",
+     "provision": "čl. 1. i 2.",
+     "note": "Pravilnik uređuje registar stanova i upućuje na odluke iz čl. 1. Zakona. Riječ je o provedbenom propisu."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2024-36-566-a48-b2-c214",
+   "law": "Zakon o načinu izvršenja presuda Europskog suda za ljudska prava u skupini predmeta Statileo protiv Hrvatske (broj zahtjeva: 12027/10 i dr.) i Odluke Ustavnog suda Republike Hrvatske broj: U-I-3242/2018 i dr.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/566",
+   "source": "čl. 48. st. 2.",
+   "target": "čl. 1. st. 1.",
+   "structure": "jedini_stavak_bez_broja",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Jedini odlomak čl. 1. određuje sudske odluke čije se izvršenje uređuje zakonom. Navođenje prvog stavka omogućuje identifikaciju tog odlomka.",
+   "candidate": null,
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/47/803",
+     "provision": "čl. 1. i 2.",
+     "note": "Pravilnik uređuje registar stanova i upućuje na odluke iz čl. 1. Zakona. Riječ je o provedbenom propisu."
+    }
+   ],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2025-67-855-a94-b18-c73",
+   "law": "Zakon o klimatskim promjenama i zaštiti ozonskog sloja",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/67/855",
+   "source": "čl. 94. st. 8.",
+   "target": "čl. 100. st. 11.",
+   "structure": "broj_izvan_niza_označenih_stavaka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Članak 100. završava st. 10. o registru ovlaštenih osoba s uvjerenjem. Čl. 96. st. 1. izričito predviđa upis pravnih osoba i obrtnika nositelja dozvole iz čl. 94. st. 1. Treba razlikovati upis nositelja i upis same dozvole.",
+   "candidate": "čl. 96. st. 1.",
+   "evidence": [],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2025-155-2318-a58-b56-c27",
+   "law": "Zakon o energetskoj učinkovitosti",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/155/2318",
+   "source": "čl. 58. st. 3.",
+   "target": "čl. 51. st. 8.",
+   "structure": "broj_izvan_niza_označenih_stavaka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Čl. 58. st. 3. t. 7.d govori općenito o ispunjavanju zahtjeva. Čl. 51. završava st. 7. Susjedna podtočka e) također navodi nepostojeći st. 10. Odredište za d) ostaje neodređeno.",
+   "candidate": null,
+   "evidence": [],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2026-22-254-a375-b72-c199",
+   "law": "Zakon o kreditnim institucijama",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/22/254",
+   "source": "čl. 375. st. 1.",
+   "target": "čl. 181. st. 1.",
+   "structure": "jedini_stavak_bez_broja",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Čl. 375. st. 1. t. 71. odnosi se na sustav upravljanja kreditne institucije. Ista se obveza razrađuje u uvodu i pet točaka čl. 181.",
+   "candidate": null,
+   "evidence": [],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "nn-2026-114-1367-a185-b8-c27",
+   "law": "Zakon o istraživanju i eksploataciji energetskih georesursa",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/114/1367",
+   "source": "čl. 185. st. 1.",
+   "target": "čl. 118. st. 1.",
+   "structure": "jedini_stavak_bez_broja",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Čl. 185. st. 1. t. 7. govori o predaji podataka. Čl. 118. navodi skupine podataka u jednom stavku s točkama.",
+   "candidate": null,
+   "evidence": [],
+   "cohort": "modern",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "legacy-0",
+   "law": "Zakon o stambenoj štednji i državnom poticanju stambene štednje",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/109/1660",
+   "source": "čl. 27. st. 1. t. 3.",
+   "target": "čl. 15. st. 3.",
+   "structure": "broj_izvan_niza_označenih_stavaka",
+   "later": "izričito_promijenjena_uputa",
+   "reason": "Članak 15. ima dva stavka.",
+   "candidate": null,
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/1997_11_117_1748.html",
+     "provision": "Ispravak NN 117/1997",
+     "note": "Uputa promijenjena u čl. 16. st. 3."
+    }
+   ],
+   "cohort": "legacy",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "legacy-1",
+   "law": "Zakon o kaznenom postupku",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/110/1669",
+   "source": "čl. 399. st. 2.",
+   "target": "čl. 457. st. 5.",
+   "structure": "broj_izvan_niza_označenih_stavaka",
+   "later": "izvorna_odredba_brisana",
+   "reason": "Članak 457. ima tri stavka.",
+   "candidate": null,
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/58/1059",
+     "provision": "NN 58/2002, čl. 155.",
+     "note": "Čl. 399. st. 2. brisan."
+    }
+   ],
+   "cohort": "legacy",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "legacy-2",
+   "law": "Zakon o dobrovoljnim mirovinskim fondovima",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/19/362",
+   "source": "čl. 21. st. 4.",
+   "target": "čl. 21. st. 5.",
+   "structure": "broj_izvan_niza_označenih_stavaka",
+   "later": "izričito_promijenjena_uputa",
+   "reason": "Članak 21. završava stavkom 4.",
+   "candidate": null,
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/115/2238",
+     "provision": "NN 115/2018, čl. 15.",
+     "note": "Broj 5 zamijenjen brojem 1."
+    }
+   ],
+   "cohort": "legacy",
+   "family": "reference",
+   "tier": "proved"
+  },
+  {
+   "id": "legacy-3",
+   "law": "Zakon o vodama",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/66/1285",
+   "source": "čl. 211. st. 1. t. 3.",
+   "target": "čl. 210. st. 8.",
+   "structure": "broj_izvan_niza_označenih_stavaka",
+   "later": "bez_utvrđene_izravne_promjene_u_pregledanim_objavama",
+   "reason": "Članak 210. završava stavkom 7.",
+   "candidate": null,
+   "evidence": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/84/1560",
+     "provision": "NN 84/2021",
+     "note": "Pregledano — ispravak nije pronađen."
+    },
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/47/808",
+     "provision": "NN 47/2023",
+     "note": "Čl. 14. mijenja čl. 210. st. 3.; uputa nije ispravljena."
+    }
+   ],
+   "cohort": "legacy",
+   "family": "reference",
+   "tier": "proved"
+  }
+ ],
+ "counts": {
+  "cutoff": "2026-12-10",
+  "census_records": 7112,
+  "lean": {
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "files": 89,
+   "theorems": 1025
+  },
+  "kernel": {
+   "theorems": 789,
+   "editions": 848,
+   "citations": 57219,
+   "internal": {
+    "checked": 56840,
+    "present": 55398,
+    "noArticle": 0,
+    "noParagraph": 1442
+   },
+   "cross": {
+    "checked": 379,
+    "present": 351,
+    "noArticle": 3,
+    "noParagraph": 25
+   },
+   "block": 400
+  },
+  "text": {
+   "publications_scanned": 97587,
+   "impossible_date": {
+    "found": 38,
+    "by_cohort": {
+     "other": 38
+    },
+    "judged": {
+     "yes": 37,
+     "no": 1
+    }
+   },
+   "repeated_word": {
+    "found": 43,
+    "judged": {
+     "yes": 29,
+     "no": 10,
+     "uncertain": 4
+    }
+   },
+   "deadline_passed": {
+    "found": 11,
+    "judged": {
+     "uncertain": 3,
+     "yes": 6,
+     "no": 2
+    }
+   }
+  },
+  "cites_ceased": {
+   "rows": 109,
+   "by_kind": {
+    "other": 62,
+    "repeal_clause": 17,
+    "transitional": 30
+   },
+   "dated": 90,
+   "born_broken": 5,
+   "born_broken_other": 4,
+   "citing_statutes": 62,
+   "cited_statutes": 61,
+   "median_years_broken": 8.4,
+   "judged": {
+    "stale_candidate": 3,
+    "repeal_clause": 17,
+    "transitional": 73,
+    "historical_reference": 4,
+    "target_status_conflict": 12
+   }
+  }
+ },
+ "textFindings": [
+  {
+   "id": "impo-0000",
+   "family": "date",
+   "tier": "proved",
+   "law": "Pravilnik o obrascu i načinu vođenja evidencije o hrvatskom državljanstvu",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/54/1476",
+   "documentType": "pravilnik",
+   "cohort": "other",
+   "published": "1991-10-18",
+   "article": "23",
+   "match": "29. veljače 1978.",
+   "context": "u koje se ustrojavaju temeljem ovog pravilnika. Članak 23. Građanima koji su upisani u knjigu državljana do ⟦29. veljače 1978.⟧ godine može se izdati domovnica kao dokaz o hrvatskom državljanstvu. Građanima koji su upisani u knjigu drža",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0001",
+   "family": "date",
+   "tier": "proved",
+   "law": "Pravilnik o obrascu i načinu vođenja evidencije o hrvatskom državljanstvu",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/54/1476",
+   "documentType": "pravilnik",
+   "cohort": "other",
+   "published": "1991-10-18",
+   "article": "23",
+   "match": "29. veljače 1978.",
+   "context": "se izdati domovnica kao dokaz o hrvatskom državljanstvu. Građanima koji su upisani u knjigu državljana nakon ⟦29. veljače 1978.⟧ godine može se izdati domovnica kao dokaz o hrvatskom državljanstvu ako je u rubriku \"republičko državljanstv",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0002",
+   "family": "date",
+   "tier": "proved",
+   "law": "Odluka o postavljanju izvanrednog i opunomoćenog veleposlanika Republike Hrvatske u Republici Finskoj, sa sjedištem u Stockholmu",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/18/314",
+   "documentType": "odluka",
+   "cohort": "other",
+   "published": "1994-03-09",
+   "article": "",
+   "match": "29. veljače 1994.",
+   "context": "leposlanika Republike Hrvatske i u Republici Finskoj, sa sjedištem u Stockholmu. Broj : PA5-6/3-94. Zagreb, ⟦29. veljače 1994.⟧ Predsjednik Republike Hrvatske **dr. Franjo Tuđman, v. r.**",
+   "reason": "signature date; corrected by Ispravak NN 22/1994 (eli/sluzbeni/1994/22/394)"
+  },
+  {
+   "id": "impo-0003",
+   "family": "date",
+   "tier": "proved",
+   "law": "Pravilnik o razvrstavanju poslovnih subjekata prema Nacionalnoj klasifikaciji djelatnosti",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/22/453",
+   "documentType": "pravilnik",
+   "cohort": "other",
+   "published": "1995-03-31",
+   "article": "19",
+   "match": "29. veljače 1995.",
+   "context": "agu osmog dana od dana objave u \"Narodnim novinama\". Klasa: 950-01/95-01/05 Urbroj: 555-01-01-95-5 Zagreb, ⟦29. veljače 1995.⟧ Ravnatelj Državnog zavoda za statistiku **dr. Jakov Gelo,** v. r. ![](dodatni/362681.gif) ![](dodatni/362",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0004",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje Ustavnog suda Republike Hrvatske broj: U-III-931/1996 od 11. ožujka 1998.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/54/686",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "1998-04-16",
+   "article": "",
+   "match": "31. travnja 1996.",
+   "context": "-9-02/93-2 od 15. ožujka 1993. godine. Istim rješenjem dana je i suglasnost na prvostupanjsko rješenje. Dana ⟦31. travnja 1996.⟧ godine M. S. podnosi Uredu za obranu K., Ministarstvu obrane Republike Hrvatske zahtjev za ukidanje odnosno m",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0005",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje Ustavnog suda Republike Hrvatske broj: U-III-931/1996 od 11. ožujka 1998.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/54/686",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "1998-04-16",
+   "article": "",
+   "match": "31. travnja 1996.",
+   "context": ". kolovoza 1996. godine i riješilo (umjesto prvostupanjskog tijela) da se ne prihvaća zahtjev podnositelja od ⟦31. travnja 1996.⟧ godine za ukidanje odnosno mijenjanje već citiranog pravomoćnog rješenja Sekretarijata društvenih djelatnosti",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0006",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje Agencije za zaštitu tržišnog natjecanja klasa UP/I-030-02/99-01/44 od 19. listopada 1999.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/145/2237",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "1999-12-27",
+   "article": "",
+   "match": "29. veljače 1999.",
+   "context": "vnu ponudu. Viržinija je javnu ponudu dužna raspisati bez odgode, s krajnjim rokom prijenosa potraživanja do ⟦29. veljače 1999.⟧. Sve to je navedeno u točki II. izreke ovog rješenja. c) Viržinija d.d. se obvezuje, nakon prispjeća svih p",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0007",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje Agencije za zaštitu tržišnog natjecanja klasa UP/I-030-02/99-01/44 od 19. listopada 1999.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/145/2237",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "1999-12-27",
+   "article": "",
+   "match": "29. veljače 1999.",
+   "context": "se obvezuje, nakon prispjeća svih ponuda, a prije isteka krajnjeg roka za prijenos potraživanja, dakle, prije ⟦29. veljače 1999.⟧, Agenciji dostaviti prijedlog odluke o izvršenom izboru ponuđača, kao i sve pristigle ponude, s cjelokupnom d",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0008",
+   "family": "date",
+   "tier": "proved",
+   "law": "Odluka Ustavnog suda Republike Hrvatske broj U-III-298/1999 od 22. ožujka 2001.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/32/565",
+   "documentType": "odluka",
+   "cohort": "other",
+   "published": "2001-04-10",
+   "article": "",
+   "match": "31. studenoga 1994.",
+   "context": "ve na kojima je zatečena i nakon preuzimanja (31. prosinca 1993.), a faktično joj je prestao radni odnos dana ⟦31. studenoga 1994.⟧, temeljem rješenja Županije splitsko-dalmatinske od 30. rujna 1994. godine. Navedenim rješenjem je utvrđeno d",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0009",
+   "family": "date",
+   "tier": "proved",
+   "law": "Program državne izmjere i katastra nekretnina za razdoblje 2001. - 2005.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/64/1058",
+   "documentType": "ostalo",
+   "cohort": "other",
+   "published": "2001-07-16",
+   "article": "",
+   "match": "31. rujna 2001.",
+   "context": "svake godine. (4) Vlada Republike Hrvatske će osnovati Koordinacijske odbore iz točke XIX. ovoga Programa do ⟦31. rujna 2001.⟧ (5) Ovaj Program objavit će se u »Narodnim novinama«. Klasa: 930-01/01-02/01 Zagreb, 10. srpnja 2001. HRVA",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0010",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje Ustavnog suda Republike Hrvatske broj U-II-920/1998, U-II-951/1998, U-II-984/1998, U-II-1072/1998, U-II-1076/1998, U-II-453/1999 od 12. srpnja 2001.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/67/1117",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "2001-07-24",
+   "article": "1",
+   "match": "31. lipnja 1998.",
+   "context": "se, u okviru sredstava iz stavka 1. ovog članka, isplatiti umirovljenicima za razdoblje od 1. rujna 1993. do ⟦31. lipnja 1998.⟧ ovisno o ukupnim primanjima pojedinog korisnika u tom razdoblju, te rokovi u kojima će se sukladno odredbi st",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0011",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje Ustavnog suda Republike Hrvatske broj U-II-920/1998, U-II-951/1998, U-II-984/1998, U-II-1072/1998, U-II-1076/1998, U-II-453/1999 od 12. srpnja 2001.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/67/1117",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "2001-07-24",
+   "article": "4",
+   "match": "31. lipnja 1998.",
+   "context": "se, u okviru Zakonom ukupno odobrenih sredstava, isplatiti umirovljenicima za razdoblje od 1. rujna 1993. do ⟦31. lipnja 1998.⟧ ovisno o ukupnim primanjima pojedinog korisnika u tom razdoblju, te – rokove u kojima će se, poštujući zakon",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0012",
+   "family": "date",
+   "tier": "proved",
+   "law": "Naredba o vremenu otvorenosti aerodroma za javni zračni promet",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/32/704",
+   "documentType": "naredba",
+   "cohort": "other",
+   "published": "2002-03-28",
+   "article": "",
+   "match": "31. travnja 2002.",
+   "context": "if !supportEmptyParas endif | 22.00 | 24.00(e) | 1, 2, 3, 4, 5, 6, 7 | | 7. | RIJEKA(f) | 31. ožujka 2002. – ⟦31. travnja 2002.⟧ | 08.00 | 16.00 | 1, 2, 3, 4, 5, 6, 7 | | if !supportEmptyParas endif | if !supportEmptyParas endif | 01. svi",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0013",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje Agencije za zaštitu tržišnog natjecanja klasa: UP/I-030-02/2002-01/39 od 10. srpnja 2002.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/91/1488",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "2002-07-31",
+   "article": "",
+   "match": "31. studenoga 2002.",
+   "context": "za postavu privremenih objekata u I. zoni (štandova) za vrijeme trajanja turističke sezone od 15. travnja do ⟦31. studenoga 2002.⟧ Štandovi se postavljaju radi prodaje: bižuterije, suvenira, razglednica, slika, poljoprivrednih proizvoda (pč",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0014",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje Agencije za zaštitu tržišnog natjecanja klasa: UP/I-030-02/2002-01/39 od 10. srpnja 2002.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/91/1488",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "2002-07-31",
+   "article": "",
+   "match": "31. studenoga 2002.",
+   "context": "za postavu privremenih objekata u I. zoni (štandova) za vrijeme trajanja turističke sezone od 15. travnja do ⟦31. studenoga 2002.⟧, oglašen je u vremenu od 22. ožujka do 2. travnja 2002.; – Dopuna Natječaja, od 27. ožujka 2002., kojom je o",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0015",
+   "family": "date",
+   "tier": "proved",
+   "law": "Pravilnik o tehničkim zahtjevima i postupku homologacije guma za motorna i priključna vozila i njihovu ugradbu TPV 146 (izdanje 00)",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/132/2374",
+   "documentType": "pravilnik",
+   "cohort": "other",
+   "published": "2004-09-23",
+   "article": "8",
+   "match": "31. studenoga 2005.",
+   "context": "kih naziva ili oznaka proizvođača i/ili uzorka gaznog sloja, u slučaju homologacije prema prilogu V. 1.3. Do ⟦31. studenoga 2005.⟧ godine tijelo za homologaciju može prihvatiti laboratorij proizvođača guma kao ovlašteni laboratorij u skladu",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0016",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje o nalogu Nakladi Naprijed d.d. iz Zagreba da u roku 60 dana od dostave ovog rješenja, Središnjoj depozitarnoj agenciji radi dematerijalizacije, dostave podatke o vrijednosnim papirima i njiho",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/77/1522",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "2005-06-27",
+   "article": "",
+   "match": "31. travnja 2003.",
+   "context": "r. 140/02) prijedlog za podnošenje zahtjeva za pokretanje prekršajnog postupka protiv Izdavatelja jer nije do ⟦31. travnja 2003.⟧ godine, a niti naknadno SDA-i dostavio podatke o dionicama i njihovim vlasnicima. Izdavatelj nije izdao ispr",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0017",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje o nalogu Nakladi Naprijed d.d. iz Zagreba da u roku 60 dana od dostave ovog rješenja, Središnjoj depozitarnoj agenciji radi dematerijalizacije, dostave podatke o vrijednosnim papirima i njiho",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/77/1522",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "2005-06-27",
+   "article": "",
+   "match": "31. travnja 2003.",
+   "context": "ednog reda od L do NJ, te je sukladno odredbama članka 2. stavka 1. alineja 4. Odluke bio dužan najkasnije do ⟦31. travnja 2003.⟧ godine dostaviti SDA podatke o dionicama i njihovim vlasnicima iz knjige dionica ili registra radi dematerija",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0018",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje o nalogu Naprijedu d.d. za knjižarstvo i trgovinu iz Zagreba da u roku 60 dana od dostave ovog rješenja Središnjoj depozitarnoj agenciji, radi dematerijalizacije, dostavi podatke o vrijednosnim papirima i njihovim vlasnicima iz knjiga dionica ili registra izdavatelja, te da Komisiji za vrijednosne papire Republike Hrvatske dostavi dokaz o učinjenom",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/134/2500",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "2005-11-11",
+   "article": "",
+   "match": "31. travnja 2003.",
+   "context": "r. 140/02) prijedlog za podnošenje zahtjeva za pokretanje prekršajnog postupka protiv Izdavatelja jer nije do ⟦31. travnja 2003.⟧ godine a niti naknadno SDA-u dostavio podatke o dionicama i njihovim vlasnicima. Izdavatelj nije izdao ispra",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0019",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje o nalogu Naprijedu d.d. za knjižarstvo i trgovinu iz Zagreba da u roku 60 dana od dostave ovog rješenja Središnjoj depozitarnoj agenciji, radi dematerijalizacije, dostavi podatke o vrijednosnim papirima i njihovim vlasnicima iz knjiga dionica ili registra izdavatelja, te da Komisiji za vrijednosne papire Republike Hrvatske dostavi dokaz o učinjenom",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/134/2500",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "2005-11-11",
+   "article": "",
+   "match": "31. travnja 2003.",
+   "context": "cednog reda od L do NJ, te je sukladno odredbama članka 2. stavka I. alineja 4.Odluke bio dužan najkasnije do ⟦31. travnja 2003.⟧ godine dostaviti SDA podatke o dionicama i njihovim vlasnicima iz knjige dionica ili registra radi dematerija",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0020",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje o oduzimanju dozvole Đuri Lobašu iz Zagreba za obavljanje poslova brokera",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/62/1506",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "2006-06-02",
+   "article": "",
+   "match": "29. veljače 2006.",
+   "context": "edmetni zaključak uručen Đuri Lobašu 29. studenoga 2005. godine. Kako Đuro Lobaš nije u roku od 3 mjeseca (do ⟦29. veljače 2006.⟧ godine), a niti naknadno, Agenciji dostavio dokaz o zaposlenju, valjalo je riješiti kao u izrijeci ovog rješe",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0021",
+   "family": "date",
+   "tier": "proved",
+   "law": "Odluka o davanju suglasnosti na Poslovno i financijsko izvješće o radu Agencije za plovne putove unutarnjih voda za 2005. godinu",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/104/2350",
+   "documentType": "odluka",
+   "cohort": "other",
+   "published": "2006-09-20",
+   "article": "",
+   "match": "31. lipnja 2006.",
+   "context": "u vidu pojašnjenja) usvojeno na dvanaestoj sjednici Upravnog vijeća Agencije, Odlukom, broja: UV-06-02/03, od ⟦31. lipnja 2006.⟧ godine. II. Ova Odluka stupa na snagu danom donošenja, a objavit će se u »Narodnim novinama«. Klasa: 342-1",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0022",
+   "family": "date",
+   "tier": "proved",
+   "law": "Odluka Ustavnog suda Republike Hrvatske broj:U-IIIA-5029/2005 od 14. prosinca 2006.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/9/437",
+   "documentType": "odluka",
+   "cohort": "other",
+   "published": "2007-01-24",
+   "article": "",
+   "match": "38. siječnja 2000.",
+   "context": "aslušanje svjedoka; – na ročištu održanom 30. studenoga 1999. sud je saslušao svjedoka; – na ročištu održanom ⟦38. siječnja 2000.⟧ glavna rasprava je odgođena zbog nepristupa vještaka; – dana 3. ožujka 2000. održan je očevid na licu mjesta,",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0023",
+   "family": "date",
+   "tier": "proved",
+   "law": "Odluka Ustavnog suda Republike Hrvatske broj:U-IIIA-4014/2005 od 12. rujna 2007.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/98/2937",
+   "documentType": "odluka",
+   "cohort": "other",
+   "published": "2007-09-26",
+   "article": "",
+   "match": "31. lipnja 2006.",
+   "context": "odnosi na podnositelja i tom dijelu predmet 26. lipnja 2006. vratio tom sudu na ponovno suđenje. Podneskom od ⟦31. lipnja 2006.⟧ podnositelj je zamolio zakazivanje ročišta. Ročišta su održana 11. siječnja i 29. lipnja 2007., a sljedeće je",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0024",
+   "family": "date",
+   "tier": "proved",
+   "law": "Odluka Ustavnog suda Republike Hrvatske broj:U-III-337/2007 od 14. studenoga 2007.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/133/3827",
+   "documentType": "odluka",
+   "cohort": "other",
+   "published": "2007-12-27",
+   "article": "",
+   "match": "31. studenoga 1995.",
+   "context": "jna 1995., 20. rujna 1995., 10. studenoga 1995., 1. prosinca 1995., 20. listopada 1995., 30. listopada 1995., ⟦31. studenoga 1995.⟧, 1. studenoga 1995., 5. listopada 1995. i 10. studenoga 1995. dok su datumi stavljanja robe u promet bili ran",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0025",
+   "family": "date",
+   "tier": "proved",
+   "law": "Plan zaštite i poboljšanja kakvoće zraka u Republici Hrvatskoj za razdoblje od 2008. do 2011. godine",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/61/2094",
+   "documentType": "ostalo",
+   "cohort": "other",
+   "published": "2008-05-29",
+   "article": "",
+   "match": "31. studenoga 2010.",
+   "context": "vi u kojima se moraju postići granične vrijednosti. Za čestice vrijede dvije faze za postizanje GV-a: prva do ⟦31. studenoga 2010.⟧, i druga s rokom do 31. prosinca 2015. godine. U drugoj fazi GV za prosječnu godišnju vrijednost snižava se s",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0027",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje kojim se Goranu Švoriniću iz Rijeke oduzima odobrenje za rad brokera",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/97/2464",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "2009-08-07",
+   "article": "",
+   "match": "31. lipnja 2009.",
+   "context": "podigao pošiljku«, nakon dostava 30. i 31. ožujka 2009. godine. Goran Švorinić nije u roku od 3 mjeseca (do ⟦31. lipnja 2009.⟧ godine), a niti naknadno, Agenciji dostavio dokaz o zaposlenju u drugom investicijskom društvu, odnosno kredi",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0028",
+   "family": "date",
+   "tier": "proved",
+   "law": "Odluka Ustavnog suda Republike Hrvatske broj: U-III-1026/2008 od 3. prosinca 2009.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/3/88",
+   "documentType": "odluka",
+   "cohort": "other",
+   "published": "2010-01-05",
+   "article": "9",
+   "match": "31. lipnja 2004.",
+   "context": "koji se provodio prema Zakonu o priznavanju istovrijednosti stranih školskih svjedodžbi i diploma, važećem do ⟦31. lipnja 2004.⟧, koristeći terminologiju tog Zakona (članci 1. i 2.), izrijekom priznavala »istovrijednost«, sa značenjem »iz",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0029",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje kojim se InterInvest Balanced u likvidaciji, otvoreni investicijski fond s javnom ponudom, briše s danom 4. studenoga 2010. iz registra otvorenih investicijskih fondova",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/128/3342",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "2010-11-17",
+   "article": "",
+   "match": "31. lipnja 2010.",
+   "context": "Potvrdu o uplati naknade i administrativne pristojbe. Društvo je za Fond dostavilo financijske izvještaje za ⟦31. lipnja 2010.⟧ godine, sukladno Pravilniku o strukturi i sadržaju financijskih izvještaja otvorenih investicijskih fondova (",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0030",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje Agencije za zaštitu tržišnog natjecanja klasa: UP/I 034-03/2013-02/008, urbroj: 580-06/41-2014-066 od 24. ožujka 2014.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/56/1064",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "2014-05-07",
+   "article": "",
+   "match": "31. studenoga 2013.",
+   "context": "acije te poduzetnika koji djeluju na uzlaznom tržištu, kao dobavljači roba. Poduzetnik [...] u očitovanju od ⟦31. studenoga 2013.⟧ navodi kako u Republici Hrvatskoj posluje s Mercatorom te kako promet koji ostvaruje s tim poduzetnikom preds",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0031",
+   "family": "date",
+   "tier": "proved",
+   "law": "Odluka Ustavnog suda Republike Hrvatske broj: U-III-1122/2013 od 4. studenoga 2014.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/149/2790",
+   "documentType": "odluka",
+   "cohort": "other",
+   "published": "2014-12-16",
+   "article": "",
+   "match": "31. rujna 2000.",
+   "context": "dući da su zastarjela sva potraživanja tužiteljice koja se odnose na utuženo razdoblje od 1. rujna 1998.g. do ⟦31. rujna 2000.⟧g., jer je tužiteljica podnijela tužbu dana 1. listopada 2003.g. (…) U konkretnom slučaju tužiteljici nije o",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0032",
+   "family": "date",
+   "tier": "proved",
+   "law": "Presuda i Rješenje Upravnog suda u Splitu broj: UsI-244/14-7 od 16. rujna 2016.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/94/2009",
+   "documentType": "presuda",
+   "cohort": "other",
+   "published": "2016-10-19",
+   "article": "",
+   "match": "30. veljače 2014.",
+   "context": "Vipnetove usluge uredno rade, nakon čega je tužitelj ponovio svoje pritužbe podnescima od 27. veljače 2014. i ⟦30. veljače 2014.⟧ Nakon toga tužitelj je podnio prigovor Povjerenstvu za rješavanje pritužbi potrošača VIPnet d.o.o. sa zahtje",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0033",
+   "family": "date",
+   "tier": "proved",
+   "law": "Presuda Upravnog suda u Rijeci broj: 4 UsI-1560/14-7 od 21. listopada 2016.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/113/2508",
+   "documentType": "presuda",
+   "cohort": "other",
+   "published": "2016-12-07",
+   "article": "",
+   "match": "31. travnja 2010.",
+   "context": "tkazuje Ugovor s danom 21. svibnja 2010. te i nadalje nastavlja dostavljati račune za period od 1. travnja do ⟦31. travnja 2010.⟧ unatoč otkazima od 9. veljače 2010. i 13. svibnja 2010. Polazeći od činjenice da u periodu od 6. travnja 2004",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0034",
+   "family": "date",
+   "tier": "proved",
+   "law": "Program aktivnosti u provedbi posebnih mjera zaštite od požara od interesa za Republiku Hrvatsku u 2020. godini",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/3/42",
+   "documentType": "ostalo",
+   "cohort": "other",
+   "published": "2020-01-08",
+   "article": "",
+   "match": "31. travnja 2020.",
+   "context": "dnica – glavni vatrogasni zapovjednik RH | | Rok dostave plana: | 16. ožujka 2020. godine | | Rok provedbe: | ⟦31. travnja 2020.⟧ godine | Društva za upravljanje cestama i Ministarstvo mora, prometa i infrastrukture u resoru cestovnog pro",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0035",
+   "family": "date",
+   "tier": "proved",
+   "law": "Pravilnik o izmjenama i dopunama Pravilnika o provedbi mjera Programa ruralnog razvoja Republike Hrvatske za razdoblje 2014. – 2020.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/31/673",
+   "documentType": "pravilnik",
+   "cohort": "other",
+   "published": "2021-03-29",
+   "article": "10",
+   "match": "31. lipnja 2023.",
+   "context": "mijenja se i glasi: »(5) Izmjena odabrane LRS odabranog LAG-a je moguća najviše deset puta, a najkasnije do ⟦31. lipnja 2023.⟧ godine.« Iza stavka 7. dodaju se stavci 8., 9. i 10. koji glase: »(8) Iznos isplaćenih sredstava za financi",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0036",
+   "family": "date",
+   "tier": "proved",
+   "law": "Rješenje Agencije za zaštitu tržišnog natjecanja klasa: UP/I 030-02/11-01/024, urbroj: 580-09/84-2021-164 od 7. listopada 2021.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/120/2078",
+   "documentType": "rješenje",
+   "cohort": "other",
+   "published": "2021-11-10",
+   "article": "",
+   "match": "32. siječnja 2012.",
+   "context": "poziva Međimurske županije u sklopu kojeg se ta činjenica utvrđivala. U vezi njezinih navoda iz podneska od ⟦32. siječnja 2012.⟧ o tome da je »kao nositelj dozvola pristupila sklapanju Ugovora o poslovnoj suradnji sa zainteresiranim lokal",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "impo-0037",
+   "family": "date",
+   "tier": "proved",
+   "law": "Presuda Visokog upravnog suda Republike Hrvatske poslovni broj: Usoz-100/2023-6 od 26. rujna 2023.",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/126/1771",
+   "documentType": "presuda",
+   "cohort": "other",
+   "published": "2023-10-27",
+   "article": "",
+   "match": "29. veljače 2013.",
+   "context": "da je osporavana Odluka objavljena bez grafičkog prikaza i popisa nerazvrstanih cesta, a stupila je na snagu ⟦29. veljače 2013.⟧ Smatra da je navedena Odluka protivna javnom interesu i konvencijskim pravima, te je donesena na nezakonit na",
+   "reason": "the published text contains a date that does not exist"
+  },
+  {
+   "id": "repe-0000",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o sigurnosti prometa na cestama",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/20/392",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "1990-05-04",
+   "article": "",
+   "match": "obavlja obavlja",
+   "context": "unutrašnje poslove. Član 139. Produženje registracije vozila odnosno produženje roka važenja prometne dozvole ⟦obavlja obavlja⟧ stanica za tehnički pregled vozila. Stanica za tehnički pregled vozila produžit će registraciju odnosno rok v",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0001",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o sigurnosti prometa na cestama",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/20/392",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "1990-05-04",
+   "article": "",
+   "match": "tehnički tehnički",
+   "context": "čki pregled vozila produžit će registraciju odnosno rok važenja prometne dozvole ako je utvrđeno da je vozilo ⟦tehnički tehnički⟧ ispravno i da su za to ipunjeni drugi propisani uvjeti. Ako je tehnički pregled izvršen u stanici za tehnički",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0002",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o pripadnosti javnih prihoda Republici Hrvatskoj i jedinicama lokalne samouprave i stopama republičkih poreza",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/73/1879",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "1991-12-31",
+   "article": "14",
+   "match": "plaća plaća",
+   "context": "kog osiguranja ili po posebnim propisima. Članak 14. Stope poreza na neto plaće su progresivne. Porez iz neto ⟦plaća plaća⟧ se po sljedećim stopama: ___________________________________________________________________ Na poreznu osnov",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0003",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o izmjeni i dopuni Zakona o pripadnosti javnih prihoda Republike i Hrvatskoj i jedinicama lokalne samouprave i stopama republičkih poreza",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/18/405",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "1992-03-31",
+   "article": "2",
+   "match": "plaća plaća",
+   "context": "u rada, odnosno dvije godine na otocima.\" Članak 2. U članku 14. stavak 2. mijenja se i glasi: \"Porez iz neto ⟦plaća plaća⟧ se po sljedećim stopama: __________________________________________________________________________________ N",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0006",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o oružju",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/69/1822",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "1992-10-22",
+   "article": "76",
+   "match": "oružje oružje",
+   "context": "ava (članak 40. stavak 1.); 10) tko odmah ne prijavi gubitak ili krađu oružja (članak 43. stavak 1.); 11) tko ⟦oružje oružje⟧ i streljivo športske (streljaćke) organizacije nosi bez potvrde te organizacije (članak 40. stavak 3.); 12) t",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0007",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o humanitarnoj pomoći",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/83/2176",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "1992-12-02",
+   "article": "14",
+   "match": "su su",
+   "context": "nizacija, odnosno udruženja građana. Članak 14. Strane i domaće pravne osobe iz članka 11. ovoga Zakona dužne ⟦su su⟧ o prikupljanju i raspodjeli humanitarne pomoći obavijestiti Ministarstvo rada i socijalne skrbi u roku od 30",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0008",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o prijevozu opasnih tvari",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/97/1889",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "1993-10-26",
+   "article": "2",
+   "match": "tvari tvari",
+   "context": "oziti život ili zdravlje ljudi ili štetno djelovati na životnu okolinu. - klase 6.2 - zagađujuće i infektivne ⟦tvari tvari⟧ su koje šire neugodan miris ili sadrže mikroorganizme ili njihove toksine za koje se zna da mogu izazvati zar",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0011",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o izmjenama i dopunama Zakona o znanstvenoistraživačkoj djelatnosti",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/29/574",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "1996-04-17",
+   "article": "17",
+   "match": "godine godine",
+   "context": "ostaje stavak 6., iza riječi: \"projektu\" briše se točka i dodaju riječi: \"kao postdoktorand, na ugovor do tri ⟦godine godine⟧\". Članak 18. U članku 68. dodaje se stavak 3. koji glasi: \"Sredstva za programe trajne istraživačke djelatnos",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0012",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o ugovorima o prijevozu u željezničkom prometu",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/87/1516",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "1996-10-16",
+   "article": "13",
+   "match": "uvjete uvjete",
+   "context": "vora i zahtijevati da mu se vrati naknada za prijevoz bez umanjenja. Članak 13. Putnik ima pravo uz ugovorene ⟦uvjete uvjete⟧ u roku valjanosti vozne karte prekidati putovanje na usputnim kolodvorima. Ako putnik zbog prekida putovanja",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0013",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o izmjenama i dopunama Zakona o upravnim pristojbama",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/163/2351",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2003-10-16",
+   "article": "8",
+   "match": "glasi glasi",
+   "context": "...... 300,00« Dosadašnji stavak 8. postaje stavak 9. Članak 8. U Tarifnom broju 17. dodaje se stavak 3. koji ⟦glasi glasi⟧: »(3) Za izdavanje načelne suglasnosti glede mjera zaštite od požara u postupku izdavanja načelne dozvole 1.",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0014",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o biocidnim pripravcima",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/63/1958",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2007-06-18",
+   "article": "16",
+   "match": "ovoga ovoga",
+   "context": "v kojeg nije dopuštena žalba, već se protiv toga rješenja može pokrenuti upravni spor. Rješenjem iz stavka 2. ⟦ovoga ovoga⟧ članka odobrava se stavljanje na tržište biocidnoga pripravka na temelju potpunoga, odnosno skraćenog postupk",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0015",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Prekršajni zakon",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/107/3125",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2007-10-19",
+   "article": "134",
+   "match": "radi radi",
+   "context": "elji uhićenika o kojima se on brine, a u postupku povezanim s nasiljem u obitelji obavezno odmah obavijestiti ⟦radi radi⟧ mogućeg zbrinjavanja članova obitelji oštećenih tim nasiljem. (3) Policija će uhićenika uz optužni prijedlog",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0016",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o radnom vremenu, obveznim odmorima mobilnih radnika i uređajima za bilježenje u cestovnom prijevozu",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/60/2034",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2008-05-28",
+   "article": "17",
+   "match": "od od",
+   "context": "ključujući i masu priključnog vozila, ne prelazi 7.5 t, a koja se koriste za prijevoz tereta u krugu do 50 km ⟦od od⟧ mjesta utovara do mjesta istovara, c) vozilima koja se koriste za obuku vozača i ispite u cilju dobivanja voz",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0018",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o učinkovitom korištenju energije u neposrednoj potrošnji",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/152/4159",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2008-12-24",
+   "article": "4",
+   "match": "je je",
+   "context": "odnosno jedinica lokalne i područne (regionalne) samouprave ima odlučujući utjecaj na upravljanje, 14. kotao ⟦je je⟧ kombinacija tijela kotla i plamenika konstruirana za prijenos topline u vodu koja se oslobađa izgaranjem, 15.",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0020",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o vodama",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/153/3744",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2009-12-21",
+   "article": "138",
+   "match": "za za",
+   "context": "pravljanja vodama. Informacijski sustav voda dio je informacijskog sustava zaštite okoliša koji vodi Agencija ⟦za za⟧ zaštitu okoliša koji čini dio Europskog informacijskog sustava za vode i more (WISE). Informacijski sustav vo",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0022",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o udomiteljstvu",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/90/1921",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2011-08-02",
+   "article": "41",
+   "match": "omogućiti omogućiti",
+   "context": "urati odgovarajuću zdravstvenu skrb u okviru primarne zdravstvene zaštite te prema potrebi i uputi stručnjaka ⟦omogućiti omogućiti⟧ uključivanje u programe psihosocijalne rehabilitacije, – skrbiti da korisnik stekne određeno profesionalno zv",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0023",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o zaštiti zraka",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/130/2601",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2011-11-16",
+   "article": "74",
+   "match": "na na",
+   "context": "isijskim jedinicama, čija se količina postupno ograničava, smanjuju se emisije stakleničkih plinova i time se ⟦na na⟧ troškovno učinkovit način doprinosi ublažavanju klimatskih promjena. (3) Radi provedbe mjera smanjivanja emis",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0024",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o zaštiti zraka",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/130/2601",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2011-11-16",
+   "article": "118",
+   "match": "tijela tijela",
+   "context": "cjena mjera prilagodbe. (4) Modeliranje, procjenu ranjivosti i utjecaja te mjera prilagodbe provode središnja ⟦tijela tijela⟧ državne uprave i druga tijela javne vlasti nadležna za poslove meteorologije, zaštite okoliša, poljoprivrede,",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0025",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o otvorenim investicijskim fondovima s javnom ponudom",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/16/264",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2013-02-08",
+   "article": "255",
+   "match": "na na",
+   "context": "ene Članak 255. (1) Omjer zamjene udjela u fondu prenositelju za udjele u fondu preuzimatelju izračunat će se ⟦na na⟧ dan provođenja statusne promjene na temelju neto vrijednosti imovine fondova koji sudjeluju u statusnoj promj",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0026",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o otvorenim investicijskim fondovima s javnom ponudom",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/16/264",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2013-02-08",
+   "article": "366",
+   "match": "nadležnim nadležnim",
+   "context": "ka na odgovarajući se način primjenjuju i na suradnju Agencije i drugih nadzornih tijela Republike Hrvatske s ⟦nadležnim nadležnim⟧ tijelima države članice, ako je to potrebno zbog savjetovanja ili informiranja prilikom odlučivanja o zahtjev",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0031",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o izmjenama i dopunama Zakona o financijskom poslovanju i predstečajnoj nagodbi",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/81/1705",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2013-06-29",
+   "article": "46",
+   "match": "nagodbe nagodbe",
+   "context": "u roku od osam dana od donošenja rješenja o utvrđenju tražbina dostaviti nagodbenom vijeću nacrt predstečajne ⟦nagodbe nagodbe⟧, koji je po svome sadržaju usklađen s planom financijskog i operativnog restrukturiranja koji obuhvaća sve ut",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0032",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o izmjenama i dopunama Zakona o kaznenom postupku",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/145/3090",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2013-12-06",
+   "article": "239",
+   "match": "istrage istrage",
+   "context": "nom odvjetniku ostvarenje tog prava ili provođenje odnosno ponavljanje radnje u određenom roku. (6) Ako sudac ⟦istrage istrage⟧ prihvati prigovor iz stavka 2. ovog članka i utvrdi da nisu ispunjene zakonske pretpostavke za provođenje ist",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0033",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o izmjeni i dopuni Zakona o cestama",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/148/3154",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2013-12-11",
+   "article": "1",
+   "match": "ovoga ovoga",
+   "context": "obavljanju poslova iz stavka 4. ovoga članka. (6) Ministarstvo je obvezno podatke dostavljene prema stavku 5. ⟦ovoga ovoga⟧ članka čuvati i koristiti se njima u skladu s propisima kojima se uređuje zaštita osobnih podataka. Ministars",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0034",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o osiguranju",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/30/611",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2015-03-17",
+   "article": "197",
+   "match": "društva društva",
+   "context": "dskog vještačenja. (3) Zabrana obavljanja usluga revizije iz stavka 2. ovoga članka odnosi se na sva povezana ⟦društva društva⟧ za osiguranje, kao i revizorskog društva. Obveze revizorskog društva Članak 198. (1) Revizorsko društvo dužno",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0036",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o tržištu kapitala",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/65/1329",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2018-07-19",
+   "article": "488",
+   "match": "društva društva",
+   "context": "irano društvo, njegovo matično društvo. Izuzeća kod izračunavanja postotka glasačkih prava u slučaju matičnog ⟦društva društva⟧ za upravljanje i investicijskog društva Članak 489. (1) Glasačkim pravima koja u slučajevima iz članaka 483.,",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0037",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o tržištu kapitala",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/65/1329",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2018-07-19",
+   "article": "489",
+   "match": "društva društva",
+   "context": "ruštva toga matičnog društva. Uvjeti za izuzeća kod izračunavanja postotka glasačkih prava u slučaju matičnog ⟦društva društva⟧ za upravljanje i investicijskog društva Članak 490. (1) Matično društvo društva za upravljanje odnosno invest",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0038",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o izmjenama i dopunama Općeg poreznog zakona",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/106/2065",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2018-11-30",
+   "article": "18",
+   "match": "tijelo tijelo",
+   "context": "laćenom porezu, što će se objavljivati na službenim stranicama poreznog tijela. (5) U slučaju kada je porezno ⟦tijelo tijelo⟧ jedinice lokalne odnosno područne (regionalne) samouprave, odluku iz stavka 4. ovoga članka donosi predstavni",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0041",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o izmjenama i dopunama Zakona o obnovi zgrada oštećenih potresom na području Grada Zagreba, Krapinsko-zagorske županije, Zagrebačke županije, Sisačko-moslavačke županije i Karlovačke županije",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/117/2004",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2021-10-29",
+   "article": "33",
+   "match": "je je",
+   "context": "e nalazi u višestambenoj zgradi ili stambeno-poslovnoj zgradi koja se uklanja na temelju ovoga Zakona, a koji ⟦je je⟧ to bio u vrijeme nastanka nepogode ili katastrofe iz članka 1. stavka 1. ovoga Zakona, na njegov zahtjev, u v",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "repe-0042",
+   "family": "wording",
+   "tier": "mechanical",
+   "law": "Zakon o Registru osoba s invaliditetom",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/63/907",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2022-06-03",
+   "article": "6",
+   "match": "je je",
+   "context": "vlja ministarstvo nadležno za obrazovanje 4. nalaz i mišljenje tijela za vještačenje i izvršno rješenje kojim ⟦je je⟧ utvrđen status hrvatskog ratnog vojnog invalida iz Domovinskog rata ili civilnog invalida iz Domovinskog rata",
+   "reason": "same word twice in running text"
+  },
+  {
+   "id": "dead-0001",
+   "family": "deadline",
+   "tier": "reading",
+   "law": "Zakon o pretvorbi i organiziranju poduzeća u komunalnim djelatnostima i djelatnostima uređenja naselja i prostora; prijevoza putnika u gradskom i prigradskom prometu i djelatnosti uređenja i održavanj",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/91/2366",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "1992-12-31",
+   "article": "6",
+   "match": "najkasnije do 31. svibnja 1992.",
+   "context": "ela društvenog kapitala koja podliježe pretvorbi prema Zakonu o pretvorbi društvenih poduzeća mora se obaviti ⟦najkasnije do 31. svibnja 1992.⟧ godine, nakon tog roka odluku o pretvorbi donosi Hrvatski fond za privatizaciju. Članak 7. Skupština Grada Za",
+   "reason": "conversion due 31 May 1992, statute published 31 Dec 1992"
+  },
+  {
+   "id": "dead-0002",
+   "family": "deadline",
+   "tier": "reading",
+   "law": "Zakon o posebnom porezu na naftne derivate",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/51/899",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "1994-07-11",
+   "article": "22",
+   "match": "najkasnije do 4. srpnja 1994.",
+   "context": "ba dostaviti nadležnoj ispostavi Porezne uprave na području koje se nalazi sjedište poduzeća ili radnje, i to ⟦najkasnije do 4. srpnja 1994.⟧ godine. (2) Porezni obveznici moraju nabaviti, ovjeriti i ugraditi volumetre za mjerenje isporučenih količina",
+   "reason": "return due 4 July 1994, statute published 11 July 1994"
+  },
+  {
+   "id": "dead-0006",
+   "family": "deadline",
+   "tier": "reading",
+   "law": "Zakon o izmjenama i dopunama Zakona o zaštiti zraka",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/47/874",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2014-04-16",
+   "article": "108",
+   "match": "do 31. ožujka 2014.",
+   "context": "erater postrojenja obvezan je pratiti emisije stakleničkih plinova i dostaviti verificirano izvješće Agenciji ⟦do 31. ožujka 2014.⟧ sukladno odredbama Uredbe Komisije (EU) br. 601/2012, važećim uputama Europske komisije i pravilniku iz člank",
+   "reason": "report due 31 March 2014, amendment published 16 April 2014"
+  },
+  {
+   "id": "dead-0007",
+   "family": "deadline",
+   "tier": "reading",
+   "law": "Zakon o izmjenama i dopunama Zakona o zaštiti zraka",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/47/874",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2014-04-16",
+   "article": "108",
+   "match": "do 31. ožujka 2014.",
+   "context": "plovne djelatnosti obvezan je pratiti emisije stakleničkih plinova i dostaviti verificirano izvješće Agenciji ⟦do 31. ožujka 2014.⟧ sukladno odredbama Uredbe Komisije (EU) br. 601/2012, važećim uputama Europske komisije i pravilniku iz člank",
+   "reason": "report due 31 March 2014, amendment published 16 April 2014"
+  },
+  {
+   "id": "dead-0008",
+   "family": "deadline",
+   "tier": "reading",
+   "law": "Zakon o računovodstvu",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/78/1493",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2015-07-17",
+   "article": "44",
+   "match": "najkasnije do 1. srpnja 2015.",
+   "context": ". stavka 5. ovoga Zakona, Odbor za standarde financijskog izvještavanja dužan je dostaviti ministru financija ⟦najkasnije do 1. srpnja 2015.⟧ U slučaju izmjene Hrvatskih standarda financijskog izvještavanja, odnosno Međunarodnih standarda financijskog",
+   "reason": "submission due 1 July 2015, statute published 17 July 2015"
+  },
+  {
+   "id": "dead-0009",
+   "family": "deadline",
+   "tier": "reading",
+   "law": "Zakon o izmjenama i dopuni Zakona o državnim potporama",
+   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/69/1609",
+   "documentType": "zakon",
+   "cohort": "statute",
+   "published": "2017-07-14",
+   "article": "19",
+   "match": "do 1. srpnja 2017.",
+   "context": "članka 12. stavka 3., članka 14. stavka 6. te članka 15. stavka 3. ovoga Zakona ministar financija donijet će ⟦do 1. srpnja 2017.⟧«. Članak 7. U članku 20. stavku 2. riječi: »stavka 1.« brišu se. Članak 8. Ovaj Zakon stupa na snagu osmoga d",
+   "reason": "regulations due 1 July 2017, amendment published 14 July 2017"
+  }
+ ],
+ "ceased": {
+  "summary": {
+   "rows": 109,
+   "by_kind": {
+    "other": 62,
+    "repeal_clause": 17,
+    "transitional": 30
+   },
+   "dated": 90,
+   "born_broken": 5,
+   "born_broken_other": 4,
+   "citing_statutes": 62,
+   "cited_statutes": 61,
+   "median_years_broken": 8.4
+  },
+  "verdicts": {
+   "stale_candidate": 3,
+   "repeal_clause": 17,
+   "transitional": 73,
+   "historical_reference": 4,
+   "target_status_conflict": 12
+  },
+  "stale": [
+   {
+    "id": "cc-0000",
+    "law": "Zakon o stambenoj štednji i državnom poticanju stambene štednje",
+    "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/109/1660",
+    "article": "18",
+    "target": "Zakon o bankama i štedionicama",
+    "targetEli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/46/667",
+    "ceased": "1998-12-26",
+    "years": "28.0",
+    "reason": "substantive provision still citing a statute that has since ceased; check later amendments of the citing article"
+   },
+   {
+    "id": "cc-0047",
+    "law": "Zakon o sustavu strateškog planiranja i upravljanja razvojem Republike Hrvatske",
+    "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/123/2798",
+    "article": "5",
+    "target": "Zakon o proračunu",
+    "targetEli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/87/2791",
+    "ceased": "2022-01-01",
+    "years": "4.9",
+    "reason": "substantive provision still citing a statute that has since ceased; check later amendments of the citing article"
+   },
+   {
+    "id": "cc-0065",
+    "law": "Zakon o platnom prometu",
+    "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/66/1330",
+    "article": "3",
+    "target": "Zakon o računovodstvu",
+    "targetEli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/78/1493",
+    "ceased": "2024-07-27",
+    "years": "2.4",
+    "reason": "substantive provision still citing a statute that has since ceased; check later amendments of the citing article"
+   }
+  ]
+ },
+ "lean": {
+  "theorems": 1025,
+  "files": 89,
+  "toolchain": "leanprover/lean4:v4.36.0"
+ }
+}
