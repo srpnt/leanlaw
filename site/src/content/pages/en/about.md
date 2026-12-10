@@ -4,7 +4,13 @@ title: About
 description: Who is behind the project, how to use it and how to help.
 ---
 
-**Croatian Law in Lean** is an open project that indexes Croatian legislation since 1990 and machine-checks references within statutes.
+**Croatian Law in Lean** is an open-source project that links Croatian statutes with their amendments published in Narodne novine, the official gazette, and automatically checks whether references in the law lead to articles and paragraphs that actually exist.
+
+The check is done in [Lean](https://lean-lang.org), a tool for the computer verification of mathematical proofs, which is also used to verify software, hardware and other systems against rules set in advance.
+
+Statutes change often and refer to one another. A wrong reference, to a paragraph that does not exist or to a statute no longer in force, is rare, but it can make a provision harder to understand and apply. Because it is rare, it is hard to spot by reading. A computer can go through every provision quickly and flag suspicious places for a person to check.
+
+Over time, the aim is to also write parts of the law as clear, structured rules that a computer can check.
 
 ## Authors
 
