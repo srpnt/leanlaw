@@ -191,7 +191,7 @@ site = {
     'meta': {'sha': sha, 'commitDate': git('log', '-1', '--format=%cI'),
              'cutoff': '2026-12-10',  # TODO: read from the repo once it exposes the cutoff in a data file
              'builtAt': datetime.now(timezone.utc).isoformat(timespec='seconds'),
-             'blob': f'https://github.com/sime443/lean-croatian-law/blob/{sha}/', 'warnings': warnings},
+             'blob': f'https://github.com/srpnt/leanlaw/blob/{sha}/lean/', 'warnings': warnings},
     **sections,
 }
 (ROOT / 'src/data').mkdir(parents=True, exist_ok=True)
