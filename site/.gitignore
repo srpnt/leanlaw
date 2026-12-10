@@ -5,3 +5,4 @@ dist/
 /lean-croatian-law/
 shots/
 .session-capsules/
+.vercel/
