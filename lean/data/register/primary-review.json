@@ -1,0 +1,272 @@
+{
+  "as_of": "2026-12-10",
+  "scope": "Primary-source follow-up of selected mismatches and conditional commencement clauses in the government legislative-act facet.",
+  "records": [
+    {
+      "record_id": "2600640",
+      "status": "commencement_confirmed",
+      "event_date": "1983-11-09",
+      "source": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024292.pdf",
+      "articles": [
+        "25"
+      ],
+      "note": "The original scan identifies issue 46, item 397, published 1 November 1983. Page 688, article 25 sets commencement on the eighth day after publication."
+    },
+    {
+      "record_id": "2609440",
+      "status": "commencement_confirmed",
+      "event_date": "2001-12-24",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/117/1955",
+      "articles": [
+        "16"
+      ],
+      "note": "The act entered into force on publication. Article 8 applied from 1 May 2002."
+    },
+    {
+      "record_id": "2611519",
+      "status": "commencement_confirmed",
+      "event_date": "2003-08-06",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/121/1711",
+      "articles": [
+        "61"
+      ],
+      "note": "The final article sets commencement on the eighth day after publication in Narodne novine."
+    },
+    {
+      "record_id": "2617624",
+      "status": "commencement_confirmed",
+      "event_date": "2013-07-01",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/53/1782",
+      "articles": [
+        "9"
+      ],
+      "note": "The commencement article ties entry into force to Croatian accession to the EU. The Ministry dates accession to 1 July 2013.",
+      "additional_sources": [
+        "https://mvep.gov.hr/services-for-citizens/access-to-information/croatia-and-the-european-union-245129/negotiation-process/245134"
+      ]
+    },
+    {
+      "record_id": "2617716",
+      "status": "commencement_confirmed",
+      "event_date": "2013-07-01",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/63/2124",
+      "articles": [
+        "12"
+      ],
+      "note": "The commencement article ties entry into force to Croatian accession to the EU. The Ministry dates accession to 1 July 2013.",
+      "additional_sources": [
+        "https://mvep.gov.hr/services-for-citizens/access-to-information/croatia-and-the-european-union-245129/negotiation-process/245134"
+      ]
+    },
+    {
+      "record_id": "2617890",
+      "status": "commencement_confirmed",
+      "event_date": "2013-07-01",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/80/2603",
+      "articles": [
+        "50"
+      ],
+      "note": "The commencement article ties entry into force to Croatian accession to the EU. The Ministry dates accession to 1 July 2013.",
+      "additional_sources": [
+        "https://mvep.gov.hr/services-for-citizens/access-to-information/croatia-and-the-european-union-245129/negotiation-process/245134"
+      ]
+    },
+    {
+      "record_id": "2617931",
+      "status": "repealed",
+      "event_date": "2026-07-29",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/69/831",
+      "articles": [
+        "141",
+        "142"
+      ],
+      "note": "Article 141 repeals the previous veterinary products law when its successor enters into force. The commencement exceptions in article 142 concern other provisions."
+    },
+    {
+      "record_id": "2621480",
+      "status": "commencement_confirmed",
+      "event_date": "2013-07-01",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2591",
+      "articles": [
+        "86"
+      ],
+      "note": "The act sets general commencement on Croatian EU accession. Articles 79–82 commenced by the earlier trigger of signature of the accession treaty on 9 December 2011.",
+      "additional_sources": [
+        "https://mvep.gov.hr/services-for-citizens/access-to-information/croatia-and-the-european-union-245129/negotiation-process/245134"
+      ]
+    },
+    {
+      "record_id": "2621487",
+      "status": "commencement_confirmed",
+      "event_date": "2013-07-01",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2592",
+      "articles": [
+        "8"
+      ],
+      "note": "The commencement article ties entry into force to Croatian accession to the EU. The Ministry dates accession to 1 July 2013.",
+      "additional_sources": [
+        "https://mvep.gov.hr/services-for-citizens/access-to-information/croatia-and-the-european-union-245129/negotiation-process/245134"
+      ]
+    },
+    {
+      "record_id": "2623891",
+      "status": "commencement_confirmed",
+      "event_date": "2013-07-01",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/34/814",
+      "articles": [
+        "10"
+      ],
+      "note": "The commencement article ties entry into force to Croatian accession to the EU. The Ministry dates accession to 1 July 2013.",
+      "additional_sources": [
+        "https://mvep.gov.hr/services-for-citizens/access-to-information/croatia-and-the-european-union-245129/negotiation-process/245134"
+      ]
+    },
+    {
+      "record_id": "2625475",
+      "status": "conditional_partial_repeal_requires_review",
+      "event_date": "2017-07-22",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/69/1604",
+      "articles": [
+        "22",
+        "23"
+      ],
+      "note": "Article 22 initially preserved articles 1, 11 and 14 of the 2013 special dietary foods statute, subject to a further trigger involving EU delegated acts. A record-level cessation date cannot decide whether any of these provisions remained in force on the cutoff.",
+      "additional_sources": [
+        "https://eur-lex.europa.eu/eli/reg/2013/609/2025-09-01/eng/",
+        "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32009R0953",
+        "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/specific-groups/food-infants-and-young-children_en",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52016IP0015",
+        "https://eur-lex.europa.eu/eli/reg_del/2016/127/oj"
+      ],
+      "review_question": "Article 22 names Regulations 953/2009 and 1243/2008, then refers collectively to delegated acts under article 11(1) of Regulation 609/2013. EUR-Lex dates the end of Regulation 953/2009 to 26 October 2022. Formula rules have been replaced, but the European Parliament objected to the draft for cereal-based and baby foods and the Commission still identifies Directive 2006/125/EC as applicable pending its replacement. Does the Croatian clause require all category-specific acts or only those relevant to the named regulations, and on which date does each surviving domestic article cease?"
+    },
+    {
+      "record_id": "2627061",
+      "status": "repealed",
+      "event_date": "2026-03-13",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/22/254",
+      "articles": [
+        "389",
+        "390"
+      ],
+      "note": "The 2026 Credit Institutions Act repeals the 2013 act. Article 389 is subject to the successor's general entry date."
+    },
+    {
+      "record_id": "2630861",
+      "status": "repealed_with_transitional_application",
+      "event_date": "2024-12-05",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/136/2241",
+      "articles": [
+        "16",
+        "17",
+        "18"
+      ],
+      "note": "Article 17 repeals the payment-regulations law of 2016, while article 16 preserves its application to certain pending proceedings."
+    },
+    {
+      "record_id": "2633382",
+      "status": "repealed_with_transitional_application",
+      "event_date": "2026-10-15",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/114/1367",
+      "articles": [
+        "187",
+        "196",
+        "197"
+      ],
+      "note": "The successor's article 196 repeals the 2018 hydrocarbons law. Article 187 addresses prior proceedings, authorisations and contracts."
+    },
+    {
+      "record_id": "2634310",
+      "status": "commencement_condition_satisfied",
+      "event_date": "2022-01-31",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/14/270",
+      "articles": [
+        "25"
+      ],
+      "additional_sources": [
+        "https://eur-lex.europa.eu/eli/dec/2021/1240/oj/eng",
+        "https://health.ec.europa.eu/medicinal-products/clinical-trials/clinical-trials-regulation-eu-no-5362014_en"
+      ],
+      "note": "Article 25 uses the six-month interval following publication of the EU notice. The Commission confirms the notice was published on 31 July 2021 and that this interval expired on 31 January 2022. This finding establishes commencement only."
+    },
+    {
+      "record_id": "2634966",
+      "status": "commencement_condition_not_met",
+      "event_date": "2020-02-01",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/70/1445",
+      "articles": [
+        "4"
+      ],
+      "additional_sources": [
+        "https://eur-lex.europa.eu/eli/dec/2020/266/oj"
+      ],
+      "note": "Article 4 makes commencement conditional on the United Kingdom leaving the EU without a withdrawal agreement. Council Decision 2020/266 recitals 1–3 establish withdrawal with the agreement in force on 1 February 2020. The statutory condition never occurred."
+    },
+    {
+      "record_id": "2637355",
+      "status": "commencement_confirmed",
+      "event_date": "2021-02-20",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/14/270",
+      "articles": [
+        "195"
+      ],
+      "note": "The final article sets commencement on the eighth day after publication in Narodne novine."
+    },
+    {
+      "record_id": "2637356",
+      "status": "commencement_confirmed",
+      "event_date": "2021-02-20",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/14/271",
+      "articles": [
+        "12"
+      ],
+      "note": "The final article sets commencement on the eighth day after publication in Narodne novine."
+    },
+    {
+      "record_id": "2637947",
+      "status": "commencement_confirmed",
+      "event_date": "2021-07-31",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/84/1554",
+      "articles": [
+        "192"
+      ],
+      "note": "General commencement was eight days after publication. Article 101 and Annex V point 2 began on 16 September 2021, article 17(2) on 1 January 2022 and article 17(3) on 3 July 2024."
+    },
+    {
+      "record_id": "2639068",
+      "status": "commencement_confirmed",
+      "event_date": "2022-07-15",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/57/803",
+      "articles": [
+        "96"
+      ],
+      "note": "Article 96 sets general commencement on the first day following publication of the Council decision, published 14 July 2022. The specified provisions commenced on euro adoption, 1 January 2023.",
+      "additional_sources": [
+        "https://eur-lex.europa.eu/eli/dec/2022/1211/oj"
+      ]
+    },
+    {
+      "record_id": "3017924",
+      "status": "commencement_confirmed",
+      "event_date": "2023-01-01",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/114/1676",
+      "articles": [
+        "14"
+      ],
+      "note": "The Croatian act commenced on adoption of the euro. The Council dates adoption to 1 January 2023.",
+      "additional_sources": [
+        "https://eur-lex.europa.eu/eli/dec/2022/1211/oj"
+      ]
+    },
+    {
+      "record_id": "3126020",
+      "status": "commencement_confirmed",
+      "event_date": "2025-05-17",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/78/1014",
+      "articles": [
+        "53"
+      ],
+      "note": "The final article sets commencement on the eighth day after publication in Narodne novine."
+    }
+  ]
+}

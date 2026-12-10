@@ -1,0 +1,786 @@
+{
+  "as_of": "2026-12-10",
+  "source": "https://informator.hr/zakoni?valid=yes&direction=ASC&reorder_by=datum&per_page=100&page=1",
+  "use": "Independent discovery by public bibliographic title. The publisher's selection is not a legal status finding.",
+  "published_rows": 865,
+  "exact_title_in_active_roots": 786,
+  "reviewed_variants_or_additions": {
+    "304812": {
+      "title": "Austrijski opći građanski zakonik",
+      "index_url": "https://informator.hr/zakoni/304812-austrijski-opci-gradanski-zakonik",
+      "issue_labels": "(1/1811)",
+      "index_first_year": 1811,
+      "result": "historic_rule_application",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/73/1884",
+      "locator": "Articles 1–2",
+      "note": "The 1991 statute makes application of rules from pre-1941 instruments conditional on earlier application, a gap in positive law and constitutional and statutory compatibility."
+    },
+    "339903": {
+      "title": "Zakon o nuždnim prolazima",
+      "index_url": "https://informator.hr/zakoni/339903-zakon-o-nuzdnim-prolazima",
+      "issue_labels": "(8/1906)",
+      "index_first_year": 1906,
+      "result": "historic_rule_application",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/73/1884",
+      "locator": "Articles 1–2",
+      "note": "The Constitutional Court in U-III-162/1991 applied the rules of the 1906 law to a historical dispute. The Croatian Ownership Act now governs creation of a necessary right of way in articles 223–224. The 1991 reception statute makes any residual use of old rules conditional on a gap and compatibility.",
+      "additional_source": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/33/848",
+      "applicable_statutory_rule": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/81/1548"
+    },
+    "339866": {
+      "title": "Zakon o likvidaciji agrarnih odnosa na području ranije pokrajine Dalmacije",
+      "index_url": "https://informator.hr/zakoni/339866-zakon-o-likvidaciji-agrarnih-odnosa-na-podrucju-ranije-pokrajine-dalmacije",
+      "issue_labels": "(254/1930)",
+      "index_first_year": 1930,
+      "result": "historic_rule_application",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/73/1884",
+      "locator": "Articles 1–2",
+      "note": "The 1991 statute makes application of rules from pre-1941 instruments conditional on earlier application, a gap in positive law and constitutional and statutory compatibility.",
+      "additional_source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/122/1461"
+    },
+    "339905": {
+      "title": "Zakon o nevažnosti pravnih propisa donesenih prije 6. travnja 1941. i za vrijeme neprijateljske okupacije",
+      "index_url": "https://informator.hr/zakoni/339905-zakon-o-nevaznosti-pravnih-propisa-donesenih-prije-6-travnja-1941-i-za-vrijeme-neprijateljske-okupacije",
+      "issue_labels": "(86/1946, 105/1946, 96/1947)",
+      "index_first_year": 1946,
+      "result": "former_federal_law_historical_effect_attested",
+      "evidence": "https://hudoc.echr.coe.int/eng?i=001-181591",
+      "note": "Radomilja and Others v Croatia discusses the 1946 invalidation of pre-war laws and domestic use of earlier legal rules."
+    },
+    "339865": {
+      "title": "Zakon o ukidanju agrarnih odnosa feudalnog karaktera na području Dalmacije i Hrvatskog Primorja (1946)",
+      "index_url": "https://informator.hr/zakoni/339865-zakon-o-ukidanju-agrarnih-odnosa-feudalnog-karaktera-na-podrucju-dalmacije-i-hrvatskog-primorja-1946",
+      "issue_labels": "(138/1946)",
+      "index_first_year": 1946,
+      "result": "historical_property_effect_attested",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/122/1461",
+      "note": "The Constitutional Court applies the historical legal tests to a property claim. That finding addresses acquisition under earlier law."
+    },
+    "339873": {
+      "title": "Zakon o reguliranju tereta uknjiženih na nekretninama koje su prešle u vlasništvo države na temelju zakona o agrarnoj reformi i kolonizaciji i Osnovnog zakona o postupanju s ekspropriranim i konfisciranim",
+      "index_url": "https://informator.hr/zakoni/339873-zakon-o-reguliranju-tereta-uknjizenih-na-nekretninama-koje-su-presle-u-vlasnistvo-drzave-na-temelju-zakona-o-agrarnoj-reformi-i-kolonizaciji-i-osnovnog-zakona-o-postupanju-s-ekspropriranim-i-konfisciranim",
+      "issue_labels": "(106/1947)",
+      "index_first_year": 1947,
+      "result": "original_recovered_status_open",
+      "note": "The original federal act has eleven articles. Article 4 ordered deletion of registered burdens, except servitudes. Article 7 gave creditors, owners and usufructuaries six months to seek an article 6 determination and extinguished the state's obligation if no request was filed. Article 11 brought the act into force at publication on 13 December 1947. Timely claims and completed land-register effects require separate treatment. The scan establishes the original conditions. The later Croatian reception or repeal remains open.",
+      "evidence": "https://slvesnik.com.mk/Issues/937C59D4E4184E0A9DA38CA1CB88543E.pdf#page=15",
+      "additional_source": "https://www.sistory.si/media/legacy/publikacije/57001-58000/57682/ul_flrj_1947-II_KRONOLOSKI_REGISTAR_01.pdf#page=3",
+      "source_sha256": "9053ac5cfaef0b4569303a74a061d482e127cd80203aa0f253bc8da4916c6969",
+      "locator": "Federal Službeni list FNRJ issue 106, 13 December 1947, item 781, printed pages 1479–1480 (PDF pages 15–16), articles 1–11"
+    },
+    "494277": {
+      "title": "Zakon o potvrdi zakona i odluka donesenih prije 30. studenoga 1946. godine",
+      "index_url": "https://informator.hr/zakoni/494277-zakon-o-potvrdi-zakona-i-odluka-donesenih-prije-30-studenoga-1946-godine",
+      "issue_labels": "(111/1947)",
+      "index_first_year": 1947,
+      "result": "secondary_candidate_status_open",
+      "note": "Croatian NN 111/1947 confirmed a list of earlier enactments. The contemporary federal contents for that Croatian issue lists separate confirmation and repeal statutes, but gives 30 January 1946 where the Croatian bibliography gives 30 November. The printed contents establish the issue and the existence of the acts. The articles of the original Croatian edition and continuing status remain open.",
+      "contemporary_index": "https://www.sistory.si/media/legacy/publikacije/57001-58000/57680/ul_flrj_1947-II_broj_111.pdf#page=16",
+      "contemporary_index_locator": "Službeni list FNRJ 111 of 31 December 1947, p. 1588. Contents of Croatian NN 111 of 17 December 1947.",
+      "contemporary_index_sha256": "d81e289868d40595b92938801fd03d77084076f600e410f42f4d1d432414cb3e",
+      "additional_source": "https://hrcak.srce.hr/file/465925#page=22"
+    },
+    "339867": {
+      "title": "Zakon o likvidaciji agrarne reforme vršene do 6. travnja 1941. na velikim posjedima",
+      "index_url": "https://informator.hr/zakoni/339867-zakon-o-likvidaciji-agrarne-reforme-vrsene-do-6-travnja-1941-na-velikim-posjedima",
+      "issue_labels": "(111/1947)",
+      "index_first_year": 1947,
+      "result": "historical_property_effect_attested",
+      "evidence": "https://vlada.gov.hr/UserDocsImages/2016/Sjednice/Arhiva/254-09.pdf#page=12",
+      "locator": "Government bill on amendments to the Land Registers Act, explanation of provisions concerning old mortgages",
+      "contemporary_index": "https://www.sistory.si/media/legacy/publikacije/57001-58000/57680/ul_flrj_1947-II_broj_111.pdf#page=16",
+      "contemporary_index_locator": "Službeni list FNRJ 111 of 31 December 1947, p. 1588, prints the title of the large-estate liquidation act in the contents of Croatian NN 111 of 17 December 1947.",
+      "contemporary_index_sha256": "d81e289868d40595b92938801fd03d77084076f600e410f42f4d1d432414cb3e",
+      "note": "The Croatian government names NN 111/1947 among historical legal bases for deleting old mortgages. The Supreme Court considered a transfer of property under historical agrarian measures in U-zpz-11/2022-12, paragraphs 6–8 and 13, on 5 November 2025. The Osijek Administrative Court discussed the 1947 law in Us I-651/2025-44 on 8 September 2026. These decisions document how the historical transfer affects a modern claim. The formal status of the whole statute remains open.",
+      "court_source": "https://odluke.sudovi.hr/Document/View?id=35e5aabf-66f8-4a05-af3f-97ee3a1bc5ad",
+      "additional_sources": ["https://odluke.sudovi.hr/Document/View?id=e04a7be7-b338-4d88-8d86-2363b1ec7521"]
+    },
+    "342782": {
+      "title": "Zakon o proglašenju Plitvičkih Jezera nacionalnim parkom (1949)",
+      "index_url": "https://informator.hr/zakoni/342782-zakon-o-proglasenju-plitvickih-jezera-nacionalnim-parkom-1949",
+      "issue_labels": "(29/1949, 34/1965, 13/1997)",
+      "index_first_year": 1949,
+      "result": "historic_protected_area",
+      "evidence": "https://registri.nipp.hr/izvori/101",
+      "note": "See the protected-area source review. Duplicate list entries can refer to consolidated or historical editions."
+    },
+    "321314": {
+      "title": "Zakon o proglašenju Plitvičkih Jezera nacionalnim parkom",
+      "index_url": "https://informator.hr/zakoni/321314-zakon-o-proglasenju-plitvickih-jezera-nacionalnim-parkom",
+      "issue_labels": "(34/1965, 13/1997)",
+      "index_first_year": 1949,
+      "result": "historic_protected_area",
+      "evidence": "https://registri.nipp.hr/izvori/101",
+      "note": "See the protected-area source review. Duplicate list entries can refer to consolidated or historical editions."
+    },
+    "321358": {
+      "title": "Zakon o proglašenju šume Paklenica nacionalnim parkom",
+      "index_url": "https://informator.hr/zakoni/321358-zakon-o-proglasenju-sume-paklenica-nacionalnim-parkom",
+      "issue_labels": "(84/1949, 34/1965, 15/1997)",
+      "index_first_year": 1949,
+      "result": "historic_protected_area",
+      "evidence": "https://registri.nipp.hr/izvori/101",
+      "note": "See the protected-area source review. Duplicate list entries can refer to consolidated or historical editions."
+    },
+    "494270": {
+      "title": "Zakon o proglašenju šume Risnjak nacionalnim parkom",
+      "index_url": "https://informator.hr/zakoni/494270-zakon-o-proglasenju-sume-risnjak-nacionalnim-parkom",
+      "issue_labels": "(43/1953, 54/1976, 13/1997)",
+      "index_first_year": 1953,
+      "result": "historic_protected_area",
+      "evidence": "https://registri.nipp.hr/izvori/101",
+      "note": "See the protected-area source review. Duplicate list entries can refer to consolidated or historical editions."
+    },
+    "488540": {
+      "title": "Zakon o proglašenju zapadnog dijela otoka Mljeta nacionalnim parkom",
+      "index_url": "https://informator.hr/zakoni/488540-zakon-o-proglasenju-zapadnog-dijela-otoka-mljeta-nacionalnim-parkom",
+      "issue_labels": "(49/1960, 54/1976, 13/1997)",
+      "index_first_year": 1960,
+      "result": "historic_protected_area",
+      "evidence": "https://registri.nipp.hr/izvori/101",
+      "note": "See the protected-area source review. Duplicate list entries can refer to consolidated or historical editions."
+    },
+    "315790": {
+      "title": "Zakon o Zajedničkom fondu rizika pomorskih brodarskih poduzeća prekomorske plovidbe (1962)",
+      "index_url": "https://informator.hr/zakoni/315790-zakon-o-zajednickom-fondu-rizika-pomorskih-brodarskih-poduzeca-prekomorske-plovidbe-1962",
+      "issue_labels": "(53/1962, 50/1968, 52/1971)",
+      "index_first_year": 1962,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2676818"
+      ]
+    },
+    "304531": {
+      "title": "Zakon o proglašenju šume Dundo na Rabu upravljanim prirodnim rezervatom (7/63)",
+      "index_url": "https://informator.hr/zakoni/304531-zakon-o-proglasenju-sume-dundo-na-rabu-upravljanim-prirodnim-rezervatom-7-63",
+      "issue_labels": "(7/1963, 34/1965, 54/1976)",
+      "index_first_year": 1963,
+      "result": "historic_protected_area",
+      "evidence": "https://registri.nipp.hr/izvori/101",
+      "note": "See the protected-area source review. Duplicate list entries can refer to consolidated or historical editions."
+    },
+    "304523": {
+      "title": "Zakon o proglašenju otoka Lokruma upravljanim prirodnim rezervatom",
+      "index_url": "https://informator.hr/zakoni/304523-zakon-o-proglasenju-otoka-lokruma-upravljanim-prirodnim-rezervatom",
+      "issue_labels": "(14/1963, 34/1965, 54/1976)",
+      "index_first_year": 1963,
+      "result": "historic_protected_area",
+      "evidence": "https://registri.nipp.hr/izvori/101",
+      "note": "See the protected-area source review. Duplicate list entries can refer to consolidated or historical editions."
+    },
+    "304530": {
+      "title": "Zakon o proglašenju poplavnog područja Kopački rit upravljanim prirodnim rezervatom",
+      "index_url": "https://informator.hr/zakoni/304530-zakon-o-proglasenju-poplavnog-podrucja-kopacki-rit-upravljanim-prirodnim-rezervatom",
+      "issue_labels": "(45/1967, 54/1976)",
+      "index_first_year": 1967,
+      "result": "historic_protected_area",
+      "evidence": "https://registri.nipp.hr/izvori/101",
+      "note": "See the protected-area source review. Duplicate list entries can refer to consolidated or historical editions."
+    },
+    "304430": {
+      "title": "Zakon o obaveznom cijepljenju djece protiv ospica (morbilli)",
+      "index_url": "https://informator.hr/zakoni/304430-zakon-o-obaveznom-cijepljenju-djece-protiv-ospica-morbilli",
+      "issue_labels": "(42/1968)",
+      "index_first_year": 1968,
+      "result": "secondary_candidate_status_open",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/79/2486",
+      "note": "The 1992 repeal names the general NN 53/1975 act and one federal adoption clause; its savings include earlier implementing rules. The repeal does not name NN 42/1968. The 2007 act also covers measles immunisation. The original issue reference is attested in public bibliographies. Formal whole-act status of the 1968 enactment remains open.",
+      "additional_source": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/60/1582",
+      "locator": "NN 42/1968 item 270. Later 1992 Act Articles 76–77 and 2007 Act Article 40. Constitutional Court U-I-5418/2008, paragraphs 6 and 6.2, discusses Article 40(1) and its predecessor, 1992 Article 42(1). The two original printed issue volumes can be located under Indiana University call number J7.T9 C9.",
+      "court_source": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/22/417",
+      "additional_sources": ["https://iucat.iu.edu/iub/2157308"]
+    },
+    "304521": {
+      "title": "Zakon o proglašenju Hajdučkih i Rožanskih kukova strogim prirodnim rezervatom",
+      "index_url": "https://informator.hr/zakoni/304521-zakon-o-proglasenju-hajduckih-i-rozanskih-kukova-strogim-prirodnim-rezervatom",
+      "issue_labels": "(4/1969)",
+      "index_first_year": 1969,
+      "result": "historic_protected_area",
+      "evidence": "https://registri.nipp.hr/izvori/101",
+      "note": "See the protected-area source review. Duplicate list entries can refer to consolidated or historical editions."
+    },
+    "304431": {
+      "title": "Zakon o obaveznom cijepljenju protiv rubeole i obaveznom prijavljivanju oboljenja od rubeole",
+      "index_url": "https://informator.hr/zakoni/304431-zakon-o-obaveznom-cijepljenju-protiv-rubeole-i-obaveznom-prijavljivanju-oboljenja-od-rubeole",
+      "issue_labels": "(19/1974)",
+      "index_first_year": 1974,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2600531"
+      ]
+    },
+    "315756": {
+      "title": "Zakon o izvršenju sankcija izrečenih za kaznena djela, privredne prijestupe i prekršaje",
+      "index_url": "https://informator.hr/zakoni/315756-zakon-o-izvrsenju-sankcija-izrecenih-za-kaznena-djela-privredne-prijestupe-i-prekrsaje",
+      "issue_labels": "(21/1974, 39/1974, 55/1988, 19/1990, 26/1993, 66/1993, 29/1994, 111/1997, 128/1999, 128/1999, 73/2000, 27/2001, 128/1999, 109/2003, 153/2009)",
+      "index_first_year": 1974,
+      "result": "same_issue_subject_and_original_title",
+      "catalogue_ids": [
+        "2600538"
+      ]
+    },
+    "315754": {
+      "title": "Zakon o prekršajima protiv javnog reda i mira (1977)",
+      "index_url": "https://informator.hr/zakoni/315754-zakon-o-prekrsajima-protiv-javnog-reda-i-mira-1977",
+      "issue_labels": "(41/1977, 47/1989, 83/1989, 55/1989, 47/1990, 55/1991, 29/1994, 114/2022, 47/2023)",
+      "index_first_year": 1977,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2600577"
+      ]
+    },
+    "315855": {
+      "title": "Zakon o rješavanju sukoba zakona i nadležnosti u statusnim, porodičnim i nasljednim odnosima (1979)",
+      "index_url": "https://informator.hr/zakoni/315855-zakon-o-rjesavanju-sukoba-zakona-i-nadleznosti-u-statusnim-porodicnim-i-nasljednim-odnosima-1979",
+      "issue_labels": "(9/1979, 20/1990, 53/1991)",
+      "index_first_year": 1979,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2676951"
+      ]
+    },
+    "411735": {
+      "title": "Zakon o Zavodu za informatičku djelatnost Socijalističke Republike Hrvatske",
+      "index_url": "https://informator.hr/zakoni/411735-zakon-o-zavodu-za-informaticku-djelatnost-socijalisticke-republike-hrvatske",
+      "issue_labels": "(54/1980)",
+      "index_first_year": 1980,
+      "result": "historical_statute_expressly_repealed",
+      "evidence": "https://sredisnjikatalogrh.gov.hr/srce-arhiva/18/5093/033646.pdf",
+      "locator": "NN 54/1980, item 1013, printed page 847",
+      "source_sha256": "94ad0db8f202870af8dee902377d0100c018d59453c272fcf9f9d7c5f4e68a88",
+      "additional_source": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/41/789",
+      "repeal_locator": "Articles 45 and 46, NN 41/1990",
+      "repeal_source_sha256": "1e4e1a156b1b32246058875a2c20ab4746960c11b10e07290ff56a2959fa1a66",
+      "note": "Article 45 of the 1990 administration statute expressly repealed the NN 54/1980 law on commencement. Article 46 provided for commencement on publication."
+    },
+    "315763": {
+      "title": "Zakon o Nacionalnom parku i spomen području Brioni (1983)",
+      "index_url": "https://informator.hr/zakoni/315763-zakon-o-nacionalnom-parku-i-spomen-podrucju-brioni-1983",
+      "issue_labels": "(46/1983, 57/1989, 47/1991, 45/1999)",
+      "index_first_year": 1983,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2600640"
+      ]
+    },
+    "315852": {
+      "title": "Zakon o obnovi spomeničke cjeline Dubrovnika i drugih nepokretnih kulturnih dobara u okolici Dubrovnika",
+      "index_url": "https://informator.hr/zakoni/315852-zakon-o-obnovi-spomenicke-cjeline-dubrovnika-i-drugih-nepokretnih-kulturnih-dobara-u-okolici-dubrovnika",
+      "issue_labels": "(21/1986, 33/1989, 26/1993, 29/1994, 128/1999, 19/2014, 32/2014, 99/2014, 114/2022)",
+      "index_first_year": 1986,
+      "result": "same_issue_subject_and_original_title",
+      "catalogue_ids": [
+        "2600697"
+      ]
+    },
+    "339959": {
+      "title": "Zakon o Jugoslavenskoj banci za međunarodnu ekonomsku suradnju",
+      "index_url": "https://informator.hr/zakoni/339959-zakon-o-jugoslavenskoj-banci-za-medunarodnu-ekonomsku-suradnju",
+      "issue_labels": "(77/1988, 53/1991)",
+      "index_first_year": 1988,
+      "result": "federal_adoption_subsequent_status_review",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1288",
+      "locator": "Article 1, item 22",
+      "note": "Parliament expressly adopted this federal statute. The multi-act adoption record is marked inactive. Determine later repeal or any surviving financial rights for this individual target."
+    },
+    "340511": {
+      "title": "Zakon o formiranju i korištenju sredstava solidarnosti za osiguravanje zaštite životnog standarda socijalno ugroženog stanovništva (18-89)",
+      "index_url": "https://informator.hr/zakoni/340511-zakon-o-formiranju-i-koristenju-sredstava-solidarnosti-za-osiguravanje-zastite-zivotnog-standarda-socijalno-ugrozenog-stanovnistva-18-89",
+      "issue_labels": "(18/1989, 73/1997)",
+      "index_first_year": 1989,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2600769"
+      ]
+    },
+    "321926": {
+      "title": "Zakon o unutrašnjim poslovima",
+      "index_url": "https://informator.hr/zakoni/321926-zakon-o-unutrasnjim-poslovima",
+      "issue_labels": "(55/1989, 13/1990, 18/1990, 47/1990, 19/1991, 29/1991, 55/1991, 73/1991, 19/1992, 19/1992, 33/1992, 76/1994, 161/1998, 128/1999, 29/2000, 53/2000, 129/2000)",
+      "index_first_year": 1989,
+      "result": "historical_record_title_match",
+      "catalogue_ids": [
+        "2600786"
+      ]
+    },
+    "462612": {
+      "title": "Zakon o načinu osiguravanja sredstava Federacije na ime uloga Socijalističke Federativne Republike Jugoslavije u Sedmom općem povećanju sredstava Interameričke banke za razvoj",
+      "index_url": "https://informator.hr/zakoni/462612-zakon-o-nacinu-osiguravanja-sredstava-federacije-na-ime-uloga-socijalisticke-federativne-republike-jugoslavije-u-sedmom-opcem-povecanju-sredstava-interamericke-banke-za-razvoj",
+      "issue_labels": "(21/1990, 53/1991)",
+      "index_first_year": 1990,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2677299"
+      ]
+    },
+    "9700": {
+      "title": "Zakon o amnestiji",
+      "index_url": "https://informator.hr/zakoni/9700-zakon-o-amnestiji",
+      "issue_labels": "(31/1990)",
+      "index_first_year": 1990,
+      "result": "historical_record_title_match",
+      "catalogue_ids": [
+        "2600994"
+      ]
+    },
+    "494438": {
+      "title": "Zakon o privremenoj mjeri o prijevremenoj otplati obveza po komercijalnim kreditima prema SSSR-u koje su dospjele u 1989. godini i koje dospijevaju u idućim godinama",
+      "index_url": "https://informator.hr/zakoni/494438-zakon-o-privremenoj-mjeri-o-prijevremenoj-otplati-obveza-po-komercijalnim-kreditima-prema-sssr-u-koje-su-dospjele-u-1989-godini-i-koje-dospijevaju-u-iducim-godinama",
+      "issue_labels": "(61/1990, 53/1991)",
+      "index_first_year": 1990,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2677326"
+      ]
+    },
+    "341463": {
+      "title": "Zakon o privremenim mjerama o načinu osiguravanja sredstava za nabavu aviona za gašenje šumskih i drugih požara i načinu osiguravanja sredstava za upotrebu i održavanje tih aviona, a i aviona koji su za tu svrhu prije nabavljeni (73/90)",
+      "index_url": "https://informator.hr/zakoni/341463-zakon-o-privremenim-mjerama-o-nacinu-osiguravanja-sredstava-za-nabavu-aviona-za-gasenje-sumskih-i-drugih-pozara-i-nacinu-osiguravanja-sredstava-za-upotrebu-i-odrzavanje-tih-aviona-a-i-aviona-koji-su-za-tu-svrhu-prije-nabavljeni-73-90",
+      "issue_labels": "(73/1990, 53/1991)",
+      "index_first_year": 1990,
+      "result": "federal_adoption_subsequent_status_review",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1288",
+      "locator": "Article 1, item 33",
+      "note": "Parliament expressly adopted this federal statute. The multi-act adoption record is marked inactive. Determine later repeal or any surviving financial rights for this individual target."
+    },
+    "494437": {
+      "title": "Zakon o načinu osiguravanja sredstava federacije na ime članskog uloga Socijalističke Federativne Republike Jugoslavije u osnivački kapital Europske banke za obnovu i razvoj novu i razvoj",
+      "index_url": "https://informator.hr/zakoni/494437-zakon-o-nacinu-osiguravanja-sredstava-federacije-na-ime-clanskog-uloga-socijalisticke-federativne-republike-jugoslavije-u-osnivacki-kapital-europske-banke-za-obnovu-i-razvoj-novu-i-razvoj",
+      "issue_labels": "(18/1991, 53/1991)",
+      "index_first_year": 1991,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2677341"
+      ]
+    },
+    "37178": {
+      "title": "Zakon o preuzimanju Zakona o kontroli predmeta od dragocjenih kovina koji se u Republici Hrvatskoj primjenjuje kao republički zakon",
+      "index_url": "https://informator.hr/zakoni/37178-zakon-o-preuzimanju-zakona-o-kontroli-predmeta-od-dragocjenih-kovina-koji-se-u-republici-hrvatskoj-primjenjuje-kao-republicki-zakon",
+      "issue_labels": "(53/1991)",
+      "index_first_year": 1991,
+      "result": "historical_record_title_match",
+      "catalogue_ids": [
+        "2601569"
+      ]
+    },
+    "7529": {
+      "title": "Zakon o iznimnom korištenju određenih statističkih podataka",
+      "index_url": "https://informator.hr/zakoni/7529-zakon-o-iznimnom-koristenju-odredenih-statistickih-podataka",
+      "issue_labels": "(33/1992)",
+      "index_first_year": 1992,
+      "result": "historical_record_title_match",
+      "catalogue_ids": [
+        "2602069"
+      ]
+    },
+    "494188": {
+      "title": "Zakon o prestanku važenja Zakona o osnivanju javnog poduzeća INA - Industrija nafte",
+      "index_url": "https://informator.hr/zakoni/494188-zakon-o-prestanku-vazenja-zakona-o-osnivanju-javnog-poduzeca-ina-industrija-nafte",
+      "issue_labels": "(60/1993)",
+      "index_first_year": 1993,
+      "result": "separately_enacted_repeal",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/60/1213"
+    },
+    "12482": {
+      "title": "Zakon o ovlasti Hrvatskog fonda za privatizaciju da preuzme i podmiri dio duga Republičkog fonda zdravstvenog osiguranja i zdravstva Hrvatske",
+      "index_url": "https://informator.hr/zakoni/12482-zakon-o-ovlasti-hrvatskog-fonda-za-privatizaciju-da-preuzme-i-podmiri-dio-duga-republickog-fonda-zdravstvenog-osiguranja-i-zdravstva-hrvatske",
+      "issue_labels": "(76/1993)",
+      "index_first_year": 1993,
+      "result": "historical_record_title_match",
+      "catalogue_ids": [
+        "2602905"
+      ]
+    },
+    "17854": {
+      "title": "Zakon o dokapitalizaciji INA- Industrije nafte d.d.",
+      "index_url": "https://informator.hr/zakoni/17854-zakon-o-dokapitalizaciji-ina-industrije-nafte-d-d",
+      "issue_labels": "(79/1993)",
+      "index_first_year": 1993,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2602919"
+      ]
+    },
+    "10133": {
+      "title": "Zakon o prenošenju vlasništva i osnivačkih prava nad Nacionalnom i sveučilišnom bibliotekom u Zagrebu na Republiku Hrvatsku",
+      "index_url": "https://informator.hr/zakoni/10133-zakon-o-prenosenju-vlasnistva-i-osnivackih-prava-nad-nacionalnom-i-sveucilisnom-bibliotekom-u-zagrebu-na-republiku-hrvatsku",
+      "issue_labels": "(21/1995)",
+      "index_first_year": 1995,
+      "result": "historical_record_title_match",
+      "catalogue_ids": [
+        "2603948"
+      ]
+    },
+    "26": {
+      "title": "Zakon o referendumu i drugim oblicima osobnog sudjelovanja u obavljanju državne vlasti i lokalne i područne (regionalne) samouprave",
+      "index_url": "https://informator.hr/zakoni/26-zakon-o-referendumu-i-drugim-oblicima-osobnog-sudjelovanja-u-obavljanju-drzavne-vlasti-i-lokalne-i-podrucne-regionalne-samouprave",
+      "issue_labels": "(33/1996, 92/2001, 44/2006, 58/2006, 69/2007, 38/2009, 100/2016, 73/2017)",
+      "index_first_year": 1996,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2604653"
+      ]
+    },
+    "35548": {
+      "title": "Zakon o predškolskom odgoju i obrazovanju",
+      "index_url": "https://informator.hr/zakoni/35548-zakon-o-predskolskom-odgoju-i-obrazovanju",
+      "issue_labels": "(10/1997, 107/2007, 94/2013, 98/2019, 57/2022, 101/2023, 22/2026)",
+      "index_first_year": 1997,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2605145"
+      ]
+    },
+    "15228": {
+      "title": "Zakon o zaštiti biljnih sorti",
+      "index_url": "https://informator.hr/zakoni/15228-zakon-o-zastiti-biljnih-sorti",
+      "issue_labels": "(131/1997, 62/2000, 67/2008, 124/2010, 124/2011, 111/2018)",
+      "index_first_year": 1997,
+      "result": "same_issue_subject_and_original_title",
+      "catalogue_ids": [
+        "2605697"
+      ]
+    },
+    "32614": {
+      "title": "Zakon o prenošenju sredstava državnog proračuna fondovima mirovinskog i invalidskog osiguranja te usklađivanju mirovina",
+      "index_url": "https://informator.hr/zakoni/32614-zakon-o-prenosenju-sredstava-drzavnog-proracuna-fondovima-mirovinskog-i-invalidskog-osiguranja-te-uskladivanju-mirovina",
+      "issue_labels": "(102/1998, 102/1998)",
+      "index_first_year": 1998,
+      "result": "historical_record_title_match",
+      "catalogue_ids": [
+        "2606292"
+      ]
+    },
+    "3167": {
+      "title": "Zakon o plaći i drugim materijalnim pravima pravosudnih dužnosnika",
+      "index_url": "https://informator.hr/zakoni/3167-zakon-o-placi-i-drugim-materijalnim-pravima-pravosudnih-duznosnika",
+      "issue_labels": "(10/1999, 25/2000, 1/2001, 30/2001, 59/2001, 114/2001, 64/2002, 153/2002, 17/2004, 8/2006, 142/2006, 34/2007, 134/2007, 155/2008, 146/2008, 39/2009, 155/2009, 14/2011, 154/2011, 12/2012, 143/2012, 147/2014, 100/2014, 120/2016, 16/2019, 71/2023, 35/2024, 34/2025)",
+      "index_first_year": 1999,
+      "result": "same_issue_subject_and_original_title",
+      "catalogue_ids": [
+        "2606613"
+      ]
+    },
+    "23168": {
+      "title": "Zakon o privatizaciji Hrvatskih telekomunikacija d.d.",
+      "index_url": "https://informator.hr/zakoni/23168-zakon-o-privatizaciji-hrvatskih-telekomunikacija-d-d",
+      "issue_labels": "(65/1999, 68/2001)",
+      "index_first_year": 1999,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2607024"
+      ]
+    },
+    "9053": {
+      "title": "Ustavni zakon o Ustavnom sudu Republike Hrvatske (1999)",
+      "index_url": "https://informator.hr/zakoni/9053-ustavni-zakon-o-ustavnom-sudu-republike-hrvatske-1999",
+      "issue_labels": "(99/1999, 29/2002, 49/2002)",
+      "index_first_year": 1999,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2607238"
+      ]
+    },
+    "64": {
+      "title": "Zakon o izborima zastupnika u Hrvatski sabor",
+      "index_url": "https://informator.hr/zakoni/64-zakon-o-izborima-zastupnika-u-hrvatski-sabor",
+      "issue_labels": "(116/1999, 109/2000, 53/2003, 44/2006, 19/2007, 20/2009, 145/2010, 24/2011, 93/2011, 19/2015, 104/2015, 98/2019)",
+      "index_first_year": 1999,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2607325"
+      ]
+    },
+    "549": {
+      "title": "Zakon o pravima i dužnostima zastupnika u Hrvatskom saboru",
+      "index_url": "https://informator.hr/zakoni/549-zakon-o-pravima-i-duznostima-zastupnika-u-hrvatskom-saboru",
+      "issue_labels": "(55/2000, 107/2001, 91/2010, 49/2011, 86/2009, 12/2012, 102/2014, 44/2017)",
+      "index_first_year": 2000,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2607914"
+      ]
+    },
+    "7993": {
+      "title": "Zakon o popisu stanovništva, kućanstava i stanova 2001.",
+      "index_url": "https://informator.hr/zakoni/7993-zakon-o-popisu-stanovnistva-kucanstava-i-stanova-2001",
+      "issue_labels": "(64/2000, 22/2001)",
+      "index_first_year": 2000,
+      "result": "historical_record_title_match",
+      "catalogue_ids": [
+        "2608009"
+      ]
+    },
+    "3550": {
+      "title": "Zakon o strancima (2003)",
+      "index_url": "https://informator.hr/zakoni/3550-zakon-o-strancima-2003",
+      "issue_labels": "(109/2003, 182/2004, 115/2005, 79/2007)",
+      "index_first_year": 2003,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2611406"
+      ]
+    },
+    "35016": {
+      "title": "Zakon o dentalnoj medicini",
+      "index_url": "https://informator.hr/zakoni/35016-zakon-o-dentalnoj-medicini",
+      "issue_labels": "(121/2003, 120/2009, 117/2008, 46/2021)",
+      "index_first_year": 2003,
+      "result": "same_issue_subject_and_original_title",
+      "catalogue_ids": [
+        "2611522"
+      ]
+    },
+    "9054": {
+      "title": "Zakon o provođenju Odluke Ustavnog suda Republike Hrvatske od 12. svibnja 1998.",
+      "index_url": "https://informator.hr/zakoni/9054-zakon-o-provodenju-odluke-ustavnog-suda-republike-hrvatske-od-12-svibnja-1998",
+      "issue_labels": "(105/2004, 19/2007)",
+      "index_first_year": 2004,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2612713"
+      ]
+    },
+    "19026": {
+      "title": "Zakon o zaštiti potrošača (2007)",
+      "index_url": "https://informator.hr/zakoni/19026-zakon-o-zastiti-potrosaca-2007",
+      "issue_labels": "(79/2007, 125/2007, 89/2009, 79/2009, 75/2009, 133/2009, 78/2012, 56/2013)",
+      "index_first_year": 2007,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2616428"
+      ]
+    },
+    "19804": {
+      "title": "Zakon o provedbi Uredbe (EZ) broj 1907/2006 Europskog parlamenta i Vijeća EZ o registraciji, evaluaciji, autorizaciji i ograničavanju kemikalije",
+      "index_url": "https://informator.hr/zakoni/19804-zakon-o-provedbi-uredbe-ez-broj-1907-2006-europskog-parlamenta-i-vijeca-ez-o-registraciji-evaluaciji-autorizaciji-i-ogranicavanju-kemikalije",
+      "issue_labels": "(53/2008, 18/2013, 115/2018)",
+      "index_first_year": 2008,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2617624"
+      ]
+    },
+    "4130": {
+      "title": "Zakon o uvođenju Europske zadruge – Societas Cooperative Europaea (SCE)",
+      "index_url": "https://informator.hr/zakoni/4130-zakon-o-uvodenju-europske-zadruge-societas-cooperative-europaea-sce",
+      "issue_labels": "(63/2008, 110/2015)",
+      "index_first_year": 2008,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2617716"
+      ]
+    },
+    "9140": {
+      "title": "Zakon o vježbenicima u pravosudnim tijelima i pravosudnom ispitu (2008)",
+      "index_url": "https://informator.hr/zakoni/9140-zakon-o-vjezbenicima-u-pravosudnim-tijelima-i-pravosudnom-ispitu-2008",
+      "issue_labels": "(84/2008, 75/2009)",
+      "index_first_year": 2008,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2617932"
+      ]
+    },
+    "737": {
+      "title": "Zakon o izboru članova u Europski parlament iz Republike Hrvatske",
+      "index_url": "https://informator.hr/zakoni/737-zakon-o-izboru-clanova-u-europski-parlament-iz-republike-hrvatske",
+      "issue_labels": "(92/2010, 23/2013, 143/2013)",
+      "index_first_year": 2010,
+      "result": "same_issue_subject_and_original_title",
+      "catalogue_ids": [
+        "2621480"
+      ]
+    },
+    "11658": {
+      "title": "Zakon o prestanku važenja Zakona o Fondu za razvoj i zapošljavanje",
+      "index_url": "https://informator.hr/zakoni/11658-zakon-o-prestanku-vazenja-zakona-o-fondu-za-razvoj-i-zaposljavanje",
+      "issue_labels": "(124/2010)",
+      "index_first_year": 2010,
+      "result": "separately_enacted_repeal",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/124/3206"
+    },
+    "25716": {
+      "title": "Zakon o mjerama naplate poreznog duga uzrokovanoga gospodarskom krizom",
+      "index_url": "https://informator.hr/zakoni/25716-zakon-o-mjerama-naplate-poreznog-duga-uzrokovanoga-gospodarskom-krizom",
+      "issue_labels": "(45/2011, 25/2012, 78/2012)",
+      "index_first_year": 2011,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2622514"
+      ]
+    },
+    "18375": {
+      "title": "Zakon o Centru za praćenje poslovanja energetskog sektora i investicija",
+      "index_url": "https://informator.hr/zakoni/18375-zakon-o-centru-za-pracenje-poslovanja-energetskog-sektora-i-investicija",
+      "issue_labels": "(25/2012, 120/2012)",
+      "index_first_year": 2012,
+      "result": "historical_record_title_match",
+      "catalogue_ids": [
+        "2623790"
+      ]
+    },
+    "19830": {
+      "title": "Zakon o provedbi Uredbe (EZ) br. 1272/2008 Europskog parlamenta i Vijeća od 16. prosinca 2008. o razvrstavanju, označivanju i pakiranju tvari i smjesa, o izmjeni i stavljanju izvan snage Direktive 67/548/EEZ i Direktive 1999/45/EZ i o izmjeni Uredbe (EZ) br. 1907/2006",
+      "index_url": "https://informator.hr/zakoni/19830-zakon-o-provedbi-uredbe-ez-br-1272-2008-europskog-parlamenta-i-vijeca-od-16-prosinca-2008-o-razvrstavanju-oznacivanju-i-pakiranju-tvari-i-smjesa-o-izmjeni-i-stavljanju-izvan-snage-direktive-67-548-eez-i-direktive-1999-45-ez-i-o-izmjeni-uredbe-ez-br-1907-2006",
+      "issue_labels": "(50/2012, 18/2013, 115/2018, 127/2019)",
+      "index_first_year": 2012,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2624062"
+      ]
+    },
+    "20392": {
+      "title": "Zakon o provedbi Uredbe (EZ) br. 1223/2009 Europskoga parlamenta i Vijeća od 30. studenoga 2009. godine o kozmetičkim proizvodima (preinačena verzija)",
+      "index_url": "https://informator.hr/zakoni/20392-zakon-o-provedbi-uredbe-ez-br-1223-2009-europskoga-parlamenta-i-vijeca-od-30-studenoga-2009-godine-o-kozmetickim-proizvodima-preinacena-verzija",
+      "issue_labels": "(18/2013, 115/2018)",
+      "index_first_year": 2013,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2625214"
+      ]
+    },
+    "20282": {
+      "title": "Zakon o provedbi uredbi Europske unije o sljedivosti i označavanju genetski modificirane hrane i hrane za životinje",
+      "index_url": "https://informator.hr/zakoni/20282-zakon-o-provedbi-uredbi-europske-unije-o-sljedivosti-i-oznacavanju-genetski-modificirane-hrane-i-hrane-za-zivotinje",
+      "issue_labels": "(18/2013, 47/2014, 114/2018, 83/2022)",
+      "index_first_year": 2013,
+      "result": "same_issue_subject_and_original_title",
+      "catalogue_ids": [
+        "2625215"
+      ]
+    },
+    "15338": {
+      "title": "Zakon provedbi Uredbe (EZ) br. 1107/2009 o stavljanju na tržište sredstava za zaštitu bilja",
+      "index_url": "https://informator.hr/zakoni/15338-zakon-provedbi-uredbe-ez-br-1107-2009-o-stavljanju-na-trziste-sredstava-za-zastitu-bilja",
+      "issue_labels": "(80/2013, 32/2019, 32/2020)",
+      "index_first_year": 2013,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2626070"
+      ]
+    },
+    "2354": {
+      "title": "Zakon o uskrati prava na uvećanje plaće po osnovi ostvarenih godina radnog staža",
+      "index_url": "https://informator.hr/zakoni/2354-zakon-o-uskrati-prava-na-uvecanje-place-po-osnovi-ostvarenih-godina-radnog-staza",
+      "issue_labels": "(41/2014, 100/2014, 157/2014, 36/2015, 56/2015)",
+      "index_first_year": 2014,
+      "result": "historical_record_title_match",
+      "catalogue_ids": [
+        "2627548"
+      ]
+    },
+    "20521": {
+      "title": "Zakon o ugostiteljskoj djelatnosti (2015)",
+      "index_url": "https://informator.hr/zakoni/20521-zakon-o-ugostiteljskoj-djelatnosti-2015",
+      "issue_labels": "(85/2015, 121/2016, 99/2018, 25/2019, 98/2019, 32/2020, 42/2020, 126/2021, 152/2024)",
+      "index_first_year": 2015,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2629787"
+      ]
+    },
+    "764952": {
+      "title": "Uredba (EU) 2016/679 Europskog parlamenta i Vijeća od 27. travnja 2016. o zaštiti pojedinaca u vezi s obradom osobnih podataka i o slobodnom kretanju takvih podataka te o stavljanju izvan snage Direktive 95/46/EZ (Opća uredba o zaštiti podataka) (Tekst značajan za EGP)",
+      "index_url": "https://informator.hr/zakoni/764952-uredba-eu-2016-679-europskog-parlamenta-i-vijeca-od-27-travnja-2016-o-zastiti-pojedinaca-u-vezi-s-obradom-osobnih-podataka-i-o-slobodnom-kretanju-takvih-podataka-te-o-stavljanju-izvan-snage-direktive-95-46-ez-opca-uredba-o-zastiti-podataka-tekst-znacajan-za-egp",
+      "issue_labels": "()",
+      "index_first_year": 2016,
+      "result": "eu_regulation",
+      "evidence": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    "31609": {
+      "title": "Zakon o provedbi Uredbe (EU) br. 909/2014 Europskog parlamenta i Vijeća od 23. srpnja 2014. o oboljšanju namire vrijednosnih papira u Europskoj uniji i o središnjim depozitorijima vrijednosnih papira te izmjeni direktiva 98/26/EZ i 2014/65/EU te Uredbe (EU) br. 236/2012",
+      "index_url": "https://informator.hr/zakoni/31609-zakon-o-provedbi-uredbe-eu-br-909-2014-europskog-parlamenta-i-vijeca-od-23-srpnja-2014-o-oboljsanju-namire-vrijednosnih-papira-u-europskoj-uniji-i-o-sredisnjim-depozitorijima-vrijednosnih-papira-te-izmjeni-direktiva-98-26-ez-i-2014-65-eu-te-uredbe-eu-br-236-2012",
+      "issue_labels": "(44/2016)",
+      "index_first_year": 2016,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2630795"
+      ]
+    },
+    "267253": {
+      "title": "Zakon o potvrđivanju Konvencije Vijeća Europe o sprečavanju i borbi protiv nasilja nad ženama i nasilja u obitelji",
+      "index_url": "https://informator.hr/zakoni/267253-zakon-o-potvrdivanju-konvencije-vijeca-europe-o-sprecavanju-i-borbi-protiv-nasilja-nad-zenama-i-nasilja-u-obitelji",
+      "issue_labels": "(3/2018)",
+      "index_first_year": 2018,
+      "result": "international_series_ratification",
+      "evidence": "https://narodne-novine.nn.hr/eli/medunarodni/2018/3/27"
+    },
+    "267260": {
+      "title": "Zakon o prijenosu i obradi podataka o putnicima u zračnom prometu u svrhu sprječavanja, otkrivanja, istraživanja i vođenja kaznenog postupka ili izvršavanja kaznenih sankcija za kaznena djela terorizma i druga teška kaznena djela",
+      "index_url": "https://informator.hr/zakoni/267260-zakon-o-prijenosu-i-obradi-podataka-o-putnicima-u-zracnom-prometu-u-svrhu-sprjecavanja-otkrivanja-istrazivanja-i-vodenja-kaznenog-postupka-ili-izvrsavanja-kaznenih-sankcija-za-kaznena-djela-terorizma-i-druga-teska-kaznena-djela",
+      "issue_labels": "(46/2018, 114/2022, 47/2023)",
+      "index_first_year": 2018,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2633309"
+      ]
+    },
+    "282621": {
+      "title": "Zakon o prestanku važenja Zakona o Fondu za stipendiranje hrvatskih branitelja iz Domovinskog rata i djece hrvatskih branitelja iz Domovinskog rata",
+      "index_url": "https://informator.hr/zakoni/282621-zakon-o-prestanku-vazenja-zakona-o-fondu-za-stipendiranje-hrvatskih-branitelja-iz-domovinskog-rata-i-djece-hrvatskih-branitelja-iz-domovinskog-rata",
+      "issue_labels": "(99/2018)",
+      "index_first_year": 2018,
+      "result": "separately_enacted_repeal",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/99/1915"
+    },
+    "300434": {
+      "title": "Zakon o prestanku važenja Zakona o poticanju zapošljavanja",
+      "index_url": "https://informator.hr/zakoni/300434-zakon-o-prestanku-vazenja-zakona-o-poticanju-zaposljavanja",
+      "issue_labels": "(118/2018)",
+      "index_first_year": 2018,
+      "result": "separately_enacted_repeal",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/118/2334"
+    },
+    "334979": {
+      "title": "Državni proračun Republike Hrvatske za 2020. godinu i projekcije za 2021. i 2022. godinu",
+      "index_url": "https://informator.hr/zakoni/334979-drzavni-proracun-republike-hrvatske-za-2020-godinu-i-projekcije-za-2021-i-2022-godinu",
+      "issue_labels": "(117/2019, 58/2020, 124/2020)",
+      "index_first_year": 2019,
+      "result": "annual_budget_instrument"
+    },
+    "336971": {
+      "title": "Zakon o Obalnoj straži Republike Hrvatske (2019)",
+      "index_url": "https://informator.hr/zakoni/336971-zakon-o-obalnoj-strazi-republike-hrvatske-2019",
+      "issue_labels": "(125/2019)",
+      "index_first_year": 2019,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2635508"
+      ]
+    },
+    "338092": {
+      "title": "Zakon o provedbi Delegirane uredbe Komisije (EU) 2016/161 оd 2. listopada 2015. o dopuni Direktive 2001/83/EZ Europskog parlamenta i Vijeća utvrđivanjem detaljnih pravila za sigurnosne oznake na pakiranjima lijekova za humanu primjenu",
+      "index_url": "https://informator.hr/zakoni/338092-zakon-o-provedbi-delegirane-uredbe-komisije-eu-2016-161-d-2-listopada-2015-o-dopuni-direktive-2001-83-ez-europskog-parlamenta-i-vijeca-utvrdivanjem-detaljnih-pravila-za-sigurnosne-oznake-na-pakiranjima-lijekova-za-humanu-primjenu",
+      "issue_labels": "(126/2019)",
+      "index_first_year": 2019,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "2635532"
+      ]
+    },
+    "372989": {
+      "title": "Državni proračun Republike Hrvatske za 2021. godinu i projekcije za 2022. i 2023. godinu",
+      "index_url": "https://informator.hr/zakoni/372989-drzavni-proracun-republike-hrvatske-za-2021-godinu-i-projekcije-za-2022-i-2023-godinu",
+      "issue_labels": "(135/2020, 69/2021, 122/2021)",
+      "index_first_year": 2020,
+      "result": "annual_budget_instrument"
+    },
+    "492885": {
+      "title": "Državni proračun Republike Hrvatske za 2022. godinu i projekcije za 2023. i 2024. godinu",
+      "index_url": "https://informator.hr/zakoni/492885-drzavni-proracun-republike-hrvatske-za-2022-godinu-i-projekcije-za-2023-i-2024-godinu",
+      "issue_labels": "(140/2021, 62/2022, 131/2022)",
+      "index_first_year": 2021,
+      "result": "annual_budget_instrument"
+    },
+    "690771": {
+      "title": "Zakon o provedbi Uredbe (EU) 2022/2554 o digitalnoj operativnoj otpornosti za financijski sektor",
+      "index_url": "https://informator.hr/zakoni/690771-zakon-o-provedbi-uredbe-eu-2022-2554-o-digitalnoj-operativnoj-otpornosti-za-financijski-sektor",
+      "issue_labels": "(136/2024)",
+      "index_first_year": 2024,
+      "result": "same_issue_title_variant",
+      "catalogue_ids": [
+        "3120342"
+      ]
+    }
+  }
+}

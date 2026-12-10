@@ -1,0 +1,1572 @@
+{
+  "as_of": "2026-12-10",
+  "source_file_sha256": "def25c9c519318a7396ad5a7560ead57b745ad9e826dde9969b4994af0b0eef6",
+  "reviewed_leads": 157,
+  "scope_counts": {
+    "nonstatutory_instrument_or_local_election": 47,
+    "statutory_provisions_only": 103,
+    "court_order_only": 3,
+    "parliamentary_standing_orders_provision": 3,
+    "statutory_provision_and_nonstatutory_instrument": 1
+  },
+  "additional_whole_statute_changes": 0,
+  "review_scope": "Disposition and subject for all 157 leads, with the original 760-page cohort screened for extension wording. The examples of provision targets are individually joined to their cited editions.",
+  "membership_note": "An order affecting some provisions and a refusal of a whole-act challenge do not establish that the whole statute ceased.",
+  "deadline_chains": [
+    {
+      "original_court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/97/1601",
+      "scope": "whole_statute",
+      "later_orders": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/1996/52/991",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/1996/73/1331"
+      ]
+    },
+    {
+      "original_court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/35/837",
+      "scope": "whole_statute",
+      "later_orders": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2000/100/1971",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2000/131/2460"
+      ]
+    },
+    {
+      "original_court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/39/794",
+      "scope": "provisions",
+      "later_orders": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2000/43/1010",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2000/131/2461",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2001/27/485",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2001/65/1078",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2001/118/2001"
+      ]
+    },
+    {
+      "original_court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/14/194",
+      "scope": "provisions",
+      "later_orders": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2000/67/1500"
+      ]
+    },
+    {
+      "original_court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/31/659",
+      "scope": "provisions",
+      "later_orders": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2000/107/2117"
+      ]
+    },
+    {
+      "original_court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/2/185",
+      "scope": "provisions",
+      "later_orders": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2008/96/3004"
+      ]
+    }
+  ],
+  "additional_title_variants": [
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/118/2001",
+      "docket": "U-I-673/1996",
+      "indexed_as": "U-1-673/1996",
+      "scope": "provisions",
+      "operative_point": "II",
+      "deadline": "2002-07-01",
+      "sha256": "5b27a93d9adb6a4cf40d6192e913ded4a59bc6ead41ce6012c7bc078ba0def6d",
+      "followup_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/27/797",
+      "followup": "The later Court reasons record that the implementing amendment (NN 80/2002) entered into force on 5 July 2002."
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/100/1302",
+      "docket": "U-I-514/1996",
+      "indexed_as": "U-1-514/1996",
+      "scope": "proposal_refused",
+      "operative_point": "I",
+      "target": "Hunting Act article 18(2), (4) and (5)"
+    }
+  ],
+  "near_total_pension_case": {
+    "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/69/843",
+    "target_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/20/278",
+    "annulled_articles": [
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    "surviving_governance_provision": 5,
+    "subsequent_statutory_repeal": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/102/1409",
+    "subsequent_statutory_repeal_locator": "articles 194(6) and 195",
+    "repeal_effective_date": "1999-01-01"
+  },
+  "lead_scope_review": [
+    {
+      "lead_number": 1,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/3/26",
+      "source_sha256": "db51893e8374630c06393c0cdae45b34e265b92ad3c80a48805c3ffbcaacb2c2",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "8b930f29832cef92e439563b1c33ca034830e07b89600b0ae9c6b09f7bd51888",
+      "evidence_excerpt": "1. Ukidaju se odredbe članova 12, 18. stava 2, 21. i 23. Odluke o uvjetima i mjerilima za sudjelovanje u financiranju izgradnje komunalnih objekata i uređaja na građevinskom zemljištu Skupštine općine Rovinj (\"Slu"
+    },
+    {
+      "lead_number": 2,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/4/40",
+      "source_sha256": "1d01d9fe0bc7c474c704bd2aa05cd08f7668a76ab66dc91d2c1f765c32f9d511",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "9d50746477f95b5ef7d4781d8ca9f48be0fa2854519b1d5c5426118f279900a4",
+      "evidence_excerpt": "1. Ukida se član 12. stav 1. Pravilnika o poslovodnim knjigama poreznih obveznika (\"Narodne novine\", broj 54/85). 2. Ova odluka objavit će se u \"Narodnim novinama\"."
+    },
+    {
+      "lead_number": 3,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/4/41",
+      "source_sha256": "60b020671466e03bb7aa4cf0e44466e8a1cfdccbfe1aa769d625852430deebb5",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "6edb7c82b8caebb466cdc032518e53c92b2f4a73f39e3c4cdd7894a96a1adf68",
+      "evidence_excerpt": "1. Ukida se član 35. stav 1. Pravilnika o zadovoljavanju stambenih potreba radnika Građevinske radne organizacije \"Aldo Rismondo\" iz Rovinja, od 20. veljače 1987. godine, u dijelu kojim je određeno da se stan mo"
+    },
+    {
+      "lead_number": 4,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/4/42",
+      "source_sha256": "a1eda577998f99eaa552f857bbde254d15d64ebd4a0757ecfc3723bb4c1ee1e4",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "8ec50b6701cbeeb812f4c930dba800b4f338976b97801967e0df6aedc1a4bb1e",
+      "evidence_excerpt": "1. Ukidaju se odredbe člana 45. točke 5a) i b) Samoupravnog sporazuma o rješavanju stambenih potreba radnika Osnovne organizacije udruženog rada \"Boško Buha\" u sastavu Centra za društvenu brigu o djeci predškolske"
+    },
+    {
+      "lead_number": 5,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/4/43",
+      "source_sha256": "66fcbbeb46e254271605e7b939217cde6d24fa8318350bbcec7190d334662acd",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "010159c9f3420049893531c0ce0106dd4f26b6531698c9fa221d5b00252b5f3b",
+      "evidence_excerpt": "1. Ukida se odredba člana 7. Programa subvencioniranja dijela stanarine određenim kategorijama stanara za 1989. godinu, što ga je Skupština Samoupravne interesne zajednice stambeno-komunalne djelatnosti općine V"
+    },
+    {
+      "lead_number": 6,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/4/44",
+      "source_sha256": "3f212946dc354c6d170430d2948d26a2457763f525d5ebd4a3cc8bc5efd1d498",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "f1eb60b4d3b738e3ddae76964876334b9da7e47b3e0ce2c822069bb15d52b38d",
+      "evidence_excerpt": "1. Ukida se Samoupravni sporazum o kriterijima prvenstva pri zapošljavanju (\"Službeni vjesnik\" općine Slavonski Brod, br. 7/86). 2. Ova će se Odluka objaviti u \"Narodnim novinama\" i u \"Službenom vjesniku\" općine"
+    },
+    {
+      "lead_number": 7,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/8/100",
+      "source_sha256": "32621712dfa1a5de7520524df980d3954e9c367463216781b07d92337e366199",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "de49c2921fddaad28df24534533961b2502d6d3a108043981e73c33c6665dce9",
+      "evidence_excerpt": "1. Ukida se odredba člana 2. stava 1. točke 1. Odluke o načinu plaćanja i izvršenja obveze plaćanja cijena komunalnih usluga, Skupštine grada Zagreba (\"Službeni glasnik grada Zagreba\" br. 15/80 i 7/85). 2. Ova ć"
+    },
+    {
+      "lead_number": 8,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/9/122",
+      "source_sha256": "2b7d7105770b942b519de6967903e7d5d5888458cc865ebf6019b10ba9b49f0b",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "f04a28cc99f4d73ad8036dbdc672a920422c616f232a4a404e85efb08e727cf2",
+      "evidence_excerpt": "l. Ukida se Samoupravni sporazum o kriterijima i postupku ostvarivanja prvenstva pri zapošljavanju privremeno nezaposlenih radnika (\"Službeni glasnik općine Sinj\", br 6/85). 2. Ova će se odluka objaviti u \"Narod"
+    },
+    {
+      "lead_number": 9,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/11/143",
+      "source_sha256": "b5513342376f35428b2706ae18403fe56ad38a9123a673537175e3859c949dc3",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "e71e8179c7f9fb64770577bc5eeb0a4ea453750be219917214fbe545a68c2e26",
+      "evidence_excerpt": "1. Ukida se odredba člana 20. stava 1. Samoupravnog sporazuma o davanju stanova na korištenje i odobravanju stambenih kredita iz sredstava zajedničke potrošnje Radne zajednice Komercijalne banke, Osnovne banke Z"
+    },
+    {
+      "lead_number": 10,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/11/144",
+      "source_sha256": "8e9b2de241b98b1392ad9d078226222c3c8c70578507c66c18f3fd007a7ae5f8",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "181dba5d9724a032dbb8b91cd217c9e1eba6c72eb9dc9c7be5a0d4cdf2b345a5",
+      "evidence_excerpt": "1. Ukida se Odluka Skupštine općine Rab o utvrđivanju paušalnog iznosa poreza za samostalne ugostitelje za područje općine Rab u 1989. godini (\"Službene novine\" Službeno glasilo općina: Buje, Buzet, Crikvenica, "
+    },
+    {
+      "lead_number": 11,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/11/145",
+      "source_sha256": "2c16ad895facfce1672c74cf81c1217e7f48033999da7ff23b002820d8dec22a",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "5e7f3ca0b8b0ac020bbe1d4fcfc2f4d4035280f6ec41aaa9922a92346326b32e",
+      "evidence_excerpt": "1. Ukida se odredba člana 9. stava 2. točke 1. i 7. Odluke Skupštine općine Medvešćak o građevinskom zemljištu (\"Službeni glasnik\" grada Zagreba, br. 25/86, 4/87 i 34/89). 2. Ukidaju se odredbe točke I. i III. Z"
+    },
+    {
+      "lead_number": 12,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/12/154",
+      "source_sha256": "b68fbe4c42858b362cefe360ef235c5d37e24fbdaf5524ab1170e37bfcdf14d4",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "a9be706ee5af4700d894bbce7ad646f5dc84b1777a3a5f154b163a33ef7bab1d",
+      "evidence_excerpt": "1. Ukida se odredba člana 49. Statuta Radne zajednice Stručne službe Zajedničke samoupravne interesne zajednice u stambeno-komunalnoj djelatnosti na području općine Zadar, donesen 4. travnja 1978. i 25. lipnja 1"
+    },
+    {
+      "lead_number": 13,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/12/156",
+      "source_sha256": "b226721fec18df58462807d1f8ab06e8af3a7d0fee1ac92100e0728720efd550",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "37587d4925a56f2f0fed960cbfdbaa394455e24183d1c1be4376014fcc2b0f04",
+      "evidence_excerpt": "1. Ukidaju se odredbe članova 14. i 15. člana 16. stava 3. alineje 4. Društvenog dogovora o uvjetima i mjerilima za financiranje izgradnje komunalnih objekata i uređaja na građevinskom zemljištu (\"Službeni glasnik"
+    },
+    {
+      "lead_number": 14,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/13/185",
+      "source_sha256": "847ab3f3251562a93fdc7a9e89909edb2d89de5ec3d72de33b518cbdac43a738",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "9fd81dc839557c29789c79ee1bdaecdbd2c57a0780a00da04ed1af4d367c438b",
+      "evidence_excerpt": "1. Ukida se član 68. Samoupravnog sporazuma o stjecanju dohotka, osnovama i mjerilima za raspoređivanje dohotka i čistog dohotka i raspodjeli sredstava za osobne dohotke i zajedničku potrošnju u Radnoj organizac"
+    },
+    {
+      "lead_number": 15,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/14/234",
+      "source_sha256": "f61d5a3b31d17dc1802dfca1ba9ab0783585845dd6729ca75635c9e220f17be9",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "91d59ae2a6069f22a73bb9784882732f90490e412773b4f7fc11e263eeb871d7",
+      "evidence_excerpt": "1. Ukidaju se odredbe člana 10. stava 3. i člana 11. Odluke o izmjenama i dopunama Općih uvjeta za isporuku električne energije (\"Narodne novine\", br. 53/89). 2. Ova odluka objavit će se u \"Narodnim novinama\"."
+    },
+    {
+      "lead_number": 16,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/24/460",
+      "source_sha256": "3512f5dc828e90b38a188d02d8024aafedee1c3d74cf3af48c01fd328b1ced75",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "d67e01fb42aa99246f65a7e0aaf63548103135a7592641de60f9a8c137e9af54",
+      "evidence_excerpt": "I. Ukidaju se odredbe: 1. člana 90. točke 1 Statuta Udružene samoupravne interesne zajednice zdravstva i zdravstvenog osiguranja radnika i poljoprivrednika grada Zagreba (\"Službeni glasnik\" grada Zagreba, br. 6/83"
+    },
+    {
+      "lead_number": 17,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/27/527",
+      "source_sha256": "ed2bf4b72d85e06a58c7607db3f14c4247eee9738f7ecc1199d7bacb4a858f44",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "dd9b5e424dd3547a5a4c8136b6d43bd01ca5bac7fb0928ffea124cb6c985859a",
+      "evidence_excerpt": "1. Ukidaju se odredbe odjeljka i, stava 4. alineje prve i pete te Odjeljka II, pod A, točke 3. Smjernica za sređivanje stanja u oblasti uređivanja prostora i zemljišne politike (\"Narodne novine\", br. 2/1985). 2. O"
+    },
+    {
+      "lead_number": 18,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/27/528",
+      "source_sha256": "d1692752a31e9e026cd22ba72574e95c5a9d45d67c1f8325a54b6b2eaf850a84",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "8f3b0a4f26b87951b304daa9aa862715936769cb860d49019f30a65470668e76",
+      "evidence_excerpt": "1. Ukida se odredba člana 39. Pravilnika o radnim odnosima Splitske banke d. d. - Split, iz siječnja 1990. godine. 2.Odbija se prijedlog Društvenog pravobranioca samoupravljanja općina Makarska i Vrgorac da se u"
+    },
+    {
+      "lead_number": 19,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/28/566",
+      "source_sha256": "4abd0fe6bde05b1d17903499adf3ecb7413246865c36ec5fc72dae0ebcfa33c6",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "cc93b9933fad3d94adffef9dd1a8936edc96112fc4f7d35c8ae3d33a8c22fa7c",
+      "evidence_excerpt": "1. Utvrđuje se da je odredba člana 29. Pravilnika o rješavanju stambenih potreba radnika, donesenog u travnju 1988. godine u osnovnim organizacijama udruženog rada \"Održavanje\", \"Ferokrom\", \"Transport\", \"Tehnički p"
+    },
+    {
+      "lead_number": 20,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/32/671",
+      "source_sha256": "3bbdd14ca8c004d69e8e44106af98a3bf32e5222453be490f5545eb6cc6feb87",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "c30226a7d46dd74b3d4be3c22209127be02a28a6ca0798f5a4fe3b3d1a26efc0",
+      "evidence_excerpt": "1. Ukida se odredba člana 5. točke 2. Samoupravnog sporazuma o osnovama, mjerilima i kriterijima za korištenje sredstava Fonda zajedničke potrošnje - dijela za stambenu igradnju Klinike za infektivne bolesti \"Dr"
+    },
+    {
+      "lead_number": 21,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/35/699",
+      "source_sha256": "6c0c368e77ef5dea1a77627976055151f62e57f3d4957bea2f3747512f38f32e",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "ca9006bccaff0797498da15eb67e986f17c6ab079f3743f9b62498293202c95a",
+      "evidence_excerpt": "onio je . ODLUKU 1. Poništava se: - Odluka o osnivanju i konstituiranju Zajednice općina Sjeverne Dalmacije i Like, Skupštine općine Knin od 27 lipnja 1990. godine (\"Službeni vjesnik općine Drniš, Knin i Šibenik\", br. 12/90), - Odlu"
+    },
+    {
+      "lead_number": 22,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/45/849",
+      "source_sha256": "476dd772fc8ef16f185b8a160ba627e04ac2aa3afb48ab3cb41d044a37abe0c8",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "a457b7b89e3255803506cbae18260f208a2474c41f7b93b3045f28bb3ef748e6",
+      "evidence_excerpt": "1. Ukida se Odluka o provedenom urbanističkom planu naselja Podace (\"Službeni glasnik\" općine Kardeljevo, br. 7/81, 1/83, 7/83 i 2/84). 2. Ova odluka objavit će se u \"Narodnim novinama\" i \"Službenom glasniku\" op"
+    },
+    {
+      "lead_number": 23,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/48/909",
+      "source_sha256": "c41e10bd406fc9029f39455b85efb9b9dbfc22c19523889d990643768f7a22c8",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "c4bfdcddafeb3149a76a451e44c3ab7486e26f28c9d67228b34247262269c161",
+      "evidence_excerpt": "1. Ukida se odredba člana 23. Odluke o komunalnoj naknadi, što su je donijele Skupština općine Županja 20. svibnja 1988. i Skupština Samoupravne interesne zajednice stambeno-komunalne djelatnosti Županja, 11. ož"
+    },
+    {
+      "lead_number": 24,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/49/922",
+      "source_sha256": "7a17e97d3486c1c2c5fb704df7ded62cf3b2694bff6e71dcb14f06f073b8872e",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "684e6b2f33f1e1e2c28c1a63b5195863369f494b25416b6ad9618f3e50cfd1e8",
+      "evidence_excerpt": "1. Ukidaju se odredbe člana 8. i člana 12. točka 1. Odluke o načinu izvršenja obveze plačanja isporučene vode Skupštine općine Poreč (\"Službene novine\", br. 43/88). 2. Ova će se odluka objaviti u \"Narodnim novinam"
+    },
+    {
+      "lead_number": 25,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/51/964",
+      "source_sha256": "c12228410aa50dffb9ac01a458b6b1dfc1be8d58bc5a90b97aa3b48432a4c137",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "54122e62fb9e6329b04a84f9876e23769ed5523e86dfff5a2b086f1028cd336d",
+      "evidence_excerpt": "1. Ukida se Odluka Skupštine općine Brač o ograničenju izgradnje na području općine Brač (\"Službeni glasnlk općine Brač\", br. 4/89 i 5/89). 2. Ova će se odluka objaviti u \"Narodnim novinama\" i u \"Službenom glasn"
+    },
+    {
+      "lead_number": 26,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/57/1111",
+      "source_sha256": "a991150daab04070bd0d5f6ba8c20703a325e469021a35564c85091fe8125ce2",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "683ea065affb6030e6239962d597c9319fbb858c165d2bb76517acf384778c11",
+      "evidence_excerpt": "1. Ukida se odredba člana 100. stava 2. Statuta Radne zajednice Stručne službe Gradskog komiteta za prostorno uređenje i komunalne poslove, donijetog 27. veljače 1984. i 9. veljače 1989. 2. Ova će se odluka obja"
+    },
+    {
+      "lead_number": 27,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/57/1112",
+      "source_sha256": "c72fe69baa6f118ad68d60a4a9833dd946d853c609e52649926a912c560ec5e7",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "7cd68974b0068dd1e0215b3cc4dccd85e7335cb18996206de6b0dfc2fe2d9939",
+      "evidence_excerpt": "1. Poništava se Odluka Skupštine mjesne zajednice Gomirje od 18. ožujka 1990. godine o raspisivanju referenduma radi pribavljanja mišljenja građana o izdvajanju mjesne zajednice Gomirje iz sastava opčine Vrbovsko i "
+    },
+    {
+      "lead_number": 28,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/57/1113",
+      "source_sha256": "7e182abe2a0556b75837f9309d701e5892a49a0092b724ad9fb8c3bfc2268677",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "c6f98e4ba2bdf881fd653904bba5d8e0013cacd0a4365574e85cc9c41952dc68",
+      "evidence_excerpt": "1. Ukida se odredba člana 7. Pravilnika o izmjenama i dopunama Pravilnika o radu radnika u Alžiru Radne organizacije \"Hidroelektra\" Zagreb od 27. travnja 1988. godine. 2. Ova odluka objavit će se u \"Narodnim nov"
+    },
+    {
+      "lead_number": 29,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/57/1115",
+      "source_sha256": "3dc4a1da26c35153e3cdf020c024f784eb16c5b38794f2821ff1cb5705567a7d",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "64378476b2167272edbcdb9eee4ebbe23364bb285a9bd590e2f9c0aa95221b8d",
+      "evidence_excerpt": ". prosinca 1990. 1. Ukida se odredba člana 4. Promjena Statuta opčine Krk (\"Službene novine Zajednice općina Rijeka\", br. 2/85). 2. Ova odluka će se objaviti u \"Narodnim novinama\" i \"Službenim novinama Zajednice općina Rijeka.\""
+    },
+    {
+      "lead_number": 30,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/1/18",
+      "source_sha256": "09cb017ec9a4dfc9622e008293d2d294256a79143a491a3e7441fb23c7011260",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "1e9d103a11080dee65764e45df9a2eb2769ad49d44145e7bcbbb3dd2c2bccbc2",
+      "evidence_excerpt": "1 Ukida se odredba člana 3 točke b) Odluke o rasporedu komunalne naknade između samoupravnih interesnih zajednica stanovanja i komunalnih djelatnosti na području grada Zagreba (\"Službeni glasnik grada Zagreba\","
+    },
+    {
+      "lead_number": 31,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/1/19",
+      "source_sha256": "9f999eb775a69394739d4d5f605050d1c00355ea4ae469dff225d6904ed31f82",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "02347b501f46b79c52ff98e40bbb32d7f6610298ffeb33cd7422a0b39c8426f5",
+      "evidence_excerpt": "1. Poništava se - Odluka Skupštine općine Benkovac od 20. XII. 1990. godine o usvajanju Statuta Srpske Autonomne Oblasti Krajine i usvajanju Odluke o provođenju Statuta Srpske Autonumne Oblasti Krajine; - Odluka Sku"
+    },
+    {
+      "lead_number": 32,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/4/89",
+      "source_sha256": "bfa4f45889ccd69e19d84ebaeac40fbc7b498cd61662cdca1daf0947e2c6db67",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "f967a53764957a8840789d45daaf0c5b026af2ef26d6826a2b521676ec446b8b",
+      "evidence_excerpt": "1. Poništava se Odluka o raspisivanju referenduma o pristupanju općine Vrgimnost Srpskoj Autonomnoj Oblasti Krajine od I5. siječnja 1991. godine, br. 2194-01-91-1. 2. Ova će se odluka objaviti u \"Narodnim novinama\" "
+    },
+    {
+      "lead_number": 33,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/10/322",
+      "source_sha256": "764a292a0b77ec7a859a01411da05f35f1b9843c3bdc8d688fc7fdc0d183bd59",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "438a2f8b7a6d7c32f0ac36a3cf58d9d53d81d2018e8807086bd8f7be591a369d",
+      "evidence_excerpt": " donio je ODLUKA 1. Poništava se Odluka Skupštine općine Pakrac o pristupanju općine Pakrac SAO Krajina od 22. veljače 1991. godine. 2. Ova će se odluka objaviti u \"Narodnim novinama\" i u \"Službenom vjesniku\" općine Pakrac."
+    },
+    {
+      "lead_number": 34,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/11/333",
+      "source_sha256": "7587961af8fd54e621907ec1d9a88ffc2369bcce1b0759c98abec514da84a3ae",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "aea37a3990b0b391df0bf9c169c51ddfbb124d833172fa249d930a9cabfdc312",
+      "evidence_excerpt": " donio je ODLUKA 1. Ukidaju se odredbe člana 13. stava 1. točke 5. člana 15. stava I. točke 4. Zakona o tržišnoj inspekciji (\"Narodne novine\", br. 10/77 i 47/89). 2. Ova odluka objavit će se u \"Narodnim novinama\", službenom listu "
+    },
+    {
+      "lead_number": 35,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/12/361",
+      "source_sha256": "9dfc2e7d820d1a4102dfd7c8fdd5a071d52d24228856fcf9a6556274d94d747e",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "6c86cf03a65c75aeb2957123226e4c7b27a3aa9951e8a23f6d20693ce7922f56",
+      "evidence_excerpt": "1. Ukida se odredba stava 2. člana 6. u dijelu kojim se korisnikom usluge smatra stambena zgrada kao pravna osoba i odredba stava 2. člana 8. Odluke Skupštine općine Dubrovnik o načinu plaćanja i izvršenju obave"
+    },
+    {
+      "lead_number": 36,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/13/375",
+      "source_sha256": "cb97d2c38d1e9fe5617c3d86b2500fb514a0a6ae56e21f246b2119c314bef24f",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "15309f94bff0c58c1035e3cbf002ca0dd7a30d9b73155fe5a1dd99ef6f1f7c69",
+      "evidence_excerpt": "io je ovu ODLUKA 1. Ukida se Odluka Skupštine općine Županja urbroj 2212-01-01-89-1 od 24. studenoga 1989. (\"Službeni vjesnik\" općine Županja, broj 9/89). 2. Ova odluka objavit će se u \"Narodnim novinama\" i \"Službenom vjesniku\" "
+    },
+    {
+      "lead_number": 37,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/14/404",
+      "source_sha256": "e923874fd2fbc228ce28e20f7925251962bb006c0e5d42bf1813a493a5abb4fa",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "b8ee6f84dbb8e5d8d04fc29ea4c2eb8c2b068072d6daecda3cf352ab9977ba14",
+      "evidence_excerpt": "donio ovu ODLUKA 1. Ukida se Tumačenje članka 41, stavka 5. Samoupravnog sporazuma o rješavanju stambenih potreba radnika Radne zajednice Narodne banke Hrvatske, koje je donio Savjet Radne zajednice Narodne banke Hrvatske 18. si"
+    },
+    {
+      "lead_number": 38,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/19/608",
+      "source_sha256": "579e6f559f4dc0e6f7b6f468488a4c1513985693062fdb07abb73d84243e7110",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "ec875d183f6f94d6465beaa0b2f05332c60c118d329e40337a8191266fc54fb9",
+      "evidence_excerpt": "1. Ukida se odredba člana 3. stava 1. Odluke Skupštine općine Šibenik od 31. srpnja 1990. godine o izmjenama i dopunama Odluke o porezima građana (\"Službeni vjesnik općine Drniš, Knin i Šibenik\", broj 13/1990). "
+    },
+    {
+      "lead_number": 39,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/20/640",
+      "source_sha256": "7065e9d0e59c504f559219ca0aeaf5d8268c134b6561d11f64b3a42138bf69aa",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "98925a0387296f63b61df27d76aa609be4df21ce9bebd3cf5549d6df6008c059",
+      "evidence_excerpt": " donio je ODLUKA 1. Poništavaju se: - izbori za tri odbornika Vijeća mjesnih zajednica Skupštine općine Benkovac u izbornim jedinicama 23 - Pristeg; 24 - Kožlovac i 51- Banjevci, održani 15. srpnja 1990. godine; - Izbori za tri odborn"
+    },
+    {
+      "lead_number": 40,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/21/656",
+      "source_sha256": "035749bdd968679a185c149f4e6a89da9689a78efee696207b4e74ee9024c879",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "800718e09e314c770c4f13029f2cd03a5f68e1f0a4db3d10169f6c4b5cb885f2",
+      "evidence_excerpt": " donio je ODLUKA 1. Poništava se: - Odluka Zbora gradana mjesta Vrzići od 28. studenoga 1990. godine o raspisivenju referenduma radi odlućivanja o izdvajanju mjesta Vrzići iz Mjesne zajednice Vratnik - općina Senj, i pripajanju Mjes"
+    },
+    {
+      "lead_number": 41,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/22/670",
+      "source_sha256": "1525ceb0d17ecedb3cd22b44efa18d694af23082c488253821f0350483bce392",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "d74a829a35220f650626e4ff127ee93e046c22e736c04d95a89383231225ab40",
+      "evidence_excerpt": " donio je ODLUKA 1. Ukida se Odluka Skupštine općine Maksimir o donošenju Provedbenog urbanističkog plana \"Gornji Bukovac\" (\"Službeni glasnik\" grada Zagreba broj 18/1983). 2. Ova će se odluka objaviti u \"Narodnim novinama\", služ"
+    },
+    {
+      "lead_number": 42,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/24/713",
+      "source_sha256": "ce923a0f7bb151a73264618851fe160d689d1acb2eb5eaebb2bce161461b1fed",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "9ee46beafeeca6155616fc1038f80b87adca10b4ae04a348394e2581fae10e8d",
+      "evidence_excerpt": "9. svibnja 1991. 1. Ukidaju se odredbe članaka 8,13,14,15. i 16. Odluke o eksploataciji šljunka, pijeska i kamena na području općine Kardeljevo, što ju je donijela Skupština općine Kardeljevo - sada Ploče, dana 30. svibnja 1989. ("
+    },
+    {
+      "lead_number": 43,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/25/725",
+      "source_sha256": "8343124e0f68c57b601a7d6ed98e23a5053fb8ba7d8e348e3576535693d6c923",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "97a0b24970d121c39582976a7f8f8d985111fdf4dd679dd009ae68364d1c074e",
+      "evidence_excerpt": "6. svibnja 1991. 1. Ukida se odredba člana 22. Zakona o prenamjeni zajedničkih prostorija u stanove (\"Narodne novine\", br. 37/88) u dijelu koji glasi: \"ako on ili njegovo maloljetno dijete nerna u istom mjestu stanovanja u vlasn"
+    },
+    {
+      "lead_number": 44,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/7/132",
+      "source_sha256": "8bb259b8035708d31d66b678c5e12744319d9e096a2b3a0026907bb3ae9a4e18",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "4c8538d7f7866a0847078dfd4a32a2887dd630e1445c78674ca9430700f8b5d9",
+      "evidence_excerpt": "1. Poništava se Odluka Skupštine općine Rijeka o uknjižbi i predbilježbi nekretnina u društvenom vlasništvu (\"Službene novine općine Rijeka\", br. 28/90). 2. Ova Odluka objavit će se u \"Narodnim novinama\" i u \"Službe"
+    },
+    {
+      "lead_number": 45,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/16/341",
+      "source_sha256": "d3d83cb8303354cb486ae9abdb548da2e7676633fea2c2960d94c957d0974846",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "02f220d8ecfd101eaf1d4c32ea8e7d2b4cf270cb7288f854012683aa5c8a4472",
+      "evidence_excerpt": " donio je ODLUKA 1. Ukida se odredba članka 2. točke l. Odluke o ustanovljavanju lovišta na području općine Omiš (\"Službeni glasnik općine Omiš\", br. 6/90). 2. Ova će se odluka objaviti u \"Narodnim novinama\" i \"Službenom glasnik"
+    },
+    {
+      "lead_number": 46,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/22/514",
+      "source_sha256": "1bf87b9e7111ab02e1248a09620a9bf1fb6dcdffc4ff0d6c82d059b0163fbc69",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "62e5d299f55726d62da0daad6e303a352a1d372b26125f2acda943193f49e0d5",
+      "evidence_excerpt": " donio je ODLUKA 1. Ukidaju se odredbe članaka 75a. i 87. stavak 3. Zakona o redovnim sudovima (\"Narodne novine\", br. 32/88 - pročišćeni tekst, 16/90., 41/90, 14/91. i 66/91). 2. Ova Odluka objavit će se u \"Narodnim novinama\"."
+    },
+    {
+      "lead_number": 47,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/22/515",
+      "source_sha256": "c3956110c00bdb3a23a2d413526332e1dbda395705d641d85deae77f46fdcd17",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "ffe211ed0f50289c8b8ba00d1f51844c5513f806271bca54e078f1e5def96e84",
+      "evidence_excerpt": " donio je ODLUKA 1. Ukidaju se odredbe članaka 30a. i 38. Zakona o javnom tužilaštvu - pročišćeni tekst (\"Narodne novine\", br 34/89, 16/90, 41/90, 14/91. i 66/91). 2. Ova Odluka objavit će se u \"Narodnim novinama\"."
+    },
+    {
+      "lead_number": 48,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/44/1125",
+      "source_sha256": "9492bd7c0c3185604a71beceaf59493e2bb7c481676186c8c1a828e74b73e702",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "40471b8335841f547c678d9e7b3e931588ee7d4e3815df59a57602a6f60b1c45",
+      "evidence_excerpt": "o je ovu, ODLUKU 1. Ukidaju se odredbe čl. 54. stavka; 2 3: 4. i 5. i članak 89. Zakona o građevinskom zemljištu (\"Narodne novine\", pročišćeni tekst broj 48/88. 16/90. 53/90). 2. Ova će se odluka objaviti u \"Narodnim novinama.\""
+    },
+    {
+      "lead_number": 49,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/70/1883",
+      "source_sha256": "7aaef911de89e19d37ff3e3cab587036047448d63c8fd97a66d63ca3c0516e03",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "83b82a16f69021f68bbbfaef6448a73bac86fed9759a5f2890256442dd8b3295",
+      "evidence_excerpt": "io je ovu ODLUKA 1. Ukida se Odluka o provedbenom urbanističkom planu \"Nerezine\" Skupštine općine Cres-Lošinj (\"Službene novine\", broj 6/87). 2. Ova odluka objavit će se u \"Narodnim novinama\" i u \"Službenim novinama\" općine Cres"
+    },
+    {
+      "lead_number": 50,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/19/331",
+      "source_sha256": "68cc0368172cbf0f1d2e93504a308cb46dad54cccadb2082ebdf303ee643108d",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "f47ab6b798bd76dd713bcd631275122e73f3741d4d1bb2d34b16bb24ad1fb804",
+      "evidence_excerpt": "1. Ukidaju se odredbe članka 76. Pravilnika o pravima, uvjetima i postupku za ostvarivanje prava iz zdravstvenog osiguranja (\"Narodne novine\", broj 32/92 - pročišćeni tekst i 64/92), 2. Ova če se Odluka objaviti u"
+    },
+    {
+      "lead_number": 51,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/110/2132",
+      "source_sha256": "50e6d8b4bea862199ce9806db988b1a7c4ed4a4b64e60bceabe124d1015870ab",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "d5d46c5232356e9c8b7e12b9818fe8224220dc66dfb0cece56e1763405c35a9e",
+      "evidence_excerpt": " donio je ODLUKA 1. Poništavaju se odredbe stavaka 2, 3. i 4. članka 16 Uredbe o načinu utvrđivanja cijene stana i garaže - Vlade Republike Hrvatske (\"Narodne novine\", broj 35/1992. i 72/1992). 2. Odluka će se objaviti u \"Narodnim nov"
+    },
+    {
+      "lead_number": 52,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/25/425",
+      "source_sha256": "91df8d7c636a59e647ca3f4572ec84e09c3d6dcb5d4d02ac27e521ffb5ab3634",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "210348bd4b0ec05a742126b1498747e1eb8e99883eb8dfa213a2a2277109af70",
+      "evidence_excerpt": "1. Ukidaju se odredbe Zakona o krivičnom postupku (\"Narodne novine\", broj 34/1993 - pročišćeni tekst), i to - odredba članka 392 st. 1. toč. 4. u dijelu koji se odnosi na ponavljanje krivičnog postupka na štetu os"
+    },
+    {
+      "lead_number": 53,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/25/427",
+      "source_sha256": "72b765ead4bed0138160f73f6f9aa176ffde1b6827e789888b99acbcefe8a24d",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "b7ce8c6e5bb0a9c6d57ffb61b83eb4e3544bf21e771ed6defdec28f08c357d6f",
+      "evidence_excerpt": "1. Ukida se odredba članka 115. st. 4. Zakona o krivičnom postupku (\"Narodne novine\". broj 34/93 - pročišćeni tekst). 2. Ova će se odluka objaviti u \"Narodnim novinama\"."
+    },
+    {
+      "lead_number": 54,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/72/1267",
+      "source_sha256": "31bf0514c2bef67adf6769738003f8ff6752eb2e09f954f56a80e7ac39a91e94",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "7cdcaeb59f79f10be63b37bb50e2c0d7c710cf852208fd5916e76a41317f542b",
+      "evidence_excerpt": "io je ovu ODLUKA 1. Ukidaju se odredbe članka 5. stavak 2, te članka 7. stavak 1. i 2. Zakona o utvrđivanju ratnih i poratnih žrtava II. svjetskog rata (\"Narodne novine\", broj 53A/1991). 2. Ova će se odluka objaviti u \"Narodnim no"
+    },
+    {
+      "lead_number": 55,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/92/1585",
+      "source_sha256": "f32d6292781a93958053bcfd90b29f4559f358d7eaf6f3311609cd451982de86",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "752c9e00ecad2ad5ab9d5c8f80de1a5d88f79c9899a04da5eea4b1211857a29c",
+      "evidence_excerpt": "ine\", broj 53/1991) ukida se dio koji glasi: \"dok ona postoji\". 2. Odluka će se objaviti u \"Narodnim novinama\""
+    },
+    {
+      "lead_number": 56,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/5/66",
+      "source_sha256": "6bb8cc96d4e1e8c454baefdea8861b7670b8a55f9116fa61907b3f04993ded62",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "9a9ec8b2b29bf79dadddf8a76c6778b743e62f1d9eda65b1e7810db4467bdf6a",
+      "evidence_excerpt": "1. Ukidaju se odredbe članaka 24. i 36. Zakona o izdavačkoj djelatnosti (\"Narodne novine\", broj 28/1983, 47/1989 26/ 1993). 2. Odluka će se objaviti u \"Narodnim novinama\"."
+    },
+    {
+      "lead_number": 57,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/32/671",
+      "source_sha256": "f6f407fb42c35b4f6497f939a1d8992cdff9c393db74af597d98eb872d08b8bc",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "ab6492087d39d413c246791ce98ed3a54333eb25f5606632132d56bc1280f0e3",
+      "evidence_excerpt": "1. Ukida se odredba članka 22. Zakona o porezu na promet nekretnina (\"Narodne novine\", broj 53/90, 59/90, 61/91, 26/93 i 95/95). 2. Ova odluka će se objaviti u \"Narodnim novinama\"."
+    },
+    {
+      "lead_number": 58,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/88/1553",
+      "source_sha256": "4e4a79b130942f7c2dcce0d35780f001c9cc5ad0880b6ebaaeb5c8d64b890fec",
+      "whole_statute_membership_change": false,
+      "scope": "nonstatutory_instrument_or_local_election",
+      "operative_text_sha256": "cf1563189a92d0a7e8e96c88ab0ae9dbdcc095b9d71f138b401f4a0258fdb0ec",
+      "evidence_excerpt": "se ustavna tužba te se ukidaju: - Odluka Vlade Republike Hrvatske o raspuštanju Općinskog vijeća Općine Opuzen od 26. rujna 1996. (\"Narodne godine\", broj 81/96), i - Rješenje Vlade Republike Hrvatske o imenovanju povjerenika Vlade"
+    },
+    {
+      "lead_number": 59,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/99/1956",
+      "source_sha256": "c0058b485575cce490efd91a8d5ef55518ab97ad0c6e50e85bf0e8b4f451f466",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "3acca90156a4913503140f1864ad821a71c380421a6c644ea1ce3d2e5b0a79a1",
+      "evidence_excerpt": "1. Ukidaju se odredbe članka 94. Zakona o stambenim odnosima (\"Narodne novine\", br. 51/85, 42/86, 37/88, 47/89, 22/90, 22/92, 58/93 i 70/93.) u dijelu u kojem je ostao na snazi temeljem stavka 1. članka 52. Zakona"
+    },
+    {
+      "lead_number": 60,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/99/1957",
+      "source_sha256": "29ce3a1006ad324b9f80f3111a3ad396f00cab9bc39851ef99b6f931cde1b4de",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "1d29c68c1509d44fab61a06c844ed2e1854fec3944dd0db9dbfab60a1c7d13f3",
+      "evidence_excerpt": "1. Ukidaju se odredbe članka 70. Zakona o stambenim odnosima (\"Narodne novine\", br. 51/85, 42/86, 37/88, 47/89, 22/90, 22/92, 58/93 i 70/93) u dijelu u kojem je ostao na snazi temeljem stavka 1. članka 52. Zakona "
+    },
+    {
+      "lead_number": 61,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/103/2002",
+      "source_sha256": "7826b430726ca0679dedfeaf29345017828ab0b2de945d498dc1f7c9942680d7",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "7caf6925ee4dbfb0ae8113f1492cb30350005addefc2f20f8e23d2d23f905d52",
+      "evidence_excerpt": "1. Ukidaju se u članku 209. Zakona o općem upravnom postupku (\"Narodne novine\", broj 53/91) odredba stavka 3. druga rečenica i odredba stavka 4. 2. Ova će se odluka objaviti u \"Narodnim novinama\"."
+    },
+    {
+      "lead_number": 62,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/5/83",
+      "source_sha256": "006ff6712eb55e540a73b08553b6fa0b215086a43133e202e08a801d00d2ef14",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "bab75d386ad5351d7d5a831292cb064c4ff268c2f134904a77afa73ad488ebca",
+      "evidence_excerpt": "1.a. Ukidaju se odredbe stavka 1. i stavka 3. članka 83. Zakona o lokalnoj samoupravi i upravi (\"Narodne novine\", broj 90/1992, 94/1993 i 117/1993). 1.b. Ukida se odredba stavka 2. članka 87. Zakona o lokalnoj samou"
+    },
+    {
+      "lead_number": 63,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/11/174",
+      "source_sha256": "e7290425818d976edec587e61b2e16d05a04a90e36f1281d0826ff27a7f7f9ab",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "5bdb159c063b171fa591d179352798f62307cacb037e22da0acf91b431a812ba",
+      "evidence_excerpt": "1. Ukidaju se u Zakonu o izmjenama i dopunama Zakona o prodaji stanova na kojima postoji stanarsko pravo (\"Narodne novine\", broj 58/1995) odredbe: - članka 2. koje se odnose na članak 4a. stavak 1. i 3.; - članka "
+    },
+    {
+      "lead_number": 64,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/100/1571",
+      "source_sha256": "10fa2255c33ef89ae0050271b97ac3a6ecd3fd3ac9eb53a5f3fb3d14483cab17",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "d19aff971d4e170ac759d142e3aceb4f8af648956b542c094251fd1289124dfd",
+      "evidence_excerpt": "I. Ukidaju se odredbe - članka 8. - članka 9. stavka 2. - članka 11. stavka 1. (u svezi s člankom 2. stavkom 1. i 2.) i stavka 4. Zakona o privremenom preuzimanju i upravljanju određenom imovinom (\"Narodne novine\""
+    },
+    {
+      "lead_number": 65,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/115/1735",
+      "source_sha256": "6ecfec5575e1553567b016fcb985137ced513ab55f66f874149b3d703cfd8180",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "8f2c49aee4bf8a037894e44dd8c1ab8429784d1679d15ef9702e6df3435b3ae0",
+      "evidence_excerpt": "1. Ukidaju se odredbe članka 16. stavak 1. i 2. Zakona o izmjenama i dopunama Zakona o sudovima (\"Narodne novine\", broj 100/96). 2. Ova će se odluka objaviti u \"Narodnim novinama\"."
+    },
+    {
+      "lead_number": 66,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/31/370",
+      "source_sha256": "e730ff4dfd44ac5331e29f227336125e59105fe459020135d9f60add87256b42",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "1c43d5bcac34faca02963f6ee7d76e16cb433483fa64e84d20bb1b6f41a43e38",
+      "evidence_excerpt": "I. Ukidaju se u Zakonu o obrani (pročišćeni tekst u \"Narodnim novinama\", broj 74/93, 57/96) - odredba članka 84. stavak 2; - odredbe članka 92; te - u odredbi članka 206. dio koji glasi: \"... u roku od 24 mjeseca "
+    },
+    {
+      "lead_number": 67,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/48/604",
+      "source_sha256": "e3c1438e8de0d879630ec0b686fb8a0b86a7dce4a6b616667f225f79b3a8a346",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "387835d5bb5482646c4e6cae5dfba8b6742acaa2108f2d808912e857e8b7e3f7",
+      "evidence_excerpt": "ne\", broj 91/96) te se ukidaju njegove odredbe: - članka 21. stavka 2., - članka 31. stavka 2. podstavka 3., - članka 39., - članka 40. stavka 2. 2. Odredbe članka 21. stavka 2. i članka 40. stavka 2. Zakona o najmu stanova (\"Naro",
+      "confirmed_provision_target": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/91/1598",
+        "title": "Zakon o najmu stanova"
+      }
+    },
+    {
+      "lead_number": 68,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/50/625",
+      "source_sha256": "73b1bf065cd3fdc1450dbc761dcd4a349d9457bcd9c5076c093309a673dbff6c",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "b6b3e8851589f9d5256b2f6762d274ea42d83c2745cfaac28534317298bef1af",
+      "evidence_excerpt": "I. Ukida se članak 9. Zakona o područjima županija, gradova i općina u Republici Hrvatskoj (\"Narodne novine\", broj 10/97) u dijelu koji glasi: \"...Badovinci (...), Brašljevica (...), Brezovica Žumberačka (...), "
+    },
+    {
+      "lead_number": 69,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/69/843",
+      "source_sha256": "95cf06fd323fb02d259dd026fc3325840c423bf9593127bac2e5a70f62ce2050",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "bc646c72b694fe1095156333265f7bf1f13ecbec1990bc85f67e6c8ca4baf486",
+      "evidence_excerpt": "1. Ukidaju se odredbe članaka 1., 2., 3., 4. i 6. Zakona o usklađivanju mirovina i drugih novčanih primanja iz mirovinskog i invalidskog osiguranja, te upravljanju fondovima mirovinskog i invalidskog osiguranja (\""
+    },
+    {
+      "lead_number": 70,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/98/1362",
+      "source_sha256": "86a82779fa1c363fd862be37d7126040712bda75c5f88c241dfd0ad41be95592",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "47d0bc5dc6373b83d2423717ad9e0469c07ea0fa8f79d60402a88e00f68cf3c8",
+      "evidence_excerpt": "I. Ukidaju se odredbe članka 23. točke 4. Zakona o hrvatskim željeznicama (\"Narodne novine\", broj 53/94). II. Odredbe članka 23. točke 4. Zakona o hrvatskim željeznicama (\"Narodne novine\", broj 53/94), prestaju va"
+    },
+    {
+      "lead_number": 71,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/98/1363",
+      "source_sha256": "a04a8d4671d0f1b05a64da7f5f418cbb7cd15c59223f5cf2c5c4a40748656674",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "4414b6cade22b197287b4ea7555f19aa300e255f9681e875eb34ca7164513266",
+      "evidence_excerpt": "I. Ukidaju se odredbe članka 16. Zakona o osnivanju javnog hrvatskog poštanskog i telekomunikacijskog poduzeća (\"Narodne novine\", broj 42/90 i 109/93). II. Odredbe članka 16. Zakona o osnivanju javnog hrvatskog po"
+    },
+    {
+      "lead_number": 72,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/150/1856",
+      "source_sha256": "89f96c6391340cc5c9bedaa2b446c6ccb2a74b79f50201c4083dabf5276eb787",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "2e0c4f2536f45dfe76727dfd77e9b16968174d036a24a585331b901fa4217808",
+      "evidence_excerpt": "I. Ukidaju se odredbe članka 59. stavak 2. i 3. Zakona o zdravstvenom osiguranju (\"Narodne novine\", broj 75/93, 1/97, 109/97, 13/98 i 88/98). II. Ova odluka objavit će se u \"Narodnim novinama\"."
+    },
+    {
+      "lead_number": 73,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/17/364",
+      "source_sha256": "3f2a781b6736e4f2bdea78c723aa84018e788b36c1831ff5850b310e889dccad",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "62fd3146587ceecc817f0033958e7ed35579613d281bc4108a75a5fe8d862759",
+      "evidence_excerpt": " 94/93 i 117/93) te se ukidaju odredbe članka 81. st. 2. i 3. Zakona o lokalnoj samoupravi i upravi (\"Narodne novine\", broj 90/92, 94/93 i 117/93). II. Odredbe članka 81. st. 2. i 3. Zakona o lokalnoj samoupravi i upravi (\"Narodne"
+    },
+    {
+      "lead_number": 74,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/22/482",
+      "source_sha256": "8b417a2e88564925dbf75e01a3d69b1350b34d526cd64c94a41ca5fbb7df49a9",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "21fb811f84202d37979f5fd9e8f93aaf038e25522f6db7868c65cfdcf0b13ea5",
+      "evidence_excerpt": "kreće se postupak i ukidaju se odredbe članka 12. stavka 3., članka 41., članka 42. stavka 3. i članka 43. stavka 4. Zakona o kretanju i boravku stranaca (\"Narodne novine\", broj 53/91, 22/92, 26/93, 29/94). II. U točki I. navedene"
+    },
+    {
+      "lead_number": 75,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/39/794",
+      "source_sha256": "daba661ff69032f47db6e415cd00cd041f78e3fd446e1423ee27aa86647fa4b9",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "acad1f4ee0e85d0447ecec2eb614fadc8bde34d485fca3d05b182a6ec1b3303c",
+      "evidence_excerpt": ". U povodu zahtjeva se ukidaju, a u povodu prijedloga pokreće se postupak za ocjenu ustavnosti te se ukidaju sljedeće odredbe Zakona o naknadi za imovinu oduzetu za vrijeme jugoslavenske komunističke vladavine (\"Narodne novine\", b",
+      "confirmed_provision_target": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/92/1600",
+        "title": "Zakon o naknadi za imovinu oduzetu za vrijeme jugoslavenske komunističke vladavine"
+      }
+    },
+    {
+      "lead_number": 76,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/42/847",
+      "source_sha256": "c6d3e4a55fee7295ff503056be689d5f1c919571654b0efbb60fbde31e940c4a",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "accbd4a0358541d23d67651908f2ab58313f2e6216322d046048536a07b53fdd",
+      "evidence_excerpt": "I. Ukida se u Zakonu o područjima županija, gradova i općina u Republici Hrvatskoj (»Narodne novine«, broj 10/97) dio glave IX. točka 2. »… dio« i dio glave XIII. točka 5.: »Gajac dio«. II. Nastupanje pravnih uč"
+    },
+    {
+      "lead_number": 77,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/109/1786",
+      "source_sha256": "37562101e4519af1ed9ec52b9a5f4586b0557664622e92b0696af4c9fd5e3e37",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "0740d2faa06862d365684efd5d498b02e170ece73ebf8225c541b2ca4bc9afaa",
+      "evidence_excerpt": "1. Ukida se odredba članka 4. stavka 3. Zakona o pučkim otvorenim učilištima (»Narodne novine«, br. 54/97). 2. Ova odluka će se objaviti u »Narodnim novinama«.",
+      "confirmed_provision_target": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/54/820",
+        "title": "Zakon o pučkim otvorenim učilištima"
+      }
+    },
+    {
+      "lead_number": 78,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/118/1917",
+      "source_sha256": "3225cc8e56813adb10c72054b6d028d4fd6de71c8e38941381999a4b27c9ff15",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "704f52bc4704562572d9b9a4d6aeceaa34680dde0d2916010e9dcb8672a30406",
+      "evidence_excerpt": "1. Ukida se članak 17. Zakona o izmjenama i dopunama Zakona o pretvorbi društvenih poduzeća (»Narodne novine«, broj 83/92). 2. Ova odluka će se objaviti u »Narodnim novinama«."
+    },
+    {
+      "lead_number": 79,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/137/2122",
+      "source_sha256": "82cff3e59958ac372a2c72cd943b1e3da5fe459c18b47e8829310a225dd0c855",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "cf2ba3bf5d66a99ce55af8efe961fde22644fb422648910a752780c7a0328121",
+      "evidence_excerpt": "I. Ukidaju se odredbe članka 367. stavka 3. i članka 388. stavka 4. Zakona o vlasništvu i drugim stvarnim pravima (»Narodne novine«, broj 91/96) i odredba druge rečenice članka 221. stavka 1. Zakona o zemljišnim k"
+    },
+    {
+      "lead_number": 80,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/14/194",
+      "source_sha256": "7e8ca5438742a11da6894f24a3882a0a03883168d9e375d4ad8378c6e09541d7",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "74ad28f19bc3a93e25fbf96575fed906edac5ad546ed7e605eca9952083a8edc",
+      "evidence_excerpt": "i RJEŠENJE I. Ne prihvaća se prijedlog za pokretanje postupka za ocjenu ustavnosti odredaba odsjeka 5. glave V. i odsjeka 1. glave VI. u cijelosti, te odredaba članka 39. stavka 3., članka 99. stavka 1., članka 101. stavaka 2., "
+    },
+    {
+      "lead_number": 81,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/20/283",
+      "source_sha256": "cda112c660dd2b960debbd00af7d3a7066d9def6ffc2125bce428c49d2ac7744",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "3557e77673d44787afbf4b16c508b907a67bc69d902c7199dcbaaf886a16cf3f",
+      "evidence_excerpt": "i 3. članka 37., te se ukidaju: rečenica druga stavka 1. i stavci 4. i 5. članka 8., stavci 3. i 4. članka 10., stavak 3. članka 11., stavak 3. članka 14., stavak 3. članka 17. točka 3. stavka 1. i stavak 3. članka 28., alineja 2."
+    },
+    {
+      "lead_number": 82,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/20/285",
+      "source_sha256": "4b88021a4c7c8316ee7fc5cc6dde0ab923f4c7c79889e79d2741d5a09169fa9e",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "4576ab60675c00413be589d4f2b263bd3273d5fa268824612e08e1c39102e024",
+      "evidence_excerpt": "I. Ukidaju se odredbe članka 26. Zakona o osnutku Hrvatske kontrole zračne plovidbe (»Narodne novine«, broj 19/98). II. Ukinute odredbe Zakona o osnutku Hrvatske kontrole zračne plovidbe prestaju važiti u roku od "
+    },
+    {
+      "lead_number": 83,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/21/388",
+      "source_sha256": "9baa4b8f4541558a72bd95d22df3036255270010d514d0d9f9d1cc4e407d3a5d",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "6bb02cb32e994f89f58fc9a15e7cf3dc237cb9ad0116d0fb45a4853845b308b1",
+      "evidence_excerpt": "Ukida se odredba članka 17. stavka 1. Zakona o priznavanju istovrijednosti stranih školskih svjedodžbi i diploma (»Narodne novine«, broj 57/96 od 12. srpnja 1996. godine)."
+    },
+    {
+      "lead_number": 84,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/22/402",
+      "source_sha256": "02a79cbcc29f01da629ef69872b4f867448d408d0b5a85624dce60a85ad387ff",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "3071dc9c0d4c2ec199cba7fd3926254d91c3bfc6840db7f02200cda3cc41f3ac",
+      "evidence_excerpt": "asnosti s Ustavom i ukidaju se odredbe članka 356. stavak 5. i članka 357. stavak 5. Zakona o vlasništvu i drugim stvarnim pravima (»Narodne novine«, broj 91/96 i 137/99).",
+      "confirmed_provision_target": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/91/1596",
+        "title": "Zakon o vlasništvu i drugim stvarnim pravima"
+      }
+    },
+    {
+      "lead_number": 85,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/26/529",
+      "source_sha256": "6d27c127a8b5fe71838bdc862182de064e2d0993e32782f23ae21854c7592387",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "6d3e80a2605155bde895283cfa92e290b3055b992b6b9b45c187e7ecb26405db",
+      "evidence_excerpt": "epublike Hrvatske i ukida se odredba članka 18. stavka 1. Zakona o porezu na promet nekretnina (»Narodne novine«, br. 69/97)."
+    },
+    {
+      "lead_number": 86,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/29/606",
+      "source_sha256": "e65444d1bb74da4f52c0351959568f5ab0ad68e5113b139b8cdb49b3f1a4f391",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "dffd54a12c0f0dc9f4491c280bd03d9ca96106016924d399e623bf801a13b284",
+      "evidence_excerpt": "epublike Hrvatske i ukidaju se odredbe - članak 18., - članak 24u. i - članak 60. stavka 3. u dijelu koji glasi »kao i radnik čiji bi daljnji rad na ranijem radnom mjestu štetio interesu službe« u Zakonu o unutarnjim poslovima (»N"
+    },
+    {
+      "lead_number": 87,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/30/627",
+      "source_sha256": "ccf2f97b35fc4d06f9ac53eed0c662adbe4bbb310f7c6a5dcf6b149af05d5036",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "71df46bfa8f3d400cbedf108249a6d40e8334a8e0680d71bcabc9078f70b3f65",
+      "evidence_excerpt": "asnosti s Ustavom i ukida se odredba tarifnog broja 12. Tarife upravnih pristojbi, koja je sastavnim dijelom Zakona o upravnim pristojbama (»Narodne novine«, br. 8/96, Uredba… 77/96, 131/97, 68/98, Uredba… 66/99, Uredba… 145/99)"
+    },
+    {
+      "lead_number": 88,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/31/659",
+      "source_sha256": "1719fc93472f9b194ef64fbdfeaef11986150a8523e9c40cbad99ec494119579",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "cd92892e9961e7669c522e63c4829611e15c271e1a2ea1f19d257c39d597fec6",
+      "evidence_excerpt": "ržavnog sabora«, te se ukidaju: - odredba članka 9. stavka 5. u dijelu koji glasi: »i Državno sudbeno vijeće«; - odredba članka 16. stavka 5.; - odredbe članka 18.; - odredbe članka 23. stavaka 1., 2., 3. i 4.; - odredba članka 29"
+    },
+    {
+      "lead_number": 89,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/35/838",
+      "source_sha256": "43554449e35254464c67d859c7d72c89b023ccab0352bad9fe92be1afa646ee4",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "b74494a0c7d1f1fc05f00d0f825f1460fd927aa9f0b9a3a1920f1970d6ebdbc1",
+      "evidence_excerpt": "epublike Hrvatske i ukidaju se odredbe članka 5. stavka 4., članka 10. stavka 1. alineje 7., i članka 15. stavka 2. Zakona o stručnim nazivima i akademskim stupnjevima (»Narodne novine«, broj 128/99)."
+    },
+    {
+      "lead_number": 90,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/50/1125",
+      "source_sha256": "4af7267855d020f7237a08c154f23903e3bfa7a12b25df5cd7cf41c515df8a36",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "86cdf837a349cb7e5a1a7de947024fb9515d0110820da21ace2221ec7d4b04f3",
+      "evidence_excerpt": "cjenu ustavnosti te se ukidaju odredbe članka 204. stavka 2. i 3. Kaznenog zakona (»Narodne novine«, broj 110/97 i 27/98-ispr.)."
+    },
+    {
+      "lead_number": 91,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/69/1525",
+      "source_sha256": "86ccc869d727b77b29b89b6a92787df3b1680c16709ebea753e1aab6c9993fda",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "49ac1f1738ec6e6516b3fe4e97a92aa96c453e17d4f529a385dfb4970eeeafc4",
+      "evidence_excerpt": "asnosti s Ustavom i ukida se dio odredbe članka 23. stavka 2. Zakona o zdravstvenom osiguranju (»Narodne novine«, broj 75/93, 1/97 – pročišćeni tekst, 109/97, 13/98, 88/98, 10/99 i 34/99) koji glasi: »... a ni nakon njegovog ist"
+    },
+    {
+      "lead_number": 92,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/94/1874",
+      "source_sha256": "f19c84cc8ae89ab59ee82f58f7652455f7e2a160558c32995a692204a30167ef",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "8b8e58fc42169bc65abb705167d0c4964d99ee86c88ae7a44af44eaf585fb23b",
+      "evidence_excerpt": "/2000, 67/2000), te se ukidaju: – odredba stavka 2. u dijelu koji se odnosi na redovite profesore, – odredba stavka 3. u dijelu koji glasi: »ili redovitog profesora«, – odredba stavka 5. u dijelu koji glasi: »koji su ponovno izabr"
+    },
+    {
+      "lead_number": 93,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/95/1886",
+      "source_sha256": "c0cbcfafec562d8c4ef7ebd0e5e8f581f90a5d5895206f9cf79016d273805ea5",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "9839dcaf0bf0552f30b86b95a1f3f99140814b188b62357201c1a217185d2670",
+      "evidence_excerpt": "Ukida se odredba članka 107. Zakona o zdravstvenoj zaštiti (»Narodne novine«, broj 1/97 – pročišćeni tekst)."
+    },
+    {
+      "lead_number": 94,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/112/2222",
+      "source_sha256": "88b34faeb7dd97bc40a0b7da60f90f0e8a52989e0e68bc11dc895b00b43e24c4",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "8d97dcabf664307a816dbfa27275fe09f711dd0828c1636de822196de2dce159",
+      "evidence_excerpt": "snosti s Ustavom te se ukidaju članak 22., članak 25. točka 7. i članak 36. stavak 3. Zakona o izvlaštenju (»Narodne novine«, broj 9/94 i 35/94). II. Ukinute odredbe prestaju važiti na dan 31. prosinca 2001. godine."
+    },
+    {
+      "lead_number": 95,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/36/642",
+      "source_sha256": "2581678dcfa30d11675b900854f2b943a3a73f16c7f7cb1a9164040bab99d665",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "c4f7ba02855617e7ad455037426e26d2da96d42c239e8d7a9347a056be9f4478",
+      "evidence_excerpt": "očišćeni tekst), te se ukidaju: – odredba članka 17. stavka 3. u cijelosti, – odredba članka 17. stavka 4. u dijelu koji glasi: »i opoziva«, – odredba članka 25. u dijelu koji glasi: »i opoziva«. II. Ne prihvaća se prijedlog Hrvat"
+    },
+    {
+      "lead_number": 96,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/4/164",
+      "source_sha256": "0e050a1a8859e5dca41515c9aa83dedf26f546e992718cdd1c7df5f55f7bd5a8",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "5e26f9f46f205e3d90a7f960fe880612b8bea8a81539029b580e78908cd63b77",
+      "evidence_excerpt": "e sljedeće RJEŠENJE Ne prihvaća se prijedlog za pokretanje postupka za ocjenu suglasnosti s Ustavom članka 1. stavaka 2., članaka 2., 5., 7., 9., 13. stavka 3., članaka 14., 35. stavaka 1. i 3., 40., 41., 42., 45., 46., 47., 48. i 67."
+    },
+    {
+      "lead_number": 97,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/5/174",
+      "source_sha256": "ddc0c3451900c13598bdb4939ccea5f5a328e6c10c0812524671f28e05305a45",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "bc96780ab539f06a494e158ce2487dfb5ba6c19484da961d3956f0f9038d5149",
+      "evidence_excerpt": "snosti s Ustavom te se ukida dio članka 35. koji se odnosi na odredbe novog članka 67. a stavka 2. alineje 2. Zakona o izmjenama i dopunama Zakona o sudovima (»Narodne novine«, broj 129/2000). RJEŠENJE Ne prihvaća se prijedlog z"
+    },
+    {
+      "lead_number": 98,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/10/275",
+      "source_sha256": "7c37adda4e17fbe8ee2471285ff5b611c04e747a21e3d6875c262813b6d5a341",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "a29f10a2702bd614f31fad1e1bb38c24b87f4751a9be57bd245390d1e67b49b1",
+      "evidence_excerpt": "e«, broj 33/01), te se ukidaju: – odredba članka 7. alineje 4. – odredbe članka 58."
+    },
+    {
+      "lead_number": 99,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/114/1847",
+      "source_sha256": "4354b48ac513ef725f29cc4b94643538690deb9f80e3ec4af11f19c75fe3704f",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "948ec7b2fc8dc32979656d891b213b9622b520b9067a0d2188f8c18daab4b909",
+      "evidence_excerpt": "kreće se postupak i ukida se dio odredbe članka 40. stavka 2. Zakona o zaštiti osoba i imovine (»Narodne novine«, broj 83/96, 90/96, 75/01 i 96/01), koji glasi: »i 8.«. II. Ne prihvaća se prijedlog za pokretanje postupka za ocje"
+    },
+    {
+      "lead_number": 100,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/120/1702",
+      "source_sha256": "38cad6873c978d6a15e5c23f21e4a2777bd595dca443634fee1a23b72e13d232",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "cb01801a7b3b3707b62205ca95e4319cff3db8b1f8975bc6f28f10d8bac9585d",
+      "evidence_excerpt": "«, broj 128/99), te se ukida – članak 13. stavak 5. Zakona o stručnim nazivima i akademskim stupnjevima u dijelu koji glasi: »... do 25. lipnja 1991. ...«. II. Ukinuti dio odredbe članka 13. stavka 5. Zakona o stručnim nazivima "
+    },
+    {
+      "lead_number": 101,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/43/1026",
+      "source_sha256": "b3cbc38802b0f8ca35c300938b7117b9c8a9a6cee1aac56e0c3700c6c6ee903f",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "3ba4f8f134fbfdf11fefb555e060c7f352707e7fe61a655faa59e647956e5c5c",
+      "evidence_excerpt": "snosti s Ustavom te se ukida članak 52. stavci 1. i 2. Zakona o izboru članova predstavničkih tijela jedinica lokalne i područne (regionalne) samouprave (»Narodne novine«, broj 33/01, 10/02, 45/03). II. Ne prihvaća se prijedlog "
+    },
+    {
+      "lead_number": 102,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/69/1459",
+      "source_sha256": "9107307dabf4555a6353ecf6e0d5410e9737046391f37c9a2426d929abf2fef3",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "59b54dbbf19f4ef005285b2579cb46185e8b7e6762207d4e0bdd01f55c821044",
+      "evidence_excerpt": "pravak i 71/97), te se ukidaju odredbe: – članka 44. stavaka 1. i 2., – članka 47. stavka 1. u dijelu koji glasi: »kao i kandidat za predsjednika Republike koji je nezadovoljan takvom odlukom«. II. Ne prihvaća se prijedlog za pokr"
+    },
+    {
+      "lead_number": 103,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/141/2509",
+      "source_sha256": "e9471db762ca4c08a9cc70c28be88b4a49c3f1c4fe47d36cf32ed2ed0bbe8621",
+      "whole_statute_membership_change": false,
+      "scope": "court_order_only",
+      "operative_text_sha256": "15759b3a4fb475c7a3cd4bf976b90151613153fc88233879918de38106794501",
+      "evidence_excerpt": "io je RJE Š ENJE I. Ne prihvaća se prijedlog za ocjenu suglasnosti s Ustavom članka 71. stavka 1. Zakona o zdravstvenoj zaštiti (»Narodne novine«, broj 75/93., 11/94., 55/96., 1/97._ pročišćeni tekst, 111/97., 95/00. i 129/00.). II. R"
+    },
+    {
+      "lead_number": 104,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/68/1349",
+      "source_sha256": "2fb843360444883fc4080973dda2fc55343d89e4c60b6b863477698ec073cafc",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "77ba3c072f7a3f91c2007b54d6121b97628441f6eda8e31475f721096cd7b446",
+      "evidence_excerpt": "I. Ukida se članak 53. Zakona o izmjenama i dopunama Zakona o radu (»Narodne novine«, broj 114/03.). II. Pokreće se postupak za ocjenu suglasnosti s Ustavom članaka 1., 51. i 74. Zakona o izmjenama i dopunama Za"
+    },
+    {
+      "lead_number": 105,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/31/812",
+      "source_sha256": "2b81f280f34adf901efcd1940c8597cea24676faa12e83f7785762750bba91df",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "89d0b83aff04f6ffc914fe8d18bb08c89f85a40d73f380d6521653dbb6adaa25",
+      "evidence_excerpt": "e«broj 122/02.), te se ukida dio te odredbe koji glasi: »a mlađa od 18«. II. Ova odluka objavit će se u »Narodnim novinama«."
+    },
+    {
+      "lead_number": 106,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/2/185",
+      "source_sha256": "ab22f6cec7a45bd6dc8a3b287701cab3b6c3ac19df6fe031858e14bc140e12ad",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "7224b519477a5a49f66537e5285151194c004e8973ef327cb7edd0a1016c3400",
+      "evidence_excerpt": "snosti s Ustavom te se ukidaju sljedeće odredbe Zakona o parničnom postupku (»Narodne novine«, broj 53/91., 91/92., 112/99., 88/01. – članak 50. Zakona o arbitraži, 117/03.): – članka 382. stavka 1. točke 1. i 2., stavka 2. i stav"
+    },
+    {
+      "lead_number": 107,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/2/187",
+      "source_sha256": "be6ddc4ca7836144e3b7a63a5ae0c08f18ca4941f817ad10d30dc9e62aadd5aa",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "89b189b1bfda0fe72ed9ab39f862e639192d0e46005417269556d7d5f92fef5d",
+      "evidence_excerpt": "snosti s Ustavom te se ukida članak 4. Zakona o izmjenama i dopunama Zakona o pravima bivših političkih zatvorenika (»Narodne novine« broj 109/01.). i RJEŠENJE I. Ne prihvaćaju se prijedlozi za pokretanje postupka za ocjenu sugl"
+    },
+    {
+      "lead_number": 108,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/26/972",
+      "source_sha256": "b39b3f0c7a86323b2dae3ecc56eb801d5a6c4891473b8cb81acee061fb114607",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "bbdb2efffa74e972eb5aefd948d6886aafdeea749c77fa893d0d6d629f2ce631",
+      "evidence_excerpt": "snosti s Ustavom te se ukidaju članci 30. stavak 1. točka 6., 38.a, 38.b, 38.c, 38.d, 38.e, 38.f, 38.g, 38.h, 38.i, 38.j, 38.k, 38.l, 38.m i 38.n Zakona o financiranju jedinica lokalne i područne (regionalne) samouprave (»Narodne "
+    },
+    {
+      "lead_number": 109,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/34/1106",
+      "source_sha256": "ded260eb37c6ee73e494d6abe75d6449776c0eee1353506ccd51421fedc728e4",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "8152d0921917b32cd52ba52eec4c00cd5b34096411d353773e0e5c6ae4703188",
+      "evidence_excerpt": "snosti s Ustavom te se ukida članak 3. Zakona o izmjenama i dopunama Zakona o obvezama i pravima državnih dužnosnika (»Narodne novine«, broj 17/2007.). II. Ova odluka objavit će se u »Narodnim novinama«."
+    },
+    {
+      "lead_number": 110,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/69/2163",
+      "source_sha256": "6116f647d98e7e71e95fc8c6095493b1e559751caba3e6b6bd3ef4ac7dfd1053",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "44f93e6cf6672bf6664aea0987d6e3d70f0a474c60f69e25bb6205490bed0703",
+      "evidence_excerpt": "e«, broj 92/01.) te se ukida u dijelu koji glasi: »koji imaju prebivalište i prebivaju u Republici Hrvatskoj, najmanje godinu dana bez prekida do dana održavanja referenduma«. II. Ova odluka objavit će se u »Narodnim novinama«."
+    },
+    {
+      "lead_number": 111,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/69/2164",
+      "source_sha256": "8fb8391bab1b282c7db6aaafe98e7356728d7dff17f423d143162d5427345c38",
+      "whole_statute_membership_change": false,
+      "scope": "parliamentary_standing_orders_provision",
+      "operative_text_sha256": "a3bd720053c382c1d5fdd8b4801e1dd47b4a3b3388200556077d8a503efd9b84",
+      "evidence_excerpt": "1/03. i 58/04.), te se ukida dio koji glasi: »i ovim Poslovnikom«. II. Ova odluka objavit će se u »Narodnim novinama«."
+    },
+    {
+      "lead_number": 112,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/37/1262",
+      "source_sha256": "9f5c5d2c2c21f8068e7781f9787925844faae198c8599b640126fd1c38e24374",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "31547c5520d8b3d78aaf3fb30977ef4a137728e2f763d8834e002c4ab6152c21",
+      "evidence_excerpt": "zakona s Ustavom te se ukida članak 8. stavak 2. Zakona o doplatku za djecu (»Narodne novine«, broj 94/01., 138/06. i 107/07.). II. Ukinuti članak 8. stavak 2. Zakona o doplatku za djecu prestaje važiti 31. prosinca 2008. godine",
+      "confirmed_provision_target": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/94/1588",
+        "title": "Zakon o doplatku za djecu"
+      }
+    },
+    {
+      "lead_number": 113,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/37/1267",
+      "source_sha256": "d538cbcff48492ef295dcbcc6c06779c194aa24ac4e86449a56cdb28ca46a21d",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "e28e0d5ccbcb2c2fd8dfd625cdd5d368112da2bff2cd147dfd90102451a53815",
+      "evidence_excerpt": "zakona s Ustavom te se ukida članak 35. Zakona o zaštiti prava pacijenata (»Narodne novine«, broj 169/04.). II. Ukinuti članak 35. Zakona o zaštiti prava pacijenata (»Narodne novine«, broj 169/04.) prestaje važiti 31. prosinca 2",
+      "confirmed_provision_target": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/169/2953",
+        "title": "Zakon o zaštiti prava pacijenata"
+      }
+    },
+    {
+      "lead_number": 114,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/76/1857",
+      "source_sha256": "8f17f217d92ed16ace7ed8bc47d8d7d24bd39138054f5b267473fa19a258fc32",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "ff3ec4c9a6c70d9ce8e0b54882b22f4c509483c3fb052e9cbe9cc571b9848565",
+      "evidence_excerpt": "snosti s Ustavom te se ukidaju članak 58. stavci 1., 2., 3., 4. i 5., članak 59., članak 60. i članak 62. stavci 2. i 3. Zakona o trgovini (»Narodne novine« broj 87/08. i 116/08.). II. Ukinute odredbe prestaju važiti danom donošen",
+      "confirmed_provision_target": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/87/2790",
+        "title": "Zakon o trgovini"
+      }
+    },
+    {
+      "lead_number": 115,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/40/1046",
+      "source_sha256": "80308d0a1d665df66f23e3e2ae65afdf4500ae50d27e14fea719c823a9eaf824",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "ebfe4c33f4ca0f08b337e8c509fb632ae287a0a6da795565c668f609d133391b",
+      "evidence_excerpt": "snosti s Ustavom te se ukida članak 20. stavak 1. Zakona o obrtu (»Narodne novine« broj 77/93., 90/96., 64/01., 71/01. – ispravak, 49/03. – pročišćeni tekst, 68/07. i 79/07. – ispravak). II. Ova odluka stupa na snagu 15. srpnja "
+    },
+    {
+      "lead_number": 116,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/47/1187",
+      "source_sha256": "0a98e4528681d04b843fa4a3f93949659cc074d5e96ee591389c40fb52f77791",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "1799303c8c0e1ae33c4174b7efe94d53ff9eec212a257561ced529ba9914e020",
+      "evidence_excerpt": "asnosti s Ustavom i ukida se članak 38. stavak 3. Ustavnog zakona o pravima nacionalnih manjina (»Narodne novine«, broj 155/02.). i RJEŠENJE II. Ne prihvaća se prijedlog za brisanje naziva »ustavni« iz imena i teksta Ustavnog za",
+      "confirmed_provision_target": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/155/2532",
+        "title": "Ustavni zakon o pravima nacionalnih manjina"
+      }
+    },
+    {
+      "lead_number": 117,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/48/1197",
+      "source_sha256": "de3916eb4b892b71a490326f6a98d0a6141ff71c08e2f34a31a276bea987731e",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "6014360ace52707ea1469d0a34e380e62b72874c562666aa2b5b205f555d9565",
+      "evidence_excerpt": "I. Ukidaju se sljedeće odredbe Zakona o sigurnosti prometa na cestama (»Narodne novine« broj 67/08.): – članak 199. stavak 3.; – članak 199. stavak 7., u dijelovima koji glase: – »vozač i«, i – », kao i vozač iz s",
+      "confirmed_provision_target": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/67/2224",
+        "title": "Zakon o sigurnosti prometa na cestama"
+      }
+    },
+    {
+      "lead_number": 118,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/126/3290",
+      "source_sha256": "8164b9ba27569106fbba1b115f51c9399e76bfe8b5ace2ef8753f330c9e324a9",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "f9259509afc7c06e5a2519b818d1ef71e75469fe7f2f3ef39a59ff8a2d7dddc3",
+      "evidence_excerpt": " zakona s Ustavom i ukida se druga rečenica članka 117. stavak 3. Zakona o zemljišnim knjigama (»Narodne novine« broj 91/96., 68/98., 137/99., 114/01., 100/04., 107/07. i 152/08.) koja glasi: »Ako osobe upućene na parnicu ne pod"
+    },
+    {
+      "lead_number": 119,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/39/941",
+      "source_sha256": "c659cc044478d02e893a47fc643cbfc9e4cc261924b112f3f680babc64fabd25",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "9cd5b07cd4351fce85040920692b87b80b24d54a6dee9e730882efb0900b58e8",
+      "evidence_excerpt": "I. Ukidaju se članci 15. i 16., članak 25. stavci 1., 2. i 3. i članci 81., 82., 83., 84. i 85. Zakona o poljoprivrednom zemljištu (»Narodne novine« broj 152/08., 25/09., 153/09. i 21/10.). II. Obustavlja se postu"
+    },
+    {
+      "lead_number": 120,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/44/1043",
+      "source_sha256": "2175eb2f744d2551553c0c7229f16af56a2d65b3346ec686347672166bfb5915",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "a7b38306877b63f59b7c4e0963d8f77a2af84c1b009778c83c4a03655a47d2ea",
+      "evidence_excerpt": "zakona s Ustavom te se ukidaju članak 5. stavak 2., članak 8., članak 10. stavak 2., članak 37. i članak 53. stavak 2. Zakona o besplatnoj pravnoj pomoći (»Narodne novine« broj 62/08.). II. Članak 5. stavak 2., članak 8., članak 1"
+    },
+    {
+      "lead_number": 121,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/48/1091",
+      "source_sha256": "3c8465dbb45bc6a68e714d24a54bbfebcbc283331db84b52e4f1b7707f6c0219",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "a9c9e14ad7beb7871ca6f42a97879ce2f114b4795f723a2f7c12d082b51e9736",
+      "evidence_excerpt": "83/09. i 18/11.) te se ukida: – prva rečenica članka 127. stavka 1. u dijelu koji glasi: », a po odobrenju upravitelja«. II. Prva rečenica članka 127. stavka 1. Zakona o izvršavanju kazne zatvora (»Narodne novine« broj 128/99., "
+    },
+    {
+      "lead_number": 122,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/82/1767",
+      "source_sha256": "c98042310dfeb5fd58afda5ca9f398f221c102980da10e4ab4cbc2dab12c8a67",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "f03074c1c0fc46c441669794cc101d22c408c0277297c442bc35f51b92be27f2",
+      "evidence_excerpt": "snosti s Ustavom te se ukidaju članak 1. stavci 3. i 4. Zakona o izmjenama i dopunama Zakona o javnom okupljanju (»Narodne novine« broj 150/05.). II. Članak 1. stavci 3. i 4. Zakona o izmjenama i dopunama Zakona o javnom okupljanj"
+    },
+    {
+      "lead_number": 123,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/93/1981",
+      "source_sha256": "86c3b322e47c4d9e6f5cbac823fb618dc986efca04d77aff9e80984f2d13cf40",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "ff241d3f4a6b220a63b5e0dd4abbaa2dfc4bab3f482a700304bc2b2600e1c885",
+      "evidence_excerpt": "snosti s Ustavom te se ukida članak 1. Ustavnog zakona o izmjenama i dopunama Ustavnog zakona o pravima nacionalnih manjina (»Narodne novine« broj 80/10.). II. Do uređenja pitanja, sadržanih u ukinutom članku 1. iz točke I. ove "
+    },
+    {
+      "lead_number": 124,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/93/1983",
+      "source_sha256": "dd22d48d37afd68b6ca245a38c485ac5cbd524f8f2a16a35e480514cc4629743",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "ee5ae59f93077163235d4ade690a24b51e1da48b8f55624f3be53ed6f55bc373",
+      "evidence_excerpt": "snosti s Ustavom te se ukidaju članak 1., članak 5., članak 6., članak 7., članak 8., članak 9. i članak 10. Zakona o izmjenama i dopunama Zakona o izborima zastupnika u Hrvatski sabor (»Narodne novine« broj 145/10.). II. Do uređe"
+    },
+    {
+      "lead_number": 125,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/35/923",
+      "source_sha256": "f10a5f758672bf598173955b54acb81de8de7b5f9fa794b5faf438e8d7bb6dbe",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "b2ae5ae4838c3906d55a1560f438c2ebf51117ccf3af7ceae2d0b25faf9376e0",
+      "evidence_excerpt": "I. Ukida se članak 37. stavak 2. Zakona o zdravstvenoj zaštiti (»Narodne novine« broj 150/08., 71/10., 139/10., 22/11., 84/11. i 154/11). II. Članak 37. stavak 2. Zakona o zdravstvenoj zaštiti (»Narodne novine« "
+    },
+    {
+      "lead_number": 126,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/68/1599",
+      "source_sha256": "38890981d1c1302717f89a1b8ff440027b04f08fa66f38165f0f010ba7d58d7e",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "dd8330219254a8982a22a4c9abde66f5146b870090f4a3b846f9a9e48996ba5a",
+      "evidence_excerpt": "asnosti s Ustavom i ukida se članak 8. stavak 1. Zakona o izmjenama i dopunama Zakona o šumama (»Narodne novine« broj 82/06.). i RJEŠENJE II. Ne prihvaćaju se prijedlozi za pokretanje postupka za ocjenu suglasnosti s Ustavom čla"
+    },
+    {
+      "lead_number": 127,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/90/2092",
+      "source_sha256": "7ea0d351ea7af99460d496092794614418ec6673f26689f39a24750efe0a372b",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "edffaa286ff4427c0fa2678548d3e3ea2e8e63785a6e413331b60328ce5d01ed",
+      "evidence_excerpt": "snosti s Ustavom te se ukidaju sljedeće odredbe Zakona o obveznom zdravstvenom osiguranju (»Narodne novine« broj 150/08., 94/09., 153/09., 71/10., 139/10., 49/11., 22/12. i 57/12.): – članka 53. stavka 1. točke 10.; – članka 53. s"
+    },
+    {
+      "lead_number": 128,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/91/2096",
+      "source_sha256": "68d7c304439e756e9931b9d74ef5d34cd80395cd4980e5a596741e91b92270a8",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "1d67e321762ad828dd398b88dad1f647d009cf47bf4b88c5232e5f9166bf8c9d",
+      "evidence_excerpt": "76/09. i 80/11.) te se ukidaju: – članak 2. stavak 5.; – članak 10. stavak 3. u dijelu koji se odnosi na pravo na dostojanstvo iz članka 10. stavka 2. točke 2.; – članak 34. stavak 2. u dijelu koji glasi: » isključenja (članak 32.",
+      "confirmed_provision_target": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/152/4149",
+        "title": "Zakon o kaznenom postupku"
+      }
+    },
+    {
+      "lead_number": 129,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/126/2715",
+      "source_sha256": "10997ca25930cdf70cb4b029ba4c6a21e62a7a55d8dae2777b230a10c3dbb53a",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "eb46ad873d0ebd50b9f3a6e7deefb714d7ee7fb09b20c1ad20bf95fd14158648",
+      "evidence_excerpt": "26/11. i 12/12.) te se ukidaju: – članak 8. stavak 13. u dijelu koji glasi: »kao i bankarske institucije i poslovni subjekti,« i stavak 14.; – članak 26. stavak 3.; – članak 27. u dijelu koji glasi: »ili ne opravda utvrđeni neskla"
+    },
+    {
+      "lead_number": 130,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/12/184",
+      "source_sha256": "431c858cf7a0e832e319b37bcbfeb47e45a3b33c9c65a5c2df2cfd35f414819a",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "359b229d4865134918302a513ab91d806cdbc2f1ff8ca962ac8c842b6d9134db",
+      "evidence_excerpt": "snosti s Ustavom te se ukida drugi dio rečenice članka 19. stavka 4. Zakona o sustavu državne uprave (»Narodne novine« broj 150/11.) koji glasi: », ako tim propisima nije iznimno određeno da zbog osobito važnih razloga stupaju n"
+    },
+    {
+      "lead_number": 131,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/90/2015",
+      "source_sha256": "4dd5e516fcfbc9a8c0731f50bf35e714ee460a75e1b48776eaeab25f38e1940a",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "116b84423fd1af0b9c73678e0ecd23e4db2d891ff324ad9709fd2561732dc559",
+      "evidence_excerpt": "snosti s Ustavom te se ukida članak 13. stavak 3. Zakona o preuzimanju dioničkih društava (»Narodne novine« broj 109/07., 36/09. i 108/12.). II. Članak 13. stavak 3. Zakona o preuzimanju dioničkih društava (»Narodne novine« broj",
+      "confirmed_provision_target": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/109/3173",
+        "title": "Zakon o preuzimanju dioničkih društava"
+      }
+    },
+    {
+      "lead_number": 132,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/99/2257",
+      "source_sha256": "a87781a3cdbd7fcccb49e5c185033a5ac0ee00d20e84b25efdf9b453e54fe8c1",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "87f08968129a1c83ff0789c80de157f30fb073ca8509a9976f76b4281fb314b1",
+      "evidence_excerpt": "snosti s Ustavom te se ukida članak 61. stavci 2. i 3. Zakona o preuzimanju dioničkih društava (»Narodne novine« broj 109/07., 36/09. i 108/12.). II. Članak 61. stavci 2. i 3. Zakona o preuzimanju dioničkih društava (»Narodne no",
+      "confirmed_provision_target": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/109/3173",
+        "title": "Zakon o preuzimanju dioničkih društava"
+      }
+    },
+    {
+      "lead_number": 133,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/108/2418",
+      "source_sha256": "cca3a0f9fae9e401c5c65fa09fe89bf19c7ab371f7d41189c6f74b3a3d8e554c",
+      "whole_statute_membership_change": false,
+      "scope": "court_order_only",
+      "operative_text_sha256": "e4fdbe541e7d9a7c0084127e9a11a5b790c27087403f7ffc1a6f725751fd2be3",
+      "evidence_excerpt": "I. Utvrđuje se da je u predmetu broj: U-I-4175/2013 podnesen prijedlog za pokretanje postupka za ocjenu suglasnosti s Ustavom Zakona o financijskom poslovanju i predstečajnoj nagodbi (»Narodne novine« broj 108/12.,"
+    },
+    {
+      "lead_number": 134,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/120/2589",
+      "source_sha256": "eef4ba655f99343a72a4b8fc06eb0b5a9f1bb73062a65d78a9d149b1897c84af",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "955dd8c4c1c1b39a385405b96e2e7b669993b086862ccd05b5a86d23cfa6c7a5",
+      "evidence_excerpt": "I. Ukida se članak 16. stavak 3. Zakona o izmjenama i dopunama Zakona o porezu na dohodak (»Narodne novine« broj 22/12.). II. Danom objave ove odluke u »Narodnim novinama« prestaje važiti rješenje Ustavnog suda "
+    },
+    {
+      "lead_number": 135,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/153/3243",
+      "source_sha256": "28922e86524e789b509083389e177758194a22418fbdaeb5dc4e404eac735950",
+      "whole_statute_membership_change": false,
+      "scope": "court_order_only",
+      "operative_text_sha256": "543bdc0f75820e4abd4c2834da0951f919eca2e14e03ed9bbca356e3e7e1c19c",
+      "evidence_excerpt": "inama« broj 99/13., prestaje važiti 19. prosinca 2013., danom stupanja na snagu Zakona o izmjenama i dopunama Zakona o porezu na dodanu vrijednost (»Narodne novine« broj 148/13.). III. Ovo rješenje objavit će se u »Narodnim novi"
+    },
+    {
+      "lead_number": 136,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/158/3327",
+      "source_sha256": "7c56b11235c9375ac91723fba69c74817f3c6f86cdea4aac5e7b3869441fb1f2",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "6c7058cfd4d1417568bb46c24e8dbd07dcc05e8b705f93081044a8cb97487cea",
+      "evidence_excerpt": "snosti s Ustavom te se ukidaju članak 2. stavak 1. točka 67., članak 221. i članak 285. stavak 1. točka 3. Zakona o sigurnosti prometa na cestama (»Narodne novine« broj 67/08., 48/10., 74/11. i 80/13.) u dijelovima koji se odnose "
+    },
+    {
+      "lead_number": 137,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/89/1807",
+      "source_sha256": "1ebc5805cb800f58582a7b8fd4711cd28206d79ef0bd5e66a4f35d95262ee1a1",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "9e4bc6bf41d773f76154fc12c18217765ddfcd90bca130254033849d0f63bf64",
+      "evidence_excerpt": "snosti s Ustavom te se ukida članak 392.b stavak 4. Zakona o parničnom postupku (»Narodne novine« broj 53/91., 91/92., 112/99., 88/01., 117/03., 88/05., 2/07., 84/08., 123/08., 57/11. i 148/11. – pročišćeni tekst). II. Ova odluk"
+    },
+    {
+      "lead_number": 138,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/99/1967",
+      "source_sha256": "ceb796a15fbd718a46ff2ef0f92c7fb459143a25469188107411a25e7dc1747f",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "1288f04d617347d4bdfbdbe6b5c2a9cad519b094adb59740627475a7ad8b3720",
+      "evidence_excerpt": "I. Ukida se članak 36. Zakona o izmjenama Zakona o obnovi ugrožene spomeničke cjeline Dubrovnika (»Narodne novine« broj 19/14.). II. Dan nakon objave ove odluke u »Narodnim novinama« prestaje važiti rješenje Ust"
+    },
+    {
+      "lead_number": 139,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/100/1969",
+      "source_sha256": "02b8ba42cb53a3d3d66afa096e0a809bbe6a7a5544163d25c728660f2fb23011",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "97e9d1041e8849fe4919572292120ebfc7294c03184705e76bba1fdefd0ab901",
+      "evidence_excerpt": "snosti s Ustavom te se ukidaju članak 4. stavak 2. i članak 8. stavak 2. Zakona o plaćama sudaca i drugih pravosudnih dužnosnika (»Narodne novine« broj 10/99., 25/00., 1/01., 30/01., 59/01., 114/01., 116/01., 64/02., 153/02., 154/",
+      "confirmed_provision_target": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/10/245",
+        "title": "Zakon o plaćama sudaca i drugih pravosudnih dužnosnika"
+      }
+    },
+    {
+      "lead_number": 140,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/102/1994",
+      "source_sha256": "c515c22efb2b9a398b70ddb508dfd949dcc02395353b58096edbfd9558b75620",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "2483146098ad7919d334c6003ee83574d6f28d8e1e8cafa0c0f87c78630a2345",
+      "evidence_excerpt": "snosti s Ustavom te se ukidaju: – članak 6. i članak 8. Zakona o izmjenama Zakona o pravima i dužnostima zastupnika u Hrvatskom saboru (»Narodne novine« broj 12/12.); – članak 2. i članak 7. Zakona o izmjenama i dopunama Zakona o "
+    },
+    {
+      "lead_number": 141,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/103/2018",
+      "source_sha256": "1235e6a824dda25b7153b8afc98d188803fc8dcf98f70de3ab850e460fc5e1c0",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "23caaa193f3a10a082e1f72df9c0eb06cefeb2f75fe17c2c19dfee94996b80bb",
+      "evidence_excerpt": "snosti s Ustavom te se ukidaju: – članak 14. Zakona o obvezama i pravima državnih dužnosnika (»Narodne novine« broj 101/98., 135/98., 105/99., 25/00., 73/00., 131/00., 30/01., 59/01., 114/01., 153/02., 154/02., 163/03., 16/04., 30"
+    },
+    {
+      "lead_number": 142,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/60/1168",
+      "source_sha256": "49a8a2fbb05416bc93c5f98557d63941202f6fc463a7ffcc8f0016909a3ad730",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provision_and_nonstatutory_instrument",
+      "operative_text_sha256": "1135d7dcc8721ddd293ca030e49316544c241044bff1c809646ae93e2734cdf3",
+      "evidence_excerpt": "snosti s Ustavom te se ukida članak 25. Zakona o izmjenama i dopunama Zakona o znanstvenoj djelatnosti i visokom obrazovanju (»Narodne novine« broj 94/13.). II. Pokreće se postupak za ocjenu suglasnosti s Ustavom i zakonom te se"
+    },
+    {
+      "lead_number": 143,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/104/2036",
+      "source_sha256": "b0e43b570a6b9dabbf4fdaef5cb74b9d61130164e56745db8ff8bece8e433944",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "bb33083567a780a57865245bceaab6a50624c15912e1242bfd8b1daaa2ce46f3",
+      "evidence_excerpt": "ne« broj 19/15.) te se ukidaju odredbe ili dijelovi odredaba tog zakona, kako slijedi: 1) u članku 8., kojim se izmijenio i dopunio članak 9. Zakona o izborima zastupnika u Hrvatski sabor (»Narodne novine« broj 116/99., 109/00., 5"
+    },
+    {
+      "lead_number": 144,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/138/2598",
+      "source_sha256": "538982e9e2948ab6a299c612978d192a5b9bd1ea2f7eb5516b40086c8146ea4a",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "bd0420af160134120a17e6e34567e7a6efb5ec79efb8403a1013b97f0754d98b",
+      "evidence_excerpt": "snosti s Ustavom te se ukida članak 2. Zakona o izmjenama i dopunama Zakona o državnim službenicima (»Narodne novine« broj 34/12.) u dijelu kojim je Zakon o državnim službenicima (»Narodne novine« broj 92/05., 107/07., 27/08., 3"
+    },
+    {
+      "lead_number": 145,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/21/599",
+      "source_sha256": "84bafc943aa36265902ec1a753485f859ffbb554b745d966ee6e517741409831",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "3c2382f02556840678003adb33cd22a2f028f8be6f2194d53c6b1a9ba8e12968",
+      "evidence_excerpt": "snosti s Ustavom te se ukida članak 30. stavak 4. Zakona o lovstvu (»Narodne novine« broj 140/05., 75/09. i 14/14.) u dijelu koji glasi: »ako u proteklom razdoblju nisu podneseni optužni prijedlozi za prekršaje iz članka 96. sta"
+    },
+    {
+      "lead_number": 146,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/41/1091",
+      "source_sha256": "12cf03fbfe516c4dfc97424f62edc5723bec2e43541d37022e7ef084027336bd",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "9ff7a4b7f1cfeb32be0884fc225635a910a6f4616bf996f504463ce81491d1be",
+      "evidence_excerpt": "snosti s Ustavom te se ukida članak 39. stavak 2. Zakona o lovstvu (»Narodne novine« broj 140/05., 75/09., 14/14. i 21/16.) u dijelu koji glasi: »ako u proteklom razdoblju nisu podneseni optužni prijedlozi za prekršaje iz članka"
+    },
+    {
+      "lead_number": 147,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/52/1386",
+      "source_sha256": "fa0712fa18d1cbdfc96739a98ec78c8d0ffeb0827c307a1926a8c36d9b58b647",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "4d06e9d5a7b6e89c1ea92408cf7b7896c00242931a2d352d4c8f272b99d098b1",
+      "evidence_excerpt": "I. Ukida se članak 13. stavak 2. Zakona o izmjenama i dopunama Zakona o potrošačkom kreditiranju (»Narodne novine« broj 143/13. i 147/13.) u dijelu koji glasi: »najkasnije do 1. siječnja 2014.«. II. Na temelju č"
+    },
+    {
+      "lead_number": 148,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/67/1634",
+      "source_sha256": "b2921cf9cc9db67f08d553bd0e65fa4a6158a5994c5cafd379581f979f7e0cb5",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "820d3b6bff4c556528c349021e68ac676525c6c9774c82f69c0479719683d14a",
+      "evidence_excerpt": "asnosti s Ustavom i ukida se članak 83. stavci 3. i 4. Zakona o lovstvu (»Narodne novine« broj 140/05., 75/09., 14/14., 21/16. i 41/16.). II. Članak 83. stavci 3. i 4. Zakona o lovstvu (»Narodne novine« broj 140/05., 75/09., 14/"
+    },
+    {
+      "lead_number": 149,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/94/2008",
+      "source_sha256": "e363090cdc98619e2cb48a9590ffb5184cc60db14dedcc19fad5f74419093f3c",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "5ca13406873e66d1fdcce5591c465fbc870926d9fd15f9d99f03fc77cc769a54",
+      "evidence_excerpt": "epublike Hrvatske i ukida se članak 79. Zakona o upravnim sporovima (»Narodne novine« broj 20/10., 143/12. i 152/14.). II. Članak 79. Zakona o upravnim sporovima (»Narodne novine« broj 20/10., 143/12. i 152/14.) prestaje važiti "
+    },
+    {
+      "lead_number": 150,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/100/2155",
+      "source_sha256": "7c5e4f5522d6ff69f923f98ebf64edd81400a720f8bd27652f9efb083402982b",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "9908118abe69ef6550b6e6627a7c89b7d3c47cc23eac5d9126ca6791764de4c4",
+      "evidence_excerpt": "snosti s Ustavom te se ukida članak 9. Zakona o izmjenama i dopunama Zakona o referendumu i drugim oblicima osobnog sudjelovanja u obavljanju državne vlasti i lokalne i područne (regionalne) samouprave (»Narodne novine« broj 92/"
+    },
+    {
+      "lead_number": 151,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/89/2103",
+      "source_sha256": "ead12354e1b96e9c5f4800cd11895552006bf7636e70352d81cd8fc896a11701",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "f1bdf0c23b71526fee880e50b77367152f06eceb25c361a1db78cc820c3504cb",
+      "evidence_excerpt": "snosti s Ustavom te se ukida članak 15. stavak 5. Zakona o grobljima (»Narodne novine« broj 19/98. i 50/12.), u dijelu koji glasi: »pa, stoga, ako se uz ustupanje grobnog mjesta prodaje ili na drugi način prenosi vlasništvo opre"
+    },
+    {
+      "lead_number": 152,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/89/2104",
+      "source_sha256": "a4f2da40445eecc784f5144eda83ec8c9c8e1c5fbac93ec9bcab11e049e6d73d",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "8b22cbf103a8420195d4bf2fcfa22f5dc702cadd9356b6e0921b19f82dc29858",
+      "evidence_excerpt": " zakona s Ustavom i ukidaju se članci 19. stavak 1. i 26. Zakona o upravljanju i raspolaganju imovinom u vlasništvu Republike Hrvatske (»Narodne novine« broj 94/13. i 18/16.), u dijelovima koji glase: »komunalne naknade«. i RJEŠEN"
+    },
+    {
+      "lead_number": 153,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/18/389",
+      "source_sha256": "a395f8a83b79caab8d0fdfca521c7a4babac4e81e2754f1c6d69e291917b0afd",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "b47ce33249ef01f841ca4a8f4e3b45032d7e78b680ea096e3d8f6b071ae851fa",
+      "evidence_excerpt": "snosti s Ustavom te se ukidaju članak 103., članak 126.a i članak 129. stavak 5. Zakona o mirovinskom osiguranju (»Narodne novine« broj 157/13., 151/14., 33/15., 93/15. i 120/16.). II. Članak 103., članak 126.a i članak 129. stava"
+    },
+    {
+      "lead_number": 154,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/110/2138",
+      "source_sha256": "becdf782fe85bce5963070664813d4867961e365aa9fde1d3929e2e9873d9a31",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "45eba87bf98b644b27a673f399093f7098cc051b624f1b2696a7b5c58236a322",
+      "evidence_excerpt": "I. Ukida se članak 92. stavak 5. Zakona o komunalnom gospodarstvu (»Narodne novine« broj 68/18.). II. Odbijaju se zahtjevi za ocjenu suglasnosti s Ustavom članka 77. stavka 4. Zakona o komunalnom gospodarstvu (»",
+      "confirmed_provision_target": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/68/1393",
+        "title": "Zakon o komunalnom gospodarstvu"
+      }
+    },
+    {
+      "lead_number": 155,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/73/1572",
+      "source_sha256": "bae90558dd117accd685a3dcfeaa276bc93447202570bdf91d4f9801fbce0dd9",
+      "whole_statute_membership_change": false,
+      "scope": "statutory_provisions_only",
+      "operative_text_sha256": "995fa1b6b440398f849bd39bdd5d08c69595f696bf2e93fe277832284142cc00",
+      "evidence_excerpt": "I. Ukida se članak 2. stavak 3. Zakona o dopuni Zakona o sanaciji javnih ustanova (»Narodne novine» broj 27/16.) u dijelu koji glasi: »uz prethodnu suglasnost ministra nadležnog za zdravstvo» i članak 2. stavak "
+    },
+    {
+      "lead_number": 156,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/119/2337",
+      "source_sha256": "c997cda13d4a7cc542911beefe840670abc77543351903cb357a6dbd117c9399",
+      "whole_statute_membership_change": false,
+      "scope": "parliamentary_standing_orders_provision",
+      "operative_text_sha256": "9f1ceef0b9a622a8168a44f21e09ad8b77b03e7fa82ae9455984e07108845f7f",
+      "evidence_excerpt": "I. Ukida se članak 293.a Poslovnika Hrvatskog sabora (»Narodne novine« broj 81/13., 113/16., 69/17., 29/18. i 53/20.). II. Ova odluka objavit će se u »Narodnim novinama«."
+    },
+    {
+      "lead_number": 157,
+      "court_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "source_sha256": "f5501b01f8734de75566d163608f055e5ebfd4fbca9c378bb9f1b33b429d1232",
+      "whole_statute_membership_change": false,
+      "scope": "parliamentary_standing_orders_provision",
+      "operative_text_sha256": "e375af18ec26835964728acd73a10b191c2dde010c079229a3f227e1d2f1a1ed",
+      "evidence_excerpt": "snosti s Ustavom te se ukidaju sljedeće odredbe Poslovnika Hrvatskog sabora (»Narodne novine« broj 81/13., 113/16., 69/17., 29/18., 53/20., 119/20. i 123/20.): – članak 62. alineja 7. u dijelu koji glasi: »zakona ili«, – članak 15"
+    }
+  ]
+}

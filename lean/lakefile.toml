@@ -1,0 +1,6 @@
+name = "lean-croatian-law"
+version = "0.1.0"
+defaultTargets = ["CroatianLaw"]
+
+[[lean_lib]]
+name = "CroatianLaw"

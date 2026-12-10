@@ -1,0 +1,157 @@
+{
+  "2584629": {
+    "classification": "register_only",
+    "edition": [
+      1995,
+      7
+    ],
+    "evidence": "The government's domestic record identifies the Second Optional Protocol and commencement on 29 June 1995. The official correction explicitly identifies NN-MU no. 7 of 21 June 1995. The separately indexed first Optional Protocol in item 37 has a different date and subject.",
+    "source": "https://narodne-novine.nn.hr/clanci/medunarodni/1995_11_11_60.html",
+    "source_file": "texts/1995_11_11_60.html",
+    "sha256": "c390b1be4960a3d0bc736517b908d6da3956a215b2d1f398bd89549ec3a6d675"
+  },
+  "2585070": {
+    "classification": "matched",
+    "edition": [
+      1997,
+      8
+    ],
+    "gazette_url": "https://narodne-novine.nn.hr/clanci/medunarodni/1997_06_8_45.html",
+    "evidence": "The government file identifies item 45. The coastal-forest loan and project agreement, Croatia, Croatian Forests and IBRD all appear in the gazette promulgation; the printed introductory formula starts with Ugovor.",
+    "source": "https://narodne-novine.nn.hr/clanci/medunarodni/1997_06_8_45.html",
+    "source_file": "texts/1997_06_8_45.html",
+    "sha256": "2a5206a0e9ab6cffe05892598ff608f38965f3a62ed02dc0ba57947cda903719"
+  },
+  "2585680": {
+    "classification": "register_only",
+    "edition": [
+      1999,
+      2
+    ],
+    "evidence": "The Finance Ministry's 1998 yearbook identifies the ratification law, the international lender IBRD and NN-MU 2/1999 on printed page 63, footnotes 12 and 16. The similar 1997 act involved EBRD.",
+    "source": "https://mfin.gov.hr/UserDocsImages/dokumenti/publikacije/Godisnjak1998.pdf",
+    "source_page": 64,
+    "source_file": "register-evidence/2585680.pdf",
+    "sha256": "c992e5f37b40afc9a77c5e2f697be8bc2534d423d2e3510d0398be77f1652c11"
+  },
+  "2585795": {
+    "classification": "register_only",
+    "edition": [
+      1999,
+      8
+    ],
+    "evidence": "The official programme-execution explanatory document lists the complete private-sector technical assistance ratification law and NN-MU 8/1999 on PDF page 181.",
+    "source": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/11_OBRAZLOZENJE_IZVRSENJA_PROGRAMA.pdf",
+    "source_page": 181,
+    "source_file": "register-evidence/2585795.pdf",
+    "sha256": "3c19ba2a53473ee2330b67f2f29c10a8e179997d536ea798bc966e61a2132e44"
+  },
+  "2585869": {
+    "classification": "matched",
+    "edition": [
+      1999,
+      12
+    ],
+    "gazette_url": "https://narodne-novine.nn.hr/clanci/medunarodni/1999_10_12_200.html",
+    "evidence": "The official titles identify the same Croatia–Benelux readmission treaty, all parties and the same issue. The catalogue uses Vlade and the printed edition vlada for the Benelux governments.",
+    "source": "https://narodne-novine.nn.hr/clanci/medunarodni/1999_10_12_200.html",
+    "source_file": "texts/1999_10_12_200.html",
+    "sha256": "67b9ebe15243ff1ae2a1bdfb1ec503ac80745d035710b1e8bca00ffd4bd7f380"
+  },
+  "2586638": {
+    "classification": "matched",
+    "edition": [
+      2002,
+      14
+    ],
+    "gazette_url": "https://narodne-novine.nn.hr/clanci/medunarodni/2002_11_14_162.html",
+    "evidence": "The official correction NN-MU 11/2004 item 121 explicitly identifies NN-MU 14/2002 and replaces krijumčarenja with trgovanja in the statute title. The registered wording reflects that correction.",
+    "source": "https://narodne-novine.nn.hr/clanci/medunarodni/2004_12_11_121.html",
+    "source_file": "texts/2004_12_11_121.html",
+    "sha256": "7bbedc19ea8e26af20e601773cdc67cc2e8b54c13a9df60dd3d19a65584b5d2f"
+  },
+  "2587541": {
+    "classification": "matched",
+    "edition": [
+      2006,
+      11
+    ],
+    "gazette_url": "https://narodne-novine.nn.hr/clanci/medunarodni/2006_12_11_139.html",
+    "evidence": "The parent links the exact gazette item. The complete promulgated and registered titles differ only in the inflection Protokol/Protokola.",
+    "source": "https://narodne-novine.nn.hr/clanci/medunarodni/2006_12_11_139.html",
+    "source_file": "texts/2006_12_11_139.html",
+    "sha256": "1a9156f0ac35e4ba45305c3fce4ea17dd2e2e06b6fd57f6cbe815b6f2544717b"
+  },
+  "2587594": {
+    "classification": "matched",
+    "edition": [
+      2007,
+      2
+    ],
+    "gazette_url": "https://narodne-novine.nn.hr/clanci/medunarodni/2007_02_2_27.html",
+    "evidence": "The parent links the exact gazette item. The project-specific title in the presidential promulgation and the register differ only in the spelling usuglašenog/usaglašenog. The annual gazette heading is truncated.",
+    "source": "https://narodne-novine.nn.hr/clanci/medunarodni/2007_02_2_27.html",
+    "source_file": "texts/2007_02_2_27.html",
+    "sha256": "d50673d675b3de1e1d62b2c87c3965bea8b62d6fe90164cb70a582c9016e2858"
+  },
+  "2587596": {
+    "classification": "matched",
+    "edition": [
+      2007,
+      2
+    ],
+    "gazette_url": "https://narodne-novine.nn.hr/clanci/medunarodni/2007_02_2_25.html",
+    "evidence": "The parent links the exact gazette item. The project-specific title in the presidential promulgation and the register differ only in the spelling usuglašenog/usaglašenog. The annual gazette heading is truncated.",
+    "source": "https://narodne-novine.nn.hr/clanci/medunarodni/2007_02_2_25.html",
+    "source_file": "texts/2007_02_2_25.html",
+    "sha256": "7741b452ff68fadc8e476a7c000991604ee46865f4829f884bf038f76faadb7b"
+  },
+  "2587598": {
+    "classification": "matched",
+    "edition": [
+      2007,
+      2
+    ],
+    "gazette_url": "https://narodne-novine.nn.hr/clanci/medunarodni/2007_02_2_26.html",
+    "evidence": "The parent links the exact gazette item. The project-specific title in the presidential promulgation and the register differ only in the spelling usuglašenog/usaglašenog. The annual gazette heading is truncated.",
+    "source": "https://narodne-novine.nn.hr/clanci/medunarodni/2007_02_2_26.html",
+    "source_file": "texts/2007_02_2_26.html",
+    "sha256": "f3ef0d467f7c16aee609db5e4239f67eb2183f8e0627bf1294a605c978549dc6"
+  },
+  "2587997": {
+    "classification": "matched",
+    "edition": [
+      2008,
+      7
+    ],
+    "gazette_url": "https://narodne-novine.nn.hr/clanci/medunarodni/2008_11_7_110.html",
+    "evidence": "The promulgation identifies the Croatian and French governments, police cooperation and the same issue. The catalogue reverses the order of the words Francuske Republike in the name of the French Republic.",
+    "source": "https://narodne-novine.nn.hr/clanci/medunarodni/2008_11_7_110.html",
+    "source_file": "texts/2008_11_7_110.html",
+    "sha256": "cf83462e4a1bbfd016cb71ad681ce65dfbc7afc558756eb7e51aeeac3248b620"
+  },
+  "2588386": {
+    "classification": "matched",
+    "edition": [
+      2010,
+      3
+    ],
+    "gazette_url": "https://narodne-novine.nn.hr/clanci/medunarodni/2010_05_3_48.html",
+    "evidence": "The catalogue links item 48 itself. The promulgation lists the same Croatian and Bosnian parties and the three agreements on reciprocal enforcement of criminal judgments. The catalogue repeats a phrase about amendments within the middle agreement title.",
+    "source": "https://narodne-novine.nn.hr/clanci/medunarodni/2010_05_3_48.html",
+    "source_file": "texts/2010_05_3_48.html",
+    "sha256": "8b9d8208f58be2b448b0daa82e893533c81d6c09e43449c29e6eb0d50d3a3020"
+  },
+  "2588826": {
+    "classification": "matched",
+    "edition": [
+      2012,
+      4
+    ],
+    "gazette_url": "https://narodne-novine.nn.hr/clanci/medunarodni/2012_05_4_45.html",
+    "evidence": "The catalogue links item 45 itself. The printed law and long-form register title name the common transit convention, exchange of letters, the six states and the joint committee decisions. The gazette search truncates the title. The original article index links article 7 directly to the closing issue page.",
+    "source": "https://narodne-novine.nn.hr/clanci/medunarodni/2012_05_4_45.html",
+    "source_file": "texts/2012_05_4_45.html",
+    "sha256": "34026c35f8fed28d61820a20a394eef9097a46e8dd50277b4c52b192fcf3db07"
+  }
+}

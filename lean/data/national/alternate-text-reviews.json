@@ -1,0 +1,22 @@
+{
+  "https://narodne-novine.nn.hr/eli/sluzbeni/1990/18/344": {
+    "status": "government_archived_gazette_html",
+    "source": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/18315/www.nn.hr/clanci/sluzbeno/1990/0344.htm",
+    "cache_file": "1990-18-344-government.html",
+    "sha256": "febeab16898c79c2e98506bec02351d066a293e739ee723b86b50a9aa7a145c2",
+    "locator": "Promulgation and Articles 1–9. Article 1 concerns 1990 revenues."
+  },
+  "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/2001": {
+    "status": "official_gazette_supplement_html",
+    "source": "https://narodne-novine.nn.hr/clanci/sluzbeni/dodatni/360956.htm",
+    "cache_file": "1991-53-2001-annex.html",
+    "sha256": "ff99a4481693ec15797035b8d776b9f6d4c1052b58e24549b1277f7e2f00d296",
+    "locator": "NN 53B/1991. The gazette landing page links to the text, including Articles 1–10 and the customs tariff."
+  },
+  "https://narodne-novine.nn.hr/eli/sluzbeni/1993/91/2291": {
+    "status": "full_text_in_other_gazette_record",
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/118/1771/1",
+    "sha256": "28682bc25b2c2bba6e896dfe3b1cae624ca4d75cde4d6c7056a327f1af9b368e",
+    "locator": "Gazette record for the NN 91A/1993 supplement of 11 October. The earlier landing page directs readers to this special issue."
+  }
+}

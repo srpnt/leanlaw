@@ -1,0 +1,245 @@
+{
+  "publications": [
+    {
+      "id": "2019-17-356",
+      "title": "Zakon o knjižnicama i knjižničnoj djelatnosti",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356",
+      "kind": "act",
+      "article_count": 55,
+      "findings": [
+        {
+          "id": "hr-2019-17-356-6-2-a",
+          "source": {
+            "article": "6",
+            "paragraph": "2"
+          },
+          "target": {
+            "article": "12",
+            "paragraph": "2"
+          },
+          "status": "present"
+        }
+      ]
+    },
+    {
+      "id": "2019-98-1945",
+      "title": "Zakon o izmjenama Zakona o knjižnicama i knjižničnoj djelatnosti",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/98/1945",
+      "kind": "amendment",
+      "article_count": 3,
+      "findings": []
+    },
+    {
+      "id": "2022-46-572",
+      "title": "Zakon o zaštiti prijavitelja nepravilnosti",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572",
+      "kind": "act",
+      "article_count": 45,
+      "findings": [
+        {
+          "id": "hr-2022-46-572-10-2-a",
+          "source": {
+            "article": "10",
+            "paragraph": "2"
+          },
+          "target": {
+            "article": "10",
+            "paragraph": "1"
+          },
+          "status": "present"
+        }
+      ]
+    },
+    {
+      "id": "2022-114-1721",
+      "title": "Zakon o izmjenama Zakona o knjižnicama i knjižničnoj djelatnosti",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/114/1721",
+      "kind": "amendment",
+      "article_count": 3,
+      "findings": []
+    },
+    {
+      "id": "2024-14-254",
+      "title": "Zakon o kibernetičkoj sigurnosti",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254",
+      "kind": "act",
+      "article_count": 116,
+      "findings": [
+        {
+          "id": "hr-2024-14-254-8-2-a",
+          "source": {
+            "article": "8",
+            "paragraph": "2"
+          },
+          "target": {
+            "article": "8",
+            "paragraph": "1"
+          },
+          "status": "present"
+        }
+      ]
+    },
+    {
+      "id": "2024-36-564",
+      "title": "Zakon o upravnim sporovima",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/564",
+      "kind": "act",
+      "article_count": 172,
+      "findings": []
+    },
+    {
+      "id": "2024-36-565",
+      "title": "Zakon o dostavi sudskih pismena",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/565",
+      "kind": "act",
+      "article_count": 22,
+      "findings": []
+    },
+    {
+      "id": "2024-36-566",
+      "title": "Zakon o načinu izvršenja presuda Europskog suda za ljudska prava u skupini predmeta Statileo protiv Hrvatske (broj zahtjeva: 12027/10 i dr.) i Odluke Ustavnog suda Republike Hrvatske broj: U-I-3242/2018 i dr.",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/566",
+      "kind": "act",
+      "article_count": 62,
+      "findings": []
+    },
+    {
+      "id": "2024-36-567",
+      "title": "Zakon o lobiranju",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567",
+      "kind": "act",
+      "article_count": 30,
+      "findings": [
+        {
+          "id": "hr-2024-36-567-9-1-a",
+          "source": {
+            "article": "9",
+            "paragraph": "1"
+          },
+          "target": {
+            "article": "8",
+            "paragraph": null
+          },
+          "status": "present"
+        }
+      ]
+    },
+    {
+      "id": "2024-36-568",
+      "title": "Zakon o izmjenama i dopunama Zakona o sudovima",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/568",
+      "kind": "amendment",
+      "article_count": 30,
+      "findings": []
+    },
+    {
+      "id": "2024-36-569",
+      "title": "Zakon o izmjenama i dopunama Zakona o kaznenom postupku",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/569",
+      "kind": "amendment",
+      "article_count": 30,
+      "findings": []
+    },
+    {
+      "id": "2024-36-570",
+      "title": "Zakon o izmjenama i dopunama Kaznenog zakona",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/570",
+      "kind": "amendment",
+      "article_count": 35,
+      "findings": []
+    },
+    {
+      "id": "2024-36-571",
+      "title": "Zakon o izmjenama i dopunama Zakona o zaštiti od nasilja u obitelji",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/571",
+      "kind": "amendment",
+      "article_count": 10,
+      "findings": []
+    },
+    {
+      "id": "2024-36-572",
+      "title": "Zakon o izmjenama i dopunama Zakona o sprječavanju sukoba interesa",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/572",
+      "kind": "amendment",
+      "article_count": 11,
+      "findings": []
+    },
+    {
+      "id": "2024-36-573",
+      "title": "Zakon o izmjenama i dopunama Zakona o arhivskom gradivu i arhivima",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/573",
+      "kind": "amendment",
+      "article_count": 14,
+      "findings": []
+    },
+    {
+      "id": "2024-36-574",
+      "title": "Zakon o izmjenama i dopunama Zakona o muzejima",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/574",
+      "kind": "amendment",
+      "article_count": 11,
+      "findings": []
+    },
+    {
+      "id": "2024-36-575",
+      "title": "Zakon o izmjenama i dopunama Zakona o knjižnicama i knjižničnoj djelatnosti",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/575",
+      "kind": "amendment",
+      "article_count": 13,
+      "findings": []
+    },
+    {
+      "id": "2024-36-576",
+      "title": "Zakon o izmjenama i dopunama Zakona o šumama",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/576",
+      "kind": "amendment",
+      "article_count": 42,
+      "findings": []
+    },
+    {
+      "id": "2024-36-577",
+      "title": "Zakon o izmjenama i dopuni Zakona o financiranju vodnoga gospodarstva",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/577",
+      "kind": "amendment",
+      "article_count": 8,
+      "findings": []
+    },
+    {
+      "id": "2024-36-578",
+      "title": "Zakon o izmjenama i dopunama Zakona o carinskoj službi",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/578",
+      "kind": "amendment",
+      "article_count": 17,
+      "findings": []
+    },
+    {
+      "id": "2024-36-579",
+      "title": "Zakon o izmjenama i dopunama Zakona o zdravstvenoj zaštiti",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/579",
+      "kind": "amendment",
+      "article_count": 14,
+      "findings": []
+    },
+    {
+      "id": "2024-152-2502",
+      "title": "Zakon o upravljanju i održavanju zgrada",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502",
+      "kind": "act",
+      "article_count": 69,
+      "findings": [
+        {
+          "id": "hr-2024-152-2502-6-2-a",
+          "source": {
+            "article": "6",
+            "paragraph": "2"
+          },
+          "target": {
+            "article": "6",
+            "paragraph": "1"
+          },
+          "status": "present"
+        }
+      ]
+    }
+  ]
+}

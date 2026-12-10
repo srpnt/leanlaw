@@ -1,0 +1,25 @@
+name: Ispravak / Corpus correction
+description: Ispravak upute, statusa propisa ili prijepisa. Report a citation, statute-status or transcription issue.
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Zapis i odredba / Record and provision
+      description: Navedite oznaku pojave ili naslov zakona, broj NN i odredbu. Give the occurrence ID or the act title, gazette issue and provision.
+      placeholder: NN 121/2017, čl. 169. st. 2.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Izvori / Sources
+      description: Povežite službenu objavu i navedite članak, stavak ili stranicu. Link the official publication and identify the article, paragraph or printed page.
+    validations:
+      required: true
+  - type: textarea
+    id: finding
+    attributes:
+      label: Predloženi ispravak / Proposed correction
+      description: Što piše u zapisu, a što proizlazi iz izvora? Za promjenu kroz vrijeme navedite datum ili prijelaznu odredbu ako su poznati. Describe the recorded result and the evidence for your reading. Include relevant dates or transitional provisions if known.
+    validations:
+      required: true

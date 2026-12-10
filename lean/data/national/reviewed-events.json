@@ -1,0 +1,80 @@
+[
+  {
+    "id": "2614258",
+    "status": "excluded_repealed",
+    "date": "2022-01-01",
+    "note": "The 2021 Seeds Act repeals the act first published in NN 140/2005. Article 92 sets the commencement date.",
+    "locator": "Arts. 91–92",
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/110/1926"
+  },
+  {
+    "id": "2630861",
+    "status": "excluded_repealed",
+    "date": "2024-12-05",
+    "note": "The replacement payment-services implementing act repeals NN 50/2016 on commencement. Article 16 preserves the old rules for pending proceedings.",
+    "locator": "Arts. 16–18",
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/136/2241"
+  },
+  {
+    "id": "2624994",
+    "status": "excluded_expired",
+    "date": "2014-12-31",
+    "note": "The Constitutional Court explicitly records the expiry of the 2012 temporary public-service payments law.",
+    "locator": "Reasons 1.1 and 51",
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/41/841"
+  },
+  {
+    "id": "2605620",
+    "status": "partial_application_supported",
+    "note": "Article 573 preserves Chapter XXX of the 1997 act, on compensation for wrongful conviction or detention, pending special legislation. The Zagreb County Court applied the chapter on 18 December 2025 in Gž-2930/2025-3 and reported that the special legislation had not been enacted. No 2026 standalone statute in the annual base-act audit has that subject.",
+    "locator": "Art. 573 and catalogue notes",
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/152/4149",
+    "additional_sources": [
+      "https://www.zakon.hr/c/sudska-praksa/1344131/gz-2930-2025-3---zupanijski-sud-u-zagrebu",
+      "https://sudovi.hr/sites/default/files/users/user739/Zakon%20_%20novcanoj_naknadi_zrtvama_kaznenih_djela.pdf"
+    ]
+  },
+  {
+    "id": "2612714",
+    "status": "repealed_with_transitional_application",
+    "date": "2008-06-17",
+    "note": "The 2004 code ceased on 17 June 2008 subject to the express exception for driving bans and points for offences committed through 31 December 2007. Article 308 handles points already imposed. Under article 286(4) of the successor as published, the two-year erasure period runs from the final judgment. The text identifies the saved cohort of cases without establishing whether any individual proceeding remained open in 2026.",
+    "locator": "Arts. 286(4), 308–310",
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/67/2224"
+  },
+  {
+    "id": "2600615",
+    "status": "published_partial_cessation_clause",
+    "date": "1995-07-29",
+    "note": "The 1995 act ended application of the 1981 act to schools and other education bodies, expressly excepting higher education. The 2011 act repealed the 1995 act and again excluded higher education from its own inspection scope. The 1981 act's government record identifies the higher-education limitation.",
+    "locator": "1995 Arts. 38–39 and 2011 Arts. 2(2), 49",
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/50/1020",
+    "additional_sources": ["https://narodne-novine.nn.hr/eli/sluzbeni/2011/61/1351"]
+  },
+  {
+    "id": "2602072",
+    "status": "partial_application_supported",
+    "note": "The education ministry applies article 48.e of the 1992 Act to dormitory admission in the 2026/27 school year. The 2021 Civilian Homeland War Victims Act, articles 91–92, governs pending claims and conversion of certain existing entitlements. NN 86/1992 is the consolidated edition of NN 33/1992.",
+    "locator": "2026/27 admission decision, heading on additional admission points, clause citing article 48.e",
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/68/822",
+    "additional_sources": ["https://narodne-novine.nn.hr/eli/sluzbeni/2021/84/1555", "https://narodne-novine.nn.hr/eli/sluzbeni/1992/86/2229"]
+  },
+  {
+    "id": "2629250",
+    "status": "payment_measure_confined_to_2015",
+    "note": "This four-article statute withheld holiday and Christmas payments for 2015. Article 3 links the labour-law exception exclusively to those payments. The measure cannot withhold a 2026 payment. The text gives no general repeal date and any claim about 2015 remains fact-specific.",
+    "locator": "Arts. 1–4",
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/36/734"
+  },
+  {
+    "id": "2607913",
+    "status": "excluded_repealed",
+    "locator": "Article 95, item 4; FINA GPR card documentation",
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/83/2020",
+    "additional_sources": [
+      "https://carina.gov.hr/vijesti/prestanak-vazenja-propisa-u-podrucju-posebnih-poreza/630",
+      "https://info.fina.hr/javne-usluge-za-poslovne-subjekte/ostale-usluge/plavi-dizel/informacije-o-gpr-kartici"
+    ],
+    "note": "The 2009 Excise Act repeals NN 55/2000, preserving two provisions only until the designated fuel-card system is established. FINA documents that it issues these cards under a 2010 decision. The saving condition had ended by the cutoff."
+  }
+]

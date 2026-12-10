@@ -1,0 +1,349 @@
+eli	article	paragraph	block	start	end	reason	occurrence_id
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	20	6	6	47	79	compound_or_range	nn-2019-17-356-a20-b6-c47
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	29	4	4	33	76	compound_or_range	nn-2019-17-356-a29-b4-c33
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	32		1	144	164	owner_unspecified	nn-2019-17-356-a32-b1-c144
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	42	5	5	32	60	compound_or_range	nn-2019-17-356-a42-b5-c32
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	45	1	1	196	252	compound_or_range	nn-2019-17-356-a45-b1-c196
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	46	1	5	90	129	compound_or_range	nn-2019-17-356-a46-b5-c90
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	49	1	1	57	65	named_instrument_or_gazette_marker	nn-2019-17-356-a49-b1-c57
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	49	1	1	80	100	named_instrument_or_gazette_marker	nn-2019-17-356-a49-b1-c80
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	50	1	1	119	230	compound_or_range	nn-2019-17-356-a50-b1-c119
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	50	2	2	118	164	subdivision_outside_index	nn-2019-17-356-a50-b2-c118
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	50	2	2	296	342	subdivision_outside_index	nn-2019-17-356-a50-b2-c296
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	50	3	3	36	64	compound_or_range	nn-2019-17-356-a50-b3-c36
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	50	3	4	57	77	named_instrument_or_gazette_marker	nn-2019-17-356-a50-b4-c57
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	50	3	5	57	77	named_instrument_or_gazette_marker	nn-2019-17-356-a50-b5-c57
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	50	3	6	35	55	named_instrument_or_gazette_marker	nn-2019-17-356-a50-b6-c35
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	50	3	9	84	104	named_instrument_or_gazette_marker	nn-2019-17-356-a50-b9-c84
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	50	3	10	69	89	named_instrument_or_gazette_marker	nn-2019-17-356-a50-b10-c69
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	50	3	11	51	71	named_instrument_or_gazette_marker	nn-2019-17-356-a50-b11-c51
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	50	3	12	41	61	named_instrument_or_gazette_marker	nn-2019-17-356-a50-b12-c41
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	51	1	1	71	91	other_instrument	nn-2019-17-356-a51-b1-c71
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	51	1	1	92	100	named_instrument_or_gazette_marker	nn-2019-17-356-a51-b1-c92
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	51	1	1	115	135	named_instrument_or_gazette_marker	nn-2019-17-356-a51-b1-c115
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	53		1	94	102	named_instrument_or_gazette_marker	nn-2019-17-356-a53-b1-c94
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	53		1	117	137	named_instrument_or_gazette_marker	nn-2019-17-356-a53-b1-c117
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	54		1	53	60	named_instrument_or_gazette_marker	nn-2019-17-356-a54-b1-c53
+https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356	54		1	75	95	named_instrument_or_gazette_marker	nn-2019-17-356-a54-b1-c75
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	2		1	50	64	named_instrument_or_gazette_marker	nn-2022-46-572-a2-b1-c50
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	4	1	2	74	83	subdivision_outside_index	nn-2022-46-572-a4-b2-c74
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	4	1	13	73	84	other_instrument	nn-2022-46-572-a4-b13-c73
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	4	1	14	59	79	other_instrument	nn-2022-46-572-a4-b14-c59
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	4	2	16	158	167	subdivision_outside_index	nn-2022-46-572-a4-b16-c158
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	5	1	1	53	63	subdivision_outside_index	nn-2022-46-572-a5-b1-c53
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	5	1	1	276	286	subdivision_outside_index	nn-2022-46-572-a5-b1-c276
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	9	2	2	15	46	subdivision_outside_index	nn-2022-46-572-a9-b2-c15
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	10	2	2	70	124	compound_or_range	nn-2022-46-572-a10-b2-c70
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	11	3	9	43	71	compound_or_range	nn-2022-46-572-a11-b9-c43
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	11	4	10	67	95	compound_or_range	nn-2022-46-572-a11-b10-c67
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	12	3	3	62	77	compound_or_range	nn-2022-46-572-a12-b3-c62
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	18	1	1	190	226	compound_or_range	nn-2022-46-572-a18-b1-c190
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	19	3	3	87	96	subdivision_outside_index	nn-2022-46-572-a19-b3-c87
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	19	3	3	108	118	subdivision_outside_index	nn-2022-46-572-a19-b3-c108
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	19	4	4	64	95	subdivision_outside_index	nn-2022-46-572-a19-b4-c64
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	20	2	10	41	84	subdivision_outside_index	nn-2022-46-572-a20-b10-c41
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	20	3	11	15	33	subdivision_outside_index	nn-2022-46-572-a20-b11-c15
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	25	1	1	404	446	subdivision_outside_index	nn-2022-46-572-a25-b1-c404
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	25	2	2	393	435	subdivision_outside_index	nn-2022-46-572-a25-b2-c393
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	26	2	3	152	194	subdivision_outside_index	nn-2022-46-572-a26-b3-c152
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	35	1	2	116	136	owner_unspecified	nn-2022-46-572-a35-b2-c116
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	35	1	3	195	224	subdivision_outside_index	nn-2022-46-572-a35-b3-c195
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	35	1	4	66	91	compound_or_range	nn-2022-46-572-a35-b4-c66
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	35	1	5	69	98	subdivision_outside_index	nn-2022-46-572-a35-b5-c69
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	35	1	6	57	77	owner_unspecified	nn-2022-46-572-a35-b6-c57
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	35	1	6	140	160	owner_unspecified	nn-2022-46-572-a35-b6-c140
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	35	1	7	82	92	owner_unspecified	nn-2022-46-572-a35-b7-c82
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	35	1	7	94	123	subdivision_outside_index	nn-2022-46-572-a35-b7-c94
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	35	1	8	62	91	subdivision_outside_index	nn-2022-46-572-a35-b8-c62
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	36	1	2	64	83	owner_unspecified	nn-2022-46-572-a36-b2-c64
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	36	1	3	127	146	owner_unspecified	nn-2022-46-572-a36-b3-c127
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	36	1	4	219	248	compound_or_range	nn-2022-46-572-a36-b4-c219
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	36	1	5	204	223	owner_unspecified	nn-2022-46-572-a36-b5-c204
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	36	1	6	137	166	subdivision_outside_index	nn-2022-46-572-a36-b6-c137
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	36	1	7	184	204	owner_unspecified	nn-2022-46-572-a36-b7-c184
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	36	4	10	20	66	compound_or_range	nn-2022-46-572-a36-b10-c20
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	37		1	211	231	owner_unspecified	nn-2022-46-572-a37-b1-c211
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	38		2	214	243	subdivision_outside_index	nn-2022-46-572-a38-b2-c214
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	38		3	211	221	owner_unspecified	nn-2022-46-572-a38-b3-c211
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	38		4	105	125	owner_unspecified	nn-2022-46-572-a38-b4-c105
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	41	5	5	165	207	subdivision_outside_index	nn-2022-46-572-a41-b5-c165
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	42	1	1	109	117	named_instrument_or_gazette_marker	nn-2022-46-572-a42-b1-c109
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	42	1	1	155	175	named_instrument_or_gazette_marker	nn-2022-46-572-a42-b1-c155
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	42	2	2	134	142	named_instrument_or_gazette_marker	nn-2022-46-572-a42-b2-c134
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	42	2	2	180	200	named_instrument_or_gazette_marker	nn-2022-46-572-a42-b2-c180
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	43		1	30	38	named_instrument_or_gazette_marker	nn-2022-46-572-a43-b1-c30
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	43		1	76	96	named_instrument_or_gazette_marker	nn-2022-46-572-a43-b1-c76
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	44		1	48	55	named_instrument_or_gazette_marker	nn-2022-46-572-a44-b1-c48
+https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/572	44		1	93	113	named_instrument_or_gazette_marker	nn-2022-46-572-a44-b1-c93
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/252	10	3	3	193	201	named_instrument_or_gazette_marker	nn-2024-14-252-a10-b3-c193
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/252	14		1	96	105	named_instrument_or_gazette_marker	nn-2024-14-252-a14-b1-c96
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/252	14		1	244	253	named_instrument_or_gazette_marker	nn-2024-14-252-a14-b1-c244
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/252	16	2	2	132	140	named_instrument_or_gazette_marker	nn-2024-14-252-a16-b2-c132
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	2		2	2	11	subdivision_outside_index	nn-2024-14-254-a2-b2-c2
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	2		2	59	81	subdivision_outside_index	nn-2024-14-254-a2-b2-c59
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	2		3	2	12	subdivision_outside_index	nn-2024-14-254-a2-b3-c2
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	2		3	56	79	subdivision_outside_index	nn-2024-14-254-a2-b3-c56
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	2		4	2	13	subdivision_outside_index	nn-2024-14-254-a2-b4-c2
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	2		4	87	111	subdivision_outside_index	nn-2024-14-254-a2-b4-c87
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	2		5	2	12	subdivision_outside_index	nn-2024-14-254-a2-b5-c2
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	2		5	124	147	subdivision_outside_index	nn-2024-14-254-a2-b5-c124
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	3		1	50	64	named_instrument_or_gazette_marker	nn-2024-14-254-a3-b1-c50
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	3		1	210	221	named_instrument_or_gazette_marker	nn-2024-14-254-a3-b1-c210
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	3		1	237	251	named_instrument_or_gazette_marker	nn-2024-14-254-a3-b1-c237
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	3		1	287	301	named_instrument_or_gazette_marker	nn-2024-14-254-a3-b1-c287
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	15	48	67	subdivision_outside_index	nn-2024-14-254-a4-b15-c48
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	15	68	79	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b15-c68
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	15	326	337	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b15-c326
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	15	455	466	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b15-c455
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	16	52	71	subdivision_outside_index	nn-2024-14-254-a4-b16-c52
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	16	72	83	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b16-c72
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	17	50	69	subdivision_outside_index	nn-2024-14-254-a4-b17-c50
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	17	70	81	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b17-c70
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	19	72	90	subdivision_outside_index	nn-2024-14-254-a4-b19-c72
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	19	91	102	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b19-c91
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	26	74	92	subdivision_outside_index	nn-2024-14-254-a4-b26-c74
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	26	93	104	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b26-c93
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	28	74	92	subdivision_outside_index	nn-2024-14-254-a4-b28-c74
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	28	93	104	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b28-c93
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	29	111	130	subdivision_outside_index	nn-2024-14-254-a4-b29-c111
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	29	131	142	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b29-c131
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	29	284	301	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b29-c284
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	29	352	363	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b29-c352
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	30	92	111	subdivision_outside_index	nn-2024-14-254-a4-b30-c92
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	30	112	123	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b30-c112
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	35	94	112	compound_or_range	nn-2024-14-254-a4-b35-c94
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	40	40	58	subdivision_outside_index	nn-2024-14-254-a4-b40-c40
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	40	59	70	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b40-c59
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	40	192	206	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b40-c192
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	40	485	496	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b40-c485
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	41	51	82	subdivision_outside_index	nn-2024-14-254-a4-b41-c51
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	41	83	94	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b41-c83
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	41	277	292	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b41-c277
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	41	380	391	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b41-c380
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	52	83	102	subdivision_outside_index	nn-2024-14-254-a4-b52-c83
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	52	103	114	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b52-c103
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	69	74	92	subdivision_outside_index	nn-2024-14-254-a4-b69-c74
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	69	93	104	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b69-c93
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	72	117	134	compound_or_range	nn-2024-14-254-a4-b72-c117
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	72	135	146	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b72-c135
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	73	82	101	subdivision_outside_index	nn-2024-14-254-a4-b73-c82
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	73	102	113	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b73-c102
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	73	246	257	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b73-c246
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	73	393	404	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b73-c393
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	76	64	83	subdivision_outside_index	nn-2024-14-254-a4-b76-c64
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	4	1	76	84	95	named_instrument_or_gazette_marker	nn-2024-14-254-a4-b76-c84
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	6	2	2	150	167	compound_or_range	nn-2024-14-254-a6-b2-c150
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	6	2	2	168	179	named_instrument_or_gazette_marker	nn-2024-14-254-a6-b2-c168
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	8	1	1	63	100	compound_or_range	nn-2024-14-254-a8-b1-c63
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	8	3	5	123	160	compound_or_range	nn-2024-14-254-a8-b5-c123
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	8	3	5	251	279	compound_or_range	nn-2024-14-254-a8-b5-c251
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	9		2	31	54	subdivision_outside_index	nn-2024-14-254-a9-b2-c31
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	10		2	31	55	subdivision_outside_index	nn-2024-14-254-a10-b2-c31
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	10		3	31	54	subdivision_outside_index	nn-2024-14-254-a10-b3-c31
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	10		3	106	141	subdivision_outside_index	nn-2024-14-254-a10-b3-c106
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	10		4	88	123	subdivision_outside_index	nn-2024-14-254-a10-b4-c88
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	10		5	170	205	subdivision_outside_index	nn-2024-14-254-a10-b5-c170
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	11		1	11	78	compound_or_range	nn-2024-14-254-a11-b1-c11
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	11		1	109	146	compound_or_range	nn-2024-14-254-a11-b1-c109
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	11		4	166	203	compound_or_range	nn-2024-14-254-a11-b4-c166
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	12	2	4	15	76	compound_or_range	nn-2024-14-254-a12-b4-c15
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	13		1	11	47	subdivision_outside_index	nn-2024-14-254-a13-b1-c11
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	14	1	1	16	53	compound_or_range	nn-2024-14-254-a14-b1-c16
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	14	4	6	111	136	subdivision_outside_index	nn-2024-14-254-a14-b6-c111
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	14	4	7	125	150	subdivision_outside_index	nn-2024-14-254-a14-b7-c125
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	15	1	3	340	379	compound_or_range	nn-2024-14-254-a15-b3-c340
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	18	1	2	110	219	compound_or_range	nn-2024-14-254-a18-b2-c110
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	18	1	2	252	289	compound_or_range	nn-2024-14-254-a18-b2-c252
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	19	4	4	132	160	compound_or_range	nn-2024-14-254-a19-b4-c132
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	20	1	1	120	157	compound_or_range	nn-2024-14-254-a20-b1-c120
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	20	1	4	51	88	compound_or_range	nn-2024-14-254-a20-b4-c51
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	20	3	8	220	228	named_instrument_or_gazette_marker	nn-2024-14-254-a20-b8-c220
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	21	1	1	269	306	compound_or_range	nn-2024-14-254-a21-b1-c269
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	21	1	2	43	80	compound_or_range	nn-2024-14-254-a21-b2-c43
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	21	1	3	100	125	subdivision_outside_index	nn-2024-14-254-a21-b3-c100
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	23	4	10	28	56	compound_or_range	nn-2024-14-254-a23-b10-c28
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	23	4	10	75	110	subdivision_outside_index	nn-2024-14-254-a23-b10-c75
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	24		1	176	247	compound_or_range	nn-2024-14-254-a24-b1-c176
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	25	2	4	368	407	compound_or_range	nn-2024-14-254-a25-b4-c368
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	30	2	12	58	93	subdivision_outside_index	nn-2024-14-254-a30-b12-c58
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	33	4	7	173	219	subdivision_outside_index	nn-2024-14-254-a33-b7-c173
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	34	2	2	207	291	compound_or_range	nn-2024-14-254-a34-b2-c207
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	34	4	4	158	204	subdivision_outside_index	nn-2024-14-254-a34-b4-c158
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	34	6	6	174	258	compound_or_range	nn-2024-14-254-a34-b6-c174
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	35	4	4	252	262	owner_unspecified	nn-2024-14-254-a35-b4-c252
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	38	3	3	72	100	compound_or_range	nn-2024-14-254-a38-b3-c72
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	41		1	501	526	subdivision_outside_index	nn-2024-14-254-a41-b1-c501
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	42	1	1	245	275	compound_or_range	nn-2024-14-254-a42-b1-c245
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	42	2	2	316	346	compound_or_range	nn-2024-14-254-a42-b2-c316
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	43	1	1	30	60	compound_or_range	nn-2024-14-254-a43-b1-c30
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	43	1	1	150	175	subdivision_outside_index	nn-2024-14-254-a43-b1-c150
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	44		1	163	194	compound_or_range	nn-2024-14-254-a44-b1-c163
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	44		1	331	361	compound_or_range	nn-2024-14-254-a44-b1-c331
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	44		1	593	623	compound_or_range	nn-2024-14-254-a44-b1-c593
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	47	1	1	66	119	compound_or_range	nn-2024-14-254-a47-b1-c66
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	48	1	1	138	168	compound_or_range	nn-2024-14-254-a48-b1-c138
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	48	5	7	195	224	compound_or_range	nn-2024-14-254-a48-b7-c195
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	49		1	176	207	compound_or_range	nn-2024-14-254-a49-b1-c176
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	50	1	3	222	247	subdivision_outside_index	nn-2024-14-254-a50-b3-c222
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	55	2	3	117	141	subdivision_outside_index	nn-2024-14-254-a55-b3-c117
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	55	2	4	67	92	subdivision_outside_index	nn-2024-14-254-a55-b4-c67
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	59	1	7	108	119	named_instrument_or_gazette_marker	nn-2024-14-254-a59-b7-c108
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	59	2	10	138	163	subdivision_outside_index	nn-2024-14-254-a59-b10-c138
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	59	3	11	72	97	subdivision_outside_index	nn-2024-14-254-a59-b11-c72
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	59	4	12	184	209	subdivision_outside_index	nn-2024-14-254-a59-b12-c184
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	60	2	4	13	48	subdivision_outside_index	nn-2024-14-254-a60-b4-c13
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	61	1	10	60	85	subdivision_outside_index	nn-2024-14-254-a61-b10-c60
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	62		2	74	198	compound_or_range	nn-2024-14-254-a62-b2-c74
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	63		1	24	59	compound_or_range	nn-2024-14-254-a63-b1-c24
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	64	4	4	101	121	other_instrument	nn-2024-14-254-a64-b4-c101
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	64	4	4	122	133	named_instrument_or_gazette_marker	nn-2024-14-254-a64-b4-c122
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	64	4	4	261	271	other_instrument	nn-2024-14-254-a64-b4-c261
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	64	4	4	272	283	named_instrument_or_gazette_marker	nn-2024-14-254-a64-b4-c272
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	66	1	8	91	121	compound_or_range	nn-2024-14-254-a66-b8-c91
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	66	3	20	21	56	subdivision_outside_index	nn-2024-14-254-a66-b20-c21
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	70	1	1	214	239	subdivision_outside_index	nn-2024-14-254-a70-b1-c214
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	70	2	2	13	59	subdivision_outside_index	nn-2024-14-254-a70-b2-c13
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	72		1	184	195	named_instrument_or_gazette_marker	nn-2024-14-254-a72-b1-c184
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	77	2	4	105	140	subdivision_outside_index	nn-2024-14-254-a77-b4-c105
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	77	3	5	82	138	compound_or_range	nn-2024-14-254-a77-b5-c82
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	77	3	5	158	193	subdivision_outside_index	nn-2024-14-254-a77-b5-c158
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	77	4	8	107	142	subdivision_outside_index	nn-2024-14-254-a77-b8-c107
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	79	2	9	41	83	compound_or_range	nn-2024-14-254-a79-b9-c41
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	79	3	10	42	77	subdivision_outside_index	nn-2024-14-254-a79-b10-c42
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	81	3	5	50	85	subdivision_outside_index	nn-2024-14-254-a81-b5-c50
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	82	3	9	87	129	compound_or_range	nn-2024-14-254-a82-b9-c87
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	84	1	2	129	139	subdivision_outside_index	nn-2024-14-254-a84-b2-c129
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	84	1	2	148	172	subdivision_outside_index	nn-2024-14-254-a84-b2-c148
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	85	1	1	63	93	compound_or_range	nn-2024-14-254-a85-b1-c63
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	85	2	10	27	62	subdivision_outside_index	nn-2024-14-254-a85-b10-c27
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	86	2	2	368	379	named_instrument_or_gazette_marker	nn-2024-14-254-a86-b2-c368
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	89	3	3	25	34	owner_unspecified	nn-2024-14-254-a89-b3-c25
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	95	2	5	22	57	subdivision_outside_index	nn-2024-14-254-a95-b5-c22
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	97	2	3	235	266	compound_or_range	nn-2024-14-254-a97-b3-c235
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	97	3	5	92	127	subdivision_outside_index	nn-2024-14-254-a97-b5-c92
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	100		1	77	131	compound_or_range	nn-2024-14-254-a100-b1-c77
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	101	1	11	117	146	compound_or_range	nn-2024-14-254-a101-b11-c117
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	101	1	13	134	163	compound_or_range	nn-2024-14-254-a101-b13-c134
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	101	3	15	47	76	compound_or_range	nn-2024-14-254-a101-b15-c47
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	102	1	11	117	146	compound_or_range	nn-2024-14-254-a102-b11-c117
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	102	3	15	47	76	compound_or_range	nn-2024-14-254-a102-b15-c47
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	103	1	2	5	42	compound_or_range	nn-2024-14-254-a103-b2-c5
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	105		1	182	190	named_instrument_or_gazette_marker	nn-2024-14-254-a105-b1-c182
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	105		1	274	294	named_instrument_or_gazette_marker	nn-2024-14-254-a105-b1-c274
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	105		1	397	417	named_instrument_or_gazette_marker	nn-2024-14-254-a105-b1-c397
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	105		1	541	580	compound_or_range	nn-2024-14-254-a105-b1-c541
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	106	1	1	314	324	other_instrument	nn-2024-14-254-a106-b1-c314
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	106	1	1	325	333	named_instrument_or_gazette_marker	nn-2024-14-254-a106-b1-c325
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	106	1	1	365	385	named_instrument_or_gazette_marker	nn-2024-14-254-a106-b1-c365
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	106	1	1	438	448	owner_unspecified	nn-2024-14-254-a106-b1-c438
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	106	2	2	166	177	named_instrument_or_gazette_marker	nn-2024-14-254-a106-b2-c166
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	106	2	2	319	336	named_instrument_or_gazette_marker	nn-2024-14-254-a106-b2-c319
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	106	2	2	342	350	named_instrument_or_gazette_marker	nn-2024-14-254-a106-b2-c342
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	106	2	2	360	371	named_instrument_or_gazette_marker	nn-2024-14-254-a106-b2-c360
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	106	2	2	563	580	named_instrument_or_gazette_marker	nn-2024-14-254-a106-b2-c563
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	106	2	2	586	606	named_instrument_or_gazette_marker	nn-2024-14-254-a106-b2-c586
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	109	1	1	38	46	named_instrument_or_gazette_marker	nn-2024-14-254-a109-b1-c38
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	109	1	1	130	150	named_instrument_or_gazette_marker	nn-2024-14-254-a109-b1-c130
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	109	2	2	38	48	other_instrument	nn-2024-14-254-a109-b2-c38
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	109	2	2	49	57	named_instrument_or_gazette_marker	nn-2024-14-254-a109-b2-c49
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	109	2	2	89	109	named_instrument_or_gazette_marker	nn-2024-14-254-a109-b2-c89
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	110	1	1	68	110	subdivision_outside_index	nn-2024-14-254-a110-b1-c68
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	110	1	1	160	202	subdivision_outside_index	nn-2024-14-254-a110-b1-c160
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	110	2	2	189	199	other_instrument	nn-2024-14-254-a110-b2-c189
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	110	2	2	200	208	named_instrument_or_gazette_marker	nn-2024-14-254-a110-b2-c200
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	110	2	2	292	312	named_instrument_or_gazette_marker	nn-2024-14-254-a110-b2-c292
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	115	1	2	2	9	named_instrument_or_gazette_marker	nn-2024-14-254-a115-b2-c2
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	115	1	2	93	113	named_instrument_or_gazette_marker	nn-2024-14-254-a115-b2-c93
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	115	1	3	2	48	compound_or_range	nn-2024-14-254-a115-b3-c2
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	115	1	3	49	57	named_instrument_or_gazette_marker	nn-2024-14-254-a115-b3-c49
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	115	1	3	86	106	named_instrument_or_gazette_marker	nn-2024-14-254-a115-b3-c86
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	115	1	4	2	12	other_instrument	nn-2024-14-254-a115-b4-c2
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	115	1	4	13	21	named_instrument_or_gazette_marker	nn-2024-14-254-a115-b4-c13
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	115	1	4	53	73	named_instrument_or_gazette_marker	nn-2024-14-254-a115-b4-c53
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	115	1	5	94	114	named_instrument_or_gazette_marker	nn-2024-14-254-a115-b5-c94
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254	115	1	6	129	149	named_instrument_or_gazette_marker	nn-2024-14-254-a115-b6-c129
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	9	3	3	18	46	compound_or_range	nn-2024-36-567-a9-b3-c18
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	12	2	4	141	152	owner_unspecified	nn-2024-36-567-a12-b4-c141
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	12	2	4	280	300	named_instrument_or_gazette_marker	nn-2024-36-567-a12-b4-c280
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	12	3	7	148	159	owner_unspecified	nn-2024-36-567-a12-b7-c148
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	12	3	7	287	307	named_instrument_or_gazette_marker	nn-2024-36-567-a12-b7-c287
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	12	4	8	41	69	compound_or_range	nn-2024-36-567-a12-b8-c41
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	12	6	10	41	69	compound_or_range	nn-2024-36-567-a12-b10-c41
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	16	4	4	198	228	compound_or_range	nn-2024-36-567-a16-b4-c198
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	17	2	9	47	78	subdivision_outside_index	nn-2024-36-567-a17-b9-c47
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	19	3	3	89	117	compound_or_range	nn-2024-36-567-a19-b3-c89
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	20	1	1	42	81	compound_or_range	nn-2024-36-567-a20-b1-c42
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	20	4	4	77	116	compound_or_range	nn-2024-36-567-a20-b4-c77
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	20	5	5	42	81	compound_or_range	nn-2024-36-567-a20-b5-c42
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	20	6	6	48	87	compound_or_range	nn-2024-36-567-a20-b6-c48
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	21	1	1	110	149	compound_or_range	nn-2024-36-567-a21-b1-c110
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	21	2	2	156	195	compound_or_range	nn-2024-36-567-a21-b2-c156
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	21	3	3	64	103	compound_or_range	nn-2024-36-567-a21-b3-c64
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	24	1	1	124	144	owner_unspecified	nn-2024-36-567-a24-b1-c124
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	24	2	2	181	201	owner_unspecified	nn-2024-36-567-a24-b2-c181
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	24	2	2	211	233	conflicting_or_unsupported_owner	nn-2024-36-567-a24-b2-c211
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	24	4	4	125	145	owner_unspecified	nn-2024-36-567-a24-b4-c125
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	24	5	5	182	202	owner_unspecified	nn-2024-36-567-a24-b5-c182
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	24	5	5	211	233	conflicting_or_unsupported_owner	nn-2024-36-567-a24-b5-c211
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	24	6	6	128	144	compound_or_range	nn-2024-36-567-a24-b6-c128
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	25		1	386	405	owner_unspecified	nn-2024-36-567-a25-b1-c386
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	25		1	516	535	owner_unspecified	nn-2024-36-567-a25-b1-c516
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	26	4	4	218	238	owner_unspecified	nn-2024-36-567-a26-b4-c218
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	26	6	6	48	110	compound_or_range	nn-2024-36-567-a26-b6-c48
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/567	29	2	2	184	204	named_instrument_or_gazette_marker	nn-2024-36-567-a29-b2-c184
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	4	1	20	172	180	subdivision_outside_index	nn-2024-152-2502-a4-b20-c172
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	10	3	3	98	130	conflicting_or_unsupported_owner	nn-2024-152-2502-a10-b3-c98
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	11	5	5	28	37	owner_unspecified	nn-2024-152-2502-a11-b5-c28
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	12	3	3	100	120	owner_unspecified	nn-2024-152-2502-a12-b3-c100
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	25	8	18	56	84	compound_or_range	nn-2024-152-2502-a25-b18-c56
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	26	4	7	18	27	owner_unspecified	nn-2024-152-2502-a26-b7-c18
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	26	11	14	114	142	compound_or_range	nn-2024-152-2502-a26-b14-c114
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	28	5	5	118	147	compound_or_range	nn-2024-152-2502-a28-b5-c118
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	28	6	8	106	138	compound_or_range	nn-2024-152-2502-a28-b8-c106
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	28	6	8	203	231	compound_or_range	nn-2024-152-2502-a28-b8-c203
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	28	11	13	98	127	compound_or_range	nn-2024-152-2502-a28-b13-c98
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	39	5	34	15	24	owner_unspecified	nn-2024-152-2502-a39-b34-c15
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	39	6	35	265	301	compound_or_range	nn-2024-152-2502-a39-b35-c265
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	51	2	4	17	48	subdivision_outside_index	nn-2024-152-2502-a51-b4-c17
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	54	3	3	101	144	subdivision_outside_index	nn-2024-152-2502-a54-b3-c101
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	2	369	422	compound_or_range	nn-2024-152-2502-a57-b2-c369
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	3	185	214	subdivision_outside_index	nn-2024-152-2502-a57-b3-c185
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	4	171	200	subdivision_outside_index	nn-2024-152-2502-a57-b4-c171
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	5	169	198	subdivision_outside_index	nn-2024-152-2502-a57-b5-c169
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	6	83	112	subdivision_outside_index	nn-2024-152-2502-a57-b6-c83
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	7	157	187	subdivision_outside_index	nn-2024-152-2502-a57-b7-c157
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	8	161	191	subdivision_outside_index	nn-2024-152-2502-a57-b8-c161
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	9	176	206	subdivision_outside_index	nn-2024-152-2502-a57-b9-c176
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	10	158	188	subdivision_outside_index	nn-2024-152-2502-a57-b10-c158
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	11	125	155	subdivision_outside_index	nn-2024-152-2502-a57-b11-c125
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	12	195	225	subdivision_outside_index	nn-2024-152-2502-a57-b12-c195
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	13	104	134	subdivision_outside_index	nn-2024-152-2502-a57-b13-c104
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	14	282	312	subdivision_outside_index	nn-2024-152-2502-a57-b14-c282
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	15	239	269	subdivision_outside_index	nn-2024-152-2502-a57-b15-c239
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	16	240	270	subdivision_outside_index	nn-2024-152-2502-a57-b16-c240
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	17	213	243	subdivision_outside_index	nn-2024-152-2502-a57-b17-c213
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	18	101	131	subdivision_outside_index	nn-2024-152-2502-a57-b18-c101
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	19	70	95	compound_or_range	nn-2024-152-2502-a57-b19-c70
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	20	189	209	owner_unspecified	nn-2024-152-2502-a57-b20-c189
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	21	296	316	owner_unspecified	nn-2024-152-2502-a57-b21-c296
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	22	205	225	owner_unspecified	nn-2024-152-2502-a57-b22-c205
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	23	202	222	owner_unspecified	nn-2024-152-2502-a57-b23-c202
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	1	24	141	161	owner_unspecified	nn-2024-152-2502-a57-b24-c141
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	57	3	26	29	57	compound_or_range	nn-2024-152-2502-a57-b26-c29
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	58	1	2	350	379	subdivision_outside_index	nn-2024-152-2502-a58-b2-c350
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	58	1	3	307	336	subdivision_outside_index	nn-2024-152-2502-a58-b3-c307
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	58	3	6	88	108	owner_unspecified	nn-2024-152-2502-a58-b6-c88
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	58	3	7	135	155	owner_unspecified	nn-2024-152-2502-a58-b7-c135
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	58	3	8	129	149	owner_unspecified	nn-2024-152-2502-a58-b8-c129
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	58	5	10	126	136	owner_unspecified	nn-2024-152-2502-a58-b10-c126
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	59	1	2	277	297	owner_unspecified	nn-2024-152-2502-a59-b2-c277
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	59	1	3	88	108	owner_unspecified	nn-2024-152-2502-a59-b3-c88
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	59	1	4	129	149	owner_unspecified	nn-2024-152-2502-a59-b4-c129
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	59	1	5	129	149	owner_unspecified	nn-2024-152-2502-a59-b5-c129
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	63	4	4	12	44	compound_or_range	nn-2024-152-2502-a63-b4-c12
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	64	3	3	28	57	compound_or_range	nn-2024-152-2502-a64-b3-c28
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	67	1	1	50	106	compound_or_range	nn-2024-152-2502-a67-b1-c50
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	67	2	2	85	164	compound_or_range	nn-2024-152-2502-a67-b2-c85
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	68		1	68	76	named_instrument_or_gazette_marker	nn-2024-152-2502-a68-b1-c68
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	68		1	116	136	named_instrument_or_gazette_marker	nn-2024-152-2502-a68-b1-c116
+https://narodne-novine.nn.hr/eli/sluzbeni/2024/152/2502	68		1	303	323	named_instrument_or_gazette_marker	nn-2024-152-2502-a68-b1-c303

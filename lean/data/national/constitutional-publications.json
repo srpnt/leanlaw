@@ -1,0 +1,1231 @@
+{
+  "as_of": "2026-12-10",
+  "source_universe": "Ordinary Narodne novine annual exports 1990 through the cutoff. The screen cross-checked all Gazette ustav types, constitutional titles, Parliament's and the Constitutional Court's official version lists, founding instruments, unusually inflected promulgations and reverse-order consolidation titles. Historical interpretations are selected by title and parliamentary issuer.",
+  "annual_publications_total": 98419,
+  "previous_screen_publications": 4886,
+  "ustav_type_total": 8,
+  "source_cache": "work/constitutional-sources",
+  "constitutional_history_authorities": [
+    "https://www.usud.hr/hr/ustav-RH",
+    "https://sabor.hr/hr/pristup-informacijama/vazniji-propisi/ustav-republike-hrvatske-narodne-novine-broj-56/1990-135/1997"
+  ],
+  "correction_screen": {
+    "outside_both_primary_title_screens": 128,
+    "linked_to_current_or_historical_parent": 120,
+    "additional_standalone_receipts": 8
+  },
+  "scope": "Distinct documents can record the same enacted change. A consolidation, correction, procedural instrument, certificate, court order and founding declaration have separate roles. Historical interpretations require their target law and operating date. Issuer and title searches alone cannot classify every generically indexed decision.",
+  "records": [
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/7/71",
+      "title": "Odluka o proglašenju amandmana LIV do LXIlI na Ustav Socijalističke Republike Hrvatske",
+      "gazette_type": "odluka",
+      "issuer": "SABOR SR HRVATSKE",
+      "in_previous_screens": false,
+      "role": "historic_predecessor_amendments",
+      "assessment": "Promulgation includes amendments LIV–LXIII to the predecessor constitution. Superseded as constitutional text by the December 1990 Constitution.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/56/1092",
+      "receipt": {
+        "cache_path": "1990-7-71.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1990_02_7_71.html",
+        "sha256": "41105a7d77bd549afa940780c59163de689bd025df26bb8ac14bf09473d1bc48",
+        "bytes": 25201
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/31/610",
+      "title": "Odluka o proglašenju Amandmana LXIV. do LXXV. na Ustav Socijalističke Republike Hrvatske",
+      "gazette_type": "odluka",
+      "issuer": "Sabor Republike Hrvatske",
+      "in_previous_screens": false,
+      "role": "historic_predecessor_amendments",
+      "assessment": "Includes amendments LXIV–LXXV to the predecessor constitution, effective on proclamation on 25 July 1990. The December Constitution replaced the predecessor text.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/56/1092",
+      "receipt": {
+        "cache_path": "1990-31-610.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1990_07_31_610.html",
+        "sha256": "ed554fe59181848a9147606005b6ba500be39b8b98221fd3a5e5d65cfd9b1ab1",
+        "bytes": 25339
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/28/530",
+      "title": "Ustavni zakon o izmjeni i dopuni Ustavnog zakona o izmjeni i dopuni Ustavnog zakona za provođenje Amandmana XXVII do LII na Ustav Socijalističke Republike Hrvatske",
+      "gazette_type": "ustav",
+      "issuer": "SABOR SR HRVATSKE",
+      "in_previous_screens": false,
+      "role": "historic_transition_amendment",
+      "assessment": "Article 1 brought forward a transitional deadline and expressly repealed the Council of the Republic Act (NN 54/74 and 45/81) on 30 June 1990. The historical change is spent.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/28/530",
+      "receipt": {
+        "cache_path": "1990-28-530.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1990_06_28_530.html",
+        "sha256": "2e0970765ea1c55f5c5cde055b5badb5a97e2132662a730ca7c9e88b976e8b3d",
+        "bytes": 18722
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/56/1091",
+      "title": "Odluka o proglašenju Ustava Republike Hrvatske",
+      "gazette_type": "odluka",
+      "issuer": "Sabor Republike Hrvatske",
+      "in_previous_screens": false,
+      "role": "promulgation_document",
+      "assessment": "Separate proclamation for the new Constitution. The source of the constitutional articles is the following publication.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/56/1092",
+      "receipt": {
+        "cache_path": "1990-56-1091.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1990_12_56_1091.html",
+        "sha256": "0fb41aca749d83c131820b4d6d249c866ff45b004c1ca75926407efdc3f3a3fc",
+        "bytes": 17222
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/56/1092",
+      "title": "Ustav Republike Hrvatske",
+      "gazette_type": "ustav",
+      "issuer": "Sabor Republike Hrvatske",
+      "in_previous_screens": false,
+      "role": "constitution_original",
+      "assessment": "In force as amended. Took effect on proclamation, 22 December 1990.",
+      "evidence": "https://www.usud.hr/hr/ustav-RH",
+      "receipt": {
+        "cache_path": "1990-56-1092.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1990_12_56_1092.html",
+        "sha256": "39febea95b06d164c9fb1a29881b3c77af5045d0249dc2b5bdf41fba671ad11d",
+        "bytes": 165614
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/13/366",
+      "title": "Ustavni zakon o Ustavnom sudu Republike Hrvatske",
+      "gazette_type": "ustav",
+      "issuer": "Sabor Republike Hrvatske",
+      "in_previous_screens": false,
+      "role": "expressly_repealed_original",
+      "assessment": "Successor articles 93 and 96 repealed the 1991 Constitutional Court law on proclamation of its successor on 24 September 1999.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/99/1644",
+      "receipt": {
+        "cache_path": "1991-13-366.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1991_03_13_366.html",
+        "sha256": "dfdc26a02aec0998a931c3a30c643629f8a13769d2598063c05d1517522eeeb8",
+        "bytes": 36622
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/31/872",
+      "title": "Ustavna odluka o suverenosti i samostalnosti Republike Hrvatske",
+      "gazette_type": "odluka",
+      "issuer": "Sabor Republike Hrvatske",
+      "in_previous_screens": false,
+      "role": "founding_constitutional_decision",
+      "assessment": "The Sabor declared sovereignty and independence and initiated separation on 25 June 1991. Implementation was suspended for three months. The 8 October decision severed state-law links.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1265",
+      "receipt": {
+        "cache_path": "1991-31-872.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1991_06_31_872.html",
+        "sha256": "b737acd05749980285e6a214149c10baf045fc78898f30a7926bae23a860f041",
+        "bytes": 20084
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/31/874",
+      "title": "Ustavni zakon o izmjeni i dopuni Ustavnog zakona za provedbu Ustava Republike Hrvatske",
+      "gazette_type": "ustav",
+      "issuer": "Sabor Republike Hrvatske",
+      "in_previous_screens": false,
+      "role": "historic_transition_amendment",
+      "assessment": "Amends the 1990 Constitution implementation law. The Constitutional Court explains that the implementation laws were tied to their specific constitutional change and were spent on performance or on a new constitutional change.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/20/550",
+      "receipt": {
+        "cache_path": "1991-31-874.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1991_06_31_874.html",
+        "sha256": "cc0e368f9b65983241cf592d235720c4b817f2a6d5f3a79ef551d04facf1bfbc",
+        "bytes": 17646
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/31/875",
+      "title": "Deklaracija o proglašenju suverene i samostalne Republike Hrvatske",
+      "gazette_type": "ostalo",
+      "issuer": "Sabor Republike Hrvatske",
+      "in_previous_screens": false,
+      "role": "founding_declaration",
+      "assessment": "Parliament's declaration accompanying its 25 June independence decision. Records the state-building act. Its form is a declaration.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/31/872",
+      "receipt": {
+        "cache_path": "1991-31-875.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1991_06_31_875.html",
+        "sha256": "8c053af1cb66cdc4e9fb5ffc9b678a0ca12f4c6358e0c9c46916158fd7507f64",
+        "bytes": 24874
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/31/876",
+      "title": "Povelja o pravima Srba i drugih nacionalnosti u Republici Hrvatskoj",
+      "gazette_type": "ostalo",
+      "issuer": "Sabor Republike Hrvatske",
+      "in_previous_screens": false,
+      "role": "founding_minority_rights_charter",
+      "assessment": "Parliament's rights charter forms part of the 25 June independence instruments. The 2002 minority-rights law supplies a later statutory framework. Its article 44 expressly repeals the previous 1991 minority-rights law and does not name this charter.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/155/2532",
+      "receipt": {
+        "cache_path": "1991-31-876.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1991_06_31_876.html",
+        "sha256": "41280b5213a698b2299a7d98056179acd15d827a2c559e9f309e251ee3bbdc34",
+        "bytes": 19691
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1265",
+      "title": "Odluka",
+      "gazette_type": "ostalo",
+      "issuer": "-",
+      "in_previous_screens": false,
+      "role": "founding_severance_decision",
+      "assessment": "The operative decision of 8 October 1991 severed constitutional and legal ties with the former SFRY. The Gazette indexes its title as Odluka.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/56/1092",
+      "receipt": {
+        "cache_path": "1991-53-1265.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1991_10_53_1265.html",
+        "sha256": "6c85348ec5ac4f618c0d9b27453c937f76145b1a7c71cd17354523cc6a62e3e7",
+        "bytes": 18741
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/27/646",
+      "title": "Ustavni zakon o izmjenama i dopunama Ustavnog zakona o ljudskim pravima i slobodama i o pravima etničkih i nacionalnih zajednica ili manjina u Republici Hrvatskoj",
+      "gazette_type": "ustav",
+      "issuer": "Sabor Republike Hrvatske",
+      "in_previous_screens": false,
+      "role": "amendment_to_expressly_repealed_law",
+      "assessment": "The 2002 successor, articles 44–45, expressly lists NN 27/92 in its repeal of the 1991 minority-rights enactment. Repeal effective on 23 December 2002.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/155/2532",
+      "receipt": {
+        "cache_path": "1992-27-646.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1992_05_27_646.html",
+        "sha256": "67923ddb90f6b89533367cc855defd95052a621b1d1a4d7b9efb6dfe9e066600",
+        "bytes": 31403
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/98/1647",
+      "title": "Odluka Ustavnog suda Republike Hrvatske",
+      "gazette_type": "ustav",
+      "issuer": "USTAVNI SUD REPUBLIKE HRVATSKE",
+      "in_previous_screens": false,
+      "role": "constitutional_court_decision",
+      "assessment": "The Court accepted individual constitutional complaints, set aside the contested part of a decision appointing Supreme Court judges, and remanded the case.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/98/1647",
+      "receipt": {
+        "cache_path": "1995-98-1647.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1995_12_98_1647.html",
+        "sha256": "042793022033c22c4da7ba08cc9b74dad9cc5e8d59075af0256a410c4a4153a0",
+        "bytes": 54975
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/50/637",
+      "title": "Rješenje Ustavnog suda Republike Hrvatske broj: U-I-1032/1997, U-I-1156/1997 od 11. ožujka 1998.",
+      "gazette_type": "ustav",
+      "issuer": "USTAVNI SUD REPUBLIKE HRVATSKE",
+      "in_previous_screens": false,
+      "role": "constitutional_court_order",
+      "assessment": "The Court declined to initiate constitutional review of articles 6(2) and 9(4) of the real-estate transfer tax law. This ruling enacted no legislation.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/50/637",
+      "receipt": {
+        "cache_path": "1998-50-637.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1998_04_50_637.html",
+        "sha256": "fc82edbd518cc8af801fec9c96e539249492771f77eb84f15b389574d965efe9",
+        "bytes": 21910
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/155/2532",
+      "title": "Ustavni zakon o pravima nacionalnih manjina",
+      "gazette_type": "ustav",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "statute_original_in_force_as_amended",
+      "assessment": "Current minority-rights constitutional law. Article 45 brought it into effect on publication on 23 December 2002. Later amendments and Constitutional Court decisions affect its wording.",
+      "evidence": "https://www.sabor.hr/index.php/hr/pristup-informacijama/vazniji-propisi/ustavni-zakon-o-pravima-nacionalnih-manjina-narodne-novine",
+      "receipt": {
+        "cache_path": "2002-155-2532.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2002_12_155_2532.html",
+        "sha256": "b6a3d831d67552c7aedb328ca2439e92d43a99e300fa62cc4fcecbabcef0e270",
+        "bytes": 95971
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/135/1944",
+      "title": "Ustavni zakon o izmjenama i dopunama Ustava Republike Hrvatske",
+      "gazette_type": "zakon",
+      "issuer": "ZASTUPNIČKI DOM SABORA REPUBLIKE HRVATSKE",
+      "in_previous_screens": true,
+      "role": "constituent_amendment",
+      "assessment": "Enacted amendment to the 1990 Constitution, effective 15 December 1997.",
+      "evidence": "https://www.usud.hr/hr/ustav-RH",
+      "receipt": {
+        "cache_path": "1997-135-1944.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1997_12_135_1944.html",
+        "sha256": "2f8e47e730599a69558a9e7fe3fdf0e6e53893bb1979ff0c20c9d0b0984c7c1a",
+        "bytes": 26210
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/113/2224",
+      "title": "Odluka o proglašenju promjene Ustava Republike Hrvatske",
+      "gazette_type": "odluka",
+      "issuer": "ZASTUPNIČKI DOM HRVATSKOGA DRŽAVNOG SABORA",
+      "in_previous_screens": false,
+      "role": "constituent_amendment",
+      "assessment": "Enacted amendment to the 1990 Constitution, effective 9 November 2000.",
+      "evidence": "https://www.usud.hr/hr/ustav-RH",
+      "receipt": {
+        "cache_path": "2000-113-2224.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2000_11_113_2224.html",
+        "sha256": "75aa24b03c158faf7746beeb609282e32ac15e76b6c7edbf98219b0893f2e066",
+        "bytes": 110957
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/28/487",
+      "title": "Promjena Ustava Republike Hrvatske",
+      "gazette_type": "odluka",
+      "issuer": "ZASTUPNIČKI DOM HRVATSKOGA SABORA",
+      "in_previous_screens": false,
+      "role": "constituent_amendment",
+      "assessment": "Enacted amendment to the 1990 Constitution, effective 28 March 2001.",
+      "evidence": "https://www.usud.hr/hr/ustav-RH",
+      "receipt": {
+        "cache_path": "2001-28-487.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2001_04_28_487.html",
+        "sha256": "0764a4b80d93e02fa757ac1daef12cab86a5d855440b1f97ffdf65e09dc8533e",
+        "bytes": 68204
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/76/2214",
+      "title": "Promjena Ustava Republike Hrvatske",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "constituent_amendment",
+      "assessment": "Enacted amendment to the 1990 Constitution, effective 16 June 2010. Specified EU provisions took effect separately upon accession on 1 July 2013.",
+      "evidence": "https://www.usud.hr/hr/ustav-RH",
+      "receipt": {
+        "cache_path": "2010-76-2214.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2010_06_76_2214.html",
+        "sha256": "6cf33cb9e72301ffe4e2f69781c3b1609438185ad733ab3ab1fcf7c87e754bb9",
+        "bytes": 47556
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/8/121",
+      "title": "Ustav Republike Hrvatske (pročišćeni tekst)",
+      "gazette_type": "pročišćeni tekst",
+      "issuer": "ODBOR ZA USTAV, POSLOVNIK",
+      "in_previous_screens": false,
+      "role": "official_consolidated_edition",
+      "assessment": "Parliamentary consolidation of the Constitution as amended up to this edition. The primary amending acts and their commencement dates control the chronology.",
+      "evidence": "https://sabor.hr/hr/pristup-informacijama/vazniji-propisi/ustav-republike-hrvatske-narodne-novine-broj-56/1990-135/1997",
+      "receipt": {
+        "cache_path": "1998-8-121.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1998_01_8_121.html",
+        "sha256": "7cce6d83b9fd0b63c75330934bf9f7fa83e982dd4a12778fa835b2c8ed4c5295",
+        "bytes": 76463
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/124/2332",
+      "title": "Ustav Republike Hrvatske (pročišćeni tekst)",
+      "gazette_type": "pročišćeni tekst",
+      "issuer": "ODBOR ZA USTAV, POSLOVNIK",
+      "in_previous_screens": false,
+      "role": "official_consolidated_edition",
+      "assessment": "Parliamentary consolidation of the Constitution as amended up to this edition. The primary amending acts and their commencement dates control the chronology.",
+      "evidence": "https://sabor.hr/hr/pristup-informacijama/vazniji-propisi/ustav-republike-hrvatske-narodne-novine-broj-56/1990-135/1997",
+      "receipt": {
+        "cache_path": "2000-124-2332.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2000_12_124_2332.html",
+        "sha256": "c864076097c5d65789e2bfbf73b7e50f53f17dda9e7618b434250545362556a6",
+        "bytes": 177582
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/41/705",
+      "title": "Ustav Republike Hrvatske (pročišćeni tekst)",
+      "gazette_type": "pročišćeni tekst",
+      "issuer": "Odbor za Ustav, Poslovnik i politički sustav Hrvatskoga sabora",
+      "in_previous_screens": false,
+      "role": "official_consolidated_edition",
+      "assessment": "Parliamentary consolidation of the Constitution as amended up to this edition. The primary amending acts and their commencement dates control the chronology.",
+      "evidence": "https://sabor.hr/hr/pristup-informacijama/vazniji-propisi/ustav-republike-hrvatske-narodne-novine-broj-56/1990-135/1997",
+      "receipt": {
+        "cache_path": "2001-41-705.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2001_05_41_705.html",
+        "sha256": "efa147355eb67baee05eac2fe8776c208297fae130cb882b1becf839d6e2d817",
+        "bytes": 154146
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/85/2422",
+      "title": "Ustav Republike Hrvatske (pročišćeni tekst)",
+      "gazette_type": "pročišćeni tekst",
+      "issuer": "Odbor za Ustav, Poslovnik i politički sustav Hrvatskoga sabora",
+      "in_previous_screens": false,
+      "role": "official_consolidated_edition",
+      "assessment": "Parliamentary consolidation of the Constitution as amended up to this edition. The primary amending acts and their commencement dates control the chronology.",
+      "evidence": "https://sabor.hr/hr/pristup-informacijama/vazniji-propisi/ustav-republike-hrvatske-narodne-novine-broj-56/1990-135/1997",
+      "receipt": {
+        "cache_path": "2010-85-2422.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2010_07_85_2422.html",
+        "sha256": "e11044831b958528ff02d53cdb9631aa2d6ee9ddd9f9e3927b02cecf244b3c24",
+        "bytes": 115575
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/55/883",
+      "title": "Ispravak Ustava Republike Hrvatske (pročišćeni tekst)",
+      "gazette_type": "ostalo",
+      "issuer": "Odbor za Ustav, Poslovnik i politički sustav Hrvatskoga sabora",
+      "in_previous_screens": false,
+      "role": "correction_of_consolidation",
+      "assessment": "Correction to the 2001 parliamentary consolidated edition.",
+      "evidence": "https://sabor.hr/hr/pristup-informacijama/vazniji-propisi/ustav-republike-hrvatske-narodne-novine-broj-56/1990-135/1997",
+      "receipt": {
+        "cache_path": "2001-55-883.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2001_06_55_883.html",
+        "sha256": "ff8730384cf958ee799963ee8ae0dd782ae29768a390171c08406bb392e43748",
+        "bytes": 22931
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/5/93",
+      "title": "Odluka u povodu okončanja postupka nadzora nad ustavnošću i zakonitošću provođenja držanog referenduma održanog 1. prosinca 2013., na kojem je članak 62. Ustava Republike Hrvatske dopunjen novim stavkom 2., broj: SuP-O-1/2014. od 14. siječnja 2014.    1",
+      "gazette_type": "odluka",
+      "issuer": "USTAVNI SUD REPUBLIKE HRVATSKE",
+      "in_previous_screens": false,
+      "role": "referendum_result_court_record",
+      "assessment": "The Court certified the referendum amendment effective 1 December 2013. The people adopted the amendment. The Court published the result in January 2014.",
+      "evidence": "https://www.usud.hr/hr/ustav-RH",
+      "receipt": {
+        "cache_path": "2014-5-93.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2014_01_5_93.html",
+        "sha256": "0d27190b653edf6eeff3721045d27c732e790ab2e0c520c21684fe9fd7ec5e14",
+        "bytes": 54513
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/23/478",
+      "title": "Odluku o proglašenju Zakona o službi u oružanim snagama Republike Hrvatske",
+      "gazette_type": "odluka",
+      "issuer": "ZASTUPNIČKI DOM SABORA REPUBLIKE HRVATSKE",
+      "in_previous_screens": false,
+      "role": "misindexed_statute_promulgation",
+      "assessment": "Contains the 1995 armed forces service law, government record 2603974. Article 208 of the 2002 successor repealed it on 6 April 2002.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/33/710",
+      "receipt": {
+        "cache_path": "1995-23-478.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1995_04_23_478.html",
+        "sha256": "ba2eed8b72975a077906b33a3e39d933d13fac70dfe54c31dc700cedd83bdc18",
+        "bytes": 109975
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/43/1091",
+      "title": "Pročišćeni tekst Zakona o prodaji stanova na kojima postoji stanarsko pravo ",
+      "gazette_type": "pročišćeni tekst",
+      "issuer": "-",
+      "in_previous_screens": false,
+      "role": "official_statute_consolidation",
+      "assessment": "A complete published edition, identified by the prefix Pročišćeni tekst Zakona. Independent commencement belongs to the underlying act and amendments.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/43/1091",
+      "receipt": {
+        "cache_path": "1992-43-1091.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1992_07_43_1091.html",
+        "sha256": "a8343427d4c5195711eb7fd86ea52498514a069f28bcedfca09de0dd1f6d8dfa",
+        "bytes": 53214
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/43/1093",
+      "title": "Pročišćeni tekst Zakona o kvaliteti, kontroli kvalitete i prometu umjetnih gnojiva",
+      "gazette_type": "pročišćeni tekst",
+      "issuer": "ZAKONODAVNO-PRAVNA KOMISIJA SABORA RH",
+      "in_previous_screens": false,
+      "role": "official_statute_consolidation",
+      "assessment": "A complete published edition, identified by the prefix Pročišćeni tekst Zakona. Independent commencement belongs to the underlying act and amendments.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/43/1093",
+      "receipt": {
+        "cache_path": "1992-43-1093.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1992_07_43_1093.html",
+        "sha256": "1394f47957ea17ead4e4cc8b1deae67998d19044b730e025c1420faf04b46fdb",
+        "bytes": 37402
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/34/682",
+      "title": "Pročišćeni tekst Zakona o pravima bivših političkih zatvorenika",
+      "gazette_type": "pročišćeni tekst",
+      "issuer": "ODBOR ZA ZAKONODAVSTVO ZASTUPNIČKOG DOMA HRVATSKOGA",
+      "in_previous_screens": false,
+      "role": "official_statute_consolidation",
+      "assessment": "A complete published edition, identified by the prefix Pročišćeni tekst Zakona. Independent commencement belongs to the underlying act and amendments.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/34/682",
+      "receipt": {
+        "cache_path": "1995-34-682.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1995_05_34_682.html",
+        "sha256": "afa0ac00ad5a4fe56a178d484eaee65bfbe1d34bbd369888ff3956c3ec8104b2",
+        "bytes": 24628
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/34/683",
+      "title": "Pročišćeni tekst Zakona o nadzoru državne granice",
+      "gazette_type": "pročišćeni tekst",
+      "issuer": "ODBOR ZA ZAKONODAVSTVO ZASTUPNIČKOG DOMA HRVATSKOGA",
+      "in_previous_screens": false,
+      "role": "official_statute_consolidation",
+      "assessment": "A complete published edition, identified by the prefix Pročišćeni tekst Zakona. Independent commencement belongs to the underlying act and amendments.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/34/683",
+      "receipt": {
+        "cache_path": "1995-34-683.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1995_05_34_683.html",
+        "sha256": "4b45b0076fbe0540230ab8795613f957825672ee0951ef5e94c34e864c59a94a",
+        "bytes": 50836
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/81/1709",
+      "title": "Poslovnik Hrvatskoga sabora",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "parliamentary_standing_orders",
+      "assessment": "Parliament's constitutionally authorised standing orders have the legal force of statute according to the Constitutional Court. This is a separate instrument form. The 2023 judgment strikes specified provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2013-81-1709.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2013_06_81_1709.html",
+        "sha256": "bcf50c39dad85f93f6610a741da3632ce139ebc7cfaa212089ae6b468d612f76",
+        "bytes": 232563
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/113/2469",
+      "title": "Poslovnik o izmjenama Poslovnika Hrvatskoga sabora",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "standing_orders_amendment",
+      "assessment": "Amending instrument in the official standing-orders sequence. Individual provisions must be read with the 2023 judgment.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2016-113-2469.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2016_12_113_2469.html",
+        "sha256": "d7a0ea3fddcc5073c209a074d15ab6475e91eea8f1bf23da08002b05b379f248",
+        "bytes": 54250
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/69/1610",
+      "title": "Poslovnik o dopuni Poslovnika Hrvatskoga sabora",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "standing_orders_amendment",
+      "assessment": "Amending instrument in the official standing-orders sequence. Individual provisions must be read with the 2023 judgment.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2017-69-1610.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_07_69_1610.html",
+        "sha256": "b95becd57cddcc65a6ed5b3c4d7126ae3a33f02ec733bebf59397b8832b3a456",
+        "bytes": 57427
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/29/589",
+      "title": "Poslovnik o izmjenama i dopunama Poslovnika Hrvatskoga sabora",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "standing_orders_amendment",
+      "assessment": "Amending instrument in the official standing-orders sequence. Individual provisions must be read with the 2023 judgment.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2018-29-589.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2018_03_29_589.html",
+        "sha256": "a4f1aa9bb530a743de34c6aa6093568887628b790d5cfc4f7ec1b2cad32c6705",
+        "bytes": 73759
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/53/1061",
+      "title": "Poslovnik o dopuni Poslovnika Hrvatskoga sabora",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "standing_orders_amendment",
+      "assessment": "Amending instrument in the official standing-orders sequence. Individual provisions must be read with the 2023 judgment.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2020-53-1061.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2020_04_53_1061.html",
+        "sha256": "ac3c7a04da4249c9e53dd0013d97d30240a91159ce867ecb395756e7b88f7539",
+        "bytes": 60857
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/123/2382",
+      "title": "Poslovnik o Izmjeni i dopuni Poslovnika Hrvatskoga sabora",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "standing_orders_amendment",
+      "assessment": "Amending instrument in the official standing-orders sequence. Individual provisions must be read with the 2023 judgment.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2020-123-2382.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2020_11_123_2382.html",
+        "sha256": "32d7f28b3997694b9a60af6f981d2510e63e51c6b8e46b747b782b62975d9ff8",
+        "bytes": 44370
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-4957/2015 od 11. srpnja 2023. i dva izdvojena podupiruća mišljenja sudaca",
+      "gazette_type": "odluka",
+      "issuer": "Ustavni sud Republike Hrvatske",
+      "in_previous_screens": false,
+      "role": "court_judgment_on_standing_orders",
+      "assessment": "Judicial intervention into the standing orders. The Court struck the provisions empowering Parliament to give authentic statutory interpretations. Its operative part identifies the clauses repealed.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2023-86-1347.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2023_07_86_1347.html",
+        "sha256": "f5501b01f8734de75566d163608f055e5ebfd4fbca9c378bb9f1b33b429d1232",
+        "bytes": 142652
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/119/2337",
+      "title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-4208/2020 od 20. listopada 2020.",
+      "gazette_type": "odluka",
+      "issuer": "Ustavni sud Republike Hrvatske",
+      "in_previous_screens": false,
+      "role": "court_judgment_on_standing_orders",
+      "assessment": "Operative point I strikes article 293a on parliamentary business during extraordinary circumstances. The Court confirms the base 2013 standing orders entered into force on 1 July 2013.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/119/2337",
+      "receipt": {
+        "cache_path": "2020-119-2337.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2020_10_119_2337.html",
+        "sha256": "c997cda13d4a7cc542911beefe840670abc77543351903cb357a6dbd117c9399",
+        "bytes": 81273
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/34/870",
+      "title": "Autentično tumačenje članka 48., stavka 4. Zakona o radnim odnosima (\"Narodne novine\", br. 19/90. i 19/92.)",
+      "gazette_type": "ostalo",
+      "issuer": "Sabor Republike Hrvatske",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "1992-34-870.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1992_06_34_870.html",
+        "sha256": "fad5a7cf16a3871adbfb392ee9839ab48240df2007e5165fa48e0e5ed06e101d",
+        "bytes": 18373
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2600912",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2600912",
+          "parent_status": [
+            "NE VAŽI!"
+          ],
+          "parent_cessation_notes": [],
+          "parent_evidence": "review_qualified_or_missing_cessation",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2602073"
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/16/231",
+      "title": "Vjerodostojno tumačenje članka 24. Zakona o privatizaciji (\"Narodne novine\", br. 21/96.",
+      "gazette_type": "ostalo",
+      "issuer": "ZASTUPNIČKI DOM HRVATSKOGA DRŽAVNOG SABORA",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "1998-16-231.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1998_02_16_231.html",
+        "sha256": "fc731e2a499884ea191842d7a2e01da1594247560db715101fb52957f5082b9e",
+        "bytes": 18408
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2604560",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2604560",
+          "parent_status": [
+            "NE VAŽI!"
+          ],
+          "parent_cessation_notes": [
+            "Datum prestanka važenja: 01.01.2011."
+          ],
+          "parent_evidence": "catalogue_dated_cessation",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2605819"
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/29/587",
+      "title": "Vjerodostojno tumačenje članka 14. Zakona o statusu prognanika i izbjeglica (\"Narodne novine\", br. 96/93 i 39/95",
+      "gazette_type": "ostalo",
+      "issuer": "ZASTUPNIČKI DOM HRVATSKOGA DRŽAVNOG SABORA",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "1999-29-587.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1999_03_29_587.html",
+        "sha256": "016440e9325bdf6384ab6d81bbf0739085483c04b2e0398461d7c20054feae3f",
+        "bytes": 31369
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2602992",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2602992",
+          "parent_status": [
+            "VAŽEĆI PROPIS"
+          ],
+          "parent_evidence": "catalogue_indicates_active",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2606742",
+          "interpretation_catalogue_status": [
+            "VAŽEĆI PROPIS"
+          ]
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/121/1955",
+      "title": "Vjerodostojno tumačenje članka 2., 7. i 8. Zakona o izmjenama i dopunama Zakona o trgovačkim društvima (\"Narodne novine\", broj 34/99)",
+      "gazette_type": "ostalo",
+      "issuer": "ZASTUPNIČKI DOM HRVATSKOGA DRŽAVNOG SABORA",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "1999-121-1955.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1999_11_121_1955.html",
+        "sha256": "792c35b281c68812e1c35f35d9fa506f4b6f8175348ba2424935da5d569a5e1a",
+        "bytes": 23130
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2603085",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2603085",
+          "parent_status": [
+            "VAŽEĆI PROPIS"
+          ],
+          "parent_evidence": "catalogue_indicates_active",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2607355",
+          "interpretation_catalogue_status": [
+            "NE VAŽI!"
+          ]
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/64/1413",
+      "title": "Vjerodostojno tumačenje članka 6. stavka 5. i članka 27. stavka 2. Zakona o izboru članova predstavničkih tijela jedinica lokalne samouprave i jedinica lokalne uprave i samouprave",
+      "gazette_type": "ostalo",
+      "issuer": "ZASTUPNIČKI DOM HRVATSKOGA DRŽAVNOG SABORA",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2000-64-1413.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2000_07_64_1413.html",
+        "sha256": "46ddd8e1f0f983b89ddd6db10876bc805a15a2784496b6d655cfd82cd59f70f8",
+        "bytes": 18432
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2602469",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2602469",
+          "parent_status": [
+            "NE VAŽI!"
+          ],
+          "parent_cessation_notes": [],
+          "parent_evidence": "review_qualified_or_missing_cessation",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2608002"
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/109/2139",
+      "title": "Vjerodostojno tumačenje članka 12. stavka 3. Zakona o izborima zastupnika u Hrvatski državni sabor",
+      "gazette_type": "ostalo",
+      "issuer": "ZASTUPNIČKI DOM HRVATSKOGA DRŽAVNOG SABORA",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2000-109-2139.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2000_11_109_2139.html",
+        "sha256": "fbc704a9b631137adb2880ee7c6ef00ab2de47c1d06faaa282baa1466006884a",
+        "bytes": 22956
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2607325",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2607325",
+          "parent_status": [
+            "VAŽEĆI PROPIS"
+          ],
+          "parent_evidence": "catalogue_indicates_active",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2608323",
+          "interpretation_catalogue_status": [
+            "VAŽEĆI PROPIS"
+          ]
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/127/2363",
+      "title": "Vjerodostojno tumačenje članka 2. stavka 2. Zakona o izmjenama i dopunama Zakona o sustavu državne uprave (\"Narodne novine\", br. 48/99.)",
+      "gazette_type": "ostalo",
+      "issuer": "ZASTUPNIČKI DOM HRVATSKOGA SABORA",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2000-127-2363.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2000_12_127_2363.html",
+        "sha256": "c644df4b4e11a8999438aa68209ed269f13f718e6e2a9c54b6c6d4c467a3e7ae",
+        "bytes": 22377
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2602893",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2602893",
+          "parent_status": [
+            "NE VAŽI!"
+          ],
+          "parent_cessation_notes": [
+            "Datum prestanka važenja: 22.12.2011."
+          ],
+          "parent_evidence": "catalogue_dated_cessation",
+          "parent_match": "The interpretation refers to article 2(2) of the 1999 amendment of the 1993 state administration law.",
+          "amending_publication": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/48/926"
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/60/974",
+      "title": "Vjerodostojno tumačenje članka 31. stavka 1., članka 46. stavka 1. i 2., članka 53. stavka 4. i članka 90. stavka 1. Zakona o lokalnoj i područnoj (regionalnoj) samoupravi (\"Narodne novine\", br. 33/01",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2001-60-974.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2001_07_60_974.html",
+        "sha256": "423e87133978c1dd953578aeeac1e62f435e6fe01ff764d6edd005df9f1af493",
+        "bytes": 24518
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2608740",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2608740",
+          "parent_status": [
+            "VAŽEĆI PROPIS"
+          ],
+          "parent_evidence": "catalogue_indicates_active",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2608953",
+          "interpretation_catalogue_status": [
+            "VAŽEĆI PROPIS"
+          ]
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/78/941",
+      "title": "Vjerodostojno tumačenje članka 130. Zakona o visokim učilištima",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2003-78-941.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2003_05_78_941.html",
+        "sha256": "bf570c43e2da6a5da92fb1de964735597822f4f4511720f8d90a1a02f4cfa6d0",
+        "bytes": 25237
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2602994",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2602994",
+          "parent_status": [
+            "NE VAŽI!"
+          ],
+          "parent_cessation_notes": [
+            "Datum prestanka važenja: 15.08.2003."
+          ],
+          "parent_evidence": "catalogue_dated_cessation",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2611194"
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/101/1305",
+      "title": "Vjerodostojno tumačenje članka 50. stavka 3. Zakona o sudovima (\"Narodne novine\", br. 3/94, 100/96, 131/97. i 129/00)",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2003-101-1305.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2003_06_101_1305.html",
+        "sha256": "e4dc531cf8cb4d6c78496e280b32b75b4dd41a7771e544c8e4e1f50bd1246120",
+        "bytes": 23643
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2603170",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2603170",
+          "parent_status": [
+            "NE VAŽI!"
+          ],
+          "parent_cessation_notes": [],
+          "parent_evidence": "review_qualified_or_missing_cessation",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2611358"
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/58/1294",
+      "title": "Vjerodostojno tumačenje članka 3. stavka 1. Zakona o zateznim kamatama (\"Narodne novine\", broj 28/96)",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2004-58-1294.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2004_05_58_1294.html",
+        "sha256": "c094adb582b4a577f1edf645a7357296f63dd8bd3eb997cd32a9b5f1a9b9ce17",
+        "bytes": 24816
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2604620",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2604620",
+          "parent_status": [
+            "NE VAŽI!"
+          ],
+          "parent_cessation_notes": [
+            "Datum prestanka važenja: 20.07.2004."
+          ],
+          "parent_evidence": "catalogue_dated_cessation",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2612501"
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/175/3037",
+      "title": "Vjerodostojno tumačenje članka 23. u svezi s člankom 1. Zakona o izmjenama Krivičnog zakona Republike Hrvatske (\"Narodne novine\", br. 91/92.)",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2004-175-3037.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2004_12_175_3037.html",
+        "sha256": "252254a2ffd9597aa8de73aa8742c1d7f8fb35523a0fca32f226920695453221",
+        "bytes": 25196
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2602684",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2602684",
+          "parent_status": [
+            "NE VAŽI!"
+          ],
+          "parent_cessation_notes": [
+            "Datum prestanka važenja: 01.01.1998."
+          ],
+          "parent_evidence": "catalogue_dated_cessation",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2613112"
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/20/420",
+      "title": "Vjerodostojno tumačenje članka 13. stavka 1. Zakona o izborima zastupnika u Hrvatski sabor (\"Narodne novine\", br. 116/99, 109/00, 53/03, 69/03. - pročišćeni tekst, 167/03, 44/06 i 19/07)",
+      "gazette_type": "pročišćeni tekst",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2009-20-420.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2009_02_20_420.html",
+        "sha256": "189739bed4544363b7cf2d9211da45dd22af3261232b9cc2e4232f83f8bd7f8d",
+        "bytes": 24389
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2607325",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2607325",
+          "parent_status": [
+            "VAŽEĆI PROPIS"
+          ],
+          "parent_evidence": "catalogue_indicates_active",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2618923",
+          "interpretation_catalogue_status": [
+            "VAŽEĆI PROPIS"
+          ]
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/18/302",
+      "title": "Vjerodostojno tumačenje članka 44. Zakona o izmjenama i dopunama Zakona o šumama (\"Narodne novine\", broj 41/90)",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2013-18-302.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2013_02_18_302.html",
+        "sha256": "aed5030ba843b679715979b3c63c09f077d8d41c0304d006c0569065f9ec8aa0",
+        "bytes": 25702
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2600641",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2600641",
+          "parent_status": [
+            "NE VAŽI!"
+          ],
+          "parent_cessation_notes": [
+            "Datum prestanka važenja: 05.12.2005."
+          ],
+          "parent_evidence": "catalogue_dated_cessation",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2625209"
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/46/879",
+      "title": "Vjerodostojno tumačenje članka 120. stavka 2. i 4. Zakona o socijalnoj skrbi (\"Narodne novine\", br. 33/12)",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2013-46-879.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2013_04_46_879.html",
+        "sha256": "46099e28a53816314ce7cabc3c1ab3ea79b63a8a0ec1c92669ebb2e8f79bb754",
+        "bytes": 23562
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2623865",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2623865",
+          "parent_status": [
+            "NE VAŽI!"
+          ],
+          "parent_cessation_notes": [
+            "Datum prestanka važenja: 01.01.2014."
+          ],
+          "parent_evidence": "catalogue_dated_cessation",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2625576"
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/89/1787",
+      "title": "Vjerodostojno tumačenje članka 126. stavka 1., a u vezi s člancima 60., 62. i 63. Zakona o policiji (\"Narodne novine\", br. 34/11. i 130/12.)",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "parliamentary_statutory_interpretation",
+      "assessment": "Authentic interpretation of the named statutory provision, linked to the applicable edition of the parent law. The 2023 judgment removed the standing-orders authority for further interpretations. Its operative part repeals specified procedural provisions.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/86/1347",
+      "receipt": {
+        "cache_path": "2014-89-1787.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2014_07_89_1787.html",
+        "sha256": "5030887e5ded7a045ac8f0b2178205a91bb0c2218b68355c7f91fe87e4e77128",
+        "bytes": 26370
+      },
+      "interpreted_statute_evidence": [
+        {
+          "parent_id": "2622384",
+          "parent_record": "https://sredisnjikatalogrh.gov.hr/api/search/2622384",
+          "parent_status": [
+            "VAŽEĆI PROPIS"
+          ],
+          "parent_evidence": "catalogue_active_with_qualified_cessation_note",
+          "interpretation_record": "https://sredisnjikatalogrh.gov.hr/api/search/2628105",
+          "interpretation_catalogue_status": [
+            "VAŽEĆI PROPIS"
+          ]
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/5/147",
+      "title": "Ispravak Zakona o šumams (pročišćeni tekst)",
+      "gazette_type": "pročišćeni tekst",
+      "issuer": "ZAKONODAVNO-PRAVNA KOMISIJA SABORA RH",
+      "in_previous_screens": false,
+      "role": "statutory_publication_correction",
+      "assessment": "Printed correction to the statutory enactment or edition named in the title. Its legal effect follows the corrected passage and the applicable date.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/5/147",
+      "receipt": {
+        "cache_path": "1991-5-147.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1991_02_5_147.html",
+        "sha256": "e1062fcb13e75936869545c1e6e4f3d8a9e7827da730901cc7ba158a4559f7ca",
+        "bytes": 17669
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/39/1013",
+      "title": "Ispravak Zakona o ustrojstvu republičke uprave",
+      "gazette_type": "ostalo",
+      "issuer": "Sabor Republike Hrvatske",
+      "in_previous_screens": false,
+      "role": "statutory_publication_correction",
+      "assessment": "Printed correction to the statutory enactment or edition named in the title. Its legal effect follows the corrected passage and the applicable date.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/39/1013",
+      "receipt": {
+        "cache_path": "1992-39-1013.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1992_06_39_1013.html",
+        "sha256": "8e09f247c4f12e30b977a999173c0c4cb47ec76e811f13b35135eb59e251fe66",
+        "bytes": 16941
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/42/1080",
+      "title": "Ispravak Zakona o izboru predsjednika Republike Hrvatske",
+      "gazette_type": "ostalo",
+      "issuer": "TAJNIK ZASTUPNIČKOG DOMA SABORA REPUBLIKE HRVATSKE",
+      "in_previous_screens": false,
+      "role": "statutory_publication_correction",
+      "assessment": "Printed correction to the statutory enactment or edition named in the title. Its legal effect follows the corrected passage and the applicable date.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/42/1080",
+      "receipt": {
+        "cache_path": "1992-42-1080.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1992_07_42_1080.html",
+        "sha256": "48f66725d317fa7cdbe1f814b812c17dafc03d2243d704f4c30f331e8992c8ac",
+        "bytes": 16914
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/44/1131",
+      "title": "Ispravak Zakona o dopuni Zakona o preuzimanju Krivičnog zakona Socijalističke Federativne Republike Jugoslavije",
+      "gazette_type": "ostalo",
+      "issuer": "-",
+      "in_previous_screens": false,
+      "role": "statutory_publication_correction",
+      "assessment": "Printed correction to the statutory enactment or edition named in the title. Its legal effect follows the corrected passage and the applicable date.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/44/1131",
+      "receipt": {
+        "cache_path": "1992-44-1131.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1992_07_44_1131.html",
+        "sha256": "d86c81d61bdae19eddcdbd7ad38eb88c32ddb2bbcdbd0c17d1b517432b4639bd",
+        "bytes": 16830
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/132/2480",
+      "title": "Ispravak Zakona o plaćanju doprinosa za mirovinsko osiguranje u 2001. godinu",
+      "gazette_type": "ostalo",
+      "issuer": "Sabor Republike Hrvatske",
+      "in_previous_screens": false,
+      "role": "statutory_publication_correction",
+      "assessment": "Printed correction to the statutory enactment or edition named in the title. Its legal effect follows the corrected passage and the applicable date.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/132/2480",
+      "receipt": {
+        "cache_path": "2000-132-2480.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2000_12_132_2480.html",
+        "sha256": "b329233a14da92bc11c69de2bb4527733adf71237f2f211e22083ef57f08fe0e",
+        "bytes": 26559
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/105/2372",
+      "title": "Ispravak Zakona o obaveznom zdravstvenom osiguranju",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatska agencija za nadzor financijskih usluga",
+      "in_previous_screens": false,
+      "role": "statutory_publication_correction",
+      "assessment": "Printed correction to the statutory enactment or edition named in the title. Its legal effect follows the corrected passage and the applicable date.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/105/2372",
+      "receipt": {
+        "cache_path": "2006-105-2372.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2006_09_105_2372.html",
+        "sha256": "04cdf0bfc7e75172e08ff4aadc40c470ddf41c6644711fc8214ce5cbd45bcfd2",
+        "bytes": 17297
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/105/2839",
+      "title": "Ispravak Zakona o izmjenama i dopunama Zakona o odgoju i obrazovanju u osnovnoj i srednjoj školi",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "statutory_publication_correction",
+      "assessment": "Printed correction to the statutory enactment or edition named in the title. Its legal effect follows the corrected passage and the applicable date.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/105/2839",
+      "receipt": {
+        "cache_path": "2010-105-2839.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2010_09_105_2839.html",
+        "sha256": "40f05b5cfa82676a65f5423a779759373b83c2bf45a45552d468e17dfc5c8b72",
+        "bytes": 22863
+      }
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/7/127",
+      "title": "Ispravak Zakona o izmjenama i dopunama Zakona o društveno poticanoj stanogradnji",
+      "gazette_type": "ostalo",
+      "issuer": "Hrvatski sabor",
+      "in_previous_screens": false,
+      "role": "statutory_publication_correction",
+      "assessment": "Printed correction to the statutory enactment or edition named in the title. Its legal effect follows the corrected passage and the applicable date.",
+      "evidence": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/7/127",
+      "receipt": {
+        "cache_path": "2013-7-127.html",
+        "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2013_01_7_127.html",
+        "sha256": "d322066cd77dcd99c700a87afa94c404721f482f29d07f001b5b3d4ebb1efca9",
+        "bytes": 22825
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "publication": {
+    "title": "Zakon o hrvatskom jeziku",
+    "issue": "NN 14/2024, br. 252",
+    "date": "2024-02-07",
+    "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/252",
+    "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_02_14_252.html",
+    "scope": "Originally published text of the Act, excluding the preceding promulgation decision. All article numbers and explicitly numbered paragraphs are indexed. References are a selected sample."
+  },
+  "article_count": 20,
+  "selected_reference_count": 3,
+  "missing_target_ids": [],
+  "findings": [
+    {
+      "id": "hr-jezik-2-3-a",
+      "source": {
+        "article": "2",
+        "paragraph": "3"
+      },
+      "target": {
+        "article": "2",
+        "paragraph": "2"
+      },
+      "status": "present"
+    },
+    {
+      "id": "hr-jezik-10-1-a",
+      "source": {
+        "article": "10",
+        "paragraph": "1"
+      },
+      "target": {
+        "article": "8",
+        "paragraph": "2"
+      },
+      "status": "present"
+    },
+    {
+      "id": "hr-jezik-19-1-a",
+      "source": {
+        "article": "19",
+        "paragraph": "1"
+      },
+      "target": {
+        "article": "17",
+        "paragraph": null
+      },
+      "status": "present"
+    }
+  ]
+}

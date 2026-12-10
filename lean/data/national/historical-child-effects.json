@@ -1,0 +1,976 @@
+{
+  "as_of": "2026-12-10",
+  "scope": "Historical-parent children marked VAŽEĆI PROPIS in their own government detail records on the snapshot date. The reported legal effect relates to the specified provisions and the source edition. A review of transition or future proceedings is not a determination that a child is wholly in force or that every individual legal effect has ended.",
+  "status_counts": {
+    "repeal_only": 22,
+    "parent_text_amendment": 32,
+    "independent_provision_requires_successor_review": 5,
+    "historical_transition": 36,
+    "successor_provision_identified": 4,
+    "pending_cases_saved": 13,
+    "pending_cases_transition": 6,
+    "consolidated_edition": 11,
+    "express_later_repeal_of_standalone_clause": 1,
+    "express_later_replacement_of_standalone_clause": 1,
+    "amends_additional_instrument": 1
+  },
+  "reviews": {
+    "2601076": {
+      "source_sha256": "7af388cd6f2c8bd7898ef0c880b3445b2af30f35696ba6b6b8d3f52e73409350",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the financing statute on commencement. The only other provision sets commencement on publication.",
+      "reviewed_publication": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/47/868",
+        "basis": "minor title typo, matching official edition and original archive filename"
+      }
+    },
+    "2601542": {
+      "source_sha256": "e59522a71f8649b2b6067840f9653583587d66b0478a449dfce8a8b4acea9f38",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the commemoration statute on commencement. The only other provision sets commencement on publication."
+    },
+    "2601786": {
+      "source_sha256": "ee1669680dfc436efa809e18132271b96bf6503541eea3b7105984c310f5ff94",
+      "finding": "parent_text_amendment",
+      "articles": "1–2",
+      "note": "Article 1 inserts price-control amendments into the takeover statute. Article 2 sets commencement on publication."
+    },
+    "2601789": {
+      "source_sha256": "03067702a0bcfbfbaafe3439865684b1a0e5ca71c7aa95c164d8d99ad8072628",
+      "finding": "independent_provision_requires_successor_review",
+      "articles": "3–6",
+      "note": "Articles 4–5 independently assign administration to the pension fund and require budget funding on a monthly calculation. Article 6 specifies application from 1 January 1992. The child record says NN 96/1993 repealed the incorporated articles 3b, 3c and 3e on 1 November 1993. Check later funding and institutional law.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/96/1885",
+          "evidence": "article 11, point 1 expressly repeals the incorporated articles 3b, 3c and 3e",
+          "catalogue_id": "2602990",
+          "government_copy": {
+            "url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/18315/www.nn.hr/clanci/sluzbeno/1993/1885.htm",
+            "path": "2602990.html",
+            "sha256": "fb30855e5b2f8c1bde130341bc7c00707988e91d137747da828b53e818fe5749"
+          }
+        }
+      ]
+    },
+    "2601932": {
+      "source_sha256": "08e8facba5f1c7674b36b4c386d213be067eb20f4f24bd62799ae7ea82606550",
+      "finding": "parent_text_amendment",
+      "articles": "1–2",
+      "note": "Deletes a qualifying word in the parent pension statute, article 3b. Article 2 specifies commencement on publication and application from 1 January 1992. The child record says NN 96/1993 repealed article 3b on 1 November 1993.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/96/1885",
+          "evidence": "article 11, point 1 expressly repeals the incorporated articles 3b, 3c and 3e",
+          "catalogue_id": "2602990",
+          "government_copy": {
+            "url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/18315/www.nn.hr/clanci/sluzbeno/1993/1885.htm",
+            "path": "2602990.html",
+            "sha256": "fb30855e5b2f8c1bde130341bc7c00707988e91d137747da828b53e818fe5749"
+          }
+        }
+      ]
+    },
+    "2601935": {
+      "source_sha256": "af98dedcc4e94529df51b10b6cba7880c029270ffff099c495c14dc31fdf03d4",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the statute delegating legislative powers to the government and commences on publication."
+    },
+    "2602022": {
+      "source_sha256": "118cddacd964541a660a30578b385051a8e602c1c1083893fae0ba48544711dd",
+      "finding": "historical_transition",
+      "articles": "1–12",
+      "note": "Articles 1–9 change the takeover statute. Article 10 repeals a price-control regulation, article 11 preserves a fertiliser-price decision through the 1992 spring sowing season, and article 12 sets commencement on day eight.",
+      "reviewed_publication": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/29/719",
+        "basis": "matching title in the archived promulgation, issue, year and original archive file 0719.htm"
+      }
+    },
+    "2602255": {
+      "source_sha256": "c618b881456e0d4ef5f3b31d4982147a09cb39e5da564e36bf1d765a046b086b",
+      "finding": "historical_transition",
+      "articles": "1–3",
+      "note": "Repeals the Astra founding act and gives the government 30 days from publication to determine privatisation arrangements. Article 3 sets commencement on day eight. Actual implementation is unverified."
+    },
+    "2602368": {
+      "source_sha256": "9b6316dbb552355e98207c4a071ec0d1664aabcf01f011e8f022d9ac74984294",
+      "finding": "parent_text_amendment",
+      "articles": "1–2",
+      "note": "Changes claims for officeholders' compensation within the parent. Article 2 sets commencement on publication and application from 9 October 1992."
+    },
+    "2602658": {
+      "source_sha256": "a98e33a00c3e71056bf5d64fdf37b1553d16e53245251cb05f33dd5bdd473fc7",
+      "finding": "successor_provision_identified",
+      "articles": "23, 25–27",
+      "note": "Article 23 recognizes primary education certificates issued in former Yugoslav republics by 8 October 1991. Articles 25–26 govern the handover to county bodies. NN 69/2022 article 27 recognizes the legal force of educational documents issued by the same cutoff and exempts them from recognition and evaluation proceedings.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/69/1023",
+          "evidence": "article 27 explicitly recognizes the legal force of pre-8-October-1991 Yugoslav educational documents",
+          "html_sha256": "991f90ac557e5b9137cd9a80f747091754fbf4018e759abc8fc9d2a1fcb9db74"
+        }
+      ]
+    },
+    "2602659": {
+      "source_sha256": "6c65334d7407235c5aee441d7c50b8febab6a27b4af3c60ff8cf73ca7f4cdfcd",
+      "finding": "historical_transition",
+      "articles": "7–12",
+      "note": "The qualification rule is inserted into the parent in article 7. Article 10 separately allows six months to issue outstanding regulations. Article 12 sets commencement on day eight."
+    },
+    "2602797": {
+      "source_sha256": "68416424c539d132d9830c0cad4fa1919a58a0b45965a6297f2dfa86f898232e",
+      "finding": "parent_text_amendment",
+      "articles": "1–2",
+      "note": "Adds county and Zagreb officeholders to the parent pay statute. Commences on publication."
+    },
+    "2602818": {
+      "source_sha256": "cef765309476ebf9f54a31b1c4f4fdc77f25179b29d98b06c4e4b635233358a3",
+      "finding": "independent_provision_requires_successor_review",
+      "articles": "1–6",
+      "note": "Article 1 repeals the founding act. Article 2 requires conversion within 60 days. Articles 3–5 regulate the shares, government representation and conditions for selling shares. Article 6 sets commencement on day eight. Check subsequent INA privatisation legislation.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/32/696",
+          "evidence": "articles 1, 4 and 8–10 contain a later scheme for INA sales and state shareholder rights",
+          "html_sha256": "c08e744900929ed6d3a68046a3502dd47fe382fc4b3d7c18c909b15cc41b806c"
+        }
+      ]
+    },
+    "2603079": {
+      "source_sha256": "6420b8cfe8aadea810cf2e3d2a48b0105c2690cebc9419e270a1d4390c1bd61e",
+      "finding": "independent_provision_requires_successor_review",
+      "articles": "1–3",
+      "note": "Article 2 independently assigns authority over specified state assets to the government, subject to statutory exceptions. Articles 1 and 3 provide for repeal and commencement on day eight. Check later state-property statutes.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2361",
+          "evidence": "articles 1 and 3 set the scope and exemptions of the later state property management statute. Compare for the specified asset",
+          "html_sha256": "16b68a38c666ae573795142085867d09b3ccef26ab1fa6a899a32be2e9b8a808"
+        }
+      ]
+    },
+    "2604034": {
+      "source_sha256": "86a689cff08ef0dc25c0317be6c21ab3ae85e374b8cc3d770b37e7c50d5f559f",
+      "finding": "pending_cases_saved",
+      "articles": "1–3",
+      "note": "Repeals two instruments but article 2 preserves their rules for proceedings already begun without a final decision. Article 3 sets commencement on day eight. The provision's application turns on the history of the individual proceeding."
+    },
+    "2604150": {
+      "source_sha256": "40b6e7f8ba8db5767c6c1dd2baef82751c65c33ad08aac97fdc1f9760bd75b88",
+      "finding": "historical_transition",
+      "articles": "37–40",
+      "note": "Article 37 sets a 1995 deadline. Article 38 bars property disposal pending legislation on public adult education institutions. Article 39 repeals the headteacher-exam regulation. The later NN 54/1997 act governs the institutions and supplies the contemplated subject-specific law.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/54/820",
+          "evidence": "articles 1–8 regulate the named adult education institutions and provide commencement on day eight",
+          "html_sha256": "63da665748bcab2fa16e76087a0ce18a331a09ab7953ee449600ec8433604702"
+        }
+      ]
+    },
+    "2604219": {
+      "source_sha256": "848fd9b6567330e55e43eb97a6c1128755b33add0a3caaa24afd2813d0f39b6c",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the local electoral-district statute on commencement. Commencement is on publication."
+    },
+    "2604474": {
+      "source_sha256": "798bbfb60790ab192a3cae0b7f815316585f2f1f06f687fae7545faa85d3ed5d",
+      "finding": "pending_cases_transition",
+      "articles": "1–3",
+      "note": "Amends headteacher appointment powers. Article 2 subjects appointments already under way on commencement to the new procedure. Article 3 sets commencement on publication."
+    },
+    "2604531": {
+      "source_sha256": "fe6d6977c4e45474e75d78ef85527a85be8119223aa44f7f00a2751df20dedf3",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the 1996 census act. Commencement is on the eighth day after publication."
+    },
+    "2604548": {
+      "source_sha256": "43ed7ab2802e982ae1ddc3066705d1dd810637a53c5fdc789cb328271734f0eb",
+      "finding": "parent_text_amendment",
+      "articles": "1–3",
+      "note": "Amends water-finance provisions within the parent. Article 3 sets commencement on day eight and specifies retrospective application of article 2 from 1 January 1996."
+    },
+    "2604800": {
+      "source_sha256": "8720431634af62bbca2027a6acb983f14f74b3af3bcbe23caaf29819b57e5892",
+      "finding": "historical_transition",
+      "articles": "17–20",
+      "note": "Article 17 inserts into the parent a reporting duty contingent on an implementing regulation. Article 18 gives the minister 60 days for regulations and article 19 authorizes a consolidated text. Commencement is on day eight."
+    },
+    "2605172": {
+      "source_sha256": "fbb8b29876458666b57c09c3ca180746294d36959331e6b74239b5d851331c9c",
+      "finding": "historical_transition",
+      "articles": "1–7",
+      "note": "Repeals the former Zagreb County act. Articles 2–6 govern the transfer of staff, competences, by-laws and archives to the new county organs and set 30- and 60-day periods. Article 7 sets commencement on day eight."
+    },
+    "2605358": {
+      "source_sha256": "cce630c903cfd43e40424d8ccfabc15877310adf60809600320d12019ed2c4bc",
+      "finding": "consolidated_edition",
+      "articles": "preamble, 89–92",
+      "note": "The parliamentary committee consolidates NN 74/1994 and 57/1996. Its preamble refers the reader to the constituent measures for commencement and application. This record supplies an historical edition of the parent."
+    },
+    "2606051": {
+      "source_sha256": "b5f42cf9c7b6eb859301dc8a8576d2dd7b41c9a5183ea50434cb8630e7141884",
+      "finding": "pending_cases_saved",
+      "articles": "51–61",
+      "note": "Articles 51–58 provide planning deadlines, preserve the status of specified plans and retain former rules for named pending proceedings. Articles 56–58 set implementation periods. Article 61 sets commencement on day eight. Existing plans or historic proceedings require individual examination.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/61/1339",
+          "evidence": "articles 2–3 change articles 49 and 52 of the 1998 amending act",
+          "catalogue_id": "2607976",
+          "government_copy_sha256": "addf5e99478ed268b7b532d99e6514b8aa5e84d45958e78c137914d8858fbc1f"
+        },
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/32/700",
+          "evidence": "articles 1–2 change article 49 and delete article 52",
+          "catalogue_id": "2609825",
+          "government_copy_sha256": "3a88f5cf7ebb7dbe29788373451d6e2d85232ad6491df83bc19f34983088e398"
+        }
+      ]
+    },
+    "2606172": {
+      "source_sha256": "baa5dd1c145cec7aaa0ef37d77eda191f0c613b217c7e1afb0f7e471414fac0f",
+      "finding": "parent_text_amendment",
+      "articles": "1–14",
+      "note": "Changes the parent water-finance statute. Article 14 sets commencement on publication and application from 1 July 1998."
+    },
+    "2606282": {
+      "source_sha256": "7b5aeaaf4a472d15e26ab0d2839cf19db4d783f6ba3742d0acbe1960d2f93f0a",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the act on leasing apartments in liberated territory. Commencement is on day eight."
+    },
+    "2606283": {
+      "source_sha256": "f6c7a337eac94ebc32d9252ad2f9afe121f02b3aa4da1f4fdb3dd749bd5c44ae",
+      "finding": "express_later_repeal_of_standalone_clause",
+      "articles": "1–3",
+      "note": "Article 2 applied a return programme or special agreements to specified property proceedings and allocated jurisdiction. NN 88/2002 article 29 expressly repealed article 2. The child record dates the repeal to 1 August 2002. Articles 1 and 3 concern repeal and original commencement.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/88/1463",
+          "evidence": "article 29 expressly repeals article 2 of the 1998 child act",
+          "catalogue_id": "2610229",
+          "government_copy": {
+            "url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/18315/www.nn.hr/clanci/sluzbeno/2002/1463.htm",
+            "path": "2610229.html",
+            "sha256": "5a3fa50b7b01a17e08db4d0fc5f15ac07387b4a45330676e805bdc948e55ba14"
+          }
+        }
+      ]
+    },
+    "2606450": {
+      "source_sha256": "ed5710f8b25a5272b8f2ccf4f8a0d1264dab3d89cd83c71c694c5b44915ee361",
+      "finding": "historical_transition",
+      "articles": "1–3",
+      "note": "Repeals the minimum-pay financing statute. Article 2 separately writes off specified historical loan principal, arrears and interest. The completed statutory write-off may matter to individual claims. Commencement is on day eight."
+    },
+    "2606743": {
+      "source_sha256": "1a6ee73ab6c7878db9fb5146d58864b12372799bdd95d3d27cde55aabd107331",
+      "finding": "pending_cases_transition",
+      "articles": "32–35",
+      "note": "Article 33 applies the new procedure to pending enforcement cases without a first-instance decision and after a decision is set aside. A completed first-instance stage otherwise keeps the old procedural rules. Article 32 sets a three-month regulation deadline. Article 35 sets commencement on day eight."
+    },
+    "2607887": {
+      "source_sha256": "6d845eabd24cab58482fc9be1f7f4c40b360f816b11ca25e9e6517414fb3f6bd",
+      "finding": "pending_cases_saved",
+      "articles": "1–3",
+      "note": "Repeals the bank restructuring statute and a provision of the banking act. Article 2 retains the former statute for restructuring procedures commenced by the entry date. Article 3 sets commencement on day eight."
+    },
+    "2607976": {
+      "source_sha256": "addf5e99478ed268b7b532d99e6514b8aa5e84d45958e78c137914d8858fbc1f",
+      "finding": "historical_transition",
+      "articles": "1–5",
+      "note": "Article 1 amends location permits. Articles 2–3 change transitional provisions of the 1998 amending act, including planning deadlines. Article 4 repeals a government decree and article 5 sets commencement on day eight."
+    },
+    "2608936": {
+      "source_sha256": "283ec86e73074b9ffaa57b48cd75d16c360e21f9d22b5e9fca04c6d56edac6e5",
+      "finding": "independent_provision_requires_successor_review",
+      "articles": "40–44",
+      "note": "Article 40 independently preserves eligibility to teach for specified persons with historical qualifications. Article 41 sets school-organisation deadlines. Article 44 sets commencement on publication and application from 1 July 2001. Check later school legislation for the continuing qualification rules.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/87/2789",
+          "evidence": "article 156(2) protects teachers and professional associates already employed indefinitely at its commencement. The earlier qualification rule has different conditions",
+          "html_sha256": "4807d16de4c91448920429e4c95c1ea02f5216ad38cc31ee28a4422757ad4296"
+        }
+      ]
+    },
+    "2608938": {
+      "source_sha256": "ad8847c112ad33d9a48fea8cbde0f688a9da9d3412160617edabf2a347e6faa1",
+      "finding": "historical_transition",
+      "articles": "37–43",
+      "note": "Article 37 authorizes transfer of secondary-school founder rights. Articles 38–40 set implementation deadlines and article 43 specifies application from 1 July 2001. The later NN 114/2001 measure expressly transfers all outstanding founder rights as of 1 January 2002.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/114/1887",
+          "evidence": "articles 1–2 complete outstanding founder-rights transfers as of the application date",
+          "catalogue_id": "2609395",
+          "government_copy_sha256": "7bd6394724fac1479f20b571566c894a114ed552a14719b02b22786fcd35d3f0"
+        }
+      ]
+    },
+    "2609033": {
+      "source_sha256": "4ed30e8c08c02137d87d2aeba56ff0f11a17fdbe836d272fb0930254c6873f22",
+      "finding": "historical_transition",
+      "articles": "1–7",
+      "note": "Repeals the Financial Police Act and ends that body on commencement. Articles 3–6 provide for transfer of assets, obligations and pending cases to the Ministry and specify reorganization deadlines. Article 7 sets commencement on publication."
+    },
+    "2609394": {
+      "source_sha256": "cf9081f67bcd5f5a2efdd649d7219a864ad3054609265bb0ecfeda3eab5ddf02",
+      "finding": "parent_text_amendment",
+      "articles": "1–2",
+      "note": "Inserts a transfer of outstanding primary-school founder rights into the parent act. Article 2 specifies commencement on publication and application from 1 January 2002."
+    },
+    "2609395": {
+      "source_sha256": "7bd6394724fac1479f20b571566c894a114ed552a14719b02b22786fcd35d3f0",
+      "finding": "parent_text_amendment",
+      "articles": "1–2",
+      "note": "Inserts a transfer of all secondary-school founder rights outstanding under NN 59/2001 article 37. Article 2 specifies commencement on publication and application from 1 January 2002."
+    },
+    "2609400": {
+      "source_sha256": "8fbc30e1ece90cf10e1732c074c118e7ae8c868f8d740b11bcab4753c87552a8",
+      "finding": "historical_transition",
+      "articles": "1–5",
+      "note": "Article 4 specially directs the December and annual 2001 luxury-tax reports to the tax office. Article 5 sets commencement on day eight and application from 1 January 2002."
+    },
+    "2609411": {
+      "source_sha256": "0290235fc9dd4f1b97ee0043e4bb1b782285d01b78baf7532f5fa8fdd238c59a",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the adoption of the Yugoslav foreign-media statute. Commencement is on day eight."
+    },
+    "2609442": {
+      "source_sha256": "5dcd1462ad7ab45c068ac8ab2f10d1dea99b54cd8aab6c578d9f4c4120f2bece",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the gaming and amusements statute and fixes commencement on 1 January 2002."
+    },
+    "2609825": {
+      "source_sha256": "3a88f5cf7ebb7dbe29788373451d6e2d85232ad6491df83bc19f34983088e398",
+      "finding": "parent_text_amendment",
+      "articles": "1–3",
+      "note": "Amends article 49 and deletes article 52 of the earlier planning amendment (NN 68/1998 as amended in 61/2000). Article 3 sets commencement on 30 March 2002."
+    },
+    "2610030": {
+      "source_sha256": "49eb887b6866ada52839b023a3bd1cb8f4a202f5c1b107457295b961c6b49cbf",
+      "finding": "independent_provision_requires_successor_review",
+      "articles": "1–4",
+      "note": "Repeals the victims-registration statute, stops the pending proceedings, and makes the Croatian State Archives responsible for recording and determining preservation of records collected by the commission. Article 4 sets commencement on day eight. The preservation duty requires a separate status assessment.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/61/1265",
+          "evidence": "articles 34 and 36 regulate state archive functions and registers generally. The specific commission-record designation requires separate assessment",
+          "html_sha256": "434ac4dda911f39e7b04acf1cc2ea4b1dddcc2253d058033df95502c7c021347"
+        }
+      ]
+    },
+    "2610230": {
+      "source_sha256": "3640851291238a4982be2b497d2a0e5f43c3a44ca6deb56d49e4d1356e94a358",
+      "finding": "parent_text_amendment",
+      "articles": "1–3",
+      "note": "Amends the parent health-insurance provisions for blood donors and commences on publication."
+    },
+    "2610533": {
+      "source_sha256": "c1fb96829a02b123a53908e9e6a2c36e637025810824f22df9de9dd071a5dd5a",
+      "finding": "consolidated_edition",
+      "articles": "preamble",
+      "note": "The parliamentary committee issued a consolidated edition of the vehicle, vessel and aircraft tax statute on 14 November 2002. The preamble identifies the constituent measures."
+    },
+    "2610534": {
+      "source_sha256": "127591e9a37f7ffc5ba3e89d6766d3fc39ea08a1ce2ea327dd732602fed86a67",
+      "finding": "consolidated_edition",
+      "articles": "preamble",
+      "note": "The parliamentary committee issued a consolidated edition of the alcohol tax statute on 14 November 2002."
+    },
+    "2610536": {
+      "source_sha256": "c4bac1cdbfaab8b68d0c7556065b33437f45a5e85ba0f88d8a52c3156a31bb11",
+      "finding": "consolidated_edition",
+      "articles": "preamble",
+      "note": "The parliamentary committee issued a consolidated edition of the tobacco tax statute on 14 November 2002 and identified its original and amendments."
+    },
+    "2610538": {
+      "source_sha256": "78576f94d57165aa7de6224d8b5705dfd3046dfd83980079b58ed90b0dd0fcbc",
+      "finding": "consolidated_edition",
+      "articles": "preamble",
+      "note": "The parliamentary committee issued a consolidated edition of the luxury tax statute on 14 November 2002 and identified its original and amendments."
+    },
+    "2610540": {
+      "source_sha256": "8c7f3ed8e44e97c31354d09855f591582cfadadfdf8c13a170247041a483924e",
+      "finding": "consolidated_edition",
+      "articles": "preamble",
+      "note": "The parliamentary committee issued a consolidated edition of the beer tax statute on 14 November 2002."
+    },
+    "2610646": {
+      "source_sha256": "4cdf72ca3014851a4cd6e4f7eab970f6e5b7691cdc2a9f21954c0b96ebc6ea73",
+      "finding": "historical_transition",
+      "articles": "23–27",
+      "note": "Article 23 changes an insurance transition, article 24 provides for interim financing standards pending decentralization legislation, and articles 25–26 impose six-month implementation periods. Article 27 sets commencement on day eight and application from 1 January 2003."
+    },
+    "2611018": {
+      "source_sha256": "26041ec5dd96f8b3c4d84bf943465851a6ad1cc85c69f3f2fbd36f65505960d1",
+      "finding": "express_later_replacement_of_standalone_clause",
+      "articles": "6–9",
+      "note": "Articles 6–7 govern the transition for existing and dissolved councils. Article 8 gave a choice of lists in regular or supplementary elections. NN 40/2005 article 2 expressly replaced it with a narrower rule on minority lists in supplementary elections. NN 144/2012 article 140 subsequently repealed the former statute subject to specified temporary exceptions.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/40/790",
+          "evidence": "article 2 expressly replaces article 8 of NN 45/2003",
+          "catalogue_id": "2613562",
+          "government_copy_sha256": "ded8e501959b355e9c06832951c894b799e0bf9d42db7df7107e7223ff5922a1"
+        },
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/144/3074",
+          "evidence": "article 140 repeals the former election act and lists the exceptions",
+          "html_sha256": "827cd981a240807cbf1ba29126b665ab3c4ba61a1db34bc2951e5136538cd1df"
+        }
+      ]
+    },
+    "2611062": {
+      "source_sha256": "60f819cdc658888b81b301a6cd9d947279485dc0d1ef551d43f47675a8403fb8",
+      "finding": "consolidated_edition",
+      "articles": "preamble",
+      "note": "The parliamentary committee consolidated the State Audit Act under authority in NN 44/2001 article 5. Constituent acts govern the timing of the obligations reproduced here."
+    },
+    "2611147": {
+      "source_sha256": "f3a52ce881c7586f9fbe5ec81afb19a50a5f8c20d967495644e401ef7d18142f",
+      "finding": "consolidated_edition",
+      "articles": "preamble, 104",
+      "note": "The parliamentary committee consolidated the primary-school statute under NN 59/2001 article 43. The edition reproduces grandfathered teacher-qualification rules."
+    },
+    "2611148": {
+      "source_sha256": "ba331aa2e070017536a31a9473e2a30a3a7bb679b4abff448c707c58b5687273",
+      "finding": "consolidated_edition",
+      "articles": "preamble",
+      "note": "The parliamentary committee consolidated the secondary-school statute under NN 59/2001 article 42."
+    },
+    "2611487": {
+      "source_sha256": "f12d0118f365cc32e0f23c835393ea9ed48730fba8118f38b2dabf97a31e8807",
+      "finding": "parent_text_amendment",
+      "articles": "1–9",
+      "note": "Amends provisions of the parent health-insurance act. Article 9 sets commencement on publication."
+    },
+    "2611800": {
+      "source_sha256": "4b165159d86e34185923146cf6f2083b4e035fe03948af2ed1be40f1301aea0c",
+      "finding": "pending_cases_transition",
+      "articles": "97–106",
+      "note": "Article 101 deletes article 34 of NN 29/1999. Articles 102–103 govern pending enforcement proceedings and applications for registrations under earlier agreements. Article 106 originally delayed application of article 94 until 1 October 2004. NN 151/2004 article 2 later deleted that phrase.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/151/2624",
+          "evidence": "article 2 deletes the special application wording in the 2003 act",
+          "catalogue_id": "2612959",
+          "government_copy_sha256": "3fe18ec0313902d012be3e99c06b366e651801889873e5759b6afdfb6320976b"
+        }
+      ]
+    },
+    "2612310": {
+      "source_sha256": "ac6b37256dedb339d385306be32400be3e06cd4b347cc85ef6be18f248a7561c",
+      "finding": "parent_text_amendment",
+      "articles": "1–2",
+      "note": "Changes two percentages in the former health-cost exemption statute. Article 2 sets commencement on day eight."
+    },
+    "2612311": {
+      "source_sha256": "9d263a66eb67375c5a70123c78be2cbd75388692da638316e0048e6adcba4f6d",
+      "finding": "parent_text_amendment",
+      "articles": "1–6",
+      "note": "Amends maternity-benefit rules and terminology in the parent health-insurance act. Article 6 specifies commencement on publication and application from 1 July 2004."
+    },
+    "2612512": {
+      "source_sha256": "2d840c77ff5f3515f9f616631464145217298591eb692e9728de088b16d09904",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the parliamentary Golden Coat of Arms award statute. Commencement is on day eight."
+    },
+    "2612671": {
+      "source_sha256": "ab5237fe6d89d3f3755189e6c778150abd92e5d3093220b43b048fa062ee08f2",
+      "finding": "pending_cases_saved",
+      "articles": "38–43",
+      "note": "Article 40 temporarily saves implementing instruments and article 41 requires pending location-permit and misdemeanour proceedings to finish under the former law. Article 42 sets a compliance period and article 43 sets commencement on day eight."
+    },
+    "2612959": {
+      "source_sha256": "3fe18ec0313902d012be3e99c06b366e651801889873e5759b6afdfb6320976b",
+      "finding": "pending_cases_transition",
+      "articles": "1–4",
+      "note": "Articles 1–2 remove notarial enforcement provisions and the special application wording in NN 173/2003 article 106. Article 3 applies the changes to already filed enforcement requests. Article 4 sets commencement on publication."
+    },
+    "2613128": {
+      "source_sha256": "a0bd6ce5911b30a7f9760cf4f32f37cc82c18af21c10d1120a6cf037cd20338e",
+      "finding": "historical_transition",
+      "articles": "29–33",
+      "note": "Sets deadlines for energy undertakings to obtain licences, tariff proposals and implementing rules. Article 32 authorizes a consolidated text. Article 33 sets commencement on day eight."
+    },
+    "2613131": {
+      "source_sha256": "de5d256822d7d2c55663a332369ccf89163c2bcef1043dc6a3f79e30fe78d308",
+      "finding": "pending_cases_saved",
+      "articles": "25–26",
+      "note": "The insurer completes contribution proceedings begun by 31 December 2002 under the rules applicable up to that date. Article 26 sets commencement on day eight and application from 1 January 2005."
+    },
+    "2613132": {
+      "source_sha256": "3b1326ab9ab7aec9e0c60e8bc24506cbd0e4c1879a822392a8015d33a3501ab4",
+      "finding": "parent_text_amendment",
+      "articles": "1–9",
+      "note": "Amends provisions and ministry terminology in the former medicinal-products statute. Article 9 sets commencement on day eight."
+    },
+    "2613562": {
+      "source_sha256": "ded8e501959b355e9c06832951c894b799e0bf9d42db7df7107e7223ff5922a1",
+      "finding": "successor_provision_identified",
+      "articles": "12–15",
+      "note": "Articles 12–13 govern minority-representation adjustments. Article 14 ties the end of representatives' terms to publication of an election call. The later NN 144/2012 article 8 governs terms, and its article 140 repeals the previous statute with specified temporary exceptions.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/144/3074",
+          "evidence": "article 8 regulates terms. Article 140 repeals the former election act subject to exceptions",
+          "html_sha256": "827cd981a240807cbf1ba29126b665ab3c4ba61a1db34bc2951e5136538cd1df"
+        }
+      ]
+    },
+    "2613600": {
+      "source_sha256": "fedcab32e02a7773be1ecb3ececf60d2ed0a3b83dafcae076c70e3ee5b3d5a73",
+      "finding": "consolidated_edition",
+      "articles": "preamble",
+      "note": "The parliamentary committee consolidated the local representative-election statute. The preamble identifies the constituent measures."
+    },
+    "2613634": {
+      "source_sha256": "0d409732bf3a09619539f58f7d14679909a1d4d4dd22df1774452e016866b511",
+      "finding": "amends_additional_instrument",
+      "articles": "37–39",
+      "note": "Article 37 sets a deadline for fisheries regulations. Article 38 separately deletes or changes provisions of the State Inspectorate Act. The status of that instrument and its resulting provisions must be assessed separately. Article 39 sets commencement on day eight."
+    },
+    "2613841": {
+      "source_sha256": "a79ea590d03fb37e46ec9b8f7be657b75a283c7647c97b8d2b8d2b7b02691f36",
+      "finding": "successor_provision_identified",
+      "articles": "33–37",
+      "note": "School-organisation, employment and regulation deadlines accompany a rule allowing a grandfathered school secretary to continue. NN 87/2008 article 156(1) retains secretaries employed indefinitely at the new commencement date. Article 165 repeals the previous primary-school act with specified exceptions. Individual employment dates matter.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/87/2789",
+          "evidence": "articles 156 and 165 address the grandfathered employees and repeal the earlier school acts",
+          "html_sha256": "4807d16de4c91448920429e4c95c1ea02f5216ad38cc31ee28a4422757ad4296"
+        }
+      ]
+    },
+    "2613863": {
+      "source_sha256": "d13a872fe043cfccd3b577210e138527ebd0a6a889f611894522deacdcb8826d",
+      "finding": "successor_provision_identified",
+      "articles": "25–31",
+      "note": "Preserves a grandfathered secondary-school secretary's employment and earlier examination rules for specified student cohorts. NN 87/2008 article 156(1) retains secretaries employed indefinitely at the new commencement date. Article 165 repeals the previous secondary-school act with specified exceptions.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/87/2789",
+          "evidence": "articles 156 and 165 address the grandfathered employees and repeal the earlier school acts",
+          "html_sha256": "4807d16de4c91448920429e4c95c1ea02f5216ad38cc31ee28a4422757ad4296"
+        }
+      ]
+    },
+    "2613941": {
+      "source_sha256": "b2e37a016d617c3d69a9f26c611f9244cd48d573b77b48baa2108d584c0f756d",
+      "finding": "historical_transition",
+      "articles": "5–9",
+      "note": "Specifies implementation deadlines and ends the earlier funeral-cost entitlement on application of the new regime. Article 9 sets commencement on day eight and application from 1 October 2005."
+    },
+    "2614354": {
+      "source_sha256": "62ce380aff76468c523fdfb724a992ab44210a01065ad77584dc8789be37606d",
+      "finding": "pending_cases_saved",
+      "articles": "50–58",
+      "note": "Articles 53–54 terminate specified contracts at designated events. Article 55 keeps former rules for pending water-fee collection and enforcement cases. Article 56 links the new charge to a permit application after the implementing regulation. Article 58 sets commencement on day eight."
+    },
+    "2615799": {
+      "source_sha256": "cbf44384aa1aad6f339ec9c823ba90bf9b1c75ecfaf037d4db664565924f130e",
+      "finding": "pending_cases_saved",
+      "articles": "65–67",
+      "note": "Article 66 preserves the earlier ethics code for proceedings already begun under it. The closing articles also prescribe implementation periods. Article 67 sets commencement on day eight with article 14(1) delayed to 1 July 2007."
+    },
+    "2616022": {
+      "source_sha256": "eca79629cf31a2379f43d1072cdad3d59d603fe75e2a65c325fdf8c4613b4171",
+      "finding": "historical_transition",
+      "articles": "7–9",
+      "note": "Requires the minister to adopt specified border-information regulations within 30 days. Article 8 changes terminology in the parent and article 9 sets commencement on day eight."
+    },
+    "2616346": {
+      "source_sha256": "ae8b25aa3d50a1f555d21366724cb238b6a45b2a1a4f0be38d2a84ea2738eae1",
+      "finding": "parent_text_amendment",
+      "articles": "1–16",
+      "note": "Amends provisions and offences in the parent energy statute. Article 16 sets commencement on day eight."
+    },
+    "2616708": {
+      "source_sha256": "f6dd81c30148c210afd7702683bfc39bf42fdeee3a6f27f68bdac9203b013b6b",
+      "finding": "parent_text_amendment",
+      "articles": "1–2",
+      "note": "Adds two paragraphs to the parent rule about a local representative's resignation. Article 2 sets commencement on day eight."
+    },
+    "2617704": {
+      "source_sha256": "19bce0c27b343eab16f8f1c53bf310b9527f246481f27ae9560f2b30201dfede",
+      "finding": "repeal_only",
+      "articles": "1–3",
+      "note": "Repeals the unprocessed timber classification statute and an implementing measurement regulation. Article 3 sets commencement on day eight."
+    },
+    "2617740": {
+      "source_sha256": "0ca012235128b1655ddfbb97f1cf05c31d4c2f59d0c8558a3cc3c79727220894",
+      "finding": "pending_cases_saved",
+      "articles": "24–27",
+      "note": "Article 26 excludes certain amendments from pending proceedings or previously certified wage-seizure consents. Article 27 sets ordinary commencement on day eight but defers the European Enforcement Order provisions inserted by article 24 until Croatian EU accession."
+    },
+    "2618236": {
+      "source_sha256": "2d82b8d0b74175b3258d20f9a016923e61d23d088df240ae84dfc7ca5111d4b7",
+      "finding": "parent_text_amendment",
+      "articles": "1–18",
+      "note": "Changes the parent deposit insurance statute. Article 18 staggers commencement between publication, 1 January 2009, 1 January 2010 and EU accession for expressly identified articles."
+    },
+    "2618292": {
+      "source_sha256": "23d2b8da8be6d04f7456978173d07692bd096998e8b4ade38cc7f0241321edd1",
+      "finding": "parent_text_amendment",
+      "articles": "1–2",
+      "note": "Article 1 changes executive election candidate lists and signatures in the parent. Article 2 links commencement to the decision calling the next regular elections for the listed municipal and county offices. The archived original identifies NN 125/2008, item 3564.",
+      "reviewed_publication": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/125/3564",
+        "basis": "item 3564 appears above the promulgation. The export heading abbreviates the promulgated title"
+      }
+    },
+    "2618492": {
+      "source_sha256": "e920782d4d88a2a2f3de688e6ea17fcc59376cb23a391d4a701eeadc1292871e",
+      "finding": "parent_text_amendment",
+      "articles": "1–7",
+      "note": "Inserts into the parent State Attorney Act the rules governing personnel in merged offices. Article 7 sets commencement on day eight."
+    },
+    "2618568": {
+      "source_sha256": "b88393d78e3c53ab1a1e2a8b8e077335c08d63bc50ac3d4ac3de65b523a2968f",
+      "finding": "parent_text_amendment",
+      "articles": "1–6",
+      "note": "Amends tariff, energy-market fee and penalty provisions in the parent Energy Act. Article 6 sets commencement on day eight."
+    },
+    "2619465": {
+      "source_sha256": "f419874a8a2406f8e117751824095427a11e58cf0df57f6a7382b6e202569fd0",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the takeover statute governing inter-jurisdictional conflicts in the execution of criminal sanctions. Commencement is on day eight."
+    },
+    "2619627": {
+      "source_sha256": "db9504ef63d4f70dc94ac601a5bb9e18ccc7de94055178752ac38579c1d52247",
+      "finding": "historical_transition",
+      "articles": "75–81",
+      "note": "Article 75 schedules changes on EU accession. Articles 76–79 set implementation deadlines and temporarily retain earlier regulations. Article 81 specifies ordinary commencement on day eight and defers particular collective-redress provisions to accession."
+    },
+    "2620376": {
+      "source_sha256": "8a02f8e426892a02511e8bb281f86a1aa0b4c72f86fd02d773ddc1549a39ec5d",
+      "finding": "parent_text_amendment",
+      "articles": "1–9",
+      "note": "Amends deposit insurance amounts, time limits and terminology. Article 9 sets commencement on 1 January 2010 and defers articles 3 and 5 until EU accession."
+    },
+    "2620709": {
+      "source_sha256": "004427c5e20ba4a7f2864baef898d41d1ae9fdc280c8ff9ad7603b57074179b9",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the HEP privatisation statute on commencement. Commencement is on day eight."
+    },
+    "2621078": {
+      "source_sha256": "18cc9da2ab219c9b1c2fc0ed8e2a5302c07abcd7cb39a3a47e1bd141555d9a68",
+      "finding": "historical_transition",
+      "articles": "1–4",
+      "note": "Changes the special tax, shortens the parent article 7 end date to 31 October 2010 and sets a 30-day regulation deadline. Article 4 sets commencement on 1 July 2010."
+    },
+    "2621079": {
+      "source_sha256": "78577349b8473e737a760983c88b93f1ecbef66ae745d685ae8aba5582d9f5e4",
+      "finding": "historical_transition",
+      "articles": "1–8",
+      "note": "Changes the time-limited special tax, introduces a 31 December 2010 endpoint in named provisions and a 30-day regulation deadline. Article 8 sets commencement on 1 September 2010."
+    },
+    "2621733": {
+      "source_sha256": "d93944b122c93cb123b9ad0c3adcdcefae91fad856c6cb5a849cbcb726271fcd",
+      "finding": "consolidated_edition",
+      "articles": "preamble, 160 and appended transitional provisions",
+      "note": "The parliamentary committee consolidated the Courts Act on 28 October 2010. The edition preserves annotations on earlier amendments and their commencement and transitional clauses."
+    },
+    "2621758": {
+      "source_sha256": "a3e4e25f186b02d7f8b772d7ec543af21c5f2a4dc2ce4bba11b8e1f4a3bc22a9",
+      "finding": "parent_text_amendment",
+      "articles": "1–13",
+      "note": "Amends provisions and offences in the parent road-transport working-time statute. Article 13 sets commencement on day eight."
+    },
+    "2621763": {
+      "source_sha256": "9211b45d241b59e6914c0940ff6a29bda8d78f4d0427dfe6dc544dc46d9b2614",
+      "finding": "historical_transition",
+      "articles": "1–7",
+      "note": "Repeals the Development and Employment Fund statute. Articles 2–6 dissolve the Fund and transfer functions, assets, obligations, pending files and staff to a ministry. Article 7 sets commencement on publication."
+    },
+    "2621764": {
+      "source_sha256": "29a97ef387f1333e76352e401032de241a549c2f7591d36f1d7c6c87c0dba928",
+      "finding": "historical_transition",
+      "articles": "1–7",
+      "note": "Repeals the Regional Development Fund statute. Articles 2–6 dissolve the Fund and transfer functions, assets, obligations, pending files and staff to a ministry. Article 7 sets commencement on publication."
+    },
+    "2621800": {
+      "source_sha256": "196355e5489c3d76a6974a888431a3aba1623d133c14abfcb9a228b4a2a5ed0c",
+      "finding": "parent_text_amendment",
+      "articles": "1–2",
+      "note": "Changes energy tariff-setting provisions in the parent act. Article 2 sets commencement on day eight."
+    },
+    "2621899": {
+      "source_sha256": "2a4db6b90e327f6b5fffd6cb61cc088f5d6122d605d0085d3af1a8d092d7df56",
+      "finding": "repeal_only",
+      "articles": "1–3",
+      "note": "Repeals the occupational health-insurance statute and specified implementing instruments. Article 3 sets commencement on 1 January 2011."
+    },
+    "2622716": {
+      "source_sha256": "dd92da167e247e7e92a1e7c40ddd829c1e9829ac274aa41874f9a0fc0b8b121d",
+      "finding": "parent_text_amendment",
+      "articles": "1–9",
+      "note": "Changes the parent Labour Act's working-time, leave, dismissal and offence provisions. Article 9 sets commencement on day eight."
+    },
+    "2622749": {
+      "source_sha256": "ed1988b0f3467a98441c75819639ac930b0d465444b0c3610fae10db6e6459b0",
+      "finding": "pending_cases_saved",
+      "articles": "52–58",
+      "note": "Sets agricultural-land planning and implementation deadlines. Article 57 also repeals parts of two Water Act provisions concerning concession charges but preserves the old rules for pending concession proceedings. Article 58 sets commencement on day eight."
+    },
+    "2623301": {
+      "source_sha256": "6716e5e5b4bb1775b91c4095638eb6bedd8745edd38ae95a81387a18cb5e8290",
+      "finding": "parent_text_amendment",
+      "articles": "1–7",
+      "note": "Amends the 2010 Enforcement Act. Article 7 sets ordinary commencement on day eight and defers articles 2, 4 and 5 to 1 January 2012."
+    },
+    "2623367": {
+      "source_sha256": "57b9edd9fe0ea54a33d5a5f00a75595e94e1ba4f297e5431d2aaea8c7117756f",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the golf-course statute on commencement. Commencement is on day eight."
+    },
+    "2623368": {
+      "source_sha256": "e44eb54d6587e87e45e13180de83e1e3271775877b104b1e320190e0b60bf82a",
+      "finding": "historical_transition",
+      "articles": "1–3",
+      "note": "Repeals the mobile communications levy. Article 2 requires payment and reporting for December 2011 by 15 January 2012. Article 3 sets commencement on 1 January 2012."
+    },
+    "2623585": {
+      "source_sha256": "61dd02659fb77de3b099bc9b98754f82fd325bf174293e65bf29b5ef0532e2e8",
+      "finding": "parent_text_amendment",
+      "articles": "1–2",
+      "note": "Changes the parent rule for cessation of a local executive's mandate through election or appointment to an incompatible office. Article 2 sets commencement on publication. Compare the successor Local Elections Act's temporary exception for incompatibility provisions.",
+      "related_editions": [
+        {
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/144/3074",
+          "evidence": "article 140 repeals the previous executive elections statute with a temporary exception concerning incompatible offices",
+          "html_sha256": "827cd981a240807cbf1ba29126b665ab3c4ba61a1db34bc2951e5136538cd1df"
+        }
+      ]
+    },
+    "2623800": {
+      "source_sha256": "58a4309a5c4f19e8d76b25cd09c49a3f70ec5321285bf0c65b1c6d7de3cab1d6",
+      "finding": "historical_transition",
+      "articles": "1–6",
+      "note": "Repeals the 2004 Financial Police Act and ends that body, distinct from the 2001 repeal of its predecessor. Articles 3–5 transfer duties to the Ministry and address reorganisation, staff and return of credentials. Article 6 sets commencement on day eight."
+    },
+    "2624331": {
+      "source_sha256": "64c95db4b7349c5b37e27155e9bfa3137b517313ffa9c6ab0d0967cdb43fd0a1",
+      "finding": "historical_transition",
+      "articles": "1–3",
+      "note": "Repeals the replacement mobile levy statute (NN 12/2012). Article 2 requires payment and reporting for June and July 2012 by 15 July and 15 August respectively. Article 3 sets commencement on publication."
+    },
+    "2624347": {
+      "source_sha256": "085338ed813367f0d0cf785ba33b42ce4a8b8ac2d6f19529a33838de9a29998d",
+      "finding": "pending_cases_transition",
+      "articles": "47–48",
+      "note": "Article 47 applies the amended rules to pending foster-care proceedings and requires previously issued licences to be brought into line within one year. Article 48 sets commencement on day eight."
+    },
+    "2624348": {
+      "source_sha256": "7242a75ec87622fff9fb28e778368a47b77c95d7648256c7254f38adf48d840b",
+      "finding": "historical_transition",
+      "articles": "20–21",
+      "note": "Amends consumer protection provisions. Article 20 sets a three-month deadline for ministerial regulations and article 21 sets commencement on day eight. The archived promulgation identifies issue 78/2012, item 1839.",
+      "reviewed_publication": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/78/1839",
+        "basis": "the archival promulgation gives issue 78 and item 1839. The annual export title contains an extra letter"
+      }
+    },
+    "2624645": {
+      "source_sha256": "a9afc3f05222e144787b59197011567d81f5aed9a6a54cd6d2e10b59876b4862",
+      "finding": "historical_transition",
+      "articles": "1–3",
+      "note": "Repeals the public bailiffs statute and terminates the office of bailiffs appointed under it. Article 3 sets commencement on 15 October 2012."
+    },
+    "2624646": {
+      "source_sha256": "b722878d6dde85dc7c6053947edab3f2df45df39ecf45e1e3468a27cabaa09fe",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the public bailiff fees statute on 15 October 2012."
+    },
+    "2625631": {
+      "source_sha256": "e1f2995288696955846bc6cc1f5c37e4f39a5c3fd445eadffeb5a70eff8994c4",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the statute on phased withdrawal of single-hulled tankers, with commencement on Croatian EU accession."
+    },
+    "2625720": {
+      "source_sha256": "94dad1a1a349444b68a44ab7b218c89cae72803ae4d147032381b05ee4c422c1",
+      "finding": "parent_text_amendment",
+      "articles": "1–5",
+      "note": "Changes consumer-protection provisions and repeals a named subparagraph on EU accession. Article 5 sets commencement on day eight except for article 3, which also commences on accession."
+    },
+    "2625920": {
+      "source_sha256": "69d7f1a24cc2bcceabd4fe84a01f8ce840014635cdf7ca973d5da529282b8a69",
+      "finding": "pending_cases_saved",
+      "articles": "30–32",
+      "note": "Article 31 addresses successive fixed-term contracts, administrative records and pending proceedings, saving earlier rules for the proceedings in paragraph 3. Article 32 sets ordinary commencement on day eight and defers articles 13–25 to EU accession."
+    },
+    "2626057": {
+      "source_sha256": "f2d2fdb21005528f2e500bc8f37b8d853e74e22e47da9b46300e9d9daad241cc",
+      "finding": "parent_text_amendment",
+      "articles": "1–5",
+      "note": "Amends coverage, fund investment and offence provisions in the parent Deposit Insurance Act. Article 5 sets commencement on Croatian EU accession."
+    },
+    "2627237": {
+      "source_sha256": "e64e1ce29d1d921487dc85e25490dafd4f991fc7128554519a20a36b9aead77f",
+      "finding": "parent_text_amendment",
+      "articles": "1–7",
+      "note": "Changes inspectorate names and competences in the parent maritime fishing act. Article 7 sets commencement on the first day after publication."
+    },
+    "2628777": {
+      "source_sha256": "626033de843d9624d30a532d4f57469c8918802dff9afd6dff5712aa191b9962",
+      "finding": "historical_transition",
+      "articles": "13–14",
+      "note": "Changes the parent maritime fishing statute and gives the minister one year to issue a regulation. Article 14 sets commencement on day eight."
+    },
+    "2629247": {
+      "source_sha256": "7d89c51a95c444006383d573b15f348666b0655db2a2d3b109d995a81b57213c",
+      "finding": "historical_transition",
+      "articles": "1–4",
+      "note": "Extends the pay-increment restriction to 31 December 2015, disapplies a specified Labour Act provision for the affected rights, and repeals the previous amending decree. Article 4 sets commencement on 1 April 2015. Individual accrued claims remain date-dependent."
+    },
+    "2631663": {
+      "source_sha256": "f8e0d9c89359fd885fb2f9603722abf02a4c00892b2c680ce65ce8ef4ba07cb7",
+      "finding": "pending_cases_saved",
+      "articles": "1–5",
+      "note": "Repeals the job-retention support statute and implementing regulation. Existing grants continue until expiry and pending applications are determined under the rules applicable when filed. Article 5 sets commencement on day eight."
+    },
+    "2632274": {
+      "source_sha256": "c713adec81494b8b885e85012724c75ce3ffec751bab21b4b06f5f0cd291ec17",
+      "finding": "pending_cases_transition",
+      "articles": "1–3",
+      "note": "Repeals the former asset-confiscation procedure. Article 2 directs that proceedings already begun should finish under the criminal procedure law. Article 3 sets commencement on day eight."
+    },
+    "2632729": {
+      "source_sha256": "9fcb26e6573b62a4ca33032ebfaad9e6ada79645dd6bf9ed3e0a544d3ee08c7c",
+      "finding": "historical_transition",
+      "articles": "1–10",
+      "note": "Closes the compensation fund, transfers functions and workers, and provides for winding up and ministerial reorganisation with express deadlines. Article 10 sets commencement on 1 January 2018. Rights and obligations transferred in individual matters can require later assessment."
+    },
+    "2632803": {
+      "source_sha256": "7a68b74d6c87d12105896e524aa6221d31dd67e3d0bcfe4e8665cc3b18d3d295",
+      "finding": "historical_transition",
+      "articles": "1–11",
+      "note": "Ends the pensioners' fund. Articles 3–7 transfer assets, rights, liabilities and pending litigation, allocate costs and provide final accounting. Articles 8–10 address supervision, reporting and board mandates. Article 11 sets commencement on day eight."
+    },
+    "2633056": {
+      "source_sha256": "547e964fee4cb817ce2a08cc262b15c731cd4ee9c3c04e62f56ada1fabf71987",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the domestic act implementing the EU venture-capital funds regulation. Article 2 sets commencement on day eight."
+    },
+    "2633057": {
+      "source_sha256": "c8d90e71b5d9c4ded9827ade59a69409a10c61b62e9314e96d44dc220dc78286",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the domestic act implementing the EU social entrepreneurship funds regulation. Article 2 sets commencement on day eight."
+    },
+    "2633308": {
+      "source_sha256": "5ce292c97b89cf542f597ea9cdaf17e0642344803a418abea831885178857474",
+      "finding": "historical_transition",
+      "articles": "1–9",
+      "note": "Repeals the energy sector and investments monitoring centre statute. Provides for transfer of functions, staff and records, deletion of the centre from the register and ministerial reorganisation. Article 9 sets commencement on day eight."
+    },
+    "2633803": {
+      "source_sha256": "3b4e1abc4ccb9910db7da618d0ed5ea3e897ebf43b664b1c55f589e815295a21",
+      "finding": "historical_transition",
+      "articles": "1–8",
+      "note": "Closes the veterans' scholarship fund and transfers its functions, rights, liabilities and staff to a foundation. The board and director's mandates end on deletion from the register. Article 8 sets commencement on day eight."
+    },
+    "2633945": {
+      "source_sha256": "b407b2f1190e86b29c70def6ec9d051e286b68d678f14b5635300b8fa11aea58",
+      "finding": "historical_transition",
+      "articles": "1–7",
+      "note": "Closes the agricultural and forestry advisory service and transfers functions and workers to the ministry. Articles 5–6 govern closure without liquidation and reorganisation deadlines. Article 7 sets commencement on 1 January 2019."
+    },
+    "2634029": {
+      "source_sha256": "d24a6e3e08d2eb5abea3423fd546e75dd18da156b3b791fdc6d68316ffa03a7c",
+      "finding": "pending_cases_saved",
+      "articles": "1–9",
+      "note": "Closes the investment and competitiveness agency and transfers functions. Article 8 preserves the former agency act for pending proceedings. Article 9 sets commencement on 1 January 2019."
+    },
+    "2634091": {
+      "source_sha256": "c754514e6ffc31d77ab8551d4b6baee53febe3dbe5d5ffbaeb0141074a73ca25",
+      "finding": "historical_transition",
+      "articles": "1–8",
+      "note": "Closes the national pupil and student standards foundation and transfers its resources and functions to the education ministry. Articles 5–7 govern reassignment and winding up. Article 8 sets commencement on 1 January 2019."
+    },
+    "2634092": {
+      "source_sha256": "1c11cb35aa80c3e406cc919a40a74bb0e8c96be593b3cbf4d1c5479e3d05d073",
+      "finding": "pending_cases_saved",
+      "articles": "1–5",
+      "note": "Saves specified existing employment-support benefits and applies earlier rules to pending claims. Article 4 temporarily preserves parts of a seasonal work regulation. Article 5 sets commencement on 1 January 2019."
+    },
+    "2635556": {
+      "source_sha256": "b7d011ce40b43246e2be3810b7725681ec4f9a27816b5be762ad12095a558b64",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the domestic act implementing the EU maritime carbon-emissions monitoring regulation. Article 2 sets commencement on 1 January 2020."
+    },
+    "2635557": {
+      "source_sha256": "1ae70ac3e4ccc8a30505ef8d77e06f6a533d18a50599b771e55abb10f3a4a3a3",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the domestic act implementing the EU fluorinated greenhouse gas regulation. Article 2 sets commencement on 1 January 2020."
+    },
+    "3017280": {
+      "source_sha256": "963e36fdf70dbcb4dd6fe6580945d63187e7f9b1a6596be5421cbb4f7745c5dc",
+      "finding": "parent_text_amendment",
+      "articles": "1–2",
+      "note": "Inserts a budget funding formula for parliamentary political organisations into former article 29a, with budget provision from 1 June 1990. Article 2 sets commencement on day eight."
+    },
+    "3017281": {
+      "source_sha256": "603b99ba855f7a7cebf6319ea266084c290c72ce6015476983fa1f959b31b11d",
+      "finding": "historical_transition",
+      "articles": "19–22",
+      "note": "Inserts a three-month deadline for ministerial regulations into the former weapons law, updates authority names and authorises publication of a consolidated text. Article 22 sets commencement at publication."
+    },
+    "3017282": {
+      "source_sha256": "5b12658e5f8542f12a90315590be682a88a97d8cba11eaed7f28f994b766f885",
+      "finding": "parent_text_amendment",
+      "articles": "1–8",
+      "note": "Changes the former administration act's rules for institutes and ministerial remits. Article 8 sets commencement at publication."
+    },
+    "3017283": {
+      "source_sha256": "147e3514224e933a0fe3c2fe16c6f89091b9e2cc161c6193d961e9428da5eefa",
+      "finding": "historical_transition",
+      "articles": "28–32",
+      "note": "Closes the fire protection communities on 31 December 1990. Articles 28–30 address finance, transfer of assets and obligations, staff and the rights of staff not reassigned. Article 32 sets commencement on 1 January 1991."
+    },
+    "3017284": {
+      "source_sha256": "a45c1b2ae4eef14c67e60a1453ee58f32add15e4e8e16dbd26108f3f014ff470",
+      "finding": "historical_transition",
+      "articles": "4–8",
+      "note": "Transfers financial-plan rights and obligations to the state budget at the close of 1990. Articles 5–6 govern the final accounts and gaming proceeds for that year. Article 8 sets commencement on the day after publication."
+    },
+    "3017285": {
+      "source_sha256": "153f4505b50422caa8abc3f2c9eb432f50e71e83f5b60034faa123e072f6a6e9",
+      "finding": "parent_text_amendment",
+      "articles": "1–6",
+      "note": "Changes institutional responsibilities, funding terminology and inspection references in the former premium law. Article 6 sets commencement on 1 January 1991."
+    },
+    "3018017": {
+      "source_sha256": "10709b47dbe10533548eaa60bbebd40967d0517c1d5d1f706a5fdf8005fcaeff",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the Electronic Document Act NN 150/2005 on 1 May 2023."
+    },
+    "3018586": {
+      "source_sha256": "e3f9c0f602fb26fe23dfa09fb71e825570bbcc643708e6f51693a9773621d970",
+      "finding": "repeal_only",
+      "articles": "1–2",
+      "note": "Repeals the Personal Identification Number Act NN 9/1992 and 66/2002 on day eight after publication. This act addresses the matični broj."
+    }
+  }
+}

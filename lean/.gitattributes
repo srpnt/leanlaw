@@ -1,0 +1,13 @@
+# Preserve the original bytes of source receipts and generated data on checkout.
+* -text
+*.gz binary
+*.py text eol=lf
+*.md text eol=lf
+*.lean text eol=lf
+*.sh text eol=lf
+*.yml text eol=lf
+*.gitattributes text eol=lf
+data/** -text
+results/** -text
+# Empty trailing columns carry information in review worksheets.
+*.tsv -whitespace

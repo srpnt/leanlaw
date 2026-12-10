@@ -1,0 +1,59 @@
+{
+  "as_of": "2026-12-10",
+  "source_coverage": {
+    "texts_html": 1349,
+    "alternate_html": 9,
+    "html_continuations": 14,
+    "fallback_print_html": 1,
+    "retrieved_pdfs": 150,
+    "pdf_pages": 16756,
+    "pdf_pages_with_text": 16756,
+    "ordinary_html_editions_screened_for_ratification_repeals": 2654
+  },
+  "screening_method": "Recognised Croatian repeal terms near an explicit statutory reference in the acquired HTML and extractable PDF text; the operative provision and target edition are verified for every override.",
+  "limitations": "Multi-column PDFs, scans, unacquired documents and other legislative wording may omit relevant clauses. A treaty termination and a citation of a prior repeal alone do not establish repeal of a ratification statute.",
+  "candidate_passages": [
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/1997_10_17_109.html",
+      "file": "texts/1997_10_17_109.html",
+      "offset": 7364,
+      "passage": "vnog poduzeca ina industrija nafte iz 1990 narodne novine br 42 90 61 91 i reorganizirano u skladu sa zakon o prestanku vazenja zakon o osnivanju javnog poduzeca ina industrija nafte iz 1990 narodne novine br 60 93 j nbc oznacava narodnu banku hrvatske osnovanu u skladu sa zakon o narodnoj banci hrvatske od 4 studenog 1992 narodne novine br 74 92 26 93 79 93 k izraz javna poduzeca oznacava velika poduzeca infrastrukture i komunalnih sluzbi u izravnom vlasnistvu drzave a to su ina hep hpt hz hrt hrvatski radio i televizija hc hrvatske ceste h",
+      "review": "citation_of_historical_ordinary_repeal",
+      "review_note": "The loan agreement describes the reorganisation of INA and cites the 1993 law repealing the INA founding law."
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2004_05_4_35.html",
+      "file": "texts/2004_05_4_35.html",
+      "offset": 42251,
+      "passage": "sklapanju i izvrsavanju medunarodnih ugovora clanak 5 stupanjem na snagu konvencije iz clanka 1 ovoga zakona prestaje vaziti za republiku hrvatsku europska konvencija o zastiti arheoloske bastine sastavljena u londonu 6 svibnja 1969 clanak 6 ovaj zakon stupa na snagu osmoga dana od dana objave u narodnim novinama klasa 018 05 04 01 04 zagreb 30 travnja 2004 hrvatski sabor predsjednik hrvatskoga sabora vladimir s eks v r div",
+      "review": "earlier_treaty_termination",
+      "review_note": "Article 5 terminates the prior 1969 European archaeological heritage convention for Croatia when the new convention takes effect."
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2023_12_12_56.html",
+      "file": "texts/2023_12_12_56.html",
+      "offset": 71307,
+      "passage": "nju i izvrsavanju medunarodnih ugovora narodne novine br 28 96 clanak 5 na dan stupanja na snagu ovoga zakona prestaje vaziti zakon o potvrdivanju ugovora izmedu republike hrvatske i arapske republike egipat o izbjegavanju dvostrukog oporezivanja i sprjecavanju izbjegavanja placanja poreza na dohodak narodne novine medunarodni ugovori br 3 06 clanak 6 ovaj zakon stupa na snagu osmoga dana od dana objave u narodnim novinama klasa 022 02 23 01 143 zagreb 15 prosinca 2023 hrvatski sabor predsjednik hrvatskoga sabora gordan jandrokovic v r div",
+      "review": "express_domestic_statute_repeal",
+      "review_note": "Article 5 expressly repeals the previous Egyptian tax convention's domestic ratification statute."
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2025_05_4_18.html",
+      "file": "texts/2025_05_4_18.html",
+      "offset": 1276344,
+      "passage": "estaja i konsolidiranih financijskih izvjestaja kojom se mijenjaju direktive vijeca 78 660 eez i 83 349 eez i stavlja izvan snage direktiva vijeca 84 253 eez sl eu l 157 9 6 2006 str 87 mjere bg zakon o neovisnoj financijskoj reviziji u pogledu liberalizacije ulaganja nacionalni tretman i u pogledu prekogranicne trgovine uslugama lokalna prisutnost u at udjeli u kapitalu i glasacka prava stranih revizora koji ispunjavaju uvjete za obavljanje djelatnosti u skladu s pravom svoje maticne zemlje u austrijskom poduzecu ne smiju biti veci od 25 pruz",
+      "review": "eu_directive_repeal_citation",
+      "review_note": "The schedule refers to Directive 84/253/EEC among European audit rules."
+    },
+    {
+      "page": 175,
+      "offset": 1803,
+      "passage": "o je taj drugi patent bio priznat prije dana pristupanja neovisno o tome kraljevina spanjolska od pristupanja stavlja izvan snage clanak 273 svojeg zakon o patentima koji je trenutacno na snazi u slucajevima u kojima se prijenos tereta dokaza ne primjenjuje kra ljevina spanjolska od nositelja patenta i dalje zahtijeva da navede dokaz o povredi u svim tim slucajevima kraljevina spanjolska ipak donosi novi zakon s ucinkom od 7 listopada 1992 kojim se uvodi sudski postupak po znat kao opisna pljenidba opisna pljenidba znaci postupak koji cini sas",
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421007.pdf",
+      "file": "media/1aaad9e29a480a86-421007.pdf",
+      "sha256": "e423156e4fac801421a375ddf6faa5467c5406b9380c9930fe3484420e730ba9",
+      "review": "other_jurisdiction",
+      "review_note": "The accession text refers to Spain's patent statute and identifies the Kingdom of Spain as the actor."
+    }
+  ]
+}

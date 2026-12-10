@@ -1,0 +1,3948 @@
+{
+  "publications": [
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/1997_10_15_102.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/1997/15/102",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 8,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/425849.pdf",
+          "http_status": 404,
+          "role": "linked_pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/425850.pdf",
+          "http_status": 404,
+          "role": "linked_pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/425854.pdf",
+          "http_status": 404,
+          "role": "linked_pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/425855.pdf",
+          "http_status": 404,
+          "role": "linked_pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/425856.pdf",
+          "http_status": 404,
+          "role": "linked_pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/425857.pdf",
+          "http_status": 404,
+          "role": "linked_pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/425858.pdf",
+          "http_status": 404,
+          "role": "linked_pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/425860.pdf",
+          "http_status": 404,
+          "role": "linked_pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2002_02_2_15.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2002/2/15",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": true,
+      "linked_pdf_count": 0,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/full/2002_02_2_15.html",
+          "acquisition_error": "RemoteDisconnected",
+          "role": "fallback_print_html"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/medunarodni/2002/2/15/pdf",
+          "http_status": 404,
+          "role": "fallback_eli_pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2008_12_13_166.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2008/13/166",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/381062.pdf",
+          "cache_path": "media/12689f0c1dc7bf48-381062.pdf",
+          "bytes": 11571210,
+          "sha256": "cbeeb84509d0c87dc0b1a8954fbc8900166033d75725695e3bfdf710e267fab1",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 976,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 976,
+          "promulgations_seen": 1,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 976,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2008_12_9_142.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2008/9/142",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/377995.pdf",
+          "cache_path": "media/5b05b6b4e4d677c5-377995.pdf",
+          "bytes": 3255006,
+          "sha256": "d6419059234b7a082434ee991b7c5d4150c2bd86fd0651d3a16afc1421f1a94c",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 296,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 296,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 296,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 296,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2008_12_8_140.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2008/8/140",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/377991.pdf",
+          "cache_path": "media/3374523b8d185e22-377991.pdf",
+          "bytes": 2483826,
+          "sha256": "8ba894a2aa99ce3ce061c3585f606731f34beebca2b3cbc6f70fda513e6c92fc",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 245,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 245,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 245,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 245,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2008_12_8_141.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2008/8/141",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/377993.pdf",
+          "cache_path": "media/202f4aa61ede42e4-377993.pdf",
+          "bytes": 2934018,
+          "sha256": "d3cd6e59abc58e43e9ebc09b42d25f44945ec6c137727f696fa6c39c4a228a2e",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 244,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 244,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 240,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 240,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2009_11_10_125.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2009/10/125",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/405644.pdf",
+          "cache_path": "media/4c4f42dc1e172cb1-405644.pdf",
+          "bytes": 1790494,
+          "sha256": "a30fd188e7bbc1a0561841eca3c6b571280764e47d6c67f9dfe57476429a504b",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2009_11_10_126.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2009/10/126",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/405645.pdf",
+          "cache_path": "media/7bde0b4e4ad5b90d-405645.pdf",
+          "bytes": 2506762,
+          "sha256": "d02e4a859702704f30bfdbee2df7d1c0043b539370a4b17847519167da9dba05",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2009_11_10_127.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2009/10/127",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/405646.pdf",
+          "cache_path": "media/32b9a108ea9015e0-405646.pdf",
+          "bytes": 2074894,
+          "sha256": "caa0d2a869ddee708fa8c48bc89d69666f73b5a6775c5562fdb997ee89fddadf",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2009_11_10_128.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2009/10/128",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/405647.pdf",
+          "cache_path": "media/d7a670295c25b6c3-405647.pdf",
+          "bytes": 2947893,
+          "sha256": "df4ba61b3f8eae91e7ec5425d81a0c407fbd5e3f2e215285dee6b15623d1dddf",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2009_11_10_129.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2009/10/129",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/405648.pdf",
+          "cache_path": "media/c7c36de27459555f-405648.pdf",
+          "bytes": 2241223,
+          "sha256": "a63bdcb0680c7c358e6fa1beb0b5d9d415fde7ab6fa879a81a60239450c05e6c",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2009_11_10_130.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2009/10/130",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/405649.pdf",
+          "cache_path": "media/845f51949f9f927e-405649.pdf",
+          "bytes": 2062105,
+          "sha256": "143bdb3f4cca0326192bc0d8b6a00dc84cc71b07119b4a7d5fa5f1ac922ee4ba",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2009_08_7_78.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2009/7/78",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 4,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/403103.pdf",
+          "cache_path": "media/fecdf8a838e3a5da-403103.pdf",
+          "bytes": 158010,
+          "sha256": "1f5817b3fb79d981ba3dd2e00f1694ba1d43e611498a2865a1c7546d0dfce32a",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/403104.pdf",
+          "cache_path": "media/ec715b2f5b106300-403104.pdf",
+          "bytes": 68293,
+          "sha256": "63e0696bfa9ff7fcf02df2db9502adf5e8bd2fd0a4682e9415bc31c816f2b691",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/403105.pdf",
+          "cache_path": "media/5de10a783385d183-403105.pdf",
+          "bytes": 158010,
+          "sha256": "48278d7b82f0178717c5bb5c10e3c309ceb2cdeeec3b90c870d9182802dd2b8d",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/403106.pdf",
+          "cache_path": "media/06d29cd2542b67fe-403106.pdf",
+          "bytes": 68299,
+          "sha256": "ff378d90a69a11565ce32e77a8fa65dcfa058bcb834794ff574df3c3c0a8ae12",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2009_08_7_79.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2009/7/79",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/403108.pdf",
+          "cache_path": "media/84c8a8020a7e7dba-403108.pdf",
+          "bytes": 63781,
+          "sha256": "422c7b165211daa2f0d4fff62f251b2392c5f4979bd8d2273c37a25d402700fa",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/403109.pdf",
+          "cache_path": "media/ca4e428ddc3b1afa-403109.pdf",
+          "bytes": 63771,
+          "sha256": "a0c5329569df3ac773ad09a071680829e47b0909dc55c1a77669e710da3a8900",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2009_03_3_23.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2009/3/23",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/400167.pdf",
+          "cache_path": "media/53f704e2378556e0-400167.pdf",
+          "bytes": 886292,
+          "sha256": "cc7002b6c301b4f26eb850172308ef12efff00ba045b83e5dcfaacb16a2edd47",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 73,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 73,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 73,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 73,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2009_03_3_24.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2009/3/24",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/400169.pdf",
+          "cache_path": "media/83ca7f2c7a7bda11-400169.pdf",
+          "bytes": 1807962,
+          "sha256": "81b682dfa17585b6fb864c9bb056a9a741142df425622320b6a198d538b95757",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 119,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 119,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "6",
+              "days_after_publication": 8
+            },
+            {
+              "page": 119,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 119,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2009_03_3_25.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2009/3/25",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/400171.pdf",
+          "cache_path": "media/fd48e892f1153acd-400171.pdf",
+          "bytes": 1550345,
+          "sha256": "31bf443e8bfc8129b319b5ef9d49b8acf51fff64c8cb90e05b55e96f5f7e9905",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 134,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 134,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "6",
+              "days_after_publication": 8
+            },
+            {
+              "page": 134,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 134,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2009_03_3_26.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2009/3/26",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/400173.pdf",
+          "cache_path": "media/b2bd9ebc5b5fe6e7-400173.pdf",
+          "bytes": 1646938,
+          "sha256": "dfcda563bbdd69c87c20862cf11a2b574a44bee7ae2f7b147bf805dddcf85336",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 130,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 130,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "6",
+              "days_after_publication": 8
+            },
+            {
+              "page": 130,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 130,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2009_03_3_27.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2009/3/27",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/400175.pdf",
+          "cache_path": "media/ce4df8b1e84dfead-400175.pdf",
+          "bytes": 728616,
+          "sha256": "3c9c9211e3e0f0016b5c755d8414235a3d11617aa8b61e59433c693a203a88c3",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 61,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 61,
+          "promulgations_seen": 2,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "6",
+              "days_after_publication": 8
+            },
+            {
+              "page": 61,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2009_03_2_21.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2009/2/21",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 0,
+      "external_pdf_references": [
+        "http://ec.europa.eu/europeaid/work/procedures/documents/execution/grants/e3h2gencond%20en.pdf"
+      ],
+      "resources": []
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2010_12_11_131.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2010/11/131",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/412288.pdf",
+          "cache_path": "media/a37c3ae18a44d6cb-412288.pdf",
+          "bytes": 6420823,
+          "sha256": "e59a75fbaf9ddbbca5ccd60e90bd7595389fba365b57505ec63766da3a4ae6ca",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 258,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 258,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 258,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2010_12_11_132.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2010/11/132",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/412290.pdf",
+          "cache_path": "media/c0932d469fb37ff9-412290.pdf",
+          "bytes": 4944801,
+          "sha256": "02ad0e4a362a6c5a1cea69401655458bdc810269590e4178f293d787623c0a83",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 324,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 324,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 324,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 324,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2010_09_6_93.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2010/6/93",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/410658.pdf",
+          "cache_path": "media/1ec27f0f1d6bd2e0-410658.pdf",
+          "bytes": 1923675,
+          "sha256": "f4530b3ef5ce790113f4e0bdcb4f8adf1cf3d9556a452df1620de5d15a868da0",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 75,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 75,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 75,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 75,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2010_08_5_85.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2010/5/85",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/410165.pdf",
+          "cache_path": "media/69e8cd9e059a8403-410165.pdf",
+          "bytes": 192079,
+          "sha256": "71004227b8d0016f3e8ef85aa0325b0578800ea7d92a3045c2e9cff68ac1b243",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 10,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 10,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2011_12_16_168.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2011/16/168",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/418291.pdf",
+          "cache_path": "media/2a9510b14a8208ed-418291.pdf",
+          "bytes": 556675,
+          "sha256": "fc9f3a6795e871802c7d84e7f7418073f90eb9988a4d2a5be724fdb0d0790bfd",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2011_12_16_169.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2011/16/169",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/418293.pdf",
+          "cache_path": "media/4764f50f9c95ae2a-418293.pdf",
+          "bytes": 1636237,
+          "sha256": "e933533e18de4185c123ab3d98c31d5aca823a7a7d54118cfa1fa672a74c14ef",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2011_11_15_160.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2011/15/160",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/417973.pdf",
+          "cache_path": "media/1cc57ca6b04351f7-417973.pdf",
+          "bytes": 503484,
+          "sha256": "cbe11398293c6bf10e46b2ea423a069802507b18262b1b3d5c7dda8c7f8737a8",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2011_08_11_97.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2011/11/97",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/416782.pdf",
+          "cache_path": "media/af887c91f17a3637-416782.pdf",
+          "bytes": 725225,
+          "sha256": "9ad73475ba1c8113af96700270703f53de36a87fab2f86e79fe2b533b66ba57c",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2011_06_9_79.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2011/9/79",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/415760.pdf",
+          "cache_path": "media/ebd5b33d0d92fc04-415760.pdf",
+          "bytes": 1918804,
+          "sha256": "fff68c3c3645858cc30a071c6c25a8d41f469bdd29d0c5fcb3b7bc9ad4cc225b",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2011_06_9_80.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2011/9/80",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/415762.pdf",
+          "cache_path": "media/800455ba01a0a74c-415762.pdf",
+          "bytes": 1745954,
+          "sha256": "619893876427f658f76977560a7b0bed7351141e481e65c1f74b3a149d45922b",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2011_06_8_65.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2011/8/65",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/415584.pdf",
+          "cache_path": "media/f9923cce91bf54ba-415584.pdf",
+          "bytes": 3039040,
+          "sha256": "e4684b45d19aabd80288918f750c927ba4796725311bedca1809430216e97118",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2011_03_4_28.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2011/4/28",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/414340.pdf",
+          "cache_path": "media/939f05f33f957e32-414340.pdf",
+          "bytes": 1495535,
+          "sha256": "c4cb40bfbed40f6c0c58cd6cb7d0c89aab14e6cfafd7917ced360ab80089fbe0",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2011_03_4_29.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2011/4/29",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/414342.pdf",
+          "cache_path": "media/7d118e3ab2640cff-414342.pdf",
+          "bytes": 1653738,
+          "sha256": "581109b496f1b32bd085965b19cd7a7fe0815f6a9fc5baa9b21d2ed371347d3f",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2011_03_4_30.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2011/4/30",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/414344.pdf",
+          "cache_path": "media/2b080ebcac5d646e-414344.pdf",
+          "bytes": 1631187,
+          "sha256": "a74335ee26a7319cc16215f7f8a3401579514fe10195b963fd5acc85ef619e0f",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2011_03_3_20.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2011/3/20",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/414173.pdf",
+          "cache_path": "media/55b95ac542c1d45a-414173.pdf",
+          "bytes": 5458869,
+          "sha256": "af39c4fb133f71560e6c2f189a462a5365cdc3e810104db708970eef2bbca519",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2011_03_3_21.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2011/3/21",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/414175.pdf",
+          "cache_path": "media/34c8b3261c67ff8e-414175.pdf",
+          "bytes": 3427089,
+          "sha256": "46d5d356913e635ad7bb296b3b7b6273838d2ed722cffaabf7a873b0be5ca0a4",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2012_12_10_114.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2012/10/114",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/423946.pdf",
+          "cache_path": "media/30afcf38918682f5-423946.pdf",
+          "bytes": 2688116,
+          "sha256": "4f08a510712b1f4919159908dfa2f7379dcc6261805f49582fdc9af1b98c9158",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 177,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 177,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 177,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 177,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2012_11_9_108.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2012/9/108",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/423713.pdf",
+          "cache_path": "media/934e0dd94062ea92-423713.pdf",
+          "bytes": 1478581,
+          "sha256": "b848b78293a1943d45f8a06b8fc52c9ba9878e629a5d95e5be47e6c9610b12fd",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 116,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 116,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 116,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2012_11_9_109.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2012/9/109",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/423715.pdf",
+          "cache_path": "media/8b289ea52b85d128-423715.pdf",
+          "bytes": 1497167,
+          "sha256": "050d783a1aecc3a1a17dd454319ee19892ccd82f81947e0d2718cfd7cca1ae87",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 125,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 125,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 125,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 125,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2012_11_9_110.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2012/9/110",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/423717.pdf",
+          "cache_path": "media/1930dda9f5ffce84-423717.pdf",
+          "bytes": 1442668,
+          "sha256": "628631f2fd965820a685904d03535f7d3b14636586988e029d99d4ae84de4eb7",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 137,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 137,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 137,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 137,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2012_11_8_91.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2012/8/91",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/423624.pdf",
+          "cache_path": "media/2ab9aff009222419-423624.pdf",
+          "bytes": 459429,
+          "sha256": "931eeded55822e12e7c0cf3d92e50e107ce8b02242af0c55a40ce2983812b9b2",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/423625.pdf",
+          "cache_path": "media/698060fec3b0ce42-423625.pdf",
+          "bytes": 437908,
+          "sha256": "723d2a0b1dff0fc22e5b2297a3ec4d5fb0173fc86f2d31cfaa4f0d651fdcd2de",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2012_05_5_50.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2012/5/50",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421981.pdf",
+          "cache_path": "media/f217d596dce55ddc-421981.pdf",
+          "bytes": 1497765,
+          "sha256": "f0de5686c9c89c1e637b818e3c536789c354b67eac0c22137fb9077a7312a429",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 125,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 125,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 125,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2012_05_5_51.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2012/5/51",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421964.pdf",
+          "cache_path": "media/28255dcabd16786f-421964.pdf",
+          "bytes": 1477541,
+          "sha256": "3ae2611160f6a8eb4192ef6f52fd4d00c1d234dd07288622cbede853e37a5baf",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 137,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 137,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 137,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 137,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2012_05_5_52.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2012/5/52",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421966.pdf",
+          "cache_path": "media/1dc84d61fed66292-421966.pdf",
+          "bytes": 1504714,
+          "sha256": "177b9d06348be83f79097437b6834ebcfe219234551f62f88d69ac8a76efab1e",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 116,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 116,
+          "promulgations_seen": 1,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 116,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2012_05_4_45.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2012/4/45",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 6,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421853.pdf",
+          "cache_path": "media/1497242daf2b678f-421853.pdf",
+          "bytes": 65644,
+          "sha256": "236fa92462b60e9a2e4c276819c231eb481e1ebaaa88f088d0f4de08684d2690",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 1,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 1,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421854.pdf",
+          "cache_path": "media/46815ff18cab2714-421854.pdf",
+          "bytes": 3268267,
+          "sha256": "e8ec85aeb97a6090c21329ece2a75fea4e912f4593ae9159f2df8f9a3d173322",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 255,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 255,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421855.pdf",
+          "cache_path": "media/5a73a727b28b7221-421855.pdf",
+          "bytes": 11929154,
+          "sha256": "906be5f401e3a53dece70bf1d967c501f62d4dd47df55be3dd88660ddd5c9dd7",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 286,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 286,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421856.pdf",
+          "cache_path": "media/2328df43f9b5f0d1-421856.pdf",
+          "bytes": 852244,
+          "sha256": "9fa6ad1fbe623954b77f760be1dbf9a9e3635fc180c5e9adb385d4643d2253a1",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 75,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 75,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421857.pdf",
+          "cache_path": "media/4c8a15db5880a91e-421857.pdf",
+          "bytes": 782088,
+          "sha256": "d923fe28294d0ba195d14c7bae86e9eb392f90d0cf11833364bde23ba6bcba41",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 78,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 78,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421858.pdf",
+          "cache_path": "media/7a874bdb88ae3a69-421858.pdf",
+          "bytes": 61129,
+          "sha256": "181acc4c7e2d28fd5d867c02c52511d821e49d67759062d7836783d9b5bb7fd5",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 1,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 1,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "7",
+              "days_after_publication": 0
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 1,
+              "article": "7",
+              "days_after_publication": 0
+            }
+          ],
+          "publisher_linked_articles": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "verification_basis": "publisher_link_named_article_confirmed_in_signed_issue_page"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2012_05_4_46.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2012/4/46",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 6,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421860.pdf",
+          "cache_path": "media/cd7ede4113a274cd-421860.pdf",
+          "bytes": 67056,
+          "sha256": "70f0483fc0b327b4d9ed5996aae0335690685043ba90669466a6e140a92660b8",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 1,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 1,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421861.pdf",
+          "cache_path": "media/0ed8abd993dd6c16-421861.pdf",
+          "bytes": 1708006,
+          "sha256": "d207fe1ad81ec7d24b27846f48f45aebd6afe5bd5337e68aaeb072f969caeb81",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 113,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 113,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421862.pdf",
+          "cache_path": "media/8aeb646f8c32839e-421862.pdf",
+          "bytes": 8639182,
+          "sha256": "10bff95140606a8861613c7ee7f3cd39308a399d1d605c120e66aea656751006",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 115,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 115,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421863.pdf",
+          "cache_path": "media/06bb3c99441714d9-421863.pdf",
+          "bytes": 1149067,
+          "sha256": "fbce74077840cf66b2315e0fdcdd500c7ef5a9a4df9a64d4807b7e34428e1383",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 61,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 61,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421864.pdf",
+          "cache_path": "media/494afbf0835d7dac-421864.pdf",
+          "bytes": 2753911,
+          "sha256": "733df97ed465c660b7d3160f8fe9aae9a533427c3df6e1a67c2177b92e4a7e74",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 61,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 61,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421865.pdf",
+          "cache_path": "media/3df845a746eddcb2-421865.pdf",
+          "bytes": 65264,
+          "sha256": "e909dbd9ab542fa6c4d5a8c14e180585a11af89a9929f8eac1b2848f04b0dc6e",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 1,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 1,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "7",
+              "days_after_publication": 0
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 1,
+              "article": "7",
+              "days_after_publication": 0
+            }
+          ],
+          "publisher_linked_articles": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "verification_basis": "publisher_link_named_article_confirmed_in_signed_issue_page"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2012_03_2_25.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2012/2/25",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 35,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/420987.pdf",
+          "cache_path": "media/c5befd6b3208f954-420987.pdf",
+          "bytes": 82621,
+          "sha256": "14091ea59c8c6a62c56f503f4b776298ad42f22e795b135a492ad4d270950927",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 1,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 1,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": [
+            "1"
+          ]
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/420988.pdf",
+          "cache_path": "media/bbb0042d07dd2288-420988.pdf",
+          "bytes": 82621,
+          "sha256": "14091ea59c8c6a62c56f503f4b776298ad42f22e795b135a492ad4d270950927",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 1,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 1,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": [
+            "2"
+          ]
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/420989.pdf",
+          "cache_path": "media/7ce13d6d6032426e-420989.pdf",
+          "bytes": 1987347,
+          "sha256": "ebc8c30b756a6343ec5e33d3fe853cf9f36a6a8cd7d575ba9627119a4cefcf64",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 11,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 11,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/420990.pdf",
+          "cache_path": "media/39cd453d90b63fc2-420990.pdf",
+          "bytes": 277429,
+          "sha256": "b6144e33dd6ec201c0d3c93b419809fabae2426c182fe0705c2f71f6de445eec",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 17,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 17,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/420991.pdf",
+          "cache_path": "media/e64ef5527ffdf37e-420991.pdf",
+          "bytes": 3593325,
+          "sha256": "9d64e35018faf62e184cdfff88e41bbb89f5e319817ab23d0b2bad9a3d5cc05c",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 296,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 296,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/420992.pdf",
+          "cache_path": "media/d4243c37cfdf05eb-420992.pdf",
+          "bytes": 135211,
+          "sha256": "2eb37831b3293ae84ce2181b4831be934c02c42901e04415052673925e28d7c2",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 2,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 2,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/420993.pdf",
+          "cache_path": "media/9ffb1af63ccb2941-420993.pdf",
+          "bytes": 2342442,
+          "sha256": "515ebad4c10a45d8a39c3bebba68c7cc6ec484495d47042621cf5b16bd7ffe2f",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 14,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 14,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": [
+            "3"
+          ]
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/420994.pdf",
+          "cache_path": "media/93cb7696c48ed015-420994.pdf",
+          "bytes": 109666,
+          "sha256": "c8e0c94a8a6f9a299356ec8d14c291cc9cc798a08d90bf8782d5d35edcd06163",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 2,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 2,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": [
+            "4"
+          ]
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/420995.pdf",
+          "cache_path": "media/9486a85870e0cfe1-420995.pdf",
+          "bytes": 98004,
+          "sha256": "1d2f968ec8c52741e3c8d165934f495e8f126ec8f69f019d0bae151d95b3be3e",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 1,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 1,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": [
+            "5"
+          ]
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/420996.pdf",
+          "cache_path": "media/8cb5a60bdf1f62af-420996.pdf",
+          "bytes": 379215,
+          "sha256": "4730b36fb018485f0642527143f18bbbc9ca6a546b2fe3d8f5acf47b5b19e94c",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 29,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 29,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/420997.pdf",
+          "cache_path": "media/d869528b44593d68-420997.pdf",
+          "bytes": 578598,
+          "sha256": "e362a050d5302839432ce69d6ed5b4d80c1ba6c267b1b63b18e173afd407aea7",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 47,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 47,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/420998.pdf",
+          "cache_path": "media/733197f3b0101199-420998.pdf",
+          "bytes": 110065,
+          "sha256": "915725bb466eb28defcb17f07cde290d0b52feac36960abd28804316b02c7ff4",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 2,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 2,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/420999.pdf",
+          "cache_path": "media/4b362bdd733f8b11-420999.pdf",
+          "bytes": 118055,
+          "sha256": "8fac16289219bce5e7a7a78bb5d2d7d15588934b5de42ba595b15d2d28861141",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 3,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 3,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421000.pdf",
+          "cache_path": "media/f61149fd2ba1c8b8-421000.pdf",
+          "bytes": 141994,
+          "sha256": "b4f112026a6873ede7ba50668899a8e9ef03073432cf58c1bfe41087c0416989",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 6,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 6,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421001.pdf",
+          "cache_path": "media/caad70b3a691a2b4-421001.pdf",
+          "bytes": 1872219,
+          "sha256": "5913ff7ec60f7e44fd2e56c589efef0fd2fc46740040f75d023eec97e5f3b5ee",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 94,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 94,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421002.pdf",
+          "cache_path": "media/ed4a8ae9f80f326c-421002.pdf",
+          "bytes": 616478,
+          "sha256": "8375a94e837bd09279a5895240d1e99ec324a025e7b0b90fef0153ceef6eb096",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 9,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 9,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421003.pdf",
+          "cache_path": "media/0764342bd7c2a89a-421003.pdf",
+          "bytes": 311760,
+          "sha256": "b69cabce2c596b554c9822737a2d93dfe272d5e1b8ebb5a1ff50a362af1c604e",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 3,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 3,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421004.pdf",
+          "cache_path": "media/877b4345025a1c47-421004.pdf",
+          "bytes": 422432,
+          "sha256": "ec4cf0121e7d5d7c6d07b5b7796f60c0b97c25a70334f43cb317492ad30afc73",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 2,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 2,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421005.pdf",
+          "cache_path": "media/c37a7067729de2ea-421005.pdf",
+          "bytes": 1488560,
+          "sha256": "63486bfa0f7b0bd5fc1edd6a6ca032b48e5c3cba99145f0d64f9e2a0f0ea9082",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 76,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 76,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421006.pdf",
+          "cache_path": "media/883ed209f8d47a02-421006.pdf",
+          "bytes": 481765,
+          "sha256": "79ee857db1797dda9f880a9baab8e9ca9716b089ec7671a597d255c577bbec89",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 3,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 3,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421007.pdf",
+          "cache_path": "media/1aaad9e29a480a86-421007.pdf",
+          "bytes": 2413718,
+          "sha256": "e423156e4fac801421a375ddf6faa5467c5406b9380c9930fe3484420e730ba9",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 203,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 203,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421008.pdf",
+          "cache_path": "media/cb5848a6e4054042-421008.pdf",
+          "bytes": 1478605,
+          "sha256": "6928a7b3fcc4923ce8753414328e414038834f6c8b863c8f8dd4426b53812406",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 11,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 11,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421009.pdf",
+          "cache_path": "media/a2d5319962d4a194-421009.pdf",
+          "bytes": 1778088,
+          "sha256": "18b7580078ed42b320136c1a001e9fc0337741d10bb210d09ba40c6342a4b963",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 52,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 52,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421010.pdf",
+          "cache_path": "media/6e1f8f1130c14d39-421010.pdf",
+          "bytes": 98058,
+          "sha256": "38d10b8de3410c21f094ad6b18903c069bfd832a68d37b27f93f2e45d0041ac6",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 2,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 2,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421011.pdf",
+          "cache_path": "media/20c680202ab0f39b-421011.pdf",
+          "bytes": 4777658,
+          "sha256": "0eb7108adb05830398de836baf174da1e47d6530a3ef0c5dfdf3e331c12da874",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 143,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 143,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421012.pdf",
+          "cache_path": "media/68811fd87b95ff2b-421012.pdf",
+          "bytes": 1938211,
+          "sha256": "ef1d8a684c101e63616f9f9fdd90136e3504704d78e24b6a3e94a9594d1dbf92",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 41,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 41,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421013.pdf",
+          "cache_path": "media/9ccee0382641abca-421013.pdf",
+          "bytes": 1108159,
+          "sha256": "17f262c9490a2694accd8473f98e4fae7b7d0c60d654cef1d7da894a3d830f10",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 23,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 23,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421014.pdf",
+          "cache_path": "media/e027893b416b2c2b-421014.pdf",
+          "bytes": 6591893,
+          "sha256": "9f0c305f33e0a726fe9bc991f358e10d017951442228c43d503b3a7043539a50",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 269,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 269,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421015.pdf",
+          "cache_path": "media/cbd95a6b00da1595-421015.pdf",
+          "bytes": 10904357,
+          "sha256": "510bff7eb3f50bd0ac27a8cd38ae823a836cc4ebd964424b86c9c0e75adcb17d",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 48,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 48,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421016.pdf",
+          "cache_path": "media/02f276872bb1d8e6-421016.pdf",
+          "bytes": 13080734,
+          "sha256": "6e109a369fc30829cb35085bf1b1ffbeee01b2d91509673d78c788e5ac606f67",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 88,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 88,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421017.pdf",
+          "cache_path": "media/79aba8716bc7e8e7-421017.pdf",
+          "bytes": 11798668,
+          "sha256": "d0ab16a50971d6b0aa3b9d2b8b4070014b3991febea655eee79685ec32e21ca7",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 973,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 973,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421018.pdf",
+          "cache_path": "media/90af3fcf527a388a-421018.pdf",
+          "bytes": 2451118,
+          "sha256": "f91e5a1e7968566c8e72e06ad92231b4886da2fd4877f9ea671ece090229b6be",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 129,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 129,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421019.pdf",
+          "cache_path": "media/47192b9cc8004c7a-421019.pdf",
+          "bytes": 1737416,
+          "sha256": "29fc7233edf01e4282d1696bee5e3ed32a60f73ccd70ea8c4ddf21a379bd78d3",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 73,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 73,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421020.pdf",
+          "cache_path": "media/4162e4a009d203ae-421020.pdf",
+          "bytes": 728008,
+          "sha256": "a4c1b252e54dd75ec0b46cf501208d3de0142e9f7489ba88106e29f6acedf627",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 5,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 5,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 5,
+              "article": "9",
+              "days_after_publication": 0
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": [
+            "6"
+          ]
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/421021.pdf",
+          "cache_path": "media/7a01de9f094ea67b-421021.pdf",
+          "bytes": 69155,
+          "sha256": "5e2f7d0819a29ad15673269f3c5e1e6febb4e9a538fbd4a11e320307ac6e4d77",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 1,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 1,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "9",
+              "days_after_publication": 0
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 1,
+              "article": "9",
+              "days_after_publication": 0
+            }
+          ],
+          "publisher_linked_articles": [
+            "7",
+            "8",
+            "9"
+          ],
+          "verification_basis": "publisher_link_named_article_confirmed_in_signed_issue_page"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_12_13_144.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/13/144",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/430048.pdf",
+          "cache_path": "media/af0270414194bb94-430048.pdf",
+          "bytes": 782326,
+          "sha256": "b4a531e7aba8c3711da3e58c4e4f561996d877248a1ed014ed4749de72eb27e2",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_11_11_122.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/11/122",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/429221.pdf",
+          "cache_path": "media/6440b9f01993642d-429221.pdf",
+          "bytes": 2160640,
+          "sha256": "3fc5f340687046cc3dc73c2f7b34609790f8978475966998c9b0fd8214401d5a",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 136,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 136,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 136,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 136,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_11_11_123.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/11/123",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/429223.pdf",
+          "cache_path": "media/0fff78091a42a21f-429223.pdf",
+          "bytes": 1569141,
+          "sha256": "c84289f5dd2d24d371a28e2d53a76825254ca6e8340f17454d5486a8ee12a163",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 120,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 120,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 120,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 120,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_11_11_124.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/11/124",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/429225.pdf",
+          "cache_path": "media/49899c87e96a8313-429225.pdf",
+          "bytes": 2482809,
+          "sha256": "ac446685b609837188d60a225595cc6712922dfa6b7dd6bb3cda6283b98326b9",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 133,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 133,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 133,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 133,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_10_10_116.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/10/116",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/429150.pdf",
+          "cache_path": "media/fedbeeebf72579ba-429150.pdf",
+          "bytes": 1394033,
+          "sha256": "0fa47d67818f19c8c94f349f40204d575b29d5c32e3ad1f88ccbf2d2c2a4a6c0",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 119,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 119,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 119,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_10_10_117.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/10/117",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/429152.pdf",
+          "cache_path": "media/8d8495c6bdda34b7-429152.pdf",
+          "bytes": 1473957,
+          "sha256": "40b5396e600492f38e045ff9b099e492b0ef61aaf35e747f1576ebdcf5445b10",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 139,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 139,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 139,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 139,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_10_10_118.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/10/118",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/429154.pdf",
+          "cache_path": "media/fc3cfa31aa1a5b29-429154.pdf",
+          "bytes": 1499744,
+          "sha256": "415b1ad60b2f03526327cfb72456e6c797aeaeff0d14b330fc67118157aa330f",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 127,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 127,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 127,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 127,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_10_10_119.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/10/119",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/429156.pdf",
+          "cache_path": "media/bf7adeb16a9f2428-429156.pdf",
+          "bytes": 1421067,
+          "sha256": "9b10b970e4d71127af2cc835dba7832b672032e12da039753f9fb92e88c8e22d",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 119,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 119,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 119,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 119,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_10_10_120.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/10/120",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/429158.pdf",
+          "cache_path": "media/c82733f58d9a61bd-429158.pdf",
+          "bytes": 1476752,
+          "sha256": "46f832767b88323157e64b304f6a6f69a53a95e04ac80cead70dc9d2e2b37f94",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 140,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 140,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 140,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 140,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_10_10_121.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/10/121",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/429160.pdf",
+          "cache_path": "media/086e88a67cd6fd86-429160.pdf",
+          "bytes": 1474248,
+          "sha256": "e0f927617302790f96fc0d3368731762815a1973e0a9e096e332cfd3b7b2ebc0",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 127,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 127,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 127,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 127,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_05_4_48.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/4/48",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/426423.pdf",
+          "cache_path": "media/41276235447568df-426423.pdf",
+          "bytes": 4801983,
+          "sha256": "dcc22dc96dfdb020ad6d1f602fdaa3e6e27cfea6f349179025604a7145a16b7e",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 266,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 266,
+          "promulgations_seen": 1,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 266,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_05_4_49.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/4/49",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/426425.pdf",
+          "cache_path": "media/799c4aebb8169c96-426425.pdf",
+          "bytes": 3620473,
+          "sha256": "6df3dde2bebed994c6b05cef2ccc2b6dfefdc2af09b298cd0cda23807956b39b",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 240,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 240,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 240,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 240,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_05_3_29.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/3/29",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/426268.pdf",
+          "cache_path": "media/3b4eaaa85ad6e906-426268.pdf",
+          "bytes": 75765,
+          "sha256": "2f643cbd1e4ce9c916a8d676291ac887918c4d5c0090fabea486a06158f359f2",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/426269.pdf",
+          "cache_path": "media/27c35c39535d57b8-426269.pdf",
+          "bytes": 231197,
+          "sha256": "a3654abf7997a0f09171dd5637e98d8c5f7a80170c2a0723426222d9f111c336",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_05_3_30.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/3/30",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/426271.pdf",
+          "cache_path": "media/0794ed4d4001b596-426271.pdf",
+          "bytes": 87665,
+          "sha256": "ec18d8a65662a26b92bfc3af01eae56bb27516591931e8c328854b5936065c23",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_05_3_31.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/3/31",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/426273.pdf",
+          "cache_path": "media/69357dcaea3efd1b-426273.pdf",
+          "bytes": 365630,
+          "sha256": "51c51e8efcc1b89ac158182d0c65510a8549e3e2d4ed308737d186ccc39b7efb",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 21,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 21,
+          "promulgations_seen": 1,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/426274.pdf",
+          "cache_path": "media/84bc4ea7fd946d31-426274.pdf",
+          "bytes": 365630,
+          "sha256": "51c51e8efcc1b89ac158182d0c65510a8549e3e2d4ed308737d186ccc39b7efb",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 21,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 21,
+          "promulgations_seen": 1,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_03_2_15.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/2/15",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/425238.pdf",
+          "cache_path": "media/ad048fa8dd97065b-425238.pdf",
+          "bytes": 101042,
+          "sha256": "3824f90f2ab052126561e6cdabda023af4bf5e1b84d05441701719560996fc1f",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/425239.pdf",
+          "cache_path": "media/006c5fc7250bab45-425239.pdf",
+          "bytes": 114199,
+          "sha256": "b6d452e017caddce4da03b399bd897c79fe2abaad539bdbb3d938bb3ed96a3bf",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2013_03_2_16.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2013/2/16",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/425492.pdf",
+          "cache_path": "media/d510fd04dacc73dd-425492.pdf",
+          "bytes": 98488,
+          "sha256": "f7c63bd0b56dbfb56dbe7a4f949a91972f9a2d7e4f4b5be00a4f777f0e892310",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/425493.pdf",
+          "cache_path": "media/037703fba5f1a9e0-425493.pdf",
+          "bytes": 218973,
+          "sha256": "f1a8d421e9c08ef12347dad6a6b53ac29a0a3e991e25becdc96e7ae2d719f8e7",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2014_12_8_85.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2014/8/85",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/434144.pdf",
+          "cache_path": "media/caf90828fdee7eed-434144.pdf",
+          "bytes": 294919,
+          "sha256": "58e3037e789d48527e664c3886b645a2b62f6db7901f4d513b155722ebc97a13",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 20,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 20,
+          "promulgations_seen": 1,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 20,
+              "article": "7",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2014_08_5_54.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2014/5/54",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/432783.pdf",
+          "cache_path": "media/76581f727c8111ad-432783.pdf",
+          "bytes": 193481,
+          "sha256": "9cc273dd2203902dc04b6ffe73f5b986bf9f5f801cb70594049f07140adf2522",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 13,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 13,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/432784.pdf",
+          "cache_path": "media/ff0fbb3877b39f25-432784.pdf",
+          "bytes": 193495,
+          "sha256": "c5730f239ce178b40167a36bafb29f2c05f242f9761aeb6cc3402ba810bce0d9",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 13,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 13,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2014_04_2_21.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2014/2/21",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/431206.pdf",
+          "cache_path": "media/e03b463d07e70a8c-431206.pdf",
+          "bytes": 215958,
+          "sha256": "b7f073ba53446d8eca53dfa8eee8037c1cbc8e279ef6ad9465a7c5782fbcb936",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 18,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 18,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 18,
+              "article": "8",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 18,
+              "article": "8",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/431207.pdf",
+          "cache_path": "media/6485eb39e7e98b35-431207.pdf",
+          "bytes": 211139,
+          "sha256": "8bed84389480ec3c7ba718b81de737741dcd0da30fd767ac2bdde458016ced1f",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 18,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 18,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 18,
+              "article": "8",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 18,
+              "article": "8",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2014_02_1_5.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2014/1/5",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/430532.pdf",
+          "cache_path": "media/0cc21a507ec143c8-430532.pdf",
+          "bytes": 145201,
+          "sha256": "704b3e728919fb92561939fa3b05025c48b4cbdb5256fd21d8b75abe13c1d0e3",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2014_02_1_6.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2014/1/6",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/430534.pdf",
+          "cache_path": "media/0bbb3aa874c06d37-430534.pdf",
+          "bytes": 163445,
+          "sha256": "a23185a2f38736593b3da02fcf958c414175ccdb80a413517fe3c8fb44c10664",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2014_02_1_7.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2014/1/7",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/430536.pdf",
+          "cache_path": "media/01b4415a8c3a4d7a-430536.pdf",
+          "bytes": 117720,
+          "sha256": "8e22bd4488eb7f69137e1d6b754fd52d8e323df393197a7dfa0a7cbcb7ab86f9",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2015_07_5_26.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2015/5/26",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437263.pdf",
+          "cache_path": "media/7b05f139e474f2b8-437263.pdf",
+          "bytes": 153786,
+          "sha256": "991b580982b05e2c31769f7fbf167aced675ac1696fa5a0e686a4a49721dbfb7",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 10,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 10,
+          "promulgations_seen": 2,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 10,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 10,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437264.pdf",
+          "cache_path": "media/aec198fccce8ccc7-437264.pdf",
+          "bytes": 159410,
+          "sha256": "6eaf884f93cb0ab45bea1391316c83a812d08f3d39d6e85969bdb5709d860a6b",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 10,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 10,
+          "promulgations_seen": 2,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 10,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 10,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2015_07_5_27.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2015/5/27",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437050.pdf",
+          "cache_path": "media/b1f23be097d1bc7c-437050.pdf",
+          "bytes": 74891,
+          "sha256": "ad5665cc3d5a74467489b7d929ada749600a127f870775b8a794ae9267432075",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 2,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 2,
+          "promulgations_seen": 2,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "5",
+              "days_after_publication": 8
+            },
+            {
+              "page": 2,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437051.pdf",
+          "cache_path": "media/4e1d447cb1ad562a-437051.pdf",
+          "bytes": 74892,
+          "sha256": "b75a425ee748396e6dca321c39868169ad1516f8a573f289e61bab515892d995",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 2,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 2,
+          "promulgations_seen": 2,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "5",
+              "days_after_publication": 8
+            },
+            {
+              "page": 2,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2015_07_5_28.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2015/5/28",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437053.pdf",
+          "cache_path": "media/829fa2fb6b3bed08-437053.pdf",
+          "bytes": 862029,
+          "sha256": "65c21d74cbd66fab82e178736913da2d2a823ec54a60b401767f721a405a19bc",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 63,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 63,
+          "promulgations_seen": 2,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "5",
+              "days_after_publication": 8
+            },
+            {
+              "page": 63,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437054.pdf",
+          "cache_path": "media/f4c9422a94694472-437054.pdf",
+          "bytes": 862021,
+          "sha256": "fd559d55a10291f542b16c9d3943985332028e29d4a9580a65696d3111f0cb5d",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 63,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 63,
+          "promulgations_seen": 2,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "5",
+              "days_after_publication": 8
+            },
+            {
+              "page": 63,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2015_07_5_29.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2015/5/29",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437056.pdf",
+          "cache_path": "media/1485abb5bcce2dac-437056.pdf",
+          "bytes": 223199,
+          "sha256": "8e843242f276e29620463a5f12ed95f99736a12aeefe69f9387bc0a3c5287362",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 18,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 18,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "6",
+              "days_after_publication": 8
+            },
+            {
+              "page": 18,
+              "article": "8",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 18,
+              "article": "8",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437057.pdf",
+          "cache_path": "media/44ea05dedc9612b3-437057.pdf",
+          "bytes": 223216,
+          "sha256": "f55b8068ab7cf3901fde308b17c3cacf8c9ffd7159beda08c695d914336dc9f4",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 18,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 18,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "6",
+              "days_after_publication": 8
+            },
+            {
+              "page": 18,
+              "article": "8",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 18,
+              "article": "8",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2015_07_5_30.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2015/5/30",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437059.pdf",
+          "cache_path": "media/bc9764974f34ce55-437059.pdf",
+          "bytes": 239663,
+          "sha256": "be765402eaa72ffffea7d7bd803a30a50c420284485b603d8aef9b81b8b6b9ea",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 19,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 19,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 19,
+              "article": "8",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 19,
+              "article": "8",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437060.pdf",
+          "cache_path": "media/0b5707aebbd3f9d1-437060.pdf",
+          "bytes": 239676,
+          "sha256": "da8d13ade8bcc1808fa1404130dec38f36defa81695d18a23ff2950e18ebeaa1",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 19,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 19,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 19,
+              "article": "8",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 19,
+              "article": "8",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2015_07_5_31.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2015/5/31",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437062.pdf",
+          "cache_path": "media/adcf2c6f52234746-437062.pdf",
+          "bytes": 228663,
+          "sha256": "a194dd19cd649273f3e7d2642039b16e1544d71b01fda80fbc2ea46299f31709",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 18,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 18,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "8",
+              "days_after_publication": 8
+            },
+            {
+              "page": 18,
+              "article": "8",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437063.pdf",
+          "cache_path": "media/258567a9b7d01819-437063.pdf",
+          "bytes": 228655,
+          "sha256": "7ced1ee5aa548f519d9e22180c30465c5a6312572a4386bf9388122d76077a7d",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 18,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 18,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "8",
+              "days_after_publication": 8
+            },
+            {
+              "page": 18,
+              "article": "8",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2015_07_5_32.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2015/5/32",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437065.pdf",
+          "cache_path": "media/8cd6d723f90efa35-437065.pdf",
+          "bytes": 255006,
+          "sha256": "6ec4b2c611eb3aaefb3bad0bc7b039cf45ba67c4b7742292a58ec695e77723cd",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 20,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 20,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 20,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 20,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437066.pdf",
+          "cache_path": "media/22e046c12c5a4696-437066.pdf",
+          "bytes": 255008,
+          "sha256": "7c2062a7fcf54e14ef8940a9bc094df5c839077461e648f51c00574513f8ba93",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 20,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 20,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 20,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 20,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2015_07_5_33.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2015/5/33",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437068.pdf",
+          "cache_path": "media/8f89b14d79c1791c-437068.pdf",
+          "bytes": 200277,
+          "sha256": "4f781d0876b88e5638043fac8b36a801b33cb4c420cd9924945c60545ccfcb79",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 15,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 15,
+          "promulgations_seen": 2,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 15,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437069.pdf",
+          "cache_path": "media/9d71ff8e01e304f8-437069.pdf",
+          "bytes": 200275,
+          "sha256": "8b32bf4020eca2e6a613e3d9a0ec13b61d86700dc27b4de5acd992191c026360",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 15,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 15,
+          "promulgations_seen": 2,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 15,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2015_07_5_34.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2015/5/34",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437071.pdf",
+          "cache_path": "media/9267a9da5a584361-437071.pdf",
+          "bytes": 234869,
+          "sha256": "e833d0fef8bae272de31e95051df04ddf56f29aae9d366f170cc08e7818f6aa8",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 7,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 7,
+          "promulgations_seen": 2,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "5",
+              "days_after_publication": 8
+            },
+            {
+              "page": 7,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 7,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437072.pdf",
+          "cache_path": "media/135b6e140d7d0d53-437072.pdf",
+          "bytes": 234864,
+          "sha256": "cb931444746b4a1a0037ab4f6d252adeb846fb56df8949c178b249c2d0cc0d34",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 7,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 7,
+          "promulgations_seen": 2,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "5",
+              "days_after_publication": 8
+            },
+            {
+              "page": 7,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 7,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2015_07_5_35.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2015/5/35",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437074.pdf",
+          "cache_path": "media/a3476348659595ea-437074.pdf",
+          "bytes": 223765,
+          "sha256": "e0579842c468ba2390ceba32fa5b1c349f6fe03000818bd5e76d3ac13f0fe2f2",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 17,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 17,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "5",
+              "days_after_publication": 8
+            },
+            {
+              "page": 17,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 17,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/437075.pdf",
+          "cache_path": "media/63efa5857dff5fa0-437075.pdf",
+          "bytes": 223781,
+          "sha256": "961717246d6cda550f0200b6acd0df2cef30f39d73a150075fd345cc1c57609d",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 17,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 17,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 1,
+              "article": "5",
+              "days_after_publication": 8
+            },
+            {
+              "page": 17,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 17,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2015_01_2_2.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2015/2/2",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/434610.pdf",
+          "cache_path": "media/8409eea327ebead0-434610.pdf",
+          "bytes": 2814467,
+          "sha256": "f616a042d1dcfe5d2ae5a00d81f8c8e3d1c954ed58d15486914a92b517e0a800",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 332,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": false,
+          "pages_examined": 332,
+          "promulgations_seen": 0,
+          "matched_promulgations": 0,
+          "domestic_clause_candidates": [
+            {
+              "page": 332,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2015_01_2_3.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2015/2/3",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/434612.pdf",
+          "cache_path": "media/d042bbc48d05e07f-434612.pdf",
+          "bytes": 2690081,
+          "sha256": "baffb7ce5c121e806ec8668ff6bfa66ad87bac4d8f3108a1055827b4c519cf38",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 285,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 285,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 285,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 285,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2015_01_1_1.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2015/1/1",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 1,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/434563.pdf",
+          "cache_path": "media/01cd797e7b4f7edb-434563.pdf",
+          "bytes": 6207771,
+          "sha256": "c88081da34dc27d1016df236562e58bf637ae31d1e09d7087599cf80f4605612",
+          "role": "linked_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 912,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 912,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 912,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 912,
+              "article": "6",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2016_06_3_22.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2016/3/22",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/440865.pdf",
+          "cache_path": "media/1a7e01b2db6bedc8-440865.pdf",
+          "bytes": 211448,
+          "sha256": "1f307d91811499a224c127df219abd0603fe3738907b5d04d5b342b74084355c",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/440866.pdf",
+          "cache_path": "media/87901d36168014cf-440866.pdf",
+          "bytes": 205383,
+          "sha256": "974632362b4bb35cf7301e5f840d803b9ccc848bd833d5073b845c7f5a5bb91d",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2017_10_12_67.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2017/12/67",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 2,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/455983.pdf",
+          "cache_path": "media/3a808a29a7f47b21-455983.pdf",
+          "bytes": 8023746,
+          "sha256": "2c936496abc6d88b9cd2c1aadb9f10d66b50f99a8444875dbc288c71b84f669f",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/dodatni/4559832.pdf",
+          "cache_path": "media/5526e243f7a3a3d5-4559832.pdf",
+          "bytes": 1220488,
+          "sha256": "e7964e9ef6d26c083bf3bd35f845203c2eef2495a59cd37e3f4fd7ac9d93d41c",
+          "role": "linked_pdf",
+          "media_type": "application/pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2023_06_7_27.html",
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/7/27",
+      "eli_confirmed_from_primary_html": true,
+      "html_body_contains_nul_run": false,
+      "linked_pdf_count": 0,
+      "external_pdf_references": [],
+      "resources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/full/2023_06_7_27.html",
+          "cache_path": "media/45584a1d9fd0bd93-2023_06_7_27.html",
+          "bytes": 9849,
+          "sha256": "57094cfd1d83b5f757923c4e8b99cd359ad5b00f2a9330276849c6ac074491ec",
+          "role": "fallback_print_html",
+          "body_text_present": false,
+          "domestic_commencement_date": null,
+          "commencement_article": null
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/medunarodni/2023/7/27/pdf",
+          "cache_path": "media/84beead17996aa16-pdf",
+          "bytes": 560873,
+          "sha256": "cddbcceec41e327953b5831eaa9e1583b1730996b57ad6e5006f58c014a4c8b2",
+          "role": "fallback_eli_pdf",
+          "media_type": "application/pdf",
+          "pdf_pages": 15,
+          "page_coverage": "all",
+          "pypdf_version": "6.21.4",
+          "gazette_title_on_first_four_pages": true,
+          "pages_examined": 15,
+          "promulgations_seen": 1,
+          "matched_promulgations": 1,
+          "domestic_clause_candidates": [
+            {
+              "page": 15,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "verified_domestic_clauses": [
+            {
+              "page": 15,
+              "article": "5",
+              "days_after_publication": 8
+            }
+          ],
+          "publisher_linked_articles": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "as_of": "2026-12-10",
+  "overrides": [
+    {
+      "target_eli": "https://narodne-novine.nn.hr/eli/medunarodni/2006/3/32",
+      "source_eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/12/56",
+      "source_article": 5,
+      "commencement_article": 6,
+      "effective_date": "2023-12-28",
+      "status_at_cutoff": "expressly_repealed",
+      "target_title": "Zakon o potvrđivanju Ugovora između Republike Hrvatske i Arapske Republike Egipat o izbjegavanju dvostrukog oporezivanja i sprječavanju izbjegavanja plaćanja poreza na dohodak",
+      "source_url": "https://narodne-novine.nn.hr/clanci/medunarodni/2023_12_12_56.html",
+      "source_sha256": "1c5e6ec1034c86b89957b9c72b5c66846eeb63d0e61ba4655eae97b6533ff78e",
+      "source_edition": "NN-MU 12/2023, item 56",
+      "cited_target_edition": "NN-MU 3/2006",
+      "register_record_ids": [
+        "2587388"
+      ],
+      "observed_catalogue_status": "Važeći",
+      "basis": "Article 5 expressly names the earlier domestic ratifying statute and its gazette edition. Article 6 brings the new act into force eight days after its publication on 20 December 2023."
+    }
+  ]
+}
