@@ -1209,31 +1209,7 @@
   "what": "najkasnije do 31. svibnja 1992.",
   "structure": "",
   "later": "",
-  "reason": "conversion due 31 May 1992, statute published 31 Dec 1992"
- },
- {
-  "id": "dead-0006",
-  "family": "deadline",
-  "tier": "reading",
-  "law": "Zakon o izmjenama i dopunama Zakona o zaštiti zraka",
-  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/47/874",
-  "where": "čl. 108",
-  "what": "do 31. ožujka 2014.",
-  "structure": "",
-  "later": "",
-  "reason": "report due 31 March 2014, amendment published 16 April 2014"
- },
- {
-  "id": "dead-0007",
-  "family": "deadline",
-  "tier": "reading",
-  "law": "Zakon o izmjenama i dopunama Zakona o zaštiti zraka",
-  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/47/874",
-  "where": "čl. 108",
-  "what": "do 31. ožujka 2014.",
-  "structure": "",
-  "later": "",
-  "reason": "report due 31 March 2014, amendment published 16 April 2014"
+  "reason": "misprint: deadline 31 May 1992 in a law published 31 Dec 1992; corrected by Ispravak NN 14/1993 (in čl. 6 \"1992.\" should read \"1993.\")"
  },
  {
   "id": "dead-0008",
@@ -1245,7 +1221,7 @@
   "what": "najkasnije do 1. srpnja 2015.",
   "structure": "",
   "later": "",
-  "reason": "submission due 1 July 2015, statute published 17 July 2015"
+  "reason": "new statute adopted by the Sabor on 3 July 2015 and published 17 July 2015, with a duty due 1 July 2015; no earlier act carries the deadline"
  },
  {
   "id": "dead-0009",
@@ -1257,6 +1233,6 @@
   "what": "do 1. srpnja 2017.",
   "structure": "",
   "later": "",
-  "reason": "regulations due 1 July 2017, amendment published 14 July 2017"
+  "reason": "amendment adopted 30 June 2017 and published 14 July 2017, rewriting čl. 19 so the minister adopts the regulations by 1 July 2017; no earlier act carries the deadline"
  }
 ]

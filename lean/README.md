@@ -15,7 +15,7 @@ This project indexes Croatian national legislation as of **10 December 2026** an
 | Citations between statutes | 379 checked: 351 resolve, 28 do not | proved (same theorems) |
 | Impossible calendar dates | 38 in 97,587 official-part texts (statutes: 0); real in the published text: 37/38 | calendar rule proved per finding; reading judged |
 | Repeated words in statutes | 43 candidates; slips: 29/43 (4 uncertain) | mechanical; every candidate judged |
-| Duty deadline already past at publication | 11 candidates; confirmed: 5/11 (3 uncertain) | date comparison proved; reading judged |
+| Duty deadline already past at publication | 11 candidates; confirmed: 3/11 (3 uncertain) | date comparison proved; reading judged |
 | In-force statute citing a statute no longer in force | 109 citations; 17 repeal clauses, 73 transitional, 3 stale candidates, 12 status conflicts | kept apart; dates proved, reading judged |
 
 Judgments are a first reading by an AI assistant against the official text in the gazette database, not a legal opinion: [`results/text/judgments.tsv`](results/text/judgments.tsv), [`results/cites-ceased-judgments.tsv`](results/cites-ceased-judgments.tsv). Lean 4.36.0, 1,025 theorems in 89 files.
