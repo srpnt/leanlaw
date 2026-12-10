@@ -1,0 +1,29 @@
+name: Check Lean project
+on:
+  push:
+    paths: ['lean/**', '.github/workflows/check-lean.yml']
+  pull_request:
+    paths: ['lean/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: lean
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean toolchain
+        run: |
+          curl -sSfL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Verify the corpus, theorems, citations and published counts
+        run: python3 tools/verify.py

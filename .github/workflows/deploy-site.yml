@@ -1,0 +1,48 @@
+name: Build & deploy site
+
+# Manual only while the repository is private and the domain is undecided.
+# To deploy on every push to main, add:  push: { branches: [main] }
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  SITE_URL: https://srpnt.github.io   # TODO: or the custom domain
+  SITE_BASE: /leanlaw/                # TODO: "/" for a custom domain
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Build site data from lean/
+        run: python3 pipeline/build_data.py --repo ../lean --strict
+      - uses: actions/setup-node@v4
+        with: { node-version-file: site/.nvmrc, cache: npm, cache-dependency-path: site/package-lock.json }
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site/dist }
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
