@@ -1,0 +1,24 @@
+---
+/** How each finding is known — one stacked bar plus a legend with explanations. */
+import { type Lang, fmt } from '../../i18n';
+import { TIER } from '../../lib/labels';
+interface Props { counts: Record<'proved' | 'mechanical' | 'reading', number>; lang: Lang }
+const { counts, lang } = Astro.props;
+const keys = ['proved', 'mechanical', 'reading'] as const;
+const total = keys.reduce((a, k) => a + (counts[k] ?? 0), 0);
+---
+<div class="tb">
+  <div class="bar">{keys.map((k) => counts[k] ? <span style={`flex:${counts[k]};background:${TIER[k].color}`} title={`${TIER[k][lang]}: ${counts[k]}`}></span> : null)}</div>
+  <ul>{keys.map((k) => <li><i style={`background:${TIER[k].color}`}></i><b class="tab">{fmt(counts[k] ?? 0, lang)}</b><span><strong>{TIER[k][lang]}.</strong> {lang === 'hr' ? TIER[k].hrLong : TIER[k].enLong}</span></li>)}</ul>
+  <p class="tot tab">{lang === 'hr' ? 'Ukupno potvrđenih nalaza' : 'Confirmed findings in total'}: {fmt(total, lang)}</p>
+</div>
+<style>
+  .bar{display:flex;height:14px;border-radius:2px;overflow:hidden;gap:2px;background:var(--white)}
+  ul{list-style:none;margin:var(--sp-4) 0 0;padding:0}
+  li{display:grid;grid-template-columns:12px 48px minmax(0,1fr);gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid var(--rule-2);font-size:14.5px}
+  li:first-child{border-top:0}
+  i{width:10px;height:10px;border-radius:1px}
+  b{font:600 18px var(--serif);text-align:right}
+  span{color:var(--ink-2)}strong{color:var(--ink);font-weight:600}
+  .tot{font-size:13px;color:var(--mute);margin:var(--sp-3) 0 0}
+</style>

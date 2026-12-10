@@ -130,13 +130,53 @@ def _():
             'reason': n['obrazloženje'], 'candidate': n.get('moguće_odredište'),
             'evidence': [{'url': e['eli'], 'provision': e.get('odredba', ''), 'note': e.get('nalaz', '')}
                          for e in n['dokazi_kasnijeg_nalaza']],
-            'cohort': 'modern'})
+            'cohort': 'modern', 'family': 'reference', 'tier': 'proved'})
     for i, (law, eli, src, tgt, why, later, ev) in enumerate(LEGACY_FOUR):
         out.append({'id': f'legacy-{i}', 'law': law, 'eli': eli, 'source': src, 'target': tgt,
                     'structure': 'broj_izvan_niza_označenih_stavaka', 'later': later, 'reason': why,
                     'candidate': None, 'evidence': [{'url': u, 'provision': p, 'note': f} for u, p, f in ev],
-                    'cohort': 'legacy'})
+                    'cohort': 'legacy', 'family': 'reference', 'tier': 'proved'})
     return out
+
+def opt_csv(path, delimiter=','):
+    f = REPO / path
+    return list(csv.DictReader(open(f, encoding='utf-8'), delimiter=delimiter)) if f.exists() else None
+
+@section('counts')
+def _():
+    f = REPO / 'results/counts.json'
+    return json.loads(f.read_text()) if f.exists() else None
+
+@section('textFindings')
+def _():
+    """Text checks (impossible dates, repeated words, passed deadlines): only rows judged `yes`."""
+    judg = {r['id']: r for r in (opt_csv('results/text/judgments.tsv', '\t') or [])}
+    out = []
+    for cls, family, tier in (('impossible_date', 'date', 'proved'), ('repeated_word', 'wording', 'mechanical'),
+                              ('deadline_passed', 'deadline', 'reading')):
+        for r in opt_csv(f'results/text/{cls}.csv') or []:
+            j = judg.get(r['id'])
+            if not j or j['verdict'] != 'yes':
+                continue
+            out.append({'id': r['id'], 'family': family, 'tier': tier, 'law': r['title'], 'eli': r['eli'],
+                        'documentType': r['document_type'], 'cohort': r['cohort'], 'published': r['published'],
+                        'article': r['article'], 'match': ' '.join(r['match'].split()), 'context': r['context'],
+                        'reason': j['reason']})
+    return out
+
+@section('ceased')
+def _():
+    rows = opt_csv('results/cites-ceased.csv')
+    if rows is None:
+        return None
+    judg = {r['id']: r for r in opt_csv('results/cites-ceased-judgments.tsv', '\t') or []}
+    summary = json.loads((REPO / 'results/cites-ceased.json').read_text())
+    verdicts = Counter(judg[r['id']]['verdict'] for r in rows if r['id'] in judg)
+    stale = [{'id': r['id'], 'law': r['source_title'], 'eli': r['source'], 'article': r['source_article'],
+              'target': r['target_title'], 'targetEli': r['target'], 'ceased': r['target_ceased'],
+              'years': r['years_broken'], 'reason': judg[r['id']]['reason']}
+             for r in rows if judg.get(r['id'], {}).get('verdict') == 'stale_candidate']
+    return {'summary': summary, 'verdicts': dict(verdicts), 'stale': stale}
 
 @section('lean')
 def _():
@@ -168,6 +208,25 @@ if status_rows:
     (ROOT / 'public/data').mkdir(parents=True, exist_ok=True)
     (ROOT / 'public/data/search.json').write_text(
         json.dumps({'classes': classes, 'rows': rows}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+
+# ---------------------------------------------------------------- downloads
+flat = []
+for f in sections.get('findings') or []:
+    flat.append({'id': f['id'], 'family': 'reference', 'tier': 'proved', 'law': f['law'], 'eli': f['eli'],
+                 'where': f['source'], 'what': f"{f['source']} -> {f['target']}", 'structure': f['structure'],
+                 'later': f['later'], 'reason': f['reason']})
+for f in sections.get('textFindings') or []:
+    flat.append({'id': f['id'], 'family': f['family'], 'tier': f['tier'], 'law': f['law'], 'eli': f['eli'],
+                 'where': f"čl. {f['article']}" if f['article'] else '', 'what': f['match'], 'structure': '',
+                 'later': '', 'reason': f['reason']})
+if flat:
+    (ROOT / 'public/data').mkdir(parents=True, exist_ok=True)
+    (ROOT / 'public/data/findings.json').write_text(json.dumps(flat, ensure_ascii=False, indent=1), encoding='utf-8')
+    with open(ROOT / 'public/data/findings.csv', 'w', newline='', encoding='utf-8') as fh:
+        w = csv.DictWriter(fh, fieldnames=list(flat[0].keys()))
+        w.writeheader(); w.writerows(flat)
+corr = REPO / 'CORRECTIONS.md'
+(ROOT / 'src/data/corrections.md').write_text(corr.read_text(encoding='utf-8') if corr.exists() else '', encoding='utf-8')
 
 print(f'site.json written from {sha[:7]}; sections: ' +
       ', '.join(f"{k}={'ok' if v is not None else 'MISSING'}" for k, v in sections.items()))

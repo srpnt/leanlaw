@@ -1,6 +1,6 @@
 ---
 import { SITE } from '../config';
-import { type Lang, NAV, route, t, fmtDate } from '../i18n';
+import { type Lang, FOOTER_NAV, route, t, fmtDate } from '../i18n';
 import { D } from '../lib/data';
 const { lang } = Astro.props as { lang: Lang };
 const s = t(lang);
@@ -13,7 +13,7 @@ const s = t(lang);
         <p>{s.footer.about}</p>
         <p class="disc">{s.disclaimer}</p>
       </div>
-      <div><h4>{lang === 'hr' ? 'Stranice' : 'Pages'}</h4><ul>{NAV.map((k) => <li><a href={route(k, lang)}>{s.nav[k]}</a></li>)}</ul></div>
+      <div><h4>{lang === 'hr' ? 'Stranice' : 'Pages'}</h4><ul>{FOOTER_NAV.map((k) => <li><a href={route(k, lang)}>{s.nav[k]}</a></li>)}</ul></div>
       <div><h4>{lang === 'hr' ? 'Projekt' : 'Project'}</h4><ul>
         <li><a href={SITE.repo}>{s.footer.code}</a></li>
         <li><a href={SITE.issues}>{s.footer.report}</a></li>

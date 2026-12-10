@@ -68,3 +68,20 @@ export const DISPOSITION: Record<string, { hr: string; en: string }> = {
   excluded_repealed: { hr: 'ukinut', en: 'repealed' },
   partial_application_supported: { hr: 'djelomična primjena', en: 'partial application' },
 };
+
+export const FAMILY = {
+  reference: { hr: 'Upućivanje na nepostojeći stavak', en: 'Reference to a missing paragraph', short: { hr: 'Upućivanja', en: 'References' } },
+  date: { hr: 'Nemoguć datum', en: 'Impossible date', short: { hr: 'Datumi', en: 'Dates' } },
+  wording: { hr: 'Ponovljena riječ', en: 'Repeated word', short: { hr: 'Riječi', en: 'Wording' } },
+  deadline: { hr: 'Rok istekao prije objave', en: 'Deadline past at publication', short: { hr: 'Rokovi', en: 'Deadlines' } },
+} as const;
+
+/** How a finding is known (after lean-us-law): proved by a Lean theorem, found mechanically, or by reading. */
+export const TIER = {
+  proved: { hr: 'Dokazano u Leanu', en: 'Proved in Lean', color: 'var(--c-green)',
+    hrLong: 'Lean teorem odlučuje nalaz iz indeksa ili kalendara.', enLong: 'A Lean theorem decides the finding from the index or the calendar.' },
+  mechanical: { hr: 'Strojno pronađeno', en: 'Found mechanically', color: 'var(--c-amber)',
+    hrLong: 'Pronađeno pravilom nad tekstom; svaki kandidat pročitan.', enLong: 'Found by a text rule; every candidate read.' },
+  reading: { hr: 'Potvrđeno čitanjem', en: 'Confirmed by reading', color: 'var(--c-blue)',
+    hrLong: 'Ključni dio nalaza ovisi o čitanju odredbe.', enLong: 'The key part of the finding depends on reading the provision.' },
+} as const;

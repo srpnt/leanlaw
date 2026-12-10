@@ -1,0 +1,19 @@
+---
+/** Rows deliberately kept out of the error counts, with why (after lean-dutch-law). */
+import { type Lang, fmt } from '../i18n';
+interface Props { rows: { label: string; n: number | null | undefined; note: string }[]; lang: Lang }
+const { rows, lang } = Astro.props;
+---
+<table class="kept">
+  <thead><tr><th>{lang === 'hr' ? 'Skupina' : 'Group'}</th><th class="n">{lang === 'hr' ? 'Broj' : 'Count'}</th><th>{lang === 'hr' ? 'Zašto se ne broji kao pogreška' : 'Why it is not counted as an error'}</th></tr></thead>
+  <tbody>{rows.filter((r) => r.n != null).map((r) => <tr><td>{r.label}</td><td class="n tab">{fmt(r.n!, lang)}</td><td class="reason">{r.note}</td></tr>)}</tbody>
+</table>
+<style>
+  .kept{width:100%;border-collapse:collapse;font-size:14.5px}
+  th{font:600 12px/1 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--mute);text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--ink)}
+  td{padding:12px 12px 12px 0;border-top:1px solid var(--rule-2);vertical-align:top}
+  tbody tr:first-child td{border-top:0}
+  .n{text-align:right;font-weight:600;white-space:nowrap}
+  td.reason{color:var(--ink-2);max-width:52ch}
+  @media (max-width:760px){.kept,.kept tbody,.kept tr,.kept td{display:block}.kept thead{display:none}.kept td{border:0;padding:2px 0}.kept tr{padding:10px 0;border-top:1px solid var(--rule-2)}.n{text-align:left}}
+</style>

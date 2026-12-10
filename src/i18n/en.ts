@@ -1,7 +1,7 @@
 import type hr from './hr';
 
 const en: typeof hr = {
-  nav: { home: 'Home', data: 'Data', findings: 'Findings', search: 'Search', method: 'How it works', faq: 'FAQ', about: 'About' },
+  nav: { home: 'Home', data: 'Data', findings: 'Findings', search: 'Search', method: 'How it works', faq: 'FAQ', about: 'About', corrections: 'Corrections', downloads: 'Downloads' },
   switchTo: 'Hrvatski',
   skip: 'Skip to content',
   pending: 'Data in preparation',
@@ -16,7 +16,7 @@ const en: typeof hr = {
     title: 'Every statute indexed, linked and machine-checked.',
     lede: 'An open index of statutes from the Official Gazette, with status, sources and a check of every article and paragraph reference. The Lean proof system replays each check, and every number links to its source.',
     ctaData: 'Explore the data', ctaMethod: 'How it works',
-    kpi: { records: 'records: statutes, amendments, decisions and historical editions', checked: 'article and paragraph references checked', missing: 'references to a paragraph missing from the original publication', theorems: 'named Lean theorems' },
+    kpi: { records: 'records: statutes, amendments, decisions and historical editions', checked: 'references proved in Lean, with the exact list of faults', missing: 'confirmed findings: references, dates, words, deadlines', theorems: 'Lean theorems, checked by the kernel' },
     whyTitle: 'Why this exists',
     why: [
       ['Law keeps changing', 'Most Gazette publications are not new laws but amendments to existing ones. Knowing what applied on a given day is hard even for lawyers.'],
@@ -44,11 +44,27 @@ const en: typeof hr = {
       missing: 'point to a paragraph missing from the original publication', resolved: 'later corrected or no longer in force',
     },
     funnelNote: 'Bar width is the square root of the count, so small numbers stay visible.',
-    refsSrc: 'Lean replays every check against the article/paragraph index. Phrase detection and the index itself are produced by Python scripts.',
+    refsSrc: 'For every edition a Lean theorem states the exact list of references whose target is not in the index — none missing, none extra. Phrase detection and the index itself are produced by Python scripts.',
+    text: 'Errors in the text', textLede: 'Mechanical checks of the full text: impossible dates in every official-part publication, and repeated words and deadlines already past at publication in statutes. Every candidate was read; only confirmed ones are published.',
+    textCols: ['Check', 'Candidates', 'Confirmed', 'How it is known'],
+    textRows: { date: 'Impossible date (“31 April”)', wording: 'Repeated word (“the the”)', deadline: 'Deadline past at publication' },
+    textHow: { date: 'calendar proved in Lean', wording: 'text rule, every candidate read', deadline: 'date comparison proved; duty confirmed by reading' },
+    textNote: 'The reading is a first reading by an AI assistant against the official text in the gazette database, with a reason for every verdict. It is not a legal opinion.',
+    tiers: 'How each finding is known', tiersLede: 'Every finding carries a label: proved by a theorem, found mechanically, or confirmed by reading. A reading never becomes “proved”.',
+    kept: 'What is not counted as an error', keptLede: 'Some groups are kept apart on purpose. They are listed here, with the reason, so nothing is hidden.',
+    keptRows: {
+      deferred: ['Reference-like expressions, deferred', 'Ranges, references to other regulations and phrases with an unclear target. Not checked, not guessed.'],
+      layout: ['Targets in older statutes without paragraph labels', 'The article exists, but its paragraphs carry no (1), (2) labels. A formatting question, not an error.'],
+      format: ['Hand-reviewed targets with no error', 'Read against the original: the target can be determined (a single unnumbered paragraph, a point instead of a paragraph).'],
+      repeal: ['In-force statute citing a ceased statute: repeal clause', 'The provision that repeals a statute has to name it.'],
+      transitional: ['… transitional provisions', 'Licences, registers and procedures under the old statute stay in force on purpose.'],
+      stale: ['… stale-reference candidates', 'A substantive provision still cites a ceased statute. Later amendments of that provision need checking.'],
+      conflict: ['… status conflicts', 'The cited edition is in force; the status record matched to it is an older statute of the same name. Reported to the authors.'],
+    },
   },
   findings: {
     title: 'Findings', lede: 'Every place reviewed by hand, linked to the official publication and later amendments.',
-    filterMissing: 'Missing paragraph', filterAll: 'All reviewed',
+    filterMissing: 'Missing paragraph', filterAll: 'All confirmed', filterContext: 'Reviewed, no error', report: 'Report a correction or a mistake →',
     likely: 'likely', note: 'A negative finding (“not corrected”) covers only the publications reviewed.',
   },
   search: { title: 'Search', lede: 'Search all records by title. Links go to the official publication.', placeholder: 'e.g. porez na dodanu vrijednost, obvezni odnosi…', all: 'All', showing: (n: string, m: string) => `Showing ${n} of ${m}.`, loading: 'Loading…' },
@@ -59,7 +75,8 @@ const en: typeof hr = {
     title: 'What is proven, and what is not',
     yes: 'Lean checks', no: 'Lean does not (yet) check',
     yesItems: [
-      'Each unambiguous reference hits an existing article and paragraph in that edition\'s index — or is correctly marked absent.',
+      'For every edition: the exact list of references whose target is not in the index — none missing, none extra. No axioms.',
+      'Date findings: the date does not exist in the calendar, or the deadline is earlier than the publication date.',
       'The record census is complete and contains key evidence, e.g. repeals and Constitutional Court decisions.',
       'Input files match their recorded SHA-256 hashes.',
     ],
@@ -72,5 +89,8 @@ const en: typeof hr = {
   },
   footer: { about: 'An open project. Data from the Official Gazette (Narodne novine) and the Central Catalogue of Official Documents of Croatia.', code: 'Source code', report: 'Report an error' },
   notFound: { title: 'Page not found', back: 'Back to home' },
+  corrections: { title: 'Corrections', lede: 'Every change to a published number, old and new side by side, with the reason.' },
+  downloads: { title: 'Downloads', lede: 'All the data behind this site. Repository files are pinned to the exact commit the site was built from.',
+    site: 'Site data', repo: 'Project files', cols: ['File', 'Contents'] },
 };
 export default en;
