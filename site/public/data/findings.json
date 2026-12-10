@@ -1212,18 +1212,6 @@
   "reason": "conversion due 31 May 1992, statute published 31 Dec 1992"
  },
  {
-  "id": "dead-0002",
-  "family": "deadline",
-  "tier": "reading",
-  "law": "Zakon o posebnom porezu na naftne derivate",
-  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/51/899",
-  "where": "čl. 22",
-  "what": "najkasnije do 4. srpnja 1994.",
-  "structure": "",
-  "later": "",
-  "reason": "return due 4 July 1994, statute published 11 July 1994"
- },
- {
   "id": "dead-0006",
   "family": "deadline",
   "tier": "reading",
