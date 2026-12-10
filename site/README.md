@@ -11,8 +11,7 @@ data repo ──► pipeline/build_data.py ──► src/data/site.json + public
 ## Run locally
 
 ```sh
-git clone --depth 1 https://github.com/sime443/lean-croatian-law ../lean-croatian-law
-python3 pipeline/build_data.py --repo ../lean-croatian-law   # regenerate data
+python3 pipeline/build_data.py --repo ../lean   # regenerate data from lean/ in this repo
 npm install
 npm run dev        # http://localhost:4321
 npm run build      # → dist/

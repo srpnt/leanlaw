@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Turn a lean-croatian-law checkout into the JSON the website renders.
 
-    python3 pipeline/build_data.py --repo ../lean-croatian-law
+    python3 pipeline/build_data.py --repo ../lean
 
 Writes:
     src/data/site.json      aggregates rendered at build time (charts, KPIs, findings)
