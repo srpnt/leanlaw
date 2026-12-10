@@ -9,7 +9,7 @@ const hr = lang === 'hr';
 const site = [
   ['findings.csv', url('/data/findings.csv'), hr ? 'Svi potvrđeni i pregledani nalazi, jedan redak po nalazu' : 'Every confirmed and reviewed finding, one row each'],
   ['findings.json', url('/data/findings.json'), hr ? 'Isto, kao JSON' : 'The same, as JSON'],
-  ['search.json', url('/data/search.json'), hr ? 'Svih zapisa popisa s naslovom, godinom, statusom i poveznicom' : 'Every census record with title, year, status and link'],
+  ['search.json', url('/data/search.json'), hr ? 'Svi zapisi popisa s naslovom, godinom, statusom i poveznicom' : 'Every census record with title, year, status and link'],
 ];
 const repo = [
   ['results/counts.json', hr ? 'Svi objavljeni brojevi' : 'Every published number'],
@@ -17,7 +17,7 @@ const repo = [
   ['results/text/impossible_date.csv', hr ? 'Nemogući datumi s kontekstom i kontrolnim zbrojem teksta' : 'Impossible dates with context and text checksum'],
   ['results/text/repeated_word.csv', hr ? 'Ponovljene riječi u zakonima' : 'Repeated words in statutes'],
   ['results/text/deadline_passed.csv', hr ? 'Rokovi istekli prije objave' : 'Deadlines past at publication'],
-  ['results/text/judgments.tsv', hr ? 'Ocjena i razlog za svaki kandidat' : 'Verdict and reason for every candidate'],
+  ['results/text/judgments.tsv', hr ? 'Ocjena i obrazloženje za svakog kandidata' : 'Verdict and reason for every candidate'],
   ['results/cites-ceased.csv', hr ? 'Važeći zakoni koji citiraju zakone koji više ne važe, s datumima' : 'In-force statutes citing ceased statutes, with dates'],
   ['data/national/status-at-cutoff.tsv', hr ? 'Status svakog zapisa na dan presjeka' : 'Status of every record at the cutoff'],
   ['data/national/questions-for-review.tsv', hr ? 'Pitanja za pravni pregled' : 'Questions for legal review'],

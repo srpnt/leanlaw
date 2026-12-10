@@ -14,7 +14,7 @@ Projekt ima jednostavan cilj: za svaki zakon objavljen u Narodnim novinama od 19
 - **Središnji katalog službenih dokumenata RH** — državni zapis o statusu propisa (važeći, prestao važiti) i vezama „Izmjene/dopune“.
 - **Povijesni izvori** — službeni listovi bivše države za zakone preuzete 1991.
 
-Svaka preuzeta datoteka pohranjena je sa SHA-256 sažetkom, pa se može dokazati da je provjera rađena nad točno tim bajtovima.
+Svaka preuzeta datoteka pohranjena je sa SHA-256 sažetkom, pa se može dokazati da je provjera provedena na upravo tim bajtovima.
 
 ## 2. Popis zapisa
 
@@ -30,13 +30,13 @@ Iz izvorne objave izvlači se popis članaka i izričito označenih stavaka — 
 
 ## 5. Prepoznavanje upućivanja
 
-Pravila prepoznaju izraze poput „iz stavka 2. ovoga članka“ ili „članka 14. ovoga Zakona“. Jednoznačna upućivanja idu na provjeru. Rasponi, upute na druge propise i izrazi nejasnog odredišta **odgađaju se**, a ne nagađaju.
+Pravila prepoznaju izraze poput „iz stavka 2. ovoga članka“ ili „članka 14. ovoga Zakona“. Jednoznačna upućivanja idu na provjeru. Rasponi, upućivanja na druge propise i izrazi nejasnog odredišta **ostavljaju se po strani**: ne nagađa se kamo vode.
 
 ## 6. Provjera u Leanu
 
-[Lean](https://lean-lang.org) je dokazni sustav: program koji provjerava matematičke dokaze. Ovdje dobiva indeks članaka i stavaka te popis upućivanja i za svako upućivanje provjerava postoji li cilj. Lean je strog: provjera prolazi samo ako je svaka tvrdnja točna, bez iznimki i bez „otprilike“.
+[Lean](https://lean-lang.org) je dokazni sustav: program koji provjerava matematičke dokaze. Ovdje dobiva indeks članaka i stavaka te popis upućivanja i za svako upućivanje provjerava postoji li cilj. Lean je strog: provjera prolazi samo ako je svaka tvrdnja točna, bez iznimaka i bez „otprilike“.
 
-Za svako izdanje zakona jedan teorem navodi **točan popis** upućivanja čiji cilj nije u indeksu. Ako popisu nedostaje jedno upućivanje ili je jedno suvišno, gradnja projekta ne uspijeva. Teoreme provjerava sama jezgra Leana (`decide +kernel`), bez prečaca i bez dodatnih aksioma, a to se provjerava pri svakoj promjeni.
+Za svako izdanje zakona jedan teorem navodi **točan popis** upućivanja čiji cilj nije u indeksu. Ako popisu nedostaje jedno upućivanje ili je jedno suvišno, projekt se ne može izgraditi. Teoreme provjerava sama jezgra Leana (`decide +kernel`), bez prečaca i bez dodatnih aksioma, a to se provjerava pri svakoj promjeni.
 
 ## 7. Provjere teksta
 
@@ -47,7 +47,7 @@ Uz upućivanja, cijeli tekst prolazi kroz jednostavne strojne provjere:
 - **rokovi koji su istekli prije objave**: zakon nekome nalaže obvezu do datuma koji je već prošao kad je zakon objavljen;
 - **važeći zakoni koji citiraju zakon koji više ne važi**, s datumom prestanka.
 
-Svaki kandidat je pročitan i dobio ocjenu s razlogom. Objavljuju se samo potvrđeni nalazi. Za kalendar i usporedbu datuma postoji teorem; je li rečenica stvarno obveza, odlučuje čitanje. Zato svaki nalaz nosi oznaku kako je poznat: **dokazano u Leanu**, **strojno pronađeno** ili **potvrđeno čitanjem**.
+Svaki je kandidat pročitan i ocijenjen, uz obrazloženje. Objavljuju se samo potvrđeni nalazi. Kalendar i usporedba datuma dokazani su teoremom; propisuje li rečenica doista obvezu, utvrđuje se čitanjem. Zato svaki nalaz nosi oznaku kako je utvrđen: **dokazano u Leanu**, **strojno pronađeno** ili **potvrđeno čitanjem**.
 
 ## 8. Ručni pregled
 
@@ -55,12 +55,11 @@ Mjesta na kojima cilj nije pronađen pregledavaju se uz izvorni tekst i kasnije 
 
 ## 9. Granice
 
-Lean provjerava ono što dobije. **Ne provjerava** je li indeks točno izvučen iz HTML-a ili skeniranog PDF-a, kako su prepoznata upućivanja niti je li zakon na snazi — to su skripte i dokumentirane pravne ocjene. Pregled ispod točno navodi što je dokazano.
+Lean provjerava ono što dobije. **Ne provjerava** je li indeks točno izvučen iz HTML-a ili skeniranog PDF-a, kako su prepoznata upućivanja niti je li zakon na snazi — za to služe skripte i dokumentirane pravne ocjene. Pregled u nastavku točno navodi što je dokazano.
 
 ## 10. Što slijedi
 
-<!-- TODO: uskladiti s planom autora -->
-- **Provjerena ekstrakcija:** indeks članaka i stavaka izveden ili provjeren u Leanu izravno iz izvorne objave.
+- **Provjereno izvlačenje:** indeks članaka i stavaka izveden ili provjeren u Leanu izravno iz izvorne objave.
 - **Verzije kroz vrijeme:** strojno provjerljiv odgovor na pitanje „koji je tekst vrijedio na dan D“.
 - **Sadržaj odabranih zakona:** formalni zapis pravila (rokovi, uvjeti) za uži skup propisa.
-- **Procjena ukupne učestalosti:** dva čitatelja neovisno čitaju isti slučajni uzorak od 200 stavaka. Udio stavaka s pogreškom, s intervalom pouzdanosti, govori koliko pogrešaka strojne provjere ne vide.
+- **Procjena ukupne učestalosti:** dva čitatelja neovisno čitaju isti slučajni uzorak od 200 stavaka. Udio stavaka s pogreškom, s intervalom pouzdanosti, pokazuje koliko pogrešaka strojne provjere propuštaju.

@@ -64,7 +64,7 @@ export const LATER: Record<string, { hr: string; en: string; tone: 'fixed' | 'go
 };
 export const DISPOSITION: Record<string, { hr: string; en: string }> = {
   catalogue_indicates_active: { hr: 'važeći', en: 'in force' },
-  published_partial_cessation_clause: { hr: 'dio odredbi prestao', en: 'some provisions ceased' },
+  published_partial_cessation_clause: { hr: 'dio odredaba prestao', en: 'some provisions ceased' },
   excluded_repealed: { hr: 'ukinut', en: 'repealed' },
   partial_application_supported: { hr: 'djelomična primjena', en: 'partial application' },
 };
@@ -79,9 +79,9 @@ export const FAMILY = {
 /** How a finding is known (after lean-us-law): proved by a Lean theorem, found mechanically, or by reading. */
 export const TIER = {
   proved: { hr: 'Dokazano u Leanu', en: 'Proved in Lean', color: 'var(--c-green)',
-    hrLong: 'Lean teorem odlučuje nalaz iz indeksa ili kalendara.', enLong: 'A Lean theorem decides the finding from the index or the calendar.' },
+    hrLong: 'Nalaz utvrđuje teorem u Leanu, na temelju indeksa ili kalendara.', enLong: 'A Lean theorem decides the finding from the index or the calendar.' },
   mechanical: { hr: 'Strojno pronađeno', en: 'Found mechanically', color: 'var(--c-amber)',
-    hrLong: 'Pronađeno pravilom nad tekstom; svaki kandidat pročitan.', enLong: 'Found by a text rule; every candidate read.' },
+    hrLong: 'Pronađeno strojnim pravilom; svaki je kandidat pročitan.', enLong: 'Found by a text rule; every candidate read.' },
   reading: { hr: 'Potvrđeno čitanjem', en: 'Confirmed by reading', color: 'var(--c-blue)',
     hrLong: 'Ključni dio nalaza ovisi o čitanju odredbe.', enLong: 'The key part of the finding depends on reading the provision.' },
 } as const;

@@ -13,7 +13,7 @@ description: Tko stoji iza projekta, kako ga koristiti i kako pomoći.
 ## Kako pomoći
 
 - **Pravnici:** red za pravni pregled sadrži otvorena pitanja o važenju i dosegu pojedinih odredaba. Svako pitanje navodi izvor i što treba provjeriti.
-- **Prijava pogreške:** ako ste pronašli netočan nalaz, otvorite pitanje na GitHubu i priložite poveznicu na službenu objavu.
+- **Prijava pogreške:** ako ste pronašli netočan nalaz, prijavite ga na GitHubu i priložite poveznicu na službenu objavu.
 - **Programeri:** izvorni kod i podaci su javni; provjera se pokreće jednom naredbom.
 
 ## Licence

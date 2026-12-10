@@ -53,6 +53,19 @@ const evLabel = (e: { url: string; provision: string }) => {
   return e.provision?.startsWith('NN') ? e.provision : [nn, e.provision].filter(Boolean).join(', ') || 'izvor';
 };
 
+/** Croatian wording for the (English) text-check verdict reasons in results/text/judgments.tsv. */
+const REASON_HR: Record<string, string> = {
+  'the published text contains a date that does not exist': 'Objavljeni tekst sadrži datum koji ne postoji.',
+  'same word twice in running text': 'Ista riječ dvaput zaredom.',
+  'signature date; corrected by Ispravak NN 22/1994 (eli/sluzbeni/1994/22/394)': 'Datum potpisa; ispravljen Ispravkom u NN 22/1994.',
+  'misprint: deadline 31 May 1992 in a law published 31 Dec 1992; corrected by Ispravak NN 14/1993 (in čl. 6 "1992." should read "1993.")':
+    'Tiskarska pogreška: rok 31. svibnja 1992. u zakonu objavljenom 31. prosinca 1992. Ispravljeno Ispravkom u NN 14/1993 (u čl. 6. umjesto „1992.” treba stajati „1993.”).',
+  'new statute adopted by the Sabor on 3 July 2015 and published 17 July 2015, with a duty due 1 July 2015; no earlier act carries the deadline':
+    'Sabor je zakon donio 3. srpnja 2015., a objavljen je 17. srpnja 2015. Obveza je dospijevala 1. srpnja 2015. Nijedan raniji propis ne sadrži taj rok.',
+  'amendment adopted 30 June 2017 and published 14 July 2017, rewriting čl. 19 so the minister adopts the regulations by 1 July 2017; no earlier act carries the deadline':
+    'Izmjene su donesene 30. lipnja 2017. i objavljene 14. srpnja 2017. Novi čl. 19. nalaže ministru da pravilnike donese do 1. srpnja 2017. Nijedan raniji propis ne sadrži taj rok.',
+};
+
 export const items = (lang: 'hr' | 'en'): Item[] => {
   const out: Item[] = [];
   for (const f of D.findings ?? []) {
@@ -68,7 +81,7 @@ export const items = (lang: 'hr' | 'en'): Item[] => {
     out.push({ id: f.id, family: f.family, tier: f.tier, confirmed: true, law: f.law, eli: f.eli,
       refs: [f.article ? `čl. ${f.article}.` : '', f.match].filter(Boolean),
       meta: `${f.published ? f.published.slice(0, 4) : ''}${f.cohort === 'other' ? ' · ' + f.documentType : ''}`,
-      tag: { hr: fam.hr, en: fam.en, tone: 'open' }, reason: f.reason, context: f.context, evidence: [] });
+      tag: { hr: fam.hr, en: fam.en, tone: 'open' }, reason: lang === 'hr' ? (REASON_HR[f.reason] ?? f.reason) : f.reason, context: f.context, evidence: [] });
   }
   return out;
 };
