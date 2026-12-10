@@ -1,0 +1,74 @@
+{
+ "publications_scanned": 97587,
+ "impossible_date": {
+  "other": 38
+ },
+ "repeated_word": {
+  "statute": 43
+ },
+ "deadline_passed": {
+  "statute": 11
+ },
+ "repeated_word_top": [
+  [
+   "na",
+   3
+  ],
+  [
+   "je",
+   3
+  ],
+  [
+   "društva",
+   3
+  ],
+  [
+   "plaća",
+   2
+  ],
+  [
+   "za",
+   2
+  ],
+  [
+   "ovoga",
+   2
+  ],
+  [
+   "ministar",
+   2
+  ],
+  [
+   "obavlja",
+   1
+  ],
+  [
+   "tehnički",
+   1
+  ],
+  [
+   "dinara",
+   1
+  ],
+  [
+   "oružje",
+   1
+  ],
+  [
+   "su",
+   1
+  ],
+  [
+   "tvari",
+   1
+  ],
+  [
+   "do",
+   1
+  ],
+  [
+   "godine",
+   1
+  ]
+ ]
+}

@@ -4,3 +4,7 @@ import CroatianLaw.Scan
 import CroatianLaw.National
 import CroatianLaw.Cutoff
 import CroatianLaw.Referenced
+import CroatianLaw.Kernel
+import CroatianLaw.K
+import CroatianLaw.TextRules
+import CroatianLaw.K.Text

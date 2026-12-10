@@ -19,7 +19,7 @@ def Edition.numberedParagraphCount (e : Edition) (article : String) : Option Nat
   match article.toNat? with
   | some n => do
       if n == 0 || toString n != article then none else
-        let token ← (e.paragraphCounts.splitOn ",").get? (n - 1)
+        let token ← (e.paragraphCounts.splitOn ",")[n - 1]?
         token.toNat?
   | none => (e.lettered.find? (fun row => row.1 == article)).map Prod.snd
 
@@ -36,11 +36,13 @@ def Edition.hasIndexedAddress (e : Edition) (address : CroatianLaw.Address) : Bo
 
 private def exampleEdition : Edition := ⟨"", "", "", "", "2,,0", [("3a", 1)]⟩
 
-example : (exampleEdition.hasIndexedAddress ⟨"1", some "2"⟩ &&
+-- Since Lean 4.2x the kernel no longer unfolds `String.splitOn`/`String.toNat?`, so this
+-- sanity check runs in the compiler. The kernel-checked theorems use `CroatianLaw.Kernel`.
+#guard (exampleEdition.hasIndexedAddress ⟨"1", some "2"⟩ &&
   exampleEdition.hasIndexedAddress ⟨"3", none⟩ &&
   exampleEdition.hasIndexedAddress ⟨"3a", some "1"⟩ &&
   !exampleEdition.hasIndexedAddress ⟨"2", none⟩ &&
   !exampleEdition.hasIndexedAddress ⟨"03", none⟩ &&
-  !exampleEdition.hasIndexedAddress ⟨"3", some "1"⟩) = true := by decide
+  !exampleEdition.hasIndexedAddress ⟨"3", some "1"⟩) = true
 
 end CroatianLaw.National

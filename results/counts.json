@@ -1,0 +1,20 @@
+{
+  "kernel": {
+    "theorems": 789,
+    "editions": 848,
+    "citations": 57219,
+    "internal": {
+      "checked": 56840,
+      "present": 55398,
+      "noArticle": 0,
+      "noParagraph": 1442
+    },
+    "cross": {
+      "checked": 379,
+      "present": 351,
+      "noArticle": 3,
+      "noParagraph": 25
+    },
+    "block": 400
+  }
+}
