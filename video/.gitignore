@@ -1,0 +1,6 @@
+media-*/
+stills/
+assets/
+concat.txt
+out/*-v*.mp4
+__pycache__/
