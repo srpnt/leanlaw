@@ -7,7 +7,7 @@ import FindingsList from '../components/FindingsList.astro';
 import ProvenCard from '../components/ProvenCard.astro';
 import Badge from '../components/Badge.astro';
 import { type Lang, t, route, fmtDate } from '../i18n';
-import { D, funnel, missing, repoFile } from '../lib/data';
+import { D, funnel, missing, repoFile, confirmedCount } from '../lib/data';
 import { funnelSteps } from '../lib/charts';
 const { lang } = Astro.props as { lang: Lang };
 const s = t(lang), h = s.home;
@@ -23,9 +23,9 @@ const s = t(lang), h = s.home;
     </p>
     <Kpis lang={lang} items={[
       { n: D.census?.records, label: h.kpi.records },
-      { n: funnel?.checked, label: h.kpi.checked },
-      { n: funnel ? missing.length : null, label: h.kpi.missing, accent: true },
-      { n: D.lean?.theorems, label: h.kpi.theorems },
+      { n: D.counts?.kernel?.citations ?? funnel?.checked, label: h.kpi.checked },
+      { n: D.findings ? confirmedCount() : null, label: h.kpi.missing, accent: true },
+      { n: D.counts?.lean?.theorems ?? D.lean?.theorems, label: h.kpi.theorems },
     ]} />
     <p class="asof tab">{s.dataAt} {fmtDate(D.meta.cutoff, lang)}</p>
   </section>
@@ -40,7 +40,7 @@ const s = t(lang), h = s.home;
   </Section>
 
   <Section lang={lang} n="03" title={h.highlights} ready={missing.length > 0}>
-    <FindingsList lang={lang} items={D.findings ?? []} limit={4} filters={false} />
+    <FindingsList lang={lang} limit={5} filters={false} />
     <p class="more"><a href={route('findings', lang)}>{s.nav.findings} <span aria-hidden="true">→</span></a></p>
   </Section>
 

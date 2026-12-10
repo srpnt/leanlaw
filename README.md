@@ -46,6 +46,16 @@ Node ≥ 22.23.4 (Astro 7); `.nvmrc` pins 24. The generated `src/data/site.json`
 4. **Confirm with the authors** the "missing paragraph" split in `labels.ts → STRUCTURE.severity`.
    The headline number comes from it.
 
+## Findings model
+
+`src/lib/data.ts → items()` merges every finding into one register: references (from
+`reference-followup.json` + `LEGACY_FOUR`) and text findings (`results/text/*.csv`, only rows judged
+`yes` in `judgments.tsv`). Each item has a `family` (reference / date / wording / deadline) and a
+`tier`, which says how it is known: `proved` (a Lean theorem decides it), `mechanical` (a text rule,
+every candidate read) or `reading` (it depends on reading). A reading never becomes `proved`. Rows kept
+out of the counts are listed on the Data page ("Što se ne broji kao pogreška"). The pipeline also writes
+`public/data/findings.{csv,json}` (Downloads) and copies `CORRECTIONS.md` (Corrections).
+
 ## Adding things
 
 - **New chart:** add a `@section` in the pipeline → a type in `data.ts` → a component in `charts/` → a `<Section>` in a view.

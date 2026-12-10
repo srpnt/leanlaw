@@ -36,17 +36,31 @@ Rules recognise phrases such as “from paragraph 2 of this Article” or “Art
 
 [Lean](https://lean-lang.org) is a proof assistant: a program that checks mathematical proofs. Here it receives the article/paragraph index and the list of references, and checks for each reference whether its target exists. Lean is strict: the check passes only if every claim is exactly true — no exceptions, no “roughly”.
 
-## 7. Review by hand
+For every edition of a statute, one theorem states the **exact list** of references whose target is not in the index. If the list misses one reference or holds one too many, the project fails to build. Lean’s kernel checks the theorems itself (`decide +kernel`), with no shortcuts and no extra axioms, and this is checked on every change.
+
+## 7. Text checks
+
+Besides references, the full text goes through simple mechanical checks:
+
+- **impossible dates** (“31 April”, “29 February 2023”) in every official-part publication;
+- **repeated words** (“the the”) in statutes;
+- **deadlines already past at publication**: a statute imposes a duty by a date that had passed when it was published;
+- **statutes in force that cite a statute no longer in force**, with the date it ceased.
+
+Every candidate was read and given a verdict with a reason. Only confirmed findings are published. The calendar and the date comparison have a theorem; whether a sentence really sets a duty is decided by reading. That is why every finding says how it is known: **proved in Lean**, **found mechanically**, or **confirmed by reading**.
+
+## 8. Review by hand
 
 Places where the target was not found are reviewed against the original text and later amendments. The review records the structure of the original, the likely target, and whether the legislator later corrected the reference.
 
-## 8. Limits
+## 9. Limits
 
 Lean checks what it is given. It **does not check** whether the index was extracted correctly from HTML or a scanned PDF, how references were recognised, or whether a law is in force — those are scripts and documented legal assessments. The panel below states exactly what is proven.
 
-## 9. What comes next
+## 10. What comes next
 
 <!-- TODO: align with the authors' plan -->
 - **Verified extraction:** the article/paragraph index derived or checked in Lean directly from the original publication.
 - **Versions over time:** a machine-checkable answer to “which text applied on date D”.
 - **Content of selected statutes:** formal rules (deadlines, conditions) for a narrow set of regulations.
+- **Estimating the overall rate:** two readers independently read the same random sample of 200 paragraphs. The share with an error, with a confidence interval, shows how much the mechanical checks miss.

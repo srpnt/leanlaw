@@ -17,9 +17,12 @@ export const ROUTES = {
   method:   { hr: '/metodologija/', en: '/en/method/' },
   faq:      { hr: '/pitanja/',      en: '/en/faq/' },
   about:    { hr: '/o-projektu/',   en: '/en/about/' },
+  corrections: { hr: '/ispravci/', en: '/en/corrections/' },
+  downloads: { hr: '/preuzimanja/', en: '/en/downloads/' },
 } as const;
 export type RouteKey = keyof typeof ROUTES;
 export const NAV: RouteKey[] = ['data', 'findings', 'search', 'method', 'faq', 'about'];
+export const FOOTER_NAV: RouteKey[] = [...NAV, 'corrections', 'downloads'];
 
 /** Prefix the deploy base (GitHub Pages project sites live under /<repo>/). */
 export const url = (path: string) => (import.meta.env.BASE_URL.replace(/\/$/, '') + path).replace(/\/\//g, '/');

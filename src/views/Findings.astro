@@ -12,7 +12,7 @@ const s = t(lang).findings;
 <Base lang={lang} page="findings" title={s.title} description={s.lede}>
   <PageHead eyebrow={t(lang).badge.review} title={s.title} lede={s.lede} />
   <Section lang={lang} title="" ready={!!D.findings}>
-    <FindingsList lang={lang} items={D.findings ?? []} />
+    <FindingsList lang={lang} />
     <Fragment slot="note"><Badge kind="review" lang={lang} href={repoFile('data/national/reference-followup.json')} /> {s.note}</Fragment>
   </Section>
 </Base>
