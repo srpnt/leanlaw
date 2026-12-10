@@ -1,10 +1,10 @@
 {
  "meta": {
-  "sha": "f92447fb73fff95e7478a356e2b19044447a864f",
-  "commitDate": "2026-12-10T19:15:45+01:00",
+  "sha": "bcd558eabd2ee6c6979ae13f494fc6f8c634d977",
+  "commitDate": "2026-12-10T19:16:30+01:00",
   "cutoff": "2026-12-10",
-  "builtAt": "2026-12-10T18:16:21+00:00",
-  "blob": "https://github.com/sime443/lean-croatian-law/blob/f92447fb73fff95e7478a356e2b19044447a864f/",
+  "builtAt": "2026-12-10T18:36:49+00:00",
+  "blob": "https://github.com/srpnt/leanlaw/blob/bcd558eabd2ee6c6979ae13f494fc6f8c634d977/lean/",
   "warnings": []
  },
  "census": {
