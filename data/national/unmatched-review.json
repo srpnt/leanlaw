@@ -1,0 +1,489 @@
+{
+  "as_of": "2026-12-10",
+  "scope": "Twenty-eight Narodne novine records whose original-act title and issue initially failed to match the main government legislative-act search. Each finding distinguishes publication identity from the historical legal effect.",
+  "consolidations": {"authority": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/74/1410", "locator": "Articles 63–64", "note": "Parliament's drafting rules describe consolidated texts as compilations of the operative provisions. A consolidation has no independent commencement and retains the transitional and final provisions of its component laws."},
+  "findings": {
+    "adopted_statute_repealed": 4,
+    "adoption_act_catalogue_indicates_active": 2,
+    "adoption_act_catalogue_indicates_inactive_review_individual_targets": 1,
+    "budget_outside_ordinary_statute_scope": 1,
+    "catalogue_indicates_inactive_conditional_cessation_unresolved": 1,
+    "catalogue_indicates_inactive_historical_timing_change": 1,
+    "commencement_after_cutoff": 2,
+    "edition_of_existing_statute": 8,
+    "historical_statute_repealed": 5,
+    "levy_period_ended_formal_status_requires_review": 1,
+    "outside_statute_scope": 2
+  },
+  "records": [
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/11/328",
+      "title": "Zakon o zaštiti od požara",
+      "role": "official_consolidation",
+      "cutoff_finding": "edition_of_existing_statute",
+      "note": "The committee identified NN 50/1977 as the original and NN 47/1989 and 59/1990 as amendments.",
+      "locator": "Committee preamble",
+      "catalogue_record_id": "2601240",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2601240",
+      "related_statute_record_ids": [
+        "2600579"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2600579"
+      ],
+      "source_html_sha256": "0a63044f6cf92265c4bdadf47c9dbf13a4d297860c78f5c0d0389db1598a75f4"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1288",
+      "title": " Zakon o preuzimanju saveznih zakona iz oblasti financija koji se u Republici Hrvatskoj primjenjuju kao republički zakoni",
+      "role": "adoption_of_federal_legislation",
+      "cutoff_finding": "adoption_act_catalogue_indicates_inactive_review_individual_targets",
+      "note": "Articles 1–3 address multiple federal financial enactments. The government labels the adoption instrument inactive and links it to a federal Money and Capital Market Act labelled active. The instrument's status cannot settle each of the listed federal laws.",
+      "locator": "Articles 1–3",
+      "catalogue_record_id": "2601556",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2601556",
+      "catalogue_detail_status": [
+        "NE VAŽI!"
+      ],
+      "related_statute_record_ids": [
+        "2677278"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2677278"
+      ],
+      "source_html_sha256": "e5597934fbdd72d191c95e1fa7925a18c841f7b994797152ba9acd57b0644ee0"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1297",
+      "title": "Zakon o preuzimanju Zakona o parničnom postupku",
+      "role": "adoption_of_federal_legislation",
+      "cutoff_finding": "adoption_act_catalogue_indicates_active",
+      "note": "Articles 1–2 adopt the federal Civil Procedure Act subject to Croatian law. The catalogue lists both the adoption instrument and the incorporated federal statute as active.",
+      "locator": "Articles 1–3",
+      "catalogue_record_id": "2601578",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2601578",
+      "catalogue_detail_status": [
+        "VAŽEĆI PROPIS"
+      ],
+      "related_statute_record_ids": [
+        "2676915"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2676915"
+      ],
+      "source_html_sha256": "c8e2401a716f6579dc3c27376ea20f0b460dfc53e1b3f3ac1991204ceeba45f4"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1299",
+      "title": " Zakon o preuzimanju Zakona o upravnim sporovima",
+      "role": "adoption_of_federal_legislation",
+      "cutoff_finding": "adopted_statute_repealed",
+      "note": "Article 1 adopts the 1977 federal Administrative Disputes Act. Articles 91–92 of the 2010 successor revoke the adopted law from 1 January 2012.",
+      "locator": "Articles 1–3",
+      "catalogue_record_id": "2601586",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2601586",
+      "catalogue_detail_status": [
+        "NE VAŽI!"
+      ],
+      "related_statute_record_ids": [
+        "2676916"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2676916",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2010/20/483"
+      ],
+      "source_html_sha256": "44168dd0bfb03f62def936b2d36824a4f79f1bc9cbabaff3b606bad85e5bb33d"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1301",
+      "title": " Zakon o preuzimanju Zakona o općem upravnom postupku u Republici Hrvatskoj",
+      "role": "adoption_of_federal_legislation",
+      "cutoff_finding": "adopted_statute_repealed",
+      "note": "Articles 1–2 adopt the 1986 federal consolidated General Administrative Procedure Act. The successor's articles 170–171 revoke the adopted law on 1 January 2010.",
+      "locator": "Articles 1–3",
+      "catalogue_record_id": "2601574",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2601574",
+      "catalogue_detail_status": [
+        "NE VAŽI!"
+      ],
+      "related_statute_record_ids": [
+        "2677139"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2677139",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2009/47/1065"
+      ],
+      "source_html_sha256": "1c4189cfd9e6e0e60966eda01b2ad60144c6cc2f05d8c51c524682405f7568a1"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1302",
+      "title": "Zakon o preuzimanju Zakona o osnovnim vlasničkopravnim odnosima",
+      "role": "adoption_of_federal_legislation",
+      "cutoff_finding": "adopted_statute_repealed",
+      "note": "Articles 1–2 adopt federal property rules. Article 394 of the successor property statute expressly repeals the act by its Croatian 53/1991 citation.",
+      "locator": "Articles 1–3",
+      "catalogue_record_id": "2601577",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2601577",
+      "catalogue_detail_status": [
+        "NE VAŽI!"
+      ],
+      "related_statute_record_ids": [
+        "2676969"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2676969",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/1996/91/1596"
+      ],
+      "source_html_sha256": "533a2ffc5a78e1c521ff125c0204bdc4983457891298fc2c06c94fe5b34fccdd"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1304",
+      "title": " Zakon o preuzimanju Zakona o legalizaciji isprava u međunarodnom prometu",
+      "role": "adoption_of_federal_legislation",
+      "cutoff_finding": "adoption_act_catalogue_indicates_active",
+      "note": "Articles 1–3 adopt the 1973 federal law on legalisation of documents, in its entirety, on publication. The catalogue lists both records as active.",
+      "locator": "Articles 1–3",
+      "catalogue_record_id": "2601571",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2601571",
+      "catalogue_detail_status": [
+        "VAŽEĆI PROPIS"
+      ],
+      "related_statute_record_ids": [
+        "2676897"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2676897"
+      ],
+      "source_html_sha256": "5988dac991c14ae2d96e38fe14dc86e1c00252f0e5d6b32304110bfa78bd6dc3"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1305",
+      "title": "Zakon o preuzimanju Zakona o obveznim odnosima",
+      "role": "adoption_of_federal_legislation",
+      "cutoff_finding": "adopted_statute_repealed",
+      "note": "Articles 1–2 adopt the federal Obligations Act. Article 1164 of the successor expressly repeals the act by its Croatian 53/1991 citation. Transitional rules apply to prior relationships.",
+      "locator": "Articles 1–3",
+      "catalogue_record_id": "2601573",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2601573",
+      "catalogue_detail_status": [
+        "NE VAŽI!"
+      ],
+      "related_statute_record_ids": [
+        "2676943"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2676943",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2005/35/707"
+      ],
+      "source_html_sha256": "4eeee8fb282f1db434f6caa7e44548e9f5b31d7ac8a56a589fc55072a36a4929"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/2001",
+      "title": "Zakon o Carinskoj tarifi",
+      "role": "gazette_pointer_to_supplement",
+      "cutoff_finding": "historical_statute_repealed",
+      "note": "The Gazette page links to the official 53B/1991 supplement. Articles 13–14 of the 1996 tariff act repeal the tariff act from 1 July 1996.",
+      "locator": "Successor articles 13–14",
+      "catalogue_record_id": "2601546",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2601546",
+      "catalogue_detail_status": [
+        "NE VAŽI!"
+      ],
+      "additional_sources": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/1996/49/947"
+      ],
+      "full_text_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/dodatni/360956.htm",
+      "source_html_sha256": "2713a6cf816efd501b2a95a112d0458beb68f57a37a49aa46547d416bed2c9ae"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/56/1531",
+      "title": "Zakon o cestama",
+      "role": "official_consolidation",
+      "cutoff_finding": "edition_of_existing_statute",
+      "note": "The committee identifies a consolidation of the Public Roads Act in NN 42/1990 and its NN 34/1991 amendment. The annual title omits 'javnim'.",
+      "locator": "Committee preamble",
+      "catalogue_record_id": "2601650",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2601650",
+      "related_statute_record_ids": [
+        "2601042"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2601042"
+      ],
+      "source_html_sha256": "822b27d4cf61352c07312c25ec1a4882fe3c3d6f32316dc69975d121e2b1b8ac"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/25/590",
+      "title": "Zakon o radnim odnosima",
+      "role": "official_consolidation",
+      "cutoff_finding": "edition_of_existing_statute",
+      "note": "The preamble identifies the Labour Relations Act in NN 19/1990 and its NN 19/1992 amendment.",
+      "locator": "Committee preamble",
+      "catalogue_record_id": "2601995",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2601995",
+      "related_statute_record_ids": [
+        "2600912"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2600912"
+      ],
+      "source_html_sha256": "4f95a7b1fa6fe11b6cc3bf697b4c28f82dbb70443500a5cf9ed81a617b3e2dc7"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/57/1563",
+      "title": "Zakon o oprostu od krivičnog progona i postupka za krivična djela počinjena u oružanim sukobima i u ratu protiv Republike Hrvatske",
+      "role": "duplicate_promulgated_enactment",
+      "cutoff_finding": "historical_statute_repealed",
+      "note": "The two NN entries carry the same presidential promulgation PA4-67/1-92 and identical text from article 1 through article 4. Article 6(1) of the 1996 general amnesty cites the 58/1992 publication and repeals it.",
+      "locator": "Articles 1–4 and successor articles 6–7",
+      "catalogue_record_id": "2602248",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2602248",
+      "catalogue_detail_status": [
+        "NE VAŽI!"
+      ],
+      "additional_sources": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/1992/58/1564",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/1996/80/1390"
+      ],
+      "source_html_sha256": "efc4e56149a782c0e5e551bc0fd56590087fbe6c2566f5035a69a3a0889ae75c"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/86/2228",
+      "title": "Zakon o pravima zastupnika u Saboru Republike Hrvatske",
+      "role": "official_consolidation",
+      "cutoff_finding": "edition_of_existing_statute",
+      "note": "The preamble identifies the Representatives' Rights Act in NN 39/1992 and its NN 75/1992 amendment.",
+      "locator": "Committee preamble",
+      "catalogue_record_id": "2602441",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2602441",
+      "related_statute_record_ids": [
+        "2602113"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2602113"
+      ],
+      "source_html_sha256": "79cdcc007799f4b0d166f65d2f98651ea35d44b0aa15497b643c2cb590525d48"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/86/2229",
+      "title": "Zakon o zaštiti vojnih i civilnih invalida rata",
+      "role": "official_consolidation",
+      "cutoff_finding": "edition_of_existing_statute",
+      "note": "The preamble identifies the War Invalids Act in NN 33/1992 and its NN 57/1992 and 77/1992 amendments. The parent record appears in the current facet.",
+      "locator": "Committee preamble",
+      "catalogue_record_id": "2602442",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2602442",
+      "related_statute_record_ids": [
+        "2602072"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2602072"
+      ],
+      "source_html_sha256": "d54c65f887fa8266588c0253af800fe187d952eecebda3442b64b0b52307d5be"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/43/756",
+      "title": "Zakon o plaćanju doplatne marke \"Dr. Alojzije Stepinac, 1898. - 1960.\" u unutarnjem poštanskom prometu",
+      "role": "time_limited_postal_surcharge",
+      "cutoff_finding": "levy_period_ended_formal_status_requires_review",
+      "note": "Article 1 limits collection to 1–31 July 1993. Article 3 governs allocation of the proceeds. No general expiry date or express repeal has been established from the original publication.",
+      "locator": "Articles 1–4",
+      "source_html_sha256": "eece5677414220b78f3025dcab123431a0cccc11625bae81c03585587a91538a"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/91/2291",
+      "title": "NN 91A/93 - Zakon o osnovama deviznog sustava, deviznog poslovanja i prometu zlata",
+      "role": "gazette_pointer_to_supplement",
+      "cutoff_finding": "historical_statute_repealed",
+      "note": "These two Gazette records refer to one NN 91A/1993 act. The first points to the second's full text. The 2003 Foreign Exchange Act, article 79, expressly repeals NN 91A/1993 and preserves specified subordinate regulations.",
+      "locator": "Successor article 79(1)",
+      "catalogue_record_id": "2602959",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2602959",
+      "catalogue_detail_status": [
+        "NE VAŽI!"
+      ],
+      "additional_sources": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2003/96/1217"
+      ],
+      "full_text_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1993_10_118_1771A.html",
+      "source_html_sha256": "bb56b76a070887d0373aa8c444f8f04975c23d5597956c3f44a38b8a3076cae9"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/116/2267",
+      "title": "Odluka o proglašenju Zakona o financiranju jedinica lokalne samouprave i uprave",
+      "role": "duplicate_promulgated_enactment",
+      "cutoff_finding": "historical_statute_repealed",
+      "note": "This promulgation decree includes the statute itself. The 117/1993 publication of the same enactment shares the presidential signature PA4-151/1-93, adoption date and 102 articles. The successor of 2017, article 14, repeals the statute by its NN 117/1993 citation.",
+      "locator": "Promulgation and article 102; successor article 14",
+      "catalogue_record_id": "2603141",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2603141",
+      "catalogue_detail_status": [
+        "NE VAŽI!"
+      ],
+      "additional_sources": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/1993/117/2276",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2017/127/2874"
+      ],
+      "source_html_sha256": "0a934053bd95563ad1962b1fcc6b80bdbf33dd1695dc7ff268551d7ddd38b621"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/118/1771/1",
+      "title": "NN 91A/93 - Zakon o osnovama deviznog sustava, deviznog poslovanja i prometu zlata",
+      "role": "gazette_supplement_full_text",
+      "cutoff_finding": "historical_statute_repealed",
+      "note": "These two Gazette records refer to one NN 91A/1993 act. The first points to the second's full text. The 2003 Foreign Exchange Act, article 79, expressly repeals NN 91A/1993 and preserves specified subordinate regulations.",
+      "locator": "Successor article 79(1)",
+      "catalogue_record_id": "2602959",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2602959",
+      "catalogue_detail_status": [
+        "NE VAŽI!"
+      ],
+      "additional_sources": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2003/96/1217"
+      ],
+      "full_text_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1993_10_118_1771A.html",
+      "source_html_sha256": "28682bc25b2c2bba6e896dfe3b1cae624ca4d75cde4d6c7056a327f1af9b368e"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/80/1391",
+      "title": "Zakon o privremenom neprimjenjivanju Zakona o provođenju rezolucija Vijeća sigurnosti Ujedinjenih naroda u svezi sa sankcijama protiv tzv. SRJ (Srbije i Crne Gore)",
+      "role": "temporary_suspension_of_statute",
+      "cutoff_finding": "catalogue_indicates_inactive_conditional_cessation_unresolved",
+      "note": "The act suspends the NN 109/1993 sanctions law. Article 3 ties cessation and reapplication of the underlying law to a Security Council decision restoring the sanctions. Resolution 1074 instead terminated measures. The catalogue marks the suspension act inactive. The resolution does not by itself establish the specific trigger in article 3.",
+      "locator": "Articles 1–4",
+      "catalogue_record_id": "2604889",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2604889",
+      "catalogue_detail_status": [
+        "NE VAŽI!"
+      ],
+      "related_statute_record_ids": [
+        "2603080"
+      ],
+      "additional_sources": [
+        "https://digitallibrary.un.org/record/221910",
+        "https://sredisnjikatalogrh.gov.hr/api/search/2603080"
+      ],
+      "source_html_sha256": "b1fd688a8f902c2cc78f1dab7f17b252a814ca0ae2ec86b0111a3e24efd917e8"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/106/2028",
+      "title": "Zakon o odgodi primjene Zakona o porezu na dodanu vrijednost",
+      "role": "deferral_of_application",
+      "cutoff_finding": "catalogue_indicates_inactive_historical_timing_change",
+      "note": "Article 1 postponed application of the 1995 VAT Act from 1 January 1997 to 1 January 1998. The catalogue treats this separately enacted instrument as an amendment to the VAT statute and marks it inactive.",
+      "locator": "Articles 1–2",
+      "catalogue_record_id": "2605022",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2605022",
+      "catalogue_detail_status": [
+        "NE VAŽI!"
+      ],
+      "related_statute_record_ids": [
+        "2604129"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2604129"
+      ],
+      "source_html_sha256": "4592c3ba5d8d617b8393907bd7a3a7834bd08db534024f5f61f5d46c2763d74e"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/46/666",
+      "title": "Zakon o osiguranju",
+      "role": "official_consolidation",
+      "cutoff_finding": "edition_of_existing_statute",
+      "note": "The committee expressly issued a consolidated text. The online preamble prints 90/94. The government register explicitly links this consolidation to its NN 9/1994 parent. That issue contains the published original.",
+      "locator": "Committee preamble",
+      "catalogue_record_id": "2605361",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2605361",
+      "catalogue_detail_status": [
+        "NE VAŽI!"
+      ],
+      "related_statute_record_ids": [
+        "2603207"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2603207",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/1994/9/158"
+      ],
+      "source_html_sha256": "f6177373bd59ec9437775c1e9f7bfca596097fc7c610d9c15f42ded70f24d4c2"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/46/668",
+      "title": "Zakon o oružju",
+      "role": "official_consolidation",
+      "cutoff_finding": "edition_of_existing_statute",
+      "note": "The committee identifies the Weapons Act in NN 69/1992 and subsequent amendments.",
+      "locator": "Committee preamble",
+      "catalogue_record_id": "2605360",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2605360",
+      "related_statute_record_ids": [
+        "2602318"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2602318"
+      ],
+      "source_html_sha256": "f438e112b9e4f677fd4cd06764a9a7405bdebaea64155ea568a7daa801df0146"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/46/669",
+      "title": "Zakon o ugostiteljskoj djelatnosti",
+      "role": "official_consolidation",
+      "cutoff_finding": "edition_of_existing_statute",
+      "note": "The committee identifies the Hospitality Act in NN 48/1995 and its NN 20/1997 amendment.",
+      "locator": "Committee preamble",
+      "catalogue_record_id": "2605362",
+      "catalogue_record_url": "https://sredisnjikatalogrh.gov.hr/api/search/2605362",
+      "related_statute_record_ids": [
+        "2604134"
+      ],
+      "additional_sources": [
+        "https://sredisnjikatalogrh.gov.hr/api/search/2604134"
+      ],
+      "source_html_sha256": "c38ed82a8b46c0a75eaf01612e29621d7ce2e517ee16c0187baba86ed9096222"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/171/2990",
+      "title": "Državni proračun Republike Hrvatske za 2005. godinu",
+      "role": "annual_state_budget",
+      "cutoff_finding": "budget_outside_ordinary_statute_scope",
+      "note": "Parliament adopted the state budget for 2005. Article 1 sets out its income, expenditure and financing accounts.",
+      "locator": "Title and article 1",
+      "source_html_sha256": "878fb2ddcece1a5b2def0e3d7da388ecc26ed415e0d7aece37f63723da4c9f4d"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/142/3202",
+      "title": "Uredba o darovanju stanova i kuća u vlasništvu Republike Hrvatske na područjima posebne državne skrbi hrvatskim braniteljima te članovima obitelji poginulih, zatočenih ili nestalih hrvatskih branitelja iz Domovinskog rata",
+      "role": "government_regulation",
+      "cutoff_finding": "outside_statute_scope",
+      "note": "The Government adopted this Uredba under statutory authority. Its heading and enacting formula identify the subordinate form despite the website's Zakon metadata.",
+      "locator": "Heading and enacting formula",
+      "source_html_sha256": "d642e543a45732c6316629f57174a088c3267cae7798c74890c56c46fb0bb752"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/83/2036",
+      "title": "Uredba o popisu obveznika primjene Zakona o javnoj nabavi",
+      "role": "government_regulation",
+      "cutoff_finding": "outside_statute_scope",
+      "note": "The Government adopted this Uredba, which defines contracting authorities under public-procurement legislation. Article 1 explicitly names the instrument as a regulation.",
+      "locator": "Heading and article 1",
+      "source_html_sha256": "384284cc97163e3f20dab0488dabde2ff7afcae3b59ca67096e936c92e961353"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1782",
+      "title": "Zakon o ugostiteljskoj djelatnosti",
+      "role": "original_statute",
+      "cutoff_finding": "commencement_after_cutoff",
+      "note": "General commencement is 1 January 2027. Articles 46–49 start on 1 May 2027.",
+      "locator": "Article 92",
+      "source_html_sha256": "7f8be5c94d4ceb59c55377d3b9c92154b63added6638981c4891207bbd8581e6"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1783",
+      "title": "Zakon o ovlasti Vlade Republike Hrvatske da uredbama uređuje pojedina pitanja iz djelokruga Hrvatskoga sabora",
+      "role": "original_statute",
+      "cutoff_finding": "commencement_after_cutoff",
+      "note": "The enabling act commences on 15 December 2026.",
+      "locator": "Article 6",
+      "source_html_sha256": "0242c9c71a42c7f212df8d3fab4e6e7d9b8c34462fa91f8629706abb062201f3"
+    }
+  ]
+}

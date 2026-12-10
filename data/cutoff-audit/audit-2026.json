@@ -1,0 +1,514 @@
+{
+  "as_of": "2026-12-10",
+  "last_issue": "NN 142/2026",
+  "records": [
+    {
+      "id": "2026-13-112",
+      "title": "Zakon o otocima",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/13/112",
+      "register_same_publication": [
+        "3134235"
+      ],
+      "register_other_editions": [],
+      "published": "2026-02-06",
+      "html_sha256": "e0be72ba502d2ce62e943fd119a5ad4e53a9b4726aad5dec6855908a586610c8",
+      "commencement_article": "46",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-02-14",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-22-254",
+      "title": "Zakon o kreditnim institucijama",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/22/254",
+      "register_same_publication": [
+        "3134904"
+      ],
+      "register_other_editions": [
+        {
+          "id": "2627061",
+          "issue": 159,
+          "year": 2013
+        }
+      ],
+      "published": "2026-03-05",
+      "html_sha256": "82e4bc853a1f904e419dd2639acec64daa37da2d37615535be7a22c06a475278",
+      "commencement_article": "390",
+      "article_text_sha256": "9ff2b1e0d79359a0d4a90ba52ed736332299adade204631925ef297015996837",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-03-13",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": "New article 172(13)–(14) starts 10 January 2030. The separate group listed in article 390 started 25 June 2026."
+    },
+    {
+      "id": "2026-22-255",
+      "title": "Zakon o provedbi Uredbe (EU) br. 2024/900 Europskog parlamenta i Vijeća o transparentnosti i ciljanju u političkom oglašavanju",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/22/255",
+      "register_same_publication": [
+        "3134902"
+      ],
+      "register_other_editions": [],
+      "published": "2026-03-05",
+      "html_sha256": "9fdaf1e1cba105f5a6c6967cb19d37806544b7868470a67e6efe5a6c97d4fdba",
+      "commencement_article": "17",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-03-13",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-27-303",
+      "title": "Zakon o proglašenju Parka prirode »Zagorske gore«",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/27/303",
+      "register_same_publication": [
+        "3135293"
+      ],
+      "register_other_editions": [],
+      "published": "2026-03-18",
+      "html_sha256": "377b395b80e7d19a7c7dc36d236aa86e184a69e6804be64ee12d3ef106f3bcb4",
+      "commencement_article": "8",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-03-26",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-27-304",
+      "title": "Zakon o provedbi Uredbe (EU) 2024/1083 o uspostavi zajedničkog okvira za medijske usluge na unutarnjem tržištu i izmjeni Direktive 2010/13/EU (Europski akt o slobodi medija)",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/27/304",
+      "register_same_publication": [
+        "3135295"
+      ],
+      "register_other_editions": [],
+      "published": "2026-03-18",
+      "html_sha256": "f8f8795e01adb8a4595e2fd17a756a05b7c0613405f7e150044d790d552af393",
+      "commencement_article": "33",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-03-26",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-27-305",
+      "title": "Zakon o medijaciji",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/27/305",
+      "register_same_publication": [
+        "3135328"
+      ],
+      "register_other_editions": [],
+      "published": "2026-03-18",
+      "html_sha256": "0ed91bd5cf4149fb56463293641bca9ee45bf31d6945df479adcdfde64075170",
+      "commencement_article": "42",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-03-26",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-27-306",
+      "title": "Zakon o deviznom poslovanju",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/27/306",
+      "register_same_publication": [
+        "3135337"
+      ],
+      "register_other_editions": [],
+      "published": "2026-03-18",
+      "html_sha256": "6317632895bc632b7cc2b7912fc3b4d449a76aaea20c6e393fb4e307a1f5bb2c",
+      "commencement_article": "57",
+      "article_text_sha256": "9088531139829f83ec58a7c4cf7e34cd091823a09d54a371871c70a2530a4534",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-03-26",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": "The provisions listed in article 57 commence nine months after the general start (26 December 2026)."
+    },
+    {
+      "id": "2026-37-434",
+      "title": "Zakon o ugovorima o prijevozu u željezničkom prometu",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/37/434",
+      "register_same_publication": [
+        "3135778"
+      ],
+      "register_other_editions": [],
+      "published": "2026-04-08",
+      "html_sha256": "2c7b7881dcdfe21cdfbadefdbc08126cacff565ec3ad4b47ebcf2db5acc83391",
+      "commencement_article": "52",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-04-16",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-37-435",
+      "title": "Zakon o provedbi Uredbe (EU) 2024/1787 o smanjenju emisija metana u energetskom sektoru",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/37/435",
+      "register_same_publication": [
+        "3135786"
+      ],
+      "register_other_editions": [],
+      "published": "2026-04-08",
+      "html_sha256": "5a94ea777b2a7aa5dfe5a3bab8c83c7d290fc5b7c904efa23ae73ff1fac954e8",
+      "commencement_article": "21",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-04-16",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-45-520",
+      "title": "Zakon o priuštivom stanovanju",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/45/520",
+      "register_same_publication": [
+        "3136663"
+      ],
+      "register_other_editions": [],
+      "published": "2026-04-29",
+      "html_sha256": "cbbe8cb461003c45d1f3324425938c80036a0fde847fa5f32a554cf3965a0c6e",
+      "commencement_article": "101",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-05-07",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-45-521",
+      "title": "Zakon o regionalnom razvoju Republike Hrvatske",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/45/521",
+      "register_same_publication": [
+        "3136662"
+      ],
+      "register_other_editions": [],
+      "published": "2026-04-29",
+      "html_sha256": "5d2a64ada132db45b422efeed5ea8536b4f1a417fa6563503d27c38e719b1ffb",
+      "commencement_article": "49",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-05-07",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-48-577",
+      "title": "Zakon o Listi profesionalnih bolesti",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/48/577",
+      "register_same_publication": [
+        "3136370"
+      ],
+      "register_other_editions": [],
+      "published": "2026-05-08",
+      "html_sha256": "317cdecdd6da5cd070324a5e082f899f156159c0b175b4c7756095381e7f4b63",
+      "commencement_article": "8",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-05-16",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-55-690",
+      "title": "Zakon o Hrvatskoj banci za obnovu i razvitak",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/55/690",
+      "register_same_publication": [
+        "3136722"
+      ],
+      "register_other_editions": [],
+      "published": "2026-05-27",
+      "html_sha256": "9ff2c83cc18577f564bafaea2690a2fd4bb6607c5be417d0a38b8d6852958d3c",
+      "commencement_article": "33",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-06-04",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-55-691",
+      "title": "Zakon o razvoju nuklearne energije u civilne svrhe",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/55/691",
+      "register_same_publication": [
+        "3136723"
+      ],
+      "register_other_editions": [],
+      "published": "2026-05-27",
+      "html_sha256": "b2034be971612142115b4f5559f1303ba26aeac03b06396d07f2925599262a95",
+      "commencement_article": "15",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-06-04",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-59-726",
+      "title": "Zakon o provedbi Uredbe (EU) br. 648/2012 o OTC izvedenicama, središnjoj drugoj ugovornoj strani i trgovinskom repozitoriju",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/59/726",
+      "register_same_publication": [
+        "3136922"
+      ],
+      "register_other_editions": [],
+      "published": "2026-06-09",
+      "html_sha256": "d37b29466987ce9d3ca9ed93b257eddd23a44dee39d048af6259ebbde15b3d67",
+      "commencement_article": "47",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-06-17",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-69-828",
+      "title": "Zakon o provedbi Uredbe (EU) 2024/1991 Europskog parlamenta i Vijeća od 24. lipnja 2024. o obnovi prirode i izmjeni Uredbe (EU) 2022/869",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/69/828",
+      "register_same_publication": [
+        "3137246"
+      ],
+      "register_other_editions": [],
+      "published": "2026-06-29",
+      "html_sha256": "3d93370fcfdf25a6f47b2fc0d7f85484e858507f894afcfb6ddc14314855038d",
+      "commencement_article": "12",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-07-07",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-69-829",
+      "title": "Zakon o posredovanju u prometu nekretnina",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/69/829",
+      "register_same_publication": [
+        "3137247"
+      ],
+      "register_other_editions": [],
+      "published": "2026-06-29",
+      "html_sha256": "9f4b1953c67a2790bffb974883fe7f533586b5afdc151ed7635963f469de27e9",
+      "commencement_article": "45",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-07-07",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-69-830",
+      "title": "Zakon o slobodnim zonama",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/69/830",
+      "register_same_publication": [
+        "3137250"
+      ],
+      "register_other_editions": [],
+      "published": "2026-06-29",
+      "html_sha256": "071ddec111e7f2349271699c8520c282635c905e10286a3552d360f9d91227c0",
+      "commencement_article": "31",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-07-07",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-69-831",
+      "title": "Zakon o veterinarskim lijekovima i veterinarskim medicinskim proizvodima",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/69/831",
+      "register_same_publication": [
+        "3137254"
+      ],
+      "register_other_editions": [],
+      "published": "2026-06-29",
+      "html_sha256": "a89cd42ba2868f2822b67ec7b6e74b42e012496a6c01f33f02f44e7b3158f566",
+      "commencement_article": "142",
+      "article_text_sha256": "fd0c8a21cb5ac3df576b082a6fc9b5c8fdf14a1cd9d02adbaca3a885d2847152",
+      "rule": "30_days_after_publication",
+      "general_commencement": "2026-07-29",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": "Article 78(9) points 1 and 2 start on 1 January 2027 and 1 January 2029 respectively. Articles 28–31 depend on the trigger in Article 159 of Regulation (EU) 2019/6; that event requires separate verification."
+    },
+    {
+      "id": "2026-69-832",
+      "title": "Zakon o zaštiti osoba uključenih u javno djelovanje",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/69/832",
+      "register_same_publication": [
+        "3137275"
+      ],
+      "register_other_editions": [],
+      "published": "2026-06-29",
+      "html_sha256": "62a92001f77aa78c147ddd8edff9f2b48ef354b89a63c00d3816e12ab3089ff2",
+      "commencement_article": "16",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-07-07",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-77-900",
+      "title": "Zakon o provedbi Uredbe (EU) 2023/1805 o upotrebi obnovljivih i niskougljičnih goriva u pomorskom prometu i izmjeni Direktive 2009/16/EZ",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/77/900",
+      "register_same_publication": [
+        "3137401"
+      ],
+      "register_other_editions": [],
+      "published": "2026-07-15",
+      "html_sha256": "f6b39dfa231216fa124f96eed36ba7ff832f944779aaa2bf0c7cbe77948713ff",
+      "commencement_article": "18",
+      "reviewed_pdf_sha256": "f98c84d4475bbe471fc609b76ce4247640caf1eb2b75cb52d2470214bddd01d1",
+      "reviewed_pdf_page": 4,
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-07-23",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-86-1071",
+      "title": "Zakon o potrošačkim kreditima",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/86/1071",
+      "register_same_publication": [
+        "3138671"
+      ],
+      "register_other_editions": [],
+      "published": "2026-08-07",
+      "html_sha256": "01a1e392772695a94de099e02cc225705933fc14f819b1f72eef795dcf34fdc0",
+      "commencement_article": "119",
+      "article_text_sha256": "9d1fca1551d5d375e0d1db80a5a5cb09a31c2c6f28e8e6dc4bb5626e9bf33d0a",
+      "rule": "fixed_date",
+      "general_commencement": "2026-11-20",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": "Article 114(1)–(6) starts on 1 June 2027 and article 3(2) points 1 and 2 on 1 January 2028."
+    },
+    {
+      "id": "2026-86-1072",
+      "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/86/1072",
+      "register_same_publication": [
+        "3138666"
+      ],
+      "register_other_editions": [],
+      "published": "2026-08-07",
+      "html_sha256": "efb04da8e6571990fd8ab0542d9651e08b0f76db4fbe6b5a93cfbca80177c2fb",
+      "commencement_article": "221",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-08-15",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-114-1367",
+      "title": "Zakon o istraživanju i eksploataciji energetskih georesursa",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/114/1367",
+      "register_same_publication": [
+        "3140140"
+      ],
+      "register_other_editions": [],
+      "published": "2026-10-07",
+      "html_sha256": "dc89c5db0161153dd6745b135c07b8a0fdee248f4e7acf9c5e4954c4ce109bf1",
+      "commencement_article": "197",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-10-15",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-114-1368",
+      "title": "Zakon o provedbi Uredbe (EU) 2024/1781 Europskog parlamenta i Vijeća od 13. lipnja 2024. o uspostavi okvira za utvrđivanje zahtjeva za ekološki dizajn održivih proizvoda, izmjeni Direktive (EU) 2020/1828 i Uredbe (EU) 2023/1542 te stavljanju izvan snage Direktive 2009/125/EZ",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/114/1368",
+      "register_same_publication": [
+        "3140138"
+      ],
+      "register_other_editions": [],
+      "published": "2026-10-07",
+      "html_sha256": "2dff107512fb34b6bdf9c48d93f7fd8ce71b4c2f1add386554270b8133487639",
+      "commencement_article": "33",
+      "article_text_sha256": "87191b3951bb0c87bf3c252f8920b9b347f79be62d10e639a15b42dd66fff734",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-10-15",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": "Article 30 insofar as it concerns medium-sized enterprises starts on 19 July 2030."
+    },
+    {
+      "id": "2026-128-1515",
+      "title": "Zakon o provedbi Uredbe (EU) 2023/1230 Europskog parlamenta i Vijeća od 14. lipnja 2023. o strojevima te stavljanju izvan snage Direktive 2006/42/EZ Europskog parlamenta i Vijeća i Direktive Vijeća 73/361/EEZ",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/128/1515",
+      "register_same_publication": [
+        "3141456"
+      ],
+      "register_other_editions": [],
+      "published": "2026-11-06",
+      "html_sha256": "a0572bbe1178b54d4490378f539416307e86fa52f8465ff4a2be1ab2032d73e8",
+      "commencement_article": "30",
+      "article_text_sha256": "43930e1e8a49278372b1fee05d2874f5eccf8a3a07b97d3b6e8b47b0bd3a95d9",
+      "rule": "fixed_date",
+      "general_commencement": "2027-01-20",
+      "cutoff_evidence": "future_under_commencement_clause",
+      "provision_exceptions": "The general commencement is after the cutoff."
+    },
+    {
+      "id": "2026-128-1516",
+      "title": "Zakon o provedbi Uredbe (EU) 2023/956 Europskog parlamenta i Vijeća od 10. svibnja 2023. o uspostavi mehanizma za ugljičnu prilagodbu na granicama",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/128/1516",
+      "register_same_publication": [
+        "3141462"
+      ],
+      "register_other_editions": [],
+      "published": "2026-11-06",
+      "html_sha256": "890f831ce528e0a91701aea9d95c4a9071eee237422aebf4b9efc0188f648fcd",
+      "commencement_article": "16",
+      "article_text_sha256": "64eff4181a63bc008d78f3ced3f514073a75101093f1c3c6636b479dc84601b9",
+      "rule": "eight_days_after_publication",
+      "general_commencement": "2026-11-14",
+      "cutoff_evidence": "commenced_and_listed_in_government_snapshot",
+      "provision_exceptions": null
+    },
+    {
+      "id": "2026-142-1782",
+      "title": "Zakon o ugostiteljskoj djelatnosti",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1782",
+      "register_same_publication": [],
+      "register_other_editions": [
+        {
+          "id": "2629787",
+          "issue": 85,
+          "year": 2015
+        }
+      ],
+      "published": "2026-12-09",
+      "html_sha256": "7f8be5c94d4ceb59c55377d3b9c92154b63added6638981c4891207bbd8581e6",
+      "commencement_article": "92",
+      "article_text_sha256": "59cfa13db78d2284bb38399498f93255c93bcb9543d1b4f1d0c4e0ac57fc1693",
+      "rule": "fixed_date",
+      "general_commencement": "2027-01-01",
+      "cutoff_evidence": "future_under_commencement_clause",
+      "provision_exceptions": "Articles 46–49 start on 1 May 2027; article 91 makes repeal of NN 85/2015 effective upon general commencement."
+    },
+    {
+      "id": "2026-142-1783",
+      "title": "Zakon o ovlasti Vlade Republike Hrvatske da uredbama uređuje pojedina pitanja iz djelokruga Hrvatskoga sabora",
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1783",
+      "register_same_publication": [],
+      "register_other_editions": [
+        {
+          "id": "3132130",
+          "issue": 146,
+          "year": 2025
+        }
+      ],
+      "published": "2026-12-09",
+      "html_sha256": "0242c9c71a42c7f212df8d3fab4e6e7d9b8c34462fa91f8629706abb062201f3",
+      "commencement_article": "6",
+      "article_text_sha256": "af762065ff0959744981e260e014ff5e2f66af0e6f7c811a56cdc8e6eba3e94e",
+      "rule": "fixed_date",
+      "general_commencement": "2026-12-15",
+      "cutoff_evidence": "future_under_commencement_clause",
+      "provision_exceptions": "Article 5 makes repeal of NN 146/2025 effective upon general commencement."
+    }
+  ]
+}

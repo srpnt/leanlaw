@@ -1,0 +1,388 @@
+{
+  "engine": "tesseract.js 7.0.0 (CPU WebAssembly, Croatian)",
+  "model_sha256": "9e515d9832ce259dbab550b1cc6b998f8b929faf2edacaaca981b05adb130571",
+  "scope": "Physical PDF pages, including neighboring publications; uncorrected machine text",
+  "physical_pages": 174,
+  "records": [
+    {
+      "id": "2600531",
+      "title": "Zakon o obaveznom cijepljenju protiv rubeole i obaveznom prijavljivanju oboljenja",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024782.pdf",
+      "pdf_sha256": "2ba09a9cd4c5fb4c7d146b0a02671b3994a12e26f05597da3932d0eec860be3a",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2600531.txt",
+      "transcript_sha256": "9b5de37476a80b3050f4c16de74e22c72ca67a4217f90fe1fbe606cc5ce70ed1"
+    },
+    {
+      "id": "2600538",
+      "title": "Zakon o izvršenju krivičnih i prekršajnih sankcija",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024057.pdf",
+      "pdf_sha256": "3292c634e0ff9138199672d0a568a66864c2bded0963a44eb4733164f21f42cc",
+      "pages": 32,
+      "pages_with_ocr_text": 32,
+      "transcript": "texts/2600538.txt",
+      "transcript_sha256": "5bda9c0fc0b134a39228044f22f48a247c42a774ddaa955e855a31bada7a79cb"
+    },
+    {
+      "id": "2600543",
+      "title": "Zakon o Tjednu solidarnosti",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024763.pdf",
+      "pdf_sha256": "4e058a283821d95e39fe947ce651454aafc7bf3cfa5fc0788d8ca9239adbe49c",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2600543.txt",
+      "transcript_sha256": "897b47d212218c95fafe470ba69a4ea746ba68f1dbfc86a048ad0fb4d875322f"
+    },
+    {
+      "id": "2600558",
+      "title": "Zakon o dokazivanju stečene školske spreme",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024756.pdf",
+      "pdf_sha256": "0cd2515a16f53d01efc510cf0cec18820a1001fc08570172266a3c59e30fc450",
+      "pages": 1,
+      "pages_with_ocr_text": 1,
+      "transcript": "texts/2600558.txt",
+      "transcript_sha256": "d6c94c2125416f1aca68a7f392569462781c0ba13625a2cfe1b3441411d114bc"
+    },
+    {
+      "id": "2600577",
+      "title": "Zakon o prekršajima protiv javnog reda i mira",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/33319/033763.pdf",
+      "pdf_sha256": "9da345b25abff7c0ec92d140aaa0807f8b5988c342a1da1d3ac9d9222f87456b",
+      "pages": 3,
+      "pages_with_ocr_text": 3,
+      "transcript": "texts/2600577.txt",
+      "transcript_sha256": "b53b9ce0f34164985f653a559cca696e3d3b7c6f8c8921cc72b59d9fbee404e6"
+    },
+    {
+      "id": "2600578",
+      "title": "Zakon o informatičkoj djelatnosti",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/000216.pdf",
+      "pdf_sha256": "f04b50892231bab82f7d18a11f81f5e444d75611504b5ea6878d5bd34d0589c6",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2600578.txt",
+      "transcript_sha256": "f3bc4c2d7d80971fd3208383a40bd9cdf56931a29fc5611b0672d52f1d6396c8"
+    },
+    {
+      "id": "2600584",
+      "title": "Zakon o zdravstvenim mjerama za ostvarivanje prava na slobodno odlučivanje o rađanju djece",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024776.pdf",
+      "pdf_sha256": "b15f47e9d75e1893a7153eb2617b72e35b9cd54b284d98859f5d312633547787",
+      "pages": 4,
+      "pages_with_ocr_text": 4,
+      "transcript": "texts/2600584.txt",
+      "transcript_sha256": "128138bb8b2746d48762bae534ee88a784ab8895ce19a2886802b0255d13d27f"
+    },
+    {
+      "id": "2600608",
+      "title": "Zakon o nacionalnom parku \"Kornati\"",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024298.pdf",
+      "pdf_sha256": "fcf5a5e966fce8d316bab1d6edb27566b4d9faa63f60e6f9aa70369ebdc91b04",
+      "pages": 1,
+      "pages_with_ocr_text": 1,
+      "transcript": "texts/2600608.txt",
+      "transcript_sha256": "03bc20d102b2046b84bce7abac0a6a90d2c25e0a895f8e08d55e19fb089c33c9"
+    },
+    {
+      "id": "2600615",
+      "title": "Zakon o prosvjetnoj inspekciji",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024745.pdf",
+      "pdf_sha256": "2e32e4183ede052034a4ca26fe1a7ba2bb0e8ce1599e39e4badce6be18120592",
+      "pages": 5,
+      "pages_with_ocr_text": 5,
+      "transcript": "texts/2600615.txt",
+      "transcript_sha256": "3c00fb248ffc90def7ceebbe1f0bd14cd864da6a87cba11409df0eae4973960d"
+    },
+    {
+      "id": "2600621",
+      "title": "Zakon o proglašenju planine Biokovo parkom prirode",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024118.pdf",
+      "pdf_sha256": "06e4b4b6aa6c9e6babaf0e596d71ce548f73e88d5b7475638071c4f7cbd29225",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2600621.txt",
+      "transcript_sha256": "b9823b3357e495680cf572b95065d36a8da35a859ccfea9041aece35f94c9763"
+    },
+    {
+      "id": "2600622",
+      "title": "Zakon o proglašenju planine Velebit parkom prirode",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024133.pdf",
+      "pdf_sha256": "9d48e0c91e67f7835f48782b5631f0b034fdad6ddc5d9be788566098c65d7fcc",
+      "pages": 1,
+      "pages_with_ocr_text": 1,
+      "transcript": "texts/2600622.txt",
+      "transcript_sha256": "a3eedbd2c301170c6aa184cb5f0975142edb7073622ba0080b376c1963b80265"
+    },
+    {
+      "id": "2600623",
+      "title": "Zakon o proglašenju zapadnog dijela Medvednice parkom prirode",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024131.pdf",
+      "pdf_sha256": "17d0ef4abc07511ccb411015c4b208afb77682ae5bd67fa3d67bc17bddc6ce57",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2600623.txt",
+      "transcript_sha256": "a178e67d0361141afbcc35caa01cd9206e7c26dd233228729bf0f56d92055970"
+    },
+    {
+      "id": "2600639",
+      "title": "Zakon o određivanju organa i organizacija nadležnih za prikupljanje i evidentiranje podataka znanstvene, kulturne, prosvjetne, tehničke i tehnološke suradnje s inozemstvom",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18321/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000-dodatno/024746.pdf",
+      "pdf_sha256": "0008b47a031befecc17703c150d1ee81e8f7e32513bbeeda8e425d11e90ce59e",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2600639.txt",
+      "transcript_sha256": "1e8a1889be936d4c8bcab570344e27f9b001dc252259582571f3519898ba2a08"
+    },
+    {
+      "id": "2600640",
+      "title": "Zakon o Nacionalnom parku i spomen području Brioni",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024292.pdf",
+      "pdf_sha256": "37243022c01d8808f8708cb8bd170c56cb2542d91e5643242b60732bc485bc93",
+      "pages": 4,
+      "pages_with_ocr_text": 4,
+      "transcript": "texts/2600640.txt",
+      "transcript_sha256": "73c07e945dd8e9f5e708c954bb6a71ce69c6b4fb2809319f50d7128b6a7b3d32"
+    },
+    {
+      "id": "2600664",
+      "title": "Zakon o proglašenju Bijelih i Samarskih stijena strogim rezervatom",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024140.pdf",
+      "pdf_sha256": "dc9bb88e080238ed746356a3973a421bc26e48ffedff7d3c4b7516ebec086b81",
+      "pages": 1,
+      "pages_with_ocr_text": 1,
+      "transcript": "texts/2600664.txt",
+      "transcript_sha256": "cb096ad3886141af739cb8e1f9571393ee56e6976dafb9664a3d67730feecbb3"
+    },
+    {
+      "id": "2600665",
+      "title": "Zakon o proglašenju Nacionalnog parka \"Krka\"",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024149.pdf",
+      "pdf_sha256": "44d67982c2e498beadce360f87089b2f1595e199b4fea34b67482ca55bd818ba",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2600665.txt",
+      "transcript_sha256": "afcc83f16be2861aa82b043c4b1f391905443809b750adf0e244cbccd5c93fb7"
+    },
+    {
+      "id": "2600679",
+      "title": "Zakon o seizmološkim poslovima",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/023903.pdf",
+      "pdf_sha256": "1b10307817064392c0f63173551f651397cc6c700dfd9292a3fe4568cc12fccc",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2600679.txt",
+      "transcript_sha256": "788b9b7ce7b0d045986ebd8f291f2e06902fbad41074e320de2b24a66b9005c6"
+    },
+    {
+      "id": "2600697",
+      "title": "Zakon o obnovi ugrožene spomeničke cjeline Dubrovnika",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024742.pdf",
+      "pdf_sha256": "fa2d46e8badd56e4d1ff53a53012ccba71e4a2bccc1dac1f33981a8a27ca9eb2",
+      "pages": 8,
+      "pages_with_ocr_text": 8,
+      "transcript": "texts/2600697.txt",
+      "transcript_sha256": "71f1195b37c174eb18714601be8be509da608fd85ae92af2fec8ebf81ac0fe3f"
+    },
+    {
+      "id": "2600702",
+      "title": "Zakon o geološkim istraživanjima",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/001317.pdf",
+      "pdf_sha256": "90b837df07a4ea4c071aef200b76405503625571cdae7bb4f78c074efc2137ee",
+      "pages": 5,
+      "pages_with_ocr_text": 5,
+      "transcript": "texts/2600702.txt",
+      "transcript_sha256": "f7c32a80a6dbe36dacdee154265b9bc35bd77afa54403b3e5b36d75ecea51fc1"
+    },
+    {
+      "id": "2600723",
+      "title": "Zakon o organiziranom odmoru djece i omladine",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024767.pdf",
+      "pdf_sha256": "411c77257132f629d61f6c7ccb2571296029b827062d68f9f50748f231bf9b8d",
+      "pages": 4,
+      "pages_with_ocr_text": 4,
+      "transcript": "texts/2600723.txt",
+      "transcript_sha256": "baa19545d2bb14bf1a0523ec0a68cdbe040f738cf0457576fb9e4659d7cd50af"
+    },
+    {
+      "id": "2600740",
+      "title": "Zakon o proglašenju parka prirode \"Telašćica\"",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024136.pdf",
+      "pdf_sha256": "ec3ec11bce1c60fbfade1c1dfe45a0ea7f01ef84ae4178781a9900075ba0dac8",
+      "pages": 1,
+      "pages_with_ocr_text": 1,
+      "transcript": "texts/2600740.txt",
+      "transcript_sha256": "7f673d91f5ad95a26d0b34948b3bcaa77d0f3076326b8dc84af6c795c137be36"
+    },
+    {
+      "id": "2676817",
+      "title": "Zakon o grobljima boraca",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024396.pdf",
+      "pdf_sha256": "59133b33de7c196eb276b2ac98a5d774ad0fee887b3a6f63e2bd0e9c31a7ca50",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2676817.txt",
+      "transcript_sha256": "0827c5968b2a0adbd575ac6c936e30c7825b2c6768b8f215718da8d2fb0eab46"
+    },
+    {
+      "id": "2676818",
+      "title": "Zakon o Zajedničkom fondu rizika pomorskih brodarskih poduzeća prekomorske plovidbe",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/023820.pdf",
+      "pdf_sha256": "82d0d08a5a848fea65652f3bff7d8300f1c4b2b0bbe6e39286cf5e14608cf38e",
+      "pages": 1,
+      "pages_with_ocr_text": 1,
+      "transcript": "texts/2676818.txt",
+      "transcript_sha256": "ea3e9b9622840190a456a8ccd1b07f10481c4ab750695fb91fd2cb9202058bb3"
+    },
+    {
+      "id": "2676897",
+      "title": "Zakon o legalizaciji isprava u međunarodnom prometu",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024010.pdf",
+      "pdf_sha256": "24cc50f2a5aff65d73f7f60204ba069f893de6694fd29ddfc8dffef320cd2af6",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2676897.txt",
+      "transcript_sha256": "41a3d2a5530a4a3f7aab20fcf044f6394c2ffcecbf9aa1ebaee76a0d0d4f26c7"
+    },
+    {
+      "id": "2676903",
+      "title": "Zakon o osnovama sigurnosti transporta naftovodima i plinovodima",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024381.pdf",
+      "pdf_sha256": "68acf21cc7e6fc665fcd5880784e427dc378b303e363e1bd79f570884edc03ef",
+      "pages": 4,
+      "pages_with_ocr_text": 4,
+      "transcript": "texts/2676903.txt",
+      "transcript_sha256": "0676051398bbbfc7e362d4a6cd9de248c03314b06e56de714521a7ae6f0dccdf"
+    },
+    {
+      "id": "2676915",
+      "title": "Zakon o parničnom postupku",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024036.pdf",
+      "pdf_sha256": "d784b73f46c3e4a71531d0d1de7ee83dc694c783ed33563a2e3d2d9ba4d7ad53",
+      "pages": 51,
+      "pages_with_ocr_text": 51,
+      "transcript": "texts/2676915.txt",
+      "transcript_sha256": "8f3de39e97cb0aacad7ba8e64c63446acc1500d8f55f21528b2ba9d05aa4c4f1"
+    },
+    {
+      "id": "2676925",
+      "title": "Zakon o jedinstvenom načinu utvrđivanja, evidentiranja i prikupljanja podataka o rezervama mineralnih sirovina i podzemnih voda i o bilanci tih rezervi",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024399.pdf",
+      "pdf_sha256": "7ad4af0e7f3db458af523edc5bd50923decc4c67edfb9c414ef83fe9aea02c38",
+      "pages": 4,
+      "pages_with_ocr_text": 4,
+      "transcript": "texts/2676925.txt",
+      "transcript_sha256": "b28e9b329d2e9cbd9647edcb386e3fe64b26752ae0fe614443e77e40ba0b8815"
+    },
+    {
+      "id": "2676941",
+      "title": "Zakon o pribavljanju i korištenju inozemnih sredstava za povećanje zaposlenosti i zapošljavanja povratnika s rada iz inozemstva",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/023663.pdf",
+      "pdf_sha256": "3c27ded45031ecd8d39808ad6e7e208a4e2b7ab9055f5bf6866719b8f3c8addb",
+      "pages": 3,
+      "pages_with_ocr_text": 3,
+      "transcript": "texts/2676941.txt",
+      "transcript_sha256": "e87d56c75cde03cae44f1f96ee0a252c803a2ae977d14b153f9847c22a3ffcb6"
+    },
+    {
+      "id": "2676951",
+      "title": "Zakon o rješavanju sukoba zakona i nadležnosti u statusnim, porodičnim i nasljednim odnosima",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/023990.pdf",
+      "pdf_sha256": "482b54c2f0fde75955a3577957030a81833931b201f9dcdd3f05bac1cccaeabf",
+      "pages": 5,
+      "pages_with_ocr_text": 5,
+      "transcript": "texts/2676951.txt",
+      "transcript_sha256": "5e43b8157c310c34bdeef97ebda79874fcead516cc422c8ab0563887d0bbb6ed"
+    },
+    {
+      "id": "2677011",
+      "title": "Zakon o evidenciji znanstvene, kulturne, prosvjetne i tehničke suradnje s inozemstvom",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024748.pdf",
+      "pdf_sha256": "a6e18d0da6bdb0da397ca6b672c9add551f3912df730a5aa75c097102e9133dc",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2677011.txt",
+      "transcript_sha256": "8ba258c25cdc7dc184b35ea47a5fb5f5ed8baff3556dff2e0b7a7f8cf52c2796"
+    },
+    {
+      "id": "2677144",
+      "title": "Zakon o osiguranju sredstava Federacije za povećanje uloga SFR Jugoslavije u kapitalu Međunarodne financijske korporacije (IFC)",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024021.pdf",
+      "pdf_sha256": "b30ea63537c27c9e920f25b90486ead431a56ed0590fb49a1ff4d7eea92a8b5c",
+      "pages": 1,
+      "pages_with_ocr_text": 1,
+      "transcript": "texts/2677144.txt",
+      "transcript_sha256": "04dcc0cb2d0b72071ac806291314c7519785ac380223af268978ceff283d55d7"
+    },
+    {
+      "id": "2677164",
+      "title": "Zakon o uvjetima korištenja odobrenih i sklopljenih ugovora o zajmu s međunarodnim financijskim organizacijama",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/023978.pdf",
+      "pdf_sha256": "c785150b2a30ca661ccfb04a694dd60285f6d1d271892958d358b7891130d52d",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2677164.txt",
+      "transcript_sha256": "7080b29591355f677410baa73d680e2b17a36e178bf4a1974740accfb67bbcf9"
+    },
+    {
+      "id": "2677266",
+      "title": "Zakon o osiguravanju sredstava osnivačkog uloga Federacije u Jugoslavenskoj banci za međunarodnu ekonomsku suradnju",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024017.pdf",
+      "pdf_sha256": "e1ef097cf16735e0d66e7dcd7b9fbc504fa5f5acfba4c864a8c76cabd690e738",
+      "pages": 1,
+      "pages_with_ocr_text": 1,
+      "transcript": "texts/2677266.txt",
+      "transcript_sha256": "7d7f870fdfa1367dfb3927f57cfdbd6f4277688fd575123d78f777755c00ac31"
+    },
+    {
+      "id": "2677278",
+      "title": "Zakon o tržištu novca i tržištu kapitala",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/023996.pdf",
+      "pdf_sha256": "cf6e670d90ea5c86a6e8bb6d69ac81760e2d46a5f6f84ba710582672c9260b58",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2677278.txt",
+      "transcript_sha256": "2c73a29370b312a01c1093b484da878e58b157bdf3ab417eecba496f0a767298"
+    },
+    {
+      "id": "2677299",
+      "title": "Zakon o načinu osiguravanja sredstava Federacije na ime uloga SFR Jugoslavije u Sedmom općem povećanju sredstava Interameričke banke za razvoj",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024019.pdf",
+      "pdf_sha256": "0387343d49a7701d683ca75b69640dd7fb388390263ac8a814c4271ff23c5528",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2677299.txt",
+      "transcript_sha256": "aa238bb77a72c5dfbe8539585de9825e5ede8c7a80ef0e3d8c91cc0123094d26"
+    },
+    {
+      "id": "2677305",
+      "title": "Zakon o privremenim mjerama o pretvaranju dijela kratkoročnih kredita iz primarne emisije u dugoročne kredite",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/023993.pdf",
+      "pdf_sha256": "8bc036f7566fd90aafa8cb4aed87c5825ff1ea6c72f4faea90288d5fd3a84972",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2677305.txt",
+      "transcript_sha256": "6a2a7272e7820ab55ae506325f94b07616da2802d24e9ec54d63904b00bb02f0"
+    },
+    {
+      "id": "2677326",
+      "title": "Zakon o privremenoj mjeri o prijevremenoj otplati obveza po komercijalnim kreditima prema SSSR-u koje su dospjele u 1989. i koje dospijevaju u idućim godinama",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/023980.pdf",
+      "pdf_sha256": "b9402bb74cf2db079a5cf8428271b5780dcbb90ce1c2ced8a7fa0c379e9adc2f",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2677326.txt",
+      "transcript_sha256": "cbf7cbb522acef601d6ee4598f44d7124f15dab87e7cc13ca265629166125e16"
+    },
+    {
+      "id": "2677341",
+      "title": "Zakon o načinu osiguravanja sredstava federacije na ime članskog uloga SFR Jugoslavije u osnivački kapital Europske banke za obnovu i razvoj",
+      "source_url": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18321/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000-dodatno/024015.pdf",
+      "pdf_sha256": "9bbe4051c3237b378fead3752efb55bfab115bfd1ad770608d970389513da8a3",
+      "pages": 2,
+      "pages_with_ocr_text": 2,
+      "transcript": "texts/2677341.txt",
+      "transcript_sha256": "9ffd041ae27621999b835898b147f4677d857a7764ad2ba6a62b17918eebe589"
+    }
+  ]
+}

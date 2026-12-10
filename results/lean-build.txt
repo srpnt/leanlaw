@@ -1,0 +1,225 @@
+Validated the pilot and gazette data and checked generated files.
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Lake version 5.0.0-df668f0 (Lean version 4.8.0)
+info: lean-croatian-law: no previous manifest, creating one from scratch
+✔ [1/3] Built CroatianLaw.Model
+✔ [2/3] Built CroatianLaw.Gazette
+✔ [3/3] Built CroatianLaw.Scan.P2019_17_356
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.Scan.P2022_46_572
+Build completed successfully.
+✔ [2/3] Built CroatianLaw.Pilot
+✔ [3/3] Built CroatianLaw.Scan.P2024_14_252
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.Scan.P2024_14_254
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.Scan.P2024_152_2502
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.Scan.P2024_36_567
+Build completed successfully.
+✔ [2/3] Built CroatianLaw.NationalModel
+✔ [3/3] Built CroatianLaw.National.Batch00
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch01
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch02
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch03
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch04
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch05
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch06
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch07
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch08
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch09
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch10
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch11
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch12
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch13
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch14
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch15
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch16
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch17
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch18
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch19
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch20
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch21
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch22
+Build completed successfully.
+✔ [3/3] Built CroatianLaw.National.Batch23
+Build completed successfully.
+✔ [5/41] Built CroatianLaw.CensusReceipt
+✔ [6/41] Built CroatianLaw.Cutoff
+✔ [37/41] Built CroatianLaw.Referenced
+✔ [38/41] Built CroatianLaw.Scan
+✔ [39/41] Built CroatianLaw.National
+✔ [40/41] Built CroatianLaw
+Build completed successfully.
+Lean build artifacts present for root, gazette and pilot.
+'CroatianLaw.Gazette.P2019_17_356.sourcesExist' does not depend on any axioms
+'CroatianLaw.Gazette.P2019_17_356.missingTargetsExact' does not depend on any axioms
+'CroatianLaw.Gazette.P2022_46_572.sourcesExist' does not depend on any axioms
+'CroatianLaw.Gazette.P2022_46_572.missingTargetsExact' does not depend on any axioms
+'CroatianLaw.Gazette.P2024_14_254.sourcesExist' does not depend on any axioms
+'CroatianLaw.Gazette.P2024_14_254.missingTargetsExact' does not depend on any axioms
+'CroatianLaw.Gazette.P2024_36_567.sourcesExist' does not depend on any axioms
+'CroatianLaw.Gazette.P2024_36_567.missingTargetsExact' does not depend on any axioms
+'CroatianLaw.Gazette.P2024_152_2502.sourcesExist' does not depend on any axioms
+'CroatianLaw.Gazette.P2024_152_2502.missingTargetsExact' does not depend on any axioms
+'CroatianLaw.National.Batch00.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch01.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch02.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch03.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch04.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch05.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch06.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch07.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch08.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch09.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch10.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch11.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch12.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch13.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch14.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch15.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch16.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch17.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch18.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch19.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch20.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch21.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch22.edition_count' does not depend on any axioms
+'CroatianLaw.National.Batch23.edition_count' does not depend on any axioms
+'CroatianLaw.Pilot.sourcesExist' does not depend on any axioms
+'CroatianLaw.Pilot.missingTargetsExact' does not depend on any axioms
+'CroatianLaw.Referenced.edition_count' does not depend on any axioms
+'CroatianLaw.Scan.P2019_17_356.citations1Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2019_17_356.citations2Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2019_17_356.citations3Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2019_17_356.citations4Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2019_17_356.citations5Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2019_17_356.citations6Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2019_17_356.citations7Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2019_17_356.citations8Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2019_17_356.citations9Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2022_46_572.citations1Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2022_46_572.citations2Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2022_46_572.citations3Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2022_46_572.citations4Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2022_46_572.citations5Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_252.citations1Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_252.citations2Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations1Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations2Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations3Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations4Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations5Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations6Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations7Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations8Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations9Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations10Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations11Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations12Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations13Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations14Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations15Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations16Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations17Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations18Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations19Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations20Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations21Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations22Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations23Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations24Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations25Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_14_254.citations26Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_152_2502.citations1Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_152_2502.citations2Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_152_2502.citations3Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_152_2502.citations4Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_152_2502.citations5Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_152_2502.citations6Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_152_2502.citations7Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_152_2502.citations8Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_152_2502.citations9Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_152_2502.citations10Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_152_2502.citations11Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_152_2502.citations12Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_152_2502.citations13Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_152_2502.citations14Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_36_567.citations1Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_36_567.citations2Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_36_567.citations3Checked' does not depend on any axioms
+'CroatianLaw.Scan.P2024_36_567.citations4Checked' does not depend on any axioms
+National original-edition citation replay: 55398 indexed targets and 1442 targets absent from the explicit index.
+Cutoff evidence index: 7112 records parsed, including domestic repeal and NN-MU checks.
+Cross-statute replay: 351 targets indexed and 28 absent from the explicit original-edition index.
+61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0  lean-toolchain
+20046b1729b9566d2f31c6e4b80fc576250b1c97b518d4248740d61f62ca551d  lakefile.toml
+9f6599fca3be8aec51a3b9b2404d1162643c4311c80704d07f04b59136246ee0  CheckNational.lean
+1c2377a2374ee8263c4c1549eafeb24eab029318f9bd1310f250470fbc714364  CheckCross.lean
+c20a86ff2217def7d30b0a1158a865c551900fe9a9f5174bfa3711b6e3d7b57e  CroatianLaw.lean
+d279dd65a16ed49c223964107a8f15e574f2ba0424e7c4eb99bf9abc9008990b  CroatianLaw/CensusReceipt.lean
+fc6bf03b790b33dae99ee09c15560793616b024d29dba4f40e482e5aeab2372d  CroatianLaw/Cutoff.lean
+1cd0052e6207c7f76aa2720c09e5911978235d51b7c842cfbc09e38158d6d6f7  CroatianLaw/Gazette.lean
+de8a7e7fa8e72cdad4ff9b3af27ef74123dbe2e86e29064ce1277c1244715247  CroatianLaw/Model.lean
+2262f2a1481e9b40368dd99711803c0acfb9b26aceeee392cfa37f2876ba3861  CroatianLaw/National.lean
+6a4bd79d205ca408574f2079223a01315f3833756926785b4965efe2ecb8a22e  CroatianLaw/NationalModel.lean
+c3c873833a96c4a8d6c5a24512e2b5f032aa1984f68e338b30e0e7642ea48032  CroatianLaw/Pilot.lean
+80d375505c6c4e932463d33c392e468fe1999df00c1fae8288784235f0f316ae  CroatianLaw/Referenced.lean
+1e320283606eed36b561bdc62038bbd2dca1945ebaa875ffb986c57cd11eab40  CroatianLaw/Scan.lean
+670a371e071cc72a3cb3e262a13ecda6759e32a4f51b8576b24dd3b96591a447  CroatianLaw/Scan/P2019_17_356.lean
+e73f022f1d33496b1bba89edcbeff07477efe1c822268ef546c257e0628247cd  CroatianLaw/Scan/P2022_46_572.lean
+e29d3edc91badc8658f851bb3e86098a80541d669d59dc9ba33f772bc9e2ca43  CroatianLaw/Scan/P2024_14_252.lean
+0600bcd22d059cf65f1ddb84eea3f5b511239e3ad6663c6b302ccf5c52ff0b83  CroatianLaw/Scan/P2024_14_254.lean
+f574617a1d3846f9c10e1f9307e066c5763e982691a6eba0bd01a43c9118326a  CroatianLaw/Scan/P2024_152_2502.lean
+5c72b270c080e8b59ad29306ca4244a1429f73f2050808c24c4a03082ba065af  CroatianLaw/Scan/P2024_36_567.lean
+ac9ce9366b9c1a4dda6173e777afd68990c6fbba666341d948ad52b22c71c884  CroatianLaw/National/Batch00.lean
+cf4dd4f31e19d31b6728ebe001222a4e770d62a074208235f63453ddf5569ed7  CroatianLaw/National/Batch01.lean
+21e1455b7584a0030a0ca2b838ebf8056afafef10b4b7f234eb5a70fcfb99592  CroatianLaw/National/Batch02.lean
+5360c6d3a99bf502c15b10a639e9b83eca28c48cd06d280af5da0f958f24dc0d  CroatianLaw/National/Batch03.lean
+4cabe64f441d01f3392840a0028bc4e085a5caf625df3fcd7c8bec4b3bfb44b2  CroatianLaw/National/Batch04.lean
+ba9f1930c72e59dc933f82945dc03435de8259d5d4ae81564904a0b02f10baa3  CroatianLaw/National/Batch05.lean
+3ceb96ecac6710a2ef31cab55e4e2b5d7828112146fbe43454d9624db3bfd369  CroatianLaw/National/Batch06.lean
+a30c449aae2436585dcfc57724fae5ec44fca82e23a2ef4457909f0077cfd0e8  CroatianLaw/National/Batch07.lean
+b0f3e73ad52a5521cf2b29bec83ddade95e866832069a3a1713897fbf21cc1e0  CroatianLaw/National/Batch08.lean
+902f9f7efd78cb1c652987fd82349e0cd0bb1d7904aa259f5b36b7c50ac54030  CroatianLaw/National/Batch09.lean
+9c1d094ae02d0fec749e3a4c64e86a16dd3b90e37e44f09fec57b87dab6f5837  CroatianLaw/National/Batch10.lean
+59689f1511b4523b0f87bf0086e5faae9346a2a6c9dbc46277f65a84f6f33ec7  CroatianLaw/National/Batch11.lean
+1cb50abbf274ef87f122c563e0e450fc83090584dc219b97c3d37642a1c5d39d  CroatianLaw/National/Batch12.lean
+9dfa55c5bafed46fc3d1603849d8413c31eee2b8350bc9835aafae5f85b448d5  CroatianLaw/National/Batch13.lean
+44f7ae59fc1266b77a270b0c81df2b35bb4544982063b282c7f337263c953d7d  CroatianLaw/National/Batch14.lean
+5708343cfee3956a115c04d60cf722e876f8b4af3f9f346cc3a346edcd6f1ca2  CroatianLaw/National/Batch15.lean
+a16273f0f69a9b4cde9c02626ede921fe195ceebaa802eab4f6c1504625cc145  CroatianLaw/National/Batch16.lean
+907a93eb4858d2d771ec3cb7f06c9d1864af785ac428563fa65934b0c382852c  CroatianLaw/National/Batch17.lean
+67b5787bb032515678ebb37db550c009407ebd9de06d2be6bb45123b5ce24280  CroatianLaw/National/Batch18.lean
+8140c351c6e856cbc64af32a7b40c5ffb9a0beb4d1a32977a1a787ba6e8b1efd  CroatianLaw/National/Batch19.lean
+e8b49c0620e4ac4076df4161c84a1bd61dce0394636015d724552b762ab31c53  CroatianLaw/National/Batch20.lean
+29d1a40881f6922651fc4794bd9968c713f0401cfc131c97e9845573aaccdf78  CroatianLaw/National/Batch21.lean
+c179d09106410068df755cf957dab1ecd95bbdc82cf83e937926e42a48624846  CroatianLaw/National/Batch22.lean
+e1e1c0317aa06370c3f2583264d6555c29b233ea5b2530ce689ab5afc71afe14  CroatianLaw/National/Batch23.lean
+d1c63de0edb9f06ae28d0c163b89b4eaee019dbaf7d80cd3f3f5683c40958ee3  results/national-references.jsonl.gz
+af5f0335ba0361a72d1050d1e103c91d734b166c9056de77119e022c0cb6f8cd  results/legacy-references.jsonl.gz
+67ba1b5c96f5ab295af973146457704568a060694185d22088a244c887a07ab1  results/cross-statute-references.jsonl.gz
+605f481a1be4ac8e15e8bc27b5450fbeecf7addb9e15d686f7cb3e984159d723  results/historical-cross-statute.jsonl.gz
+d20e77d29899a661f3d7de1aff9ed7403960ba3adbf7933069d1ee27d8b870b7  data/national/publication-census.tsv

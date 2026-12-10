@@ -1,0 +1,87 @@
+{
+  "as_of": "2026-12-10",
+  "scope": "Eight alternate texts listed in alternate-texts.json screened against the 944 primary catalogue and cutoff records for a previously missed whole-act repeal. The findings also record related partial effects and older statutory editions.",
+  "whole_act_changes_to_primary_ledger": [],
+  "records": [
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/18/344",
+      "alternate_source": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/18315/www.nn.hr/clanci/sluzbeno/1990/0344.htm",
+      "sha256": "febeab16898c79c2e98506bec02351d066a293e739ee723b86b50a9aa7a145c2",
+      "locator": "Arts. 1–9",
+      "affected_primary_ids": [],
+      "finding": "The temporary provisions concern 1990 revenues and end with implementing authority and commencement."
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/2001",
+      "alternate_source": "https://narodne-novine.nn.hr/clanci/sluzbeni/dodatni/360956.htm",
+      "sha256": "ff99a4481693ec15797035b8d776b9f6d4c1052b58e24549b1277f7e2f00d296",
+      "locator": "Arts. 7–10",
+      "affected_primary_ids": [
+        "2601556"
+      ],
+      "finding": "On 8 October 1991 Art. 7 disapplied the federal Customs Tariff Act (Službeni list SFRJ 27/78 et seq.) in Croatia, expressly retaining its tariff schedule and conditionally adopting implementing instruments. Art. 9 separately deleted Art. 1(1) item 17 of the finance adoption Act NN 53/91. Item 17 concerned an import equalisation fee. The parent adoption statute has further items.",
+      "additional_sources": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1288"
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/91/2291",
+      "alternate_source": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/118/1771/1",
+      "sha256": "28682bc25b2c2bba6e896dfe3b1cae624ca4d75cde4d6c7056a327f1af9b368e",
+      "locator": "Arts. 111, 113",
+      "affected_primary_ids": [
+        "2601556",
+        "2602649"
+      ],
+      "finding": "On 19 October 1993 Art. 111 repealed the adopted foreign-exchange statute cited at NN 53/91 (item 13 of the finance adoption Act) and Art. 57 of the omnibus monetary penalties statute NN 26/93. It also replaced two decrees. The primary ledger's same-name 2003 and 2026 foreign-exchange statutes are later editions.",
+      "additional_sources": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1288"
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/153/3744",
+      "alternate_source": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2009_12_153_3744.html",
+      "sha256": "6d62d24bb87f25928f9b3a10125a4155c4489295c58654217ebf70a9560d4fa4",
+      "locator": "Arts. 258, 260, 263",
+      "affected_primary_ids": [],
+      "finding": "On 1 January 2010 Art. 263 repealed the 1995 Water Act NN 107/95, saving only Arts. 173 and 174 until 1 January 2011. Art. 258 also repealed specified provisions of the 1995 municipal economy statute in relation to water supply, drainage and wastewater treatment. The primary cohort contains the 2019 Water Act and the 2018 municipal economy statute.",
+      "additional_sources": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/1995/107/1769",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2019/66/1285",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2018/68/1393"
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/32/707",
+      "alternate_source": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2017_04_32_707.html",
+      "sha256": "1814bdd50936704b7def315a4810fe71af12328713850b89db0888fdeb0ac5de",
+      "locator": "Arts. 1–50, especially 49–50",
+      "affected_primary_ids": [],
+      "finding": "The final provisions provide for an evaluation and commencement. The Act creates an extraordinary administration procedure."
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/124/2402",
+      "alternate_source": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2020_11_124_2402.html",
+      "sha256": "4234e1bdde80ad708dcd159eea60a03bf00001e937ee0abbd8e702b5c9643fe4",
+      "locator": "Arts. 1–12, especially 11–12",
+      "affected_primary_ids": [],
+      "finding": "The Act amends execution of the 2020 state budget. Its closing articles provide for an instruction and commencement."
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/41/880",
+      "alternate_source": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2020_04_41_880.html",
+      "sha256": "4399aff02b04dca845872fa76dbf2dfda10e699aa4ceeb3fde9a802bfafc9479",
+      "locator": "Sole correction to amending Art. 34, inserted Art. 88a(2)",
+      "affected_primary_ids": [],
+      "finding": "Corrects a cross-reference to Art. 81(2), indent 15, of the Crafts Act."
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/77/900",
+      "alternate_source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/77/900/pdf",
+      "sha256": "f98c84d4475bbe471fc609b76ce4247640caf1eb2b75cb52d2470214bddd01d1",
+      "locator": "Published item 900, Arts. 1–18, especially 4 and 18",
+      "affected_primary_ids": [],
+      "finding": "Art. 4 provides for limited non-application of EU rules for enumerated shipping services. Art. 18 specifies commencement. Item 901 begins on the final PDF page and is a separate publication."
+    }
+  ]
+}

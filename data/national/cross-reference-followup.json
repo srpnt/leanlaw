@@ -1,0 +1,684 @@
+[
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/178/3086",
+    "source_article": "82",
+    "source_paragraph": null,
+    "body_line": 438,
+    "start": 75,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/110/1669",
+    "target_article": "523",
+    "target_paragraph": null,
+    "finding": "official_consolidation_has_target",
+    "note": "The 2004 statute cites both the original and the official consolidation. The latter prints article 523 and identifies the exceptions for international assistance and extradition.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/62/740",
+        "articles": "523",
+        "sha256": "505babaaf4139d666c1a1095082bef6a36ea209414e49f8ba915fb3f8855d23c"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/178/3086",
+        "articles": "82–83",
+        "sha256": "aec6aa7927ad049199c361f528d596ca4ca15ec34af442533450d866f25a27a6"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/178/3086",
+    "source_article": "83",
+    "source_paragraph": null,
+    "body_line": 441,
+    "start": 103,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/110/1669",
+    "target_article": "523",
+    "target_paragraph": null,
+    "finding": "official_consolidation_has_target",
+    "note": "The 2004 statute cites both the original and the official consolidation. The latter prints article 523 and identifies the exceptions for international assistance and extradition.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/62/740",
+        "articles": "523",
+        "sha256": "505babaaf4139d666c1a1095082bef6a36ea209414e49f8ba915fb3f8855d23c"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/178/3086",
+        "articles": "82–83",
+        "sha256": "aec6aa7927ad049199c361f528d596ca4ca15ec34af442533450d866f25a27a6"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/44/1081",
+    "source_article": "27",
+    "source_paragraph": null,
+    "body_line": 130,
+    "start": 62,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/22/488",
+    "target_article": "21",
+    "target_paragraph": "1",
+    "finding": "unnumbered_first_paragraph_expressly_repealed",
+    "note": "Article 21 starts with the composition of the national election commission, followed by a separate paragraph about municipal commissions. Article 27 of the 2006 statute expressly repeals the first paragraph.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/22/488",
+        "articles": "21",
+        "sha256": "7f9dcbdd14f47fb75005730f955f126d69d95422135d6bcb922ea6cb98d7ec82"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/44/1081",
+        "articles": "27",
+        "sha256": "128b95ce30b69755094386bb7fce091ac83e1f96608f73ac182482d9dfee7388"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/86/2750",
+    "source_article": "29",
+    "source_paragraph": "2",
+    "body_line": 182,
+    "start": 105,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/80/1390",
+    "target_article": "3",
+    "target_paragraph": "1",
+    "finding": "unnumbered_paragraph_identified",
+    "note": "Article 3 has separate unnumbered paragraphs. The first sets out the exclusions. The third expressly refers back to the first.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/80/1390",
+        "articles": "3",
+        "sha256": "34817eb436838207d97e26883bd50e2ede8d48c51e67ba2f070055f8dc106798"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/144/3071",
+    "source_article": "38",
+    "source_paragraph": null,
+    "body_line": 243,
+    "start": 150,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/177/3080",
+    "target_article": "27",
+    "target_paragraph": "1",
+    "finding": "amendment_confirms_unnumbered_first_paragraph",
+    "note": "The 2009 amendment replaces article 27. In the replacement text the second paragraph itself cites the first. The first deals with the ministerial approval cited by the 2012 statute.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/177/3080",
+        "articles": "27–28",
+        "sha256": "535758515f96bbee46fa62ad653fc0f86c8cd803161fa388fa3b30c55b3c5de1"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/45/1034",
+        "articles": "1",
+        "sha256": "dba693aa568839b57ef6c1d8a42e4d2157175be9975678fe72b4b1208388df76"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/144/3071",
+        "articles": "38",
+        "sha256": "c3cae91bd6767c44ee94eb3314ae9c9a0c6711307e3a126c62bdf412d42cf6c4"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/106/2057",
+    "source_article": "9",
+    "source_paragraph": "1",
+    "body_line": 85,
+    "start": 50,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/80/1390",
+    "target_article": "3",
+    "target_paragraph": "1",
+    "finding": "unnumbered_paragraph_identified",
+    "note": "Article 3 has separate unnumbered paragraphs. The first sets out the exclusions. The third expressly refers back to the first.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/80/1390",
+        "articles": "3",
+        "sha256": "34817eb436838207d97e26883bd50e2ede8d48c51e67ba2f070055f8dc106798"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/70/1334",
+    "source_article": "5",
+    "source_paragraph": "1",
+    "body_line": 58,
+    "start": 55,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/30/611",
+    "target_article": "430",
+    "target_paragraph": "3",
+    "finding": "published_amendment_has_target",
+    "note": "The 2018 amendment replaces article 430 and prints a numbered third paragraph. It also refers to paragraph 3 in the revised sanctions.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/112/2170",
+        "articles": "118, 130",
+        "sha256": "2547a27f6a1c86eb595d02a2666d196235fa0ec6f984ea768f3b0644a24d239e"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/145/2369",
+    "source_article": "125",
+    "source_paragraph": "2",
+    "body_line": 1134,
+    "start": 111,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/69/1284",
+    "target_article": "78",
+    "target_paragraph": "4",
+    "finding": "published_amendment_has_target",
+    "note": "The 2003 amendment renumbered former paragraphs 2 and 3 as 3 and 4. Article 8 of the 2011 amendment then assigns appeals to a commission in the text of article 78(4). The 2024 transitional clause identifies that commission.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/151/2180",
+        "articles": "10",
+        "sha256": "f5698ead913f122514cc16e05ad2715ca1097014df3714053a8bf4ae743497fd"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/61/1366",
+        "articles": "8",
+        "sha256": "0032503a1ec5b95fd2d80c4f8f578a897e2a29ba76526b5abf88bfca9b9ac9b7"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/145/2369",
+        "articles": "125(2)",
+        "sha256": "fe7fd972bf46e21c0899aa87119f41821224012a151e63f4ea867bf56e36f904"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/96/1217",
+    "source_article": "79",
+    "source_paragraph": "2",
+    "body_line": 491,
+    "start": 77,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/11/154",
+    "target_article": "73",
+    "target_paragraph": "2",
+    "finding": "official_consolidation_and_unnumbered_paragraph",
+    "note": "The 2003 repealer cites the consolidated edition. Article 73 in that edition contains two separate prose paragraphs on supervision, with the second identifying the Croatian National Bank. The original article 73 has different content.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/11/154",
+        "articles": "73",
+        "sha256": "e1c2cb7fd8656c7db182320b8c8b10e6b36189cb0717ebe5240613eb6c20619e"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/49/624",
+        "articles": "73",
+        "sha256": "9d23dd4e1722a4ced9ff3c2103f3ae4b7c31fd6283bfc24d4160abd5041bda31"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/96/1217",
+        "articles": "79(2)",
+        "sha256": "1c48ad3304ba58e9aa8bbe5a294407ca58deb6977ee56aea1ed516dd7ac0ce51"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/149/4096",
+    "source_article": "19",
+    "source_paragraph": "3",
+    "body_line": 81,
+    "start": 88,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/94/1587",
+    "target_article": "71",
+    "target_paragraph": "3",
+    "finding": "unnumbered_paragraph_identified",
+    "note": "Article 71's third prose paragraph covers the refund of the special contribution. The annual budget-execution provisions identify that refund by substance and ordinal.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/94/1587",
+        "articles": "71",
+        "sha256": "b80cdc0c1eedec90204f88031cc7ab3cfb6236596647994ab2c9abbaa6ae65fe"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/149/4096",
+        "articles": "19(3)",
+        "sha256": "c66155fb5e88f0b381b996071c3aaca3d2952984461c2c9d29590d262e4af01b"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/151/3696",
+    "source_article": "19",
+    "source_paragraph": "3",
+    "body_line": 82,
+    "start": 88,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/94/1587",
+    "target_article": "71",
+    "target_paragraph": "3",
+    "finding": "unnumbered_paragraph_identified",
+    "note": "Article 71's third prose paragraph covers the refund of the special contribution. The annual budget-execution provisions identify that refund by substance and ordinal.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/94/1587",
+        "articles": "71",
+        "sha256": "b80cdc0c1eedec90204f88031cc7ab3cfb6236596647994ab2c9abbaa6ae65fe"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/149/4096",
+        "articles": "19(3)",
+        "sha256": "c66155fb5e88f0b381b996071c3aaca3d2952984461c2c9d29590d262e4af01b"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/140/3574",
+    "source_article": "19",
+    "source_paragraph": "3",
+    "body_line": 83,
+    "start": 88,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/94/1587",
+    "target_article": "71",
+    "target_paragraph": "3",
+    "finding": "unnumbered_paragraph_identified",
+    "note": "Article 71's third prose paragraph covers the refund of the special contribution. The annual budget-execution provisions identify that refund by substance and ordinal.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/94/1587",
+        "articles": "71",
+        "sha256": "b80cdc0c1eedec90204f88031cc7ab3cfb6236596647994ab2c9abbaa6ae65fe"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/149/4096",
+        "articles": "19(3)",
+        "sha256": "c66155fb5e88f0b381b996071c3aaca3d2952984461c2c9d29590d262e4af01b"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/25/403",
+    "source_article": "69",
+    "source_paragraph": "3",
+    "body_line": 486,
+    "start": 47,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/172/2491",
+    "target_article": "19",
+    "target_paragraph": "2",
+    "finding": "published_amendment_has_target",
+    "note": "The 2011 amending act replaces article 19 and supplies the second paragraph referenced by the subsequent access-to-information law.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/77/1631",
+        "articles": "15",
+        "sha256": "958a3ad7633c43defb8df0970096156fb75a6415cb71d806dab15489fd5b187a"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/25/403",
+        "articles": "69",
+        "sha256": "4c5a056dd5b42cec66ad9f3e34fc48addf4c7a31fe0962512fcb074069b4756a"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/52/1023",
+    "source_article": "66",
+    "source_paragraph": "1",
+    "body_line": 433,
+    "start": 103,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/19/590",
+    "target_article": "19",
+    "target_paragraph": "1",
+    "finding": "amendment_confirms_unnumbered_first_paragraph",
+    "note": "The 1992 amendment explicitly changes words in article 19 paragraph 1. This identifies the ordinal of the first prose paragraph in the 1991 text.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/19/590",
+        "articles": "19",
+        "sha256": "7710c4ede92e266d81f2d1aa6b8ece1491f75438fcdd5354d0c5a5379fde9649"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/83/2178",
+        "articles": "5",
+        "sha256": "56a360d7feb5dd10de099d74f9d102844b4bf014a7dd2454a6bf143d97fbeae0"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/52/1023",
+    "source_article": "66",
+    "source_paragraph": "2",
+    "body_line": 434,
+    "start": 115,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/19/590",
+    "target_article": "19",
+    "target_paragraph": "1",
+    "finding": "amendment_confirms_unnumbered_first_paragraph",
+    "note": "The 1992 amendment explicitly changes words in article 19 paragraph 1. This identifies the ordinal of the first prose paragraph in the 1991 text.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/19/590",
+        "articles": "19",
+        "sha256": "7710c4ede92e266d81f2d1aa6b8ece1491f75438fcdd5354d0c5a5379fde9649"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/83/2178",
+        "articles": "5",
+        "sha256": "56a360d7feb5dd10de099d74f9d102844b4bf014a7dd2454a6bf143d97fbeae0"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/106/2058",
+    "source_article": "145",
+    "source_paragraph": null,
+    "body_line": 1543,
+    "start": 115,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/22/357",
+    "target_article": "90",
+    "target_paragraph": "14",
+    "finding": "published_amendment_has_target",
+    "note": "Article 34 of the 2015 amendment substitutes article 90 with a numbered paragraph 14 authorising implementing rules.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/100/1938",
+        "articles": "34",
+        "sha256": "1c0532a1d202668edc6b48a25a0fa5c75e1b643f3a441698b53c5ae938198cf8"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/106/2058",
+        "articles": "145",
+        "sha256": "03f34dd0216df076f3fb0197a85019e06f0dcc9af03815a7f418456c7ff0ad48"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/118/2332",
+    "source_article": "12",
+    "source_paragraph": null,
+    "body_line": 50,
+    "start": 114,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/39/720",
+    "target_article": "2",
+    "target_paragraph": "4",
+    "finding": "published_amendment_has_target",
+    "note": "Article 1 of the 2017 amendment replaces article 2 with numbered provisions, including paragraph 4. Paragraphs 5–7 refer back to paragraph 4.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/130/2985",
+        "articles": "1",
+        "sha256": "93cec088cd4f9b1d6d5b5365889c6353752681a11d8ce6e2d83255e26bd326f0"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/118/2332",
+        "articles": "12",
+        "sha256": "dc2372b1a0b79f9f380193371e6b1f60ef710b0a194eb3dc5440c196687ca4b7"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356",
+    "source_article": "51",
+    "source_paragraph": "1",
+    "body_line": 332,
+    "start": 71,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/105/1616",
+    "target_article": "39",
+    "target_paragraph": "1",
+    "finding": "unnumbered_first_paragraph_identified",
+    "note": "The first prose paragraph of article 39 prescribes legal deposit of official publications. The 2019 transitional provision transfers the collection built under that duty.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/105/1616",
+        "articles": "39",
+        "sha256": "3bc0cdb1cf11ceffb669830f078c8e91ff7b66afbbbfe133f9609b5e5cf718db"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/17/356",
+        "articles": "51(1)",
+        "sha256": "7c2d957338c294642c9c01bc15120b4012323d249fad24bb09303f92271283ac"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+    "source_article": "16",
+    "source_paragraph": "1",
+    "body_line": 130,
+    "start": 100,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+    "target_article": "6",
+    "target_paragraph": "2",
+    "finding": "unnumbered_ordinal_paragraphs",
+    "note": "Articles 6, 8, 14 and 21 use separate unnumbered paragraphs. The wording identifies the subjects of the new statute's references. In article 21 the indented list belongs to paragraph 2. A later paragraph refers explicitly to the application in paragraph 3.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+        "articles": "6, 8, 14, 21–22",
+        "sha256": "3794c488cb21901b804cbc6dc3935ff74ef6d732f65604c29d7a242175cd24dc"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+        "articles": "16, 33–35, 39, 41",
+        "sha256": "4260af889c2aee6afd08267ed286942f37bdb0f19aa225873f2dcb289afd1550"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+    "source_article": "33",
+    "source_paragraph": null,
+    "body_line": 249,
+    "start": 136,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+    "target_article": "6",
+    "target_paragraph": "2",
+    "finding": "unnumbered_ordinal_paragraphs",
+    "note": "Articles 6, 8, 14 and 21 use separate unnumbered paragraphs. The wording identifies the subjects of the new statute's references. In article 21 the indented list belongs to paragraph 2. A later paragraph refers explicitly to the application in paragraph 3.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+        "articles": "6, 8, 14, 21–22",
+        "sha256": "3794c488cb21901b804cbc6dc3935ff74ef6d732f65604c29d7a242175cd24dc"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+        "articles": "16, 33–35, 39, 41",
+        "sha256": "4260af889c2aee6afd08267ed286942f37bdb0f19aa225873f2dcb289afd1550"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+    "source_article": "34",
+    "source_paragraph": "1",
+    "body_line": 252,
+    "start": 113,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+    "target_article": "8",
+    "target_paragraph": "1",
+    "finding": "unnumbered_ordinal_paragraphs",
+    "note": "Articles 6, 8, 14 and 21 use separate unnumbered paragraphs. The wording identifies the subjects of the new statute's references. In article 21 the indented list belongs to paragraph 2. A later paragraph refers explicitly to the application in paragraph 3.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+        "articles": "6, 8, 14, 21–22",
+        "sha256": "3794c488cb21901b804cbc6dc3935ff74ef6d732f65604c29d7a242175cd24dc"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+        "articles": "16, 33–35, 39, 41",
+        "sha256": "4260af889c2aee6afd08267ed286942f37bdb0f19aa225873f2dcb289afd1550"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+    "source_article": "34",
+    "source_paragraph": "5",
+    "body_line": 256,
+    "start": 44,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+    "target_article": "14",
+    "target_paragraph": "1",
+    "finding": "unnumbered_ordinal_paragraphs",
+    "note": "Articles 6, 8, 14 and 21 use separate unnumbered paragraphs. The wording identifies the subjects of the new statute's references. In article 21 the indented list belongs to paragraph 2. A later paragraph refers explicitly to the application in paragraph 3.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+        "articles": "6, 8, 14, 21–22",
+        "sha256": "3794c488cb21901b804cbc6dc3935ff74ef6d732f65604c29d7a242175cd24dc"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+        "articles": "16, 33–35, 39, 41",
+        "sha256": "4260af889c2aee6afd08267ed286942f37bdb0f19aa225873f2dcb289afd1550"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+    "source_article": "35",
+    "source_paragraph": "1",
+    "body_line": 260,
+    "start": 113,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+    "target_article": "21",
+    "target_paragraph": "3",
+    "finding": "unnumbered_ordinal_paragraphs",
+    "note": "Articles 6, 8, 14 and 21 use separate unnumbered paragraphs. The wording identifies the subjects of the new statute's references. In article 21 the indented list belongs to paragraph 2. A later paragraph refers explicitly to the application in paragraph 3.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+        "articles": "6, 8, 14, 21–22",
+        "sha256": "3794c488cb21901b804cbc6dc3935ff74ef6d732f65604c29d7a242175cd24dc"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+        "articles": "16, 33–35, 39, 41",
+        "sha256": "4260af889c2aee6afd08267ed286942f37bdb0f19aa225873f2dcb289afd1550"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+    "source_article": "39",
+    "source_paragraph": "1",
+    "body_line": 285,
+    "start": 302,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+    "target_article": "21",
+    "target_paragraph": "3",
+    "finding": "unnumbered_ordinal_paragraphs",
+    "note": "Articles 6, 8, 14 and 21 use separate unnumbered paragraphs. The wording identifies the subjects of the new statute's references. In article 21 the indented list belongs to paragraph 2. A later paragraph refers explicitly to the application in paragraph 3.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+        "articles": "6, 8, 14, 21–22",
+        "sha256": "3794c488cb21901b804cbc6dc3935ff74ef6d732f65604c29d7a242175cd24dc"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+        "articles": "16, 33–35, 39, 41",
+        "sha256": "4260af889c2aee6afd08267ed286942f37bdb0f19aa225873f2dcb289afd1550"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+    "source_article": "41",
+    "source_paragraph": "1",
+    "body_line": 297,
+    "start": 275,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+    "target_article": "8",
+    "target_paragraph": "1",
+    "finding": "unnumbered_ordinal_paragraphs",
+    "note": "Articles 6, 8, 14 and 21 use separate unnumbered paragraphs. The wording identifies the subjects of the new statute's references. In article 21 the indented list belongs to paragraph 2. A later paragraph refers explicitly to the application in paragraph 3.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+        "articles": "6, 8, 14, 21–22",
+        "sha256": "3794c488cb21901b804cbc6dc3935ff74ef6d732f65604c29d7a242175cd24dc"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+        "articles": "16, 33–35, 39, 41",
+        "sha256": "4260af889c2aee6afd08267ed286942f37bdb0f19aa225873f2dcb289afd1550"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+    "source_article": "41",
+    "source_paragraph": "2",
+    "body_line": 298,
+    "start": 27,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+    "target_article": "8",
+    "target_paragraph": "2",
+    "finding": "unnumbered_ordinal_paragraphs",
+    "note": "Articles 6, 8, 14 and 21 use separate unnumbered paragraphs. The wording identifies the subjects of the new statute's references. In article 21 the indented list belongs to paragraph 2. A later paragraph refers explicitly to the application in paragraph 3.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2589",
+        "articles": "6, 8, 14, 21–22",
+        "sha256": "3794c488cb21901b804cbc6dc3935ff74ef6d732f65604c29d7a242175cd24dc"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/50/1013",
+        "articles": "16, 33–35, 39, 41",
+        "sha256": "4260af889c2aee6afd08267ed286942f37bdb0f19aa225873f2dcb289afd1550"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/84/1554",
+    "source_article": "176",
+    "source_paragraph": "1",
+    "body_line": 1963,
+    "start": 392,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/94/2123",
+    "target_article": "50",
+    "target_paragraph": "10",
+    "finding": "dated_reference_requires_interpretation",
+    "note": "The 2013 original ends article 50 at paragraph 8. Article 29 of the 2019 amendment replaces it with three paragraphs. The next 2019 amendment changes wording in paragraph 2. The 2021 transitional rule nonetheless specifies article 50(10) when transferring register entries. The reviewed texts do not establish which register that particular locator denotes.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/94/2123",
+        "articles": "50",
+        "sha256": "95dedfcd894897d7d8c199566b437430398e89dfb554b57746ebdad793b11543"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/14/277",
+        "articles": "29",
+        "sha256": "9c2f563f259abcad81e11cfe2f5588ac0030ecb6e0f6cad15395da0a5162e462"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/98/1958",
+        "articles": "3",
+        "sha256": "3942b5d175d7e10b682bd61c5786faf05d3ea507e4949800883c6c380bbb3408"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/84/1554",
+        "articles": "176(1)",
+        "sha256": "48a83c30bce85a994bb64a0fe481c73c65dd69134aa29731e3eac90406875bb1"
+      }
+    ]
+  },
+  {
+    "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/138/2272",
+    "source_article": "64",
+    "source_paragraph": "9",
+    "body_line": 919,
+    "start": 367,
+    "original": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/100/1937",
+    "target_article": "16a",
+    "target_paragraph": null,
+    "finding": "published_amendment_has_target",
+    "note": "Article 11 of the 2018 amendment inserts article 16.a into the renewable-energy statute. The 2021 statute cites that later article.",
+    "evidence": [
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/111/2151",
+        "articles": "11",
+        "sha256": "d063addf37389a0ff214422789a3e44b5366f9e5710dece77e87efd01385fa55"
+      },
+      {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/138/2272",
+        "articles": "64",
+        "sha256": "f2d476f9c3f2be09da101b8bad16f1443622b2520af93dce295f923de3f04be8"
+      }
+    ]
+  }
+]

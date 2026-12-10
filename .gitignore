@@ -1,0 +1,13 @@
+.lake/
+__pycache__/
+*.pyc
+/lake-manifest.json
+/gazette-cache/
+/evidence/
+/pilot.html
+/citations.tsv
+/legacy.tsv
+/cross.tsv
+/historical-cross.tsv
+/croatian-*.zip
+/lean-croatian-law.zip

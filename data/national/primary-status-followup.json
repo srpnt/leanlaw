@@ -1,0 +1,1448 @@
+{
+  "as_of": "2026-12-10",
+  "scope": "The 34 undifferentiated past cessation dates and 25 qualified cessation notes in the primary statute ledger. Each finding identifies the legal effect of the reported event on the specified edition. Exclusion concerns general force of that statute. Transitional application may continue for a pre-existing contract, proceeding or right. Events listed are not a complete amendment history or findings about individual cases.",
+  "records": [
+    {
+      "id": "2604718",
+      "title": "Zakon o slobodnim zonama",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2604718",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/69/830",
+          "source_title": "Zakon o slobodnim zonama",
+          "locator": "Arts. 30(2), 31",
+          "date": "2026-07-07",
+          "note": "The repeal names Zakon o slobodnim zonama (NN 44/1996). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "071ddec111e7f2349271699c8520c282635c905e10286a3552d360f9d91227c0"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/69/830",
+          "source_title": "Zakon o slobodnim zonama",
+          "locator": "Art. 28",
+          "date": "2026-07-07",
+          "note": "Proceedings begun before commencement finish under the former law.",
+          "effect": "transition",
+          "html_sha256": "071ddec111e7f2349271699c8520c282635c905e10286a3552d360f9d91227c0"
+        }
+      ]
+    },
+    {
+      "id": "2604926",
+      "title": "Zakon o ugovorima o prijevozu u željezničkom prometu",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2604926",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/37/434",
+          "source_title": "Zakon o ugovorima o prijevozu u željezničkom prometu",
+          "locator": "Arts. 51, 52",
+          "date": "2026-04-16",
+          "note": "The repeal names Zakon o ugovorima o prijevozu u željezničkom prometu (NN 87/1996). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "2c7b7881dcdfe21cdfbadefdbc08126cacff565ec3ad4b47ebcf2db5acc83391"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/37/434",
+          "source_title": "Zakon o ugovorima o prijevozu u željezničkom prometu",
+          "locator": "Art. 49",
+          "date": "2026-04-16",
+          "note": "Earlier carriage contracts and related disputes use the law in force when the contract was made.",
+          "effect": "transition",
+          "html_sha256": "2c7b7881dcdfe21cdfbadefdbc08126cacff565ec3ad4b47ebcf2db5acc83391"
+        }
+      ]
+    },
+    {
+      "id": "2605489",
+      "title": "Zakon o iznimnim mjerama kontrole cijena",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2605489",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/40/540",
+          "source_title": "Zakon o iznimnim mjerama kontrole cijena",
+          "locator": "Arts. 24, 25",
+          "date": "2025-03-08",
+          "note": "The repeal names Zakon o iznimnim mjerama kontrole cijena (NN 73/1997). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "55ab49bf0f55acbc04f10698fb9504a0c25dd5abbcc6f5daa556fa228307b0bd"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/40/540",
+          "source_title": "Zakon o iznimnim mjerama kontrole cijena",
+          "locator": "Art. 21",
+          "date": "2025-03-08",
+          "note": "Administrative and misdemeanour proceedings already started continue under the new Act.",
+          "effect": "transition",
+          "html_sha256": "55ab49bf0f55acbc04f10698fb9504a0c25dd5abbcc6f5daa556fa228307b0bd"
+        }
+      ]
+    },
+    {
+      "id": "2605830",
+      "title": "Zakon o grobljima",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2605830",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/78/1014",
+          "source_title": "Zakon o grobljima",
+          "locator": "Arts. 52, 53",
+          "date": "2025-05-17",
+          "note": "The repeal names Zakon o grobljima (NN 19/1998). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "9c117033d0f7b576b297ff96de428f06c09059489a0b6a4be38240e6c3811932"
+        }
+      ]
+    },
+    {
+      "id": "2606509",
+      "title": "Zakon o listi profesionalnih bolesti",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2606509",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/48/577",
+          "source_title": "Zakon o Listi profesionalnih bolesti",
+          "locator": "Arts. 7, 8",
+          "date": "2026-05-16",
+          "note": "The repeal names Zakon o listi profesionalnih bolesti (NN 162/1998). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "317cdecdd6da5cd070324a5e082f899f156159c0b175b4c7756095381e7f4b63"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/48/577",
+          "source_title": "Zakon o Listi profesionalnih bolesti",
+          "locator": "Art. 5",
+          "date": "2026-05-16",
+          "note": "Occupational-disease recognition proceedings already under way finish under the new Act.",
+          "effect": "transition",
+          "html_sha256": "317cdecdd6da5cd070324a5e082f899f156159c0b175b4c7756095381e7f4b63"
+        }
+      ]
+    },
+    {
+      "id": "2607051",
+      "title": "Zakon o zaštiti i očuvanju kulturnih dobara",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2607051",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/145/2369",
+          "source_title": "Zakon o zaštiti i očuvanju kulturnih dobara",
+          "locator": "Arts. 131(1), 132",
+          "date": "2024-12-21",
+          "note": "The repeal names Zakon o zaštiti i očuvanju kulturnih dobara (NN 69/1999). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "fe7fd972bf46e21c0899aa87119f41821224012a151e63f4ea867bf56e36f904"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/145/2369",
+          "source_title": "Zakon o zaštiti i očuvanju kulturnih dobara",
+          "locator": "Art. 125(1)–(2)",
+          "date": "2024-12-21",
+          "note": "Unfinished proceedings begun under the former Act use it to completion, subject to the successor’s allocation of appeals.",
+          "effect": "transition",
+          "html_sha256": "fe7fd972bf46e21c0899aa87119f41821224012a151e63f4ea867bf56e36f904"
+        }
+      ]
+    },
+    {
+      "id": "2609263",
+      "title": "Zakon o doplatku za djecu",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2609263",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/156/2383",
+          "source_title": "Zakon o inkluzivnom dodatku",
+          "locator": "Arts. 45(3), 46",
+          "date": "2024-01-01",
+          "note": "Repeals Arts. 12, 10(5), 22, the part of 21(1) about a child with impaired health, and the part of 30a about meeting medical conditions.",
+          "effect": "partial_repeal",
+          "html_sha256": "a9bff7a5055a3f33f381f8355b1252b8cbfb246116e775a90598eceea8e3ad5d"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/37/1262",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-3851/2004 od 12. ožujka 2008. i Izdvojeno mišljenje",
+          "locator": "Operative points I–II",
+          "date": "2008-12-31",
+          "note": "Constitutional Court annulment of Art. 8(2) took effect on the specified date.",
+          "effect": "court_partial_annulment",
+          "html_sha256": "9f5c5d2c2c21f8068e7781f9787925844faae198c8599b640126fd1c38e24374"
+        }
+      ]
+    },
+    {
+      "id": "2609361",
+      "title": "Zakon o društveno poticanoj stanogradnji",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2609361",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/45/520",
+          "source_title": "Zakon o priuštivom stanovanju",
+          "locator": "Arts. 100(1), 101",
+          "date": "2026-05-07",
+          "note": "The repeal names Zakon o društveno poticanoj stanogradnji (NN 109/2001). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "cbbe8cb461003c45d1f3324425938c80036a0fde847fa5f32a554cf3965a0c6e"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/45/520",
+          "source_title": "Zakon o priuštivom stanovanju",
+          "locator": "Art. 96",
+          "date": "2026-05-07",
+          "note": "Proceedings started under the former housing statute finish under its provisions.",
+          "effect": "transition",
+          "html_sha256": "cbbe8cb461003c45d1f3324425938c80036a0fde847fa5f32a554cf3965a0c6e"
+        }
+      ]
+    },
+    {
+      "id": "2609837",
+      "title": "Zakon o obrani",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2609837",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/73/1452",
+          "source_title": "Zakon o obrani",
+          "locator": "Arts. 125, 128",
+          "date": "2013-06-26",
+          "note": "The 2002 Defence Act was repealed except Art. 22(1)(4) and Art. 84, saved until commencement of special legislation on citizens’ civil-protection duties.",
+          "effect": "partial_repeal",
+          "html_sha256": "a1b357065b40a0386e548090011735740b159e54ad746b1ecc1ec647eee07c53"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/82/1567",
+          "source_title": "Zakon o sustavu civilne zaštite",
+          "locator": "Arts. 1(1), 43–45, 101",
+          "date": "2015-08-01",
+          "note": "The Civil Protection System Act regulates citizens’ duties, including mobilisation. Its commencement fulfils the condition in Art. 125 of the 2013 Defence Act and ends the two saved provisions. The catalogue records both stages.",
+          "effect": "end_of_saved_provisions",
+          "html_sha256": "242bc5a4fd84e76008362614154ee72f6d9ca219d33768da372c46470361b5c4"
+        }
+      ]
+    },
+    {
+      "id": "2610893",
+      "title": "Zakon o civilnoj službi",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2610893",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/136/2011",
+          "source_title": "Zakon o izmjenama i dopunama Zakona o obrani",
+          "locator": "Arts. 35, 36",
+          "date": "2025-11-13",
+          "note": "The repeal names Zakon o civilnoj službi (NN 25/2003). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "3e8731e1348f38e76add0f9afa711326d1090a15b9a9eca38c8f65adafaaa4e1"
+        }
+      ]
+    },
+    {
+      "id": "2611319",
+      "title": "Zakon o deviznom poslovanju",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2611319",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/27/306",
+          "source_title": "Zakon o deviznom poslovanju",
+          "locator": "Arts. 56, 57",
+          "date": "2026-03-26",
+          "note": "The repeal names Zakon o deviznom poslovanju (NN 96/2003). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "6317632895bc632b7cc2b7912fc3b4d449a76aaea20c6e393fb4e307a1f5bb2c"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/27/306",
+          "source_title": "Zakon o deviznom poslovanju",
+          "locator": "Art. 51(1)–(2)",
+          "date": "2026-03-26",
+          "note": "Prior authorisation and certification proceedings and specified pending cash-control offence proceedings finish under the former law.",
+          "effect": "transition",
+          "html_sha256": "6317632895bc632b7cc2b7912fc3b4d449a76aaea20c6e393fb4e307a1f5bb2c"
+        }
+      ]
+    },
+    {
+      "id": "2611808",
+      "title": "Zakon o oznakama zemljopisnog podrijetla i oznakama izvornosti proizvoda i usluga",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2611808",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/136/2009",
+          "source_title": "Zakon o zaštiti oznaka zemljopisnog podrijetla za obrtničke i industrijske proizvode",
+          "locator": "Arts. 46, 47",
+          "date": "2025-11-13",
+          "note": "The repeal names Zakon o oznakama zemljopisnog podrijetla i oznakama izvornosti proizvoda i usluga (NN 173/2003). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "b81f6ba4750af2bdae5de70f06515bc0e0fa84c23e07d988ba6eaf6f4fca7583"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/136/2009",
+          "source_title": "Zakon o zaštiti oznaka zemljopisnog podrijetla za obrtničke i industrijske proizvode",
+          "locator": "Art. 43(1), 44",
+          "date": "2025-11-13",
+          "note": "Registered indications and acquired use rights cease on 2 December 2026 unless EU registration was initiated by that date. Pending national applications follow the procedure in Art. 44. Whether a particular holder met the condition requires its registration record.",
+          "effect": "transition",
+          "html_sha256": "b81f6ba4750af2bdae5de70f06515bc0e0fa84c23e07d988ba6eaf6f4fca7583"
+        }
+      ]
+    },
+    {
+      "id": "2612503",
+      "title": "Zakon o medijima",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2612503",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/27/304",
+          "source_title": "Zakon o provedbi Uredbe (EU) 2024/1083 o uspostavi zajedničkog okvira za medijske usluge na unutarnjem tržištu i izmjeni Direktive 2010/13/EU (Europski akt o slobodi medija)",
+          "locator": "Arts. 32(1), 33",
+          "date": "2026-03-26",
+          "note": "Repeals Arts. 12, 32, 34, 36, 37, 38(4), 59(1) points 6–11 and 61(1) points 1–3 of the Media Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "f8f8795e01adb8a4595e2fd17a756a05b7c0613405f7e150044d790d552af393"
+        }
+      ]
+    },
+    {
+      "id": "2615536",
+      "title": "Zakon o Hrvatskoj banci za obnovu i razvitak",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2615536",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/55/690",
+          "source_title": "Zakon o Hrvatskoj banci za obnovu i razvitak",
+          "locator": "Arts. 32, 33",
+          "date": "2026-06-04",
+          "note": "The repeal names Zakon o Hrvatskoj banci za obnovu i razvitak (NN 138/2006). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "9ff2c83cc18577f564bafaea2690a2fd4bb6607c5be417d0a38b8d6852958d3c"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/55/690",
+          "source_title": "Zakon o Hrvatskoj banci za obnovu i razvitak",
+          "locator": "Art. 30(1)",
+          "date": "2026-06-04",
+          "note": "The bank retains rights and obligations accrued before commencement.",
+          "effect": "transition",
+          "html_sha256": "9ff2c83cc18577f564bafaea2690a2fd4bb6607c5be417d0a38b8d6852958d3c"
+        }
+      ]
+    },
+    {
+      "id": "2616411",
+      "title": "Zakon o informacijskoj sigurnosti",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2616411",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254",
+          "source_title": "Zakon o kibernetičkoj sigurnosti",
+          "locator": "Arts. 115(1), second indent, and 116",
+          "date": "2024-02-15",
+          "note": "Repeals Art. 17(2), fourth indent, and Art. 21 of the Information Security Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "0d714b615394974d5bbfcc8ebcb10a0220a77125d56b768dad153c2aa63385f1"
+        }
+      ]
+    },
+    {
+      "id": "2616671",
+      "title": "Zakon o posredovanju u prometu nekretnina",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2616671",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/69/829",
+          "source_title": "Zakon o posredovanju u prometu nekretnina",
+          "locator": "Arts. 44, 45",
+          "date": "2026-07-07",
+          "note": "The repeal names Zakon o posredovanju u prometu nekretnina (NN 107/2007). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "9f4b1953c67a2790bffb974883fe7f533586b5afdc151ed7635963f469de27e9"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/69/829",
+          "source_title": "Zakon o posredovanju u prometu nekretnina",
+          "locator": "Art. 42",
+          "date": "2026-07-07",
+          "note": "Proceedings already started finish under the former law.",
+          "effect": "transition",
+          "html_sha256": "9f4b1953c67a2790bffb974883fe7f533586b5afdc151ed7635963f469de27e9"
+        }
+      ]
+    },
+    {
+      "id": "2617747",
+      "title": "Zakon o sigurnosti prometa na cestama",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2617747",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/133/1816",
+          "source_title": "Zakon o povlasticama u prometu",
+          "locator": "Arts. 27(3), 28",
+          "date": "2023-11-15",
+          "note": "Repeals Art. 40 of the Road Traffic Safety Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "25cfe2213a951d1e606aaf82d69c7fcd5530e550d3da1ad8692f8428e0bad93d"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/158/3327",
+          "source_title": "Odluka i Rješenje Ustavnog suda Republike Hrvatske broj: U-I-323/2009 i dr. od 20. prosinca 2013.",
+          "locator": "Operative point I(a)–(b)",
+          "date": "2013-12-27",
+          "note": "Annuls portions of Arts. 2(1) point 67, 221 and 285(1) point 3 for drivers whose two-year restrictions had expired by 17 June 2008 and for professional drivers as specified in the decision.",
+          "effect": "court_partial_annulment",
+          "html_sha256": "7c56b11235c9375ac91723fba69c74817f3c6f86cdea4aac5e7b3869441fb1f2",
+          "date_rule": {
+            "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/49/967",
+            "locator": "Art. 55(2)",
+            "note": "Annulment takes effect on publication unless the court sets another date."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2619040",
+      "title": "Zakon o općoj sigurnosti proizvoda",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2619040",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/78/1015",
+          "source_title": "Zakon o prestanku važenja Zakona o općoj sigurnosti proizvoda",
+          "locator": "Arts. 1, 3",
+          "date": "2025-05-10",
+          "note": "The repeal names Zakon o općoj sigurnosti proizvoda (NN 30/2009). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "edc9d1f5c7de653b0af0d37dd9f8dc88a9914f9c569429dabf49d4ac0a64279f"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/78/1015",
+          "source_title": "Zakon o prestanku važenja Zakona o općoj sigurnosti proizvoda",
+          "locator": "Art. 2",
+          "date": "2025-05-10",
+          "note": "Unfinished proceedings initiated under the former product-safety statute finish under that statute.",
+          "effect": "transition",
+          "html_sha256": "edc9d1f5c7de653b0af0d37dd9f8dc88a9914f9c569429dabf49d4ac0a64279f"
+        }
+      ]
+    },
+    {
+      "id": "2619581",
+      "title": "Zakon o potrošačkom kreditiranju",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2619581",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/86/1071",
+          "source_title": "Zakon o potrošačkim kreditima",
+          "locator": "Arts. 118, 119",
+          "date": "2026-11-20",
+          "note": "The repeal names Zakon o potrošačkom kreditiranju (NN 75/2009). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "01a1e392772695a94de099e02cc225705933fc14f819b1f72eef795dcf34fdc0"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/86/1071",
+          "source_title": "Zakon o potrošačkim kreditima",
+          "locator": "Art. 109(1)–(3), 110–111",
+          "date": "2026-11-20",
+          "note": "Existing credit contracts retain the law at formation, subject to new Arts. 41(4), 43(1)–(4) and 44(1)–(4). The successor separately regulates pending authorisations and existing licences.",
+          "effect": "transition",
+          "html_sha256": "01a1e392772695a94de099e02cc225705933fc14f819b1f72eef795dcf34fdc0"
+        }
+      ]
+    },
+    {
+      "id": "2621476",
+      "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2621476",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/86/1072",
+          "source_title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+          "locator": "Arts. 220, 221",
+          "date": "2026-08-15",
+          "note": "The repeal names Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije (NN 91/2010). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "efb04da8e6571990fd8ab0542d9651e08b0f76db4fbe6b5a93cfbca80177c2fb"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/86/1072",
+          "source_title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+          "locator": "Art. 219",
+          "date": "2026-08-15",
+          "note": "Proceedings pending on commencement finish under the former Act.",
+          "effect": "transition",
+          "html_sha256": "efb04da8e6571990fd8ab0542d9651e08b0f76db4fbe6b5a93cfbca80177c2fb"
+        }
+      ]
+    },
+    {
+      "id": "2621675",
+      "title": "Zakon o Državnom sudbenom vijeću",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2621675",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+          "source_title": "Zakon o plaćama u državnoj službi i javnim službama",
+          "locator": "Art. 52(1), item 8",
+          "date": "2024-03-01",
+          "note": "Art. 46(2) ceased under the express provision of the Salaries Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "ca4915f2324514236d20aaa0f41c015054bec95caba73dce1626e1cda39fa53a"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/116/3051",
+          "source_title": "Zakon o Državnom sudbenom vijeću",
+          "locator": "Art. 101",
+          "date": "2012-12-31",
+          "note": "The original statute fixed the cessation of Arts. 48, 49 and 54.",
+          "effect": "provisions_expired",
+          "html_sha256": "747428464878ebaa3388cc517bc86d3cfe8dff8b22cf587816eab31eed89c185"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/13/200",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-5991/2012 od 23. siječnja 2013.",
+          "locator": "Operative point I",
+          "date": "2013-01-30",
+          "note": "The Constitutional Court annulled Arts. 71(2) and 74(2).",
+          "effect": "court_partial_annulment",
+          "html_sha256": "0dcbfd41393e2d86f6f83319dfa5329f44827763aadac44ddabf8d82c0ceeba9",
+          "date_rule": {
+            "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/49/967",
+            "locator": "Art. 55(2)",
+            "note": "Annulment takes effect on publication unless the court sets another date."
+          }
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/83/1333",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-2826/2023 od 11. srpnja 2023.",
+          "locator": "Operative point I",
+          "date": "2023-07-21",
+          "note": "The Constitutional Court annulled the qualifications in Arts. 51(2) and 56(1) about persons who do not hold judicial office.",
+          "effect": "court_partial_annulment",
+          "html_sha256": "ee99cb24c70a7ba2f566a7dcce6475e4c4bab5740b5296101d72036952f4d732",
+          "date_rule": {
+            "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/49/967",
+            "locator": "Art. 55(2)",
+            "note": "Annulment takes effect on publication unless the court sets another date."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2622384",
+      "title": "Zakon o policiji",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2622384",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+          "source_title": "Zakon o plaćama u državnoj službi i javnim službama",
+          "locator": "Art. 52(1), item 2, and 52(2), item 1",
+          "date": "2024-03-01",
+          "note": "Arts. 43 and 78–80 on police pay and Arts. 81–83 on assessment ceased under the express provision of the Salaries Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "ca4915f2324514236d20aaa0f41c015054bec95caba73dce1626e1cda39fa53a"
+        }
+      ]
+    },
+    {
+      "id": "2622923",
+      "title": "Zakon o cestama",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2622923",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/133/1816",
+          "source_title": "Zakon o povlasticama u prometu",
+          "locator": "Arts. 27(2), 28",
+          "date": "2023-11-15",
+          "note": "Repeals Arts. 88 and 89 of the Roads Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "25cfe2213a951d1e606aaf82d69c7fcd5530e550d3da1ad8692f8428e0bad93d"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/156/2346",
+          "source_title": "Zakon o naplati cestarine",
+          "locator": "Arts. 66(1), 67",
+          "date": "2026-01-01",
+          "note": "Repeals Art. 1a(1) points 5 and 9, Art. 9(1)–(18), (22)–(23), Arts. 9c, 10, 10a, 11, 11a, 12, 12a, 13, 13a, 14, 14a, 14b, 15, Art. 75(5), Art. 112(1) point 9 and Art. 113(1) point 1.",
+          "effect": "partial_repeal",
+          "html_sha256": "7337b8cae16d0d38fe33ce2ff91e845ad1d3d3667200ecdd8c4d4a19e3dd7f73"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/156/2346",
+          "source_title": "Zakon o naplati cestarine",
+          "locator": "Art. 66(2)",
+          "date": "2027-03-01",
+          "note": "Separately schedules the cessation of Art. 2(1) point 22, Art. 9(19)–(21), Art. 89a, the toll-related part of Art. 90, and Art. 115. The scheduled date falls after the cutoff.",
+          "effect": "future_partial_repeal",
+          "html_sha256": "7337b8cae16d0d38fe33ce2ff91e845ad1d3d3667200ecdd8c4d4a19e3dd7f73"
+        }
+      ]
+    },
+    {
+      "id": "2624872",
+      "title": "Zakon o fiskalizaciji u prometu gotovinom",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2624872",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/89/1233",
+          "source_title": "Zakon o fiskalizaciji",
+          "locator": "Arts. 79, 80",
+          "date": "2025-09-01",
+          "note": "The repeal names Zakon o fiskalizaciji u prometu gotovinom (NN 133/2012). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "0a31280fa210a996962804af475ebbb4920a405592e6774599747e665afe5a8d"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/89/1233",
+          "source_title": "Zakon o fiskalizaciji",
+          "locator": "Art. 76",
+          "date": "2025-09-01",
+          "note": "Proceedings begun under the former Act finish under its rules.",
+          "effect": "transition",
+          "html_sha256": "0a31280fa210a996962804af475ebbb4920a405592e6774599747e665afe5a8d"
+        }
+      ]
+    },
+    {
+      "id": "2625478",
+      "title": "Zakon o kontaminantima",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2625478",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/151/2247",
+          "source_title": "Zakon o kontaminantima",
+          "locator": "Arts. 15, 16",
+          "date": "2025-12-23",
+          "note": "The repeal names Zakon o kontaminantima (NN 39/2013). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "d80889ede978644c56f9af70887a70d9dae937de2e53121e516689e95e1208ed"
+        }
+      ]
+    },
+    {
+      "id": "2625723",
+      "title": "Zakon o kritičnim infrastrukturama",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2625723",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/89/1232",
+          "source_title": "Zakon o kritičnoj infrastrukturi",
+          "locator": "Arts. 54, 55",
+          "date": "2025-06-21",
+          "note": "The repeal names Zakon o kritičnim infrastrukturama (NN 56/2013). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "1a32954288fa2a1702b9d7010a2aaff297daf35917c5d9285abea40df3653353"
+        }
+      ]
+    },
+    {
+      "id": "2625843",
+      "title": "Zakon o carinskoj službi",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2625843",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+          "source_title": "Zakon o plaćama u državnoj službi i javnim službama",
+          "locator": "Art. 52(1), item 3",
+          "date": "2024-03-01",
+          "note": "Art. 91 ceased under the express provision of the Salaries Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "ca4915f2324514236d20aaa0f41c015054bec95caba73dce1626e1cda39fa53a"
+        }
+      ]
+    },
+    {
+      "id": "2625921",
+      "title": "Zakon o obrani",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2625921",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+          "source_title": "Zakon o plaćama u državnoj službi i javnim službama",
+          "locator": "Art. 52(1), item 5",
+          "date": "2024-03-01",
+          "note": "Art. 113(2) ceased under the express provision of the Salaries Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "ca4915f2324514236d20aaa0f41c015054bec95caba73dce1626e1cda39fa53a"
+        }
+      ]
+    },
+    {
+      "id": "2625923",
+      "title": "Zakon o službi u Oružanim snagama Republike Hrvatske",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2625923",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+          "source_title": "Zakon o plaćama u državnoj službi i javnim službama",
+          "locator": "Art. 52(1), item 5",
+          "date": "2024-03-01",
+          "note": "Art. 139a ceased under the express provision of the Salaries Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "ca4915f2324514236d20aaa0f41c015054bec95caba73dce1626e1cda39fa53a"
+        }
+      ]
+    },
+    {
+      "id": "2626077",
+      "title": "Zakon o zaštiti prirode",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2626077",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+          "source_title": "Zakon o plaćama u državnoj službi i javnim službama",
+          "locator": "Art. 53, item 4",
+          "date": "2024-03-01",
+          "note": "Art. 134(4) ceased under the express provision of the Salaries Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "ca4915f2324514236d20aaa0f41c015054bec95caba73dce1626e1cda39fa53a"
+        }
+      ]
+    },
+    {
+      "id": "2626964",
+      "title": "Zakon o gradnji",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2626964",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/155/2316",
+          "source_title": "Zakon o gradnji",
+          "locator": "Arts. 161, 162",
+          "date": "2026-01-01",
+          "note": "The repeal names Zakon o gradnji (NN 153/2013). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "84ac5cd4799c59451b014b378c531c5fa5a43a2663fca9caace15a0e963e171a"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/155/2316",
+          "source_title": "Zakon o gradnji",
+          "locator": "Art. 129(1)–(2)",
+          "date": "2026-01-01",
+          "note": "Pending proceedings use the former law. For building permits the plan at the time of application applies if more favourable to the investor.",
+          "effect": "transition",
+          "html_sha256": "84ac5cd4799c59451b014b378c531c5fa5a43a2663fca9caace15a0e963e171a"
+        }
+      ]
+    },
+    {
+      "id": "2626969",
+      "title": "Zakon o prostornom uređenju",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2626969",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/155/2315",
+          "source_title": "Zakon o prostornom uređenju",
+          "locator": "Arts. 249, 250",
+          "date": "2026-01-01",
+          "note": "The repeal names Zakon o prostornom uređenju (NN 153/2013). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "27126a3f27d7770cc64022adf05d0874e09197f639338a0a07449c993d504d1b"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/155/2315",
+          "source_title": "Zakon o prostornom uređenju",
+          "locator": "Art. 236(2)–(5), 242(1)",
+          "date": "2026-01-01",
+          "note": "The old statute continues to govern specified pending plan-making and implementation proceedings. Art. 236(4) sets a seven-year limit with the exceptions in para. 5.",
+          "effect": "transition",
+          "html_sha256": "27126a3f27d7770cc64022adf05d0874e09197f639338a0a07449c993d504d1b"
+        }
+      ]
+    },
+    {
+      "id": "2627022",
+      "title": "Zakon o mirovinskom osiguranju",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2627022",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/96/1305",
+          "source_title": "Zakon o mirovinskom osiguranju",
+          "locator": "Arts. 177, 178",
+          "date": "2025-07-01",
+          "note": "The repeal names Zakon o mirovinskom osiguranju (NN 157/2013). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "4bf0b0683923a8eb9949e22a68074835e039a03d777c09ab41949fe890f8c513"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/96/1305",
+          "source_title": "Zakon o mirovinskom osiguranju",
+          "locator": "Art. 174(1)–(2)",
+          "date": "2025-07-01",
+          "note": "Earlier pension-entitlement, insurance-period and related administrative litigation proceedings specified in Art. 174 use the earlier rules.",
+          "effect": "transition",
+          "html_sha256": "4bf0b0683923a8eb9949e22a68074835e039a03d777c09ab41949fe890f8c513"
+        }
+      ]
+    },
+    {
+      "id": "2628139",
+      "title": "Zakon o državnoj informacijskoj infrastrukturi",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2628139",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/72/934",
+          "source_title": "Zakon o državnoj informacijskoj infrastrukturi",
+          "locator": "Arts. 37, 38",
+          "date": "2025-05-01",
+          "note": "The repeal names Zakon o državnoj informacijskoj infrastrukturi (NN 92/2014). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "8114541ff4d5713d7bfd7928919e0de15d9879738d289067a471e4743a9a6a4c"
+        }
+      ]
+    },
+    {
+      "id": "2628145",
+      "title": "Zakon o privremenom uzdržavanju",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2628145",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/145/2368",
+          "source_title": "Zakon o privremenom uzdržavanju",
+          "locator": "Arts. 42, 43",
+          "date": "2025-01-01",
+          "note": "The repeal names Zakon o privremenom uzdržavanju (NN 92/2014). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "838a0fc1088ab8ac2ba3b06ea7ab7d00b2b968c68823af4a4595a50b5e5f999c"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/145/2368",
+          "source_title": "Zakon o privremenom uzdržavanju",
+          "locator": "Art. 38–39",
+          "date": "2025-01-01",
+          "note": "Existing maintenance awards continue pending reassessment, subject to the revocation conditions. Art. 39 specifies the earlier law for pending entitlement, appeal and recovery cases.",
+          "effect": "transition",
+          "html_sha256": "838a0fc1088ab8ac2ba3b06ea7ab7d00b2b968c68823af4a4595a50b5e5f999c"
+        }
+      ]
+    },
+    {
+      "id": "2628507",
+      "title": "Zakon o energetskoj učinkovitosti",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2628507",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/155/2318",
+          "source_title": "Zakon o energetskoj učinkovitosti",
+          "locator": "Arts. 76, 77",
+          "date": "2026-01-01",
+          "note": "The repeal names Zakon o energetskoj učinkovitosti (NN 127/2014). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "39031623ba5b58b49e2929e51348a3d69d3c34a272302772a59d733824f4f489"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/155/2318",
+          "source_title": "Zakon o energetskoj učinkovitosti",
+          "locator": "Art. 71",
+          "date": "2026-01-01",
+          "note": "Proceedings begun before commencement finish under the former law.",
+          "effect": "transition",
+          "html_sha256": "39031623ba5b58b49e2929e51348a3d69d3c34a272302772a59d733824f4f489"
+        }
+      ]
+    },
+    {
+      "id": "2628712",
+      "title": "Zakon o regionalnom razvoju Republike Hrvatske",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2628712",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/45/521",
+          "source_title": "Zakon o regionalnom razvoju Republike Hrvatske",
+          "locator": "Arts. 48, 49",
+          "date": "2026-05-07",
+          "note": "The repeal names Zakon o regionalnom razvoju Republike Hrvatske (NN 147/2014). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "5d2a64ada132db45b422efeed5ea8536b4f1a417fa6563503d27c38e719b1ffb"
+        }
+      ]
+    },
+    {
+      "id": "2631403",
+      "title": "Zakon o Poreznoj upravi",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2631403",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+          "source_title": "Zakon o plaćama u državnoj službi i javnim službama",
+          "locator": "Art. 52(1), item 4",
+          "date": "2024-03-01",
+          "note": "Art. 19(6) ceased under the express provision of the Salaries Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "ca4915f2324514236d20aaa0f41c015054bec95caba73dce1626e1cda39fa53a"
+        }
+      ]
+    },
+    {
+      "id": "2631484",
+      "title": "Zakon o mjerama za smanjenje troškova postavljanja elektroničkih komunikacijskih mreža velikih brzina",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2631484",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/45/523",
+          "source_title": "Zakon o izmjenama i dopunama Zakona o elektroničkim komunikacijama",
+          "locator": "Arts. 37, 38",
+          "date": "2026-05-07",
+          "note": "The repeal names Zakon o mjerama za smanjenje troškova postavljanja elektroničkih komunikacijskih mreža velikih brzina (NN 121/2016). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "be115546cafe1c97d5913ab2798b69c6c3c9c9d5769b3dd50186396b6400ab7c"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/45/523",
+          "source_title": "Zakon o izmjenama i dopunama Zakona o elektroničkim komunikacijama",
+          "locator": "Art. 31",
+          "date": "2026-05-07",
+          "note": "Dispute-resolution proceedings begun under the former law finish under that law.",
+          "effect": "transition",
+          "html_sha256": "be115546cafe1c97d5913ab2798b69c6c3c9c9d5769b3dd50186396b6400ab7c"
+        }
+      ]
+    },
+    {
+      "id": "2632252",
+      "title": "Zakon o koncesijama",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2632252",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/69/830",
+          "source_title": "Zakon o slobodnim zonama",
+          "locator": "Arts. 30(1), 31",
+          "date": "2026-07-07",
+          "note": "Repeals Art. 8(1) point 21 of the Concessions Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "071ddec111e7f2349271699c8520c282635c905e10286a3552d360f9d91227c0"
+        }
+      ]
+    },
+    {
+      "id": "2632568",
+      "title": "Zakon o stambenom potrošačkom kreditiranju",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2632568",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/86/1071",
+          "source_title": "Zakon o potrošačkim kreditima",
+          "locator": "Arts. 118, 119",
+          "date": "2026-11-20",
+          "note": "The repeal names Zakon o stambenom potrošačkom kreditiranju (NN 101/2017). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "01a1e392772695a94de099e02cc225705933fc14f819b1f72eef795dcf34fdc0"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/86/1071",
+          "source_title": "Zakon o potrošačkim kreditima",
+          "locator": "Art. 109(1)–(3), 112",
+          "date": "2026-11-20",
+          "note": "Earlier credit contracts use the law at formation subject to the specified new provisions. Art. 112 addresses existing housing credit intermediary authorisations.",
+          "effect": "transition",
+          "html_sha256": "01a1e392772695a94de099e02cc225705933fc14f819b1f72eef795dcf34fdc0"
+        }
+      ]
+    },
+    {
+      "id": "2633384",
+      "title": "Zakon o upravljanju državnom imovinom",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2633384",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/102/1403",
+          "source_title": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske",
+          "locator": "Arts. 81, 82",
+          "date": "2025-10-01",
+          "note": "The repeal names Zakon o upravljanju državnom imovinom (NN 52/2018). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "995a332d12ad5d44764703c7b668d2c44be97a0389f29ec22369a2d6b1f06e40"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/102/1403",
+          "source_title": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske",
+          "locator": "Art. 78",
+          "date": "2025-10-01",
+          "note": "Unfinished disposals of state shares or interests and specified supervisory-board, management and executive appointment proceedings finish under the former Act.",
+          "effect": "transition",
+          "html_sha256": "995a332d12ad5d44764703c7b668d2c44be97a0389f29ec22369a2d6b1f06e40"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2361",
+          "source_title": "Zakon o upravljanju nekretninama i pokretninama u vlasništvu Republike Hrvatske",
+          "locator": "Arts. 66–67",
+          "date": "2023-12-30",
+          "note": "Earlier partial repeal concerned state real and movable property. Art. 66 lists the affected parts of Arts. 1–11, 13–20, 36–55, 59–64 and 68–71. The later whole-act repeal addresses the remainder.",
+          "effect": "partial_repeal",
+          "html_sha256": "16b68a38c666ae573795142085867d09b3ccef26ab1fa6a899a32be2e9b8a808"
+        }
+      ]
+    },
+    {
+      "id": "2633535",
+      "title": "Zakon o Državnoodvjetničkom vijeću",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2633535",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+          "source_title": "Zakon o plaćama u državnoj službi i javnim službama",
+          "locator": "Art. 52(1), item 9",
+          "date": "2024-03-01",
+          "note": "Art. 47(3) ceased under the express provision of the Salaries Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "ca4915f2324514236d20aaa0f41c015054bec95caba73dce1626e1cda39fa53a"
+        }
+      ]
+    },
+    {
+      "id": "2634006",
+      "title": "Zakon o Državnom inspektoratu",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2634006",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+          "source_title": "Zakon o plaćama u državnoj službi i javnim službama",
+          "locator": "Art. 52(1), item 7",
+          "date": "2024-03-01",
+          "note": "Art. 31(2) ceased under the express provision of the Salaries Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "ca4915f2324514236d20aaa0f41c015054bec95caba73dce1626e1cda39fa53a"
+        }
+      ]
+    },
+    {
+      "id": "2634065",
+      "title": "Zakon o otocima",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2634065",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/13/112",
+          "source_title": "Zakon o otocima",
+          "locator": "Arts. 45, 46",
+          "date": "2026-02-14",
+          "note": "The repeal names Zakon o otocima (NN 116/2018). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "e0be72ba502d2ce62e943fd119a5ad4e53a9b4726aad5dec6855908a586610c8"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/13/112",
+          "source_title": "Zakon o otocima",
+          "locator": "Art. 41",
+          "date": "2026-02-14",
+          "note": "Proceedings already started finish under the former Islands Act.",
+          "effect": "transition",
+          "html_sha256": "e0be72ba502d2ce62e943fd119a5ad4e53a9b4726aad5dec6855908a586610c8"
+        }
+      ]
+    },
+    {
+      "id": "2634087",
+      "title": "Zakon o lučkim kapetanijama",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2634087",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+          "source_title": "Zakon o plaćama u državnoj službi i javnim službama",
+          "locator": "Art. 52(1), item 10",
+          "date": "2024-03-01",
+          "note": "Arts. 5(4) and 6(2) ceased under the express provision of the Salaries Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "ca4915f2324514236d20aaa0f41c015054bec95caba73dce1626e1cda39fa53a"
+        }
+      ]
+    },
+    {
+      "id": "2634090",
+      "title": "Zakon o potpomognutim područjima",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2634090",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/45/521",
+          "source_title": "Zakon o regionalnom razvoju Republike Hrvatske",
+          "locator": "Arts. 47, 49",
+          "date": "2026-05-07",
+          "note": "Repeals Art. 22 of the Assisted Areas Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "5d2a64ada132db45b422efeed5ea8536b4f1a417fa6563503d27c38e719b1ffb"
+        }
+      ]
+    },
+    {
+      "id": "2634096",
+      "title": "Zakon o tržištu rada",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2634096",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/156/2383",
+          "source_title": "Zakon o inkluzivnom dodatku",
+          "locator": "Arts. 45(2), 46",
+          "date": "2024-01-01",
+          "note": "Ends Art. 1(1) in respect of cash assistance for unemployed people with disabilities, and the specified provisions of Art. 7 point 5, Art. 70a and Art. 72(2)–(3) relating to that benefit.",
+          "effect": "partial_repeal",
+          "html_sha256": "a9bff7a5055a3f33f381f8355b1252b8cbfb246116e775a90598eceea8e3ad5d"
+        }
+      ]
+    },
+    {
+      "id": "2634872",
+      "title": "Zakon o zemljišnim knjigama",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2634872",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_limited_power_ended",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+          "source_title": "Zakon o plaćama u državnoj službi i javnim službama",
+          "locator": "Art. 52(4)",
+          "date": "2024-03-01",
+          "note": "The power to prescribe a salary supplement for land-register staff under Art. 124 ended. The clause concerns that power alone.",
+          "effect": "limited_power_ended",
+          "html_sha256": "ca4915f2324514236d20aaa0f41c015054bec95caba73dce1626e1cda39fa53a"
+        }
+      ]
+    },
+    {
+      "id": "2634903",
+      "title": "Zakon o sustavu državne uprave",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2634903",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+          "source_title": "Zakon o plaćama u državnoj službi i javnim službama",
+          "locator": "Art. 52(1), item 11",
+          "date": "2024-03-01",
+          "note": "Art. 47(6) and (8), first indent ceased under the express provision of the Salaries Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "ca4915f2324514236d20aaa0f41c015054bec95caba73dce1626e1cda39fa53a"
+        }
+      ]
+    },
+    {
+      "id": "2635509",
+      "title": "Zakon o vatrogastvu",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2635509",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+          "source_title": "Zakon o plaćama u državnoj službi i javnim službama",
+          "locator": "Art. 52(1), item 12, and Art. 53, item 7",
+          "date": "2024-03-01",
+          "note": "Arts. 68(3) and 76 concerning professional firefighters in the Croatian Firefighting Association and in public services, respectively ceased under the express provision of the Salaries Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "ca4915f2324514236d20aaa0f41c015054bec95caba73dce1626e1cda39fa53a"
+        }
+      ]
+    },
+    {
+      "id": "2635554",
+      "title": "Zakon o klimatskim promjenama i zaštiti ozonskog sloja",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2635554",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/67/855",
+          "source_title": "Zakon o klimatskim promjenama i zaštiti ozonskog sloja",
+          "locator": "Arts. 146, 147",
+          "date": "2025-04-17",
+          "note": "The repeal names Zakon o klimatskim promjenama i zaštiti ozonskog sloja (NN 127/2019). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "f3c3adf479b60b391c7e7d2e87c2a6860337a5f80ac9fdce571b265d6a2779dc"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/67/855",
+          "source_title": "Zakon o klimatskim promjenama i zaštiti ozonskog sloja",
+          "locator": "Art. 142",
+          "date": "2025-04-17",
+          "note": "Proceedings initiated under the former Act before commencement finish under its rules.",
+          "effect": "transition",
+          "html_sha256": "f3c3adf479b60b391c7e7d2e87c2a6860337a5f80ac9fdce571b265d6a2779dc"
+        }
+      ]
+    },
+    {
+      "id": "2638180",
+      "title": "Zakon o elektroničkim medijima",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2638180",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/27/304",
+          "source_title": "Zakon o provedbi Uredbe (EU) 2024/1083 o uspostavi zajedničkog okvira za medijske usluge na unutarnjem tržištu i izmjeni Direktive 2010/13/EU (Europski akt o slobodi medija)",
+          "locator": "Arts. 32(2), 33",
+          "date": "2026-03-26",
+          "note": "Repeals Arts. 25, 38, 39, 61–63, 73–83, and 98(1) points 33 and 92–95 of the Electronic Media Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "f8f8795e01adb8a4595e2fd17a756a05b7c0613405f7e150044d790d552af393"
+        }
+      ]
+    },
+    {
+      "id": "2638695",
+      "title": "Zakon o socijalnoj skrbi",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/2638695",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/156/2383",
+          "source_title": "Zakon o inkluzivnom dodatku",
+          "locator": "Arts. 45(1), 46",
+          "date": "2024-01-01",
+          "note": "Repeals Arts. 50–60 of the 2022 Social Welfare Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "a9bff7a5055a3f33f381f8355b1252b8cbfb246116e775a90598eceea8e3ad5d"
+        }
+      ]
+    },
+    {
+      "id": "3017473",
+      "title": "Zakon o elektroničkim komunikacijama",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/3017473",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/254",
+          "source_title": "Zakon o kibernetičkoj sigurnosti",
+          "locator": "Arts. 115(1), third indent, and 116",
+          "date": "2024-02-15",
+          "note": "Repeals Art. 41 of the Electronic Communications Act.",
+          "effect": "partial_repeal",
+          "html_sha256": "0d714b615394974d5bbfcc8ebcb10a0220a77125d56b768dad153c2aa63385f1"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/76/1116",
+          "source_title": "Zakon o elektroničkim komunikacijama",
+          "locator": "Art. 186",
+          "date": "2023-01-01",
+          "note": "Arts. 165–168 expired when the euro became Croatia’s official currency. See the government decision on the changeover.",
+          "effect": "conditional_provisions_expired",
+          "html_sha256": "b4032936ff9bb318446f65849adec3652c95551cd1b450a3f1940c29233f3e0f"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/85/1302",
+          "source_title": "Odluka o objavi uvođenja eura kao službene valute u Republici Hrvatskoj",
+          "locator": "Point II",
+          "date": "2023-01-01",
+          "note": "The government identified 1 January 2023 as the date of the euro changeover.",
+          "effect": "condition_met",
+          "html_sha256": "5420f799214228db31db5417cf8e7abc8fc4cbd26a75982db066ca8870bf8b26"
+        }
+      ]
+    },
+    {
+      "id": "3043774",
+      "title": "Zakon o mirnom rješavanju sporova",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/3043774",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/27/305",
+          "source_title": "Zakon o medijaciji",
+          "locator": "Arts. 41, 42",
+          "date": "2026-03-26",
+          "note": "The repeal names Zakon o mirnom rješavanju sporova (NN 67/2023). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "0ed91bd5cf4149fb56463293641bca9ee45bf31d6945df479adcdfde64075170"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/27/305",
+          "source_title": "Zakon o medijaciji",
+          "locator": "Art. 37",
+          "date": "2026-03-26",
+          "note": "Previously initiated mediation information meetings and mediations finish under the former law.",
+          "effect": "transition",
+          "html_sha256": "0ed91bd5cf4149fb56463293641bca9ee45bf31d6945df479adcdfde64075170"
+        }
+      ]
+    },
+    {
+      "id": "3043815",
+      "title": "Zakon o osobnoj asistenciji",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/3043815",
+      "previous_disposition": "catalogue_active_with_qualified_cessation_note",
+      "disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/154/2313",
+          "source_title": "Odluka i Rješenje Ustavnog suda Republike Hrvatske broj: U-I-3330/2023 i dr. od 16. prosinca 2025.",
+          "locator": "Operative points I–II",
+          "date": "2025-12-19",
+          "note": "The decision immediately affected the age qualifications in Arts. 5(1) point 11 and 12, Art. 13(1) indents 1, 3 and 4, the specified hourly ranges and caps in Art. 34(1) and (2) indents 1–3, Art. 34(3)–(6), and Art. 54. The court set a separate term for Art. 18(1)–(2).",
+          "effect": "court_partial_annulment",
+          "html_sha256": "d583c42fa9671e86c54c23f1cc65b8f483e5bde85476301aa88bc7f85eba8ca4",
+          "date_rule": {
+            "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/49/967",
+            "locator": "Art. 55(2)",
+            "note": "Annulment takes effect on publication unless the court sets another date."
+          }
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/154/2313",
+          "source_title": "Odluka i Rješenje Ustavnog suda Republike Hrvatske broj: U-I-3330/2023 i dr. od 16. prosinca 2025.",
+          "locator": "Operative point II",
+          "date": "2026-12-19",
+          "note": "The court set the loss of force of Art. 18(1) and (2) at the expiry of one year from publication on 19 December 2025. That term had not elapsed on 10 December 2026.",
+          "effect": "future_partial_annulment",
+          "html_sha256": "d583c42fa9671e86c54c23f1cc65b8f483e5bde85476301aa88bc7f85eba8ca4"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/157/2362",
+          "source_title": "Uredba o izmjenama Zakona o osobnoj asistenciji",
+          "locator": "Arts. 1–6, 15",
+          "date": "2025-12-31",
+          "note": "The implementing decree changes Arts. 5, 12, 13, 34 and 51. It does not replace Art. 18(1) or (2).",
+          "effect": "implementation",
+          "html_sha256": "3954c8566c64d2724d2cbc1bfd3507f0522f8257b05a2a8d3f7ed78dcea16da3"
+        }
+      ]
+    },
+    {
+      "id": "3109469",
+      "title": "Zakon o ovlasti Vlade Republike Hrvatske da uredbama uređuje pojedina pitanja iz djelokruga Hrvatskoga sabora",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/3109469",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/145/2367",
+          "source_title": "Zakon o ovlasti Vlade Republike Hrvatske da uredbama uređuje pojedina pitanja iz djelokruga Hrvatskoga sabora",
+          "locator": "Arts. 5, 6",
+          "date": "2024-12-15",
+          "note": "The repeal names Zakon o ovlasti Vlade Republike Hrvatske da uredbama uređuje pojedina pitanja iz djelokruga Hrvatskoga sabora (NN 145/2023). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "985a3783f263891cf9b30f6a7b143af02cb0ad00b4d3ab485d6c3f6169c2738e"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/145/2367",
+          "source_title": "Zakon o ovlasti Vlade Republike Hrvatske da uredbama uređuje pojedina pitanja iz djelokruga Hrvatskoga sabora",
+          "locator": "Art. 4(1)–(2)",
+          "date": "2024-12-15",
+          "note": "The successor separately continues qualifying decrees, for no longer than 15 December 2025.",
+          "effect": "transition",
+          "html_sha256": "985a3783f263891cf9b30f6a7b143af02cb0ad00b4d3ab485d6c3f6169c2738e"
+        }
+      ]
+    },
+    {
+      "id": "3121053",
+      "title": "Zakon o ovlasti Vlade Republike Hrvatske da uredbama uređuje pojedina pitanja iz djelokruga Hrvatskoga sabora",
+      "catalogue_url": "https://sredisnjikatalogrh.gov.hr/api/search/3121053",
+      "previous_disposition": "catalogue_lists_cessation_by_cutoff",
+      "disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/146/2166",
+          "source_title": "Zakon o ovlasti Vlade Republike Hrvatske da uredbama uređuje pojedina pitanja iz djelokruga Hrvatskoga sabora",
+          "locator": "Arts. 5, 6",
+          "date": "2025-12-15",
+          "note": "The repeal names Zakon o ovlasti Vlade Republike Hrvatske da uredbama uređuje pojedina pitanja iz djelokruga Hrvatskoga sabora (NN 145/2024). It takes effect on general commencement of the cited publication.",
+          "effect": "whole_act_repeal",
+          "html_sha256": "76d85c36fb9a27e30d5ca09b5d68130b1ea04ab865e158b86f1a2d6197e097b8"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/146/2166",
+          "source_title": "Zakon o ovlasti Vlade Republike Hrvatske da uredbama uređuje pojedina pitanja iz djelokruga Hrvatskoga sabora",
+          "locator": "Art. 4",
+          "date": "2025-12-15",
+          "note": "Two named decrees continue under the successor until 15 December 2026 at the latest. This concerns the decrees issued under earlier authority.",
+          "effect": "transition",
+          "html_sha256": "76d85c36fb9a27e30d5ca09b5d68130b1ea04ab865e158b86f1a2d6197e097b8"
+        }
+      ]
+    }
+  ]
+}

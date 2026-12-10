@@ -1,0 +1,133 @@
+{
+  "publication": {
+    "title": "Zakon o hrvatskom jeziku",
+    "issue": "NN 14/2024, br. 252",
+    "date": "2024-02-07",
+    "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/14/252",
+    "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_02_14_252.html",
+    "scope": "Originally published text of the Act, excluding the preceding promulgation decision. All article numbers and explicitly numbered paragraphs are indexed. References are a selected sample."
+  },
+  "articles": [
+    {
+      "number": "1",
+      "paragraphs": ["1", "2"]
+    },
+    {
+      "number": "2",
+      "paragraphs": ["1", "2", "3"]
+    },
+    {
+      "number": "3",
+      "paragraphs": ["1", "2"]
+    },
+    {
+      "number": "4",
+      "paragraphs": []
+    },
+    {
+      "number": "5",
+      "paragraphs": []
+    },
+    {
+      "number": "6",
+      "paragraphs": ["1", "2", "3", "4", "5"]
+    },
+    {
+      "number": "7",
+      "paragraphs": ["1", "2"]
+    },
+    {
+      "number": "8",
+      "paragraphs": ["1", "2", "3", "4"]
+    },
+    {
+      "number": "9",
+      "paragraphs": ["1", "2"]
+    },
+    {
+      "number": "10",
+      "paragraphs": ["1", "2", "3", "4", "5", "6"]
+    },
+    {
+      "number": "11",
+      "paragraphs": ["1", "2", "3", "4", "5", "6"]
+    },
+    {
+      "number": "12",
+      "paragraphs": ["1", "2", "3", "4"]
+    },
+    {
+      "number": "13",
+      "paragraphs": ["1", "2", "3", "4", "5"]
+    },
+    {
+      "number": "14",
+      "paragraphs": []
+    },
+    {
+      "number": "15",
+      "paragraphs": ["1", "2", "3", "4", "5", "6"]
+    },
+    {
+      "number": "16",
+      "paragraphs": ["1", "2"]
+    },
+    {
+      "number": "17",
+      "paragraphs": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13"]
+    },
+    {
+      "number": "18",
+      "paragraphs": []
+    },
+    {
+      "number": "19",
+      "paragraphs": ["1", "2"]
+    },
+    {
+      "number": "20",
+      "paragraphs": []
+    }
+  ],
+  "references": [
+    {
+      "id": "hr-jezik-2-3-a",
+      "source": {
+        "article": "2",
+        "paragraph": "3"
+      },
+      "quote": "u stavku 2. ovoga članka",
+      "target": {
+        "article": "2",
+        "paragraph": "2"
+      },
+      "note": "The citation names a paragraph and inherits the article number from its source."
+    },
+    {
+      "id": "hr-jezik-10-1-a",
+      "source": {
+        "article": "10",
+        "paragraph": "1"
+      },
+      "quote": "iz članka 8. stavka 2. ovoga Zakona",
+      "target": {
+        "article": "8",
+        "paragraph": "2"
+      },
+      "note": "Both the article and paragraph are explicit."
+    },
+    {
+      "id": "hr-jezik-19-1-a",
+      "source": {
+        "article": "19",
+        "paragraph": "1"
+      },
+      "quote": "iz članka 17. ovoga Zakona",
+      "target": {
+        "article": "17",
+        "paragraph": null
+      },
+      "note": "The citation names Article 17 as a whole."
+    }
+  ]
+}

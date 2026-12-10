@@ -1,0 +1,205 @@
+{
+  "capture_date": "2026-12-10",
+  "cache_root": "work/park-originals",
+  "source": "Croatian Ministry public Register of Protected Areas (Bioportal)",
+  "public_interface": "https://bioportal.hr/gis/",
+  "attachments_request": {
+    "method": "POST",
+    "url": "https://bioportal.hr/gis/router",
+    "body_template": [
+      {
+        "type": "rpc",
+        "action": "zasticenaPodrucjaController",
+        "method": "getDokumentacijaByZasticenoPodrucje",
+        "tid": 1,
+        "data": [
+          {
+            "page": 1,
+            "start": 0,
+            "limit": 30,
+            "filter": [
+              {
+                "property": "zasticenoPodrucjeId",
+                "value": "<bioportal_area_id as integer>"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "verification": "All eight originals were visually inspected against the printed headings, Gazette date and commencement article. The hash and byte length refer to the Ministry attachment as supplied. A null printed_item means no item number was established.",
+  "records": [
+    {
+      "record_number": "18",
+      "bioportal_document_id": 7007,
+      "bioportal_area_id": 4287,
+      "official_document_label": "18_akt.pdf",
+      "source_url": "https://bioportal.hr/gis/file/data/101118151727_18_akt.pdf",
+      "cache_path": "18-plitvice.pdf",
+      "bytes": 132307,
+      "sha256": "2127f3bdc553f0d2d2e06092c24dc27ed9c6b12390fda6530fd1ad234aa01bf7",
+      "key": "hr-nn-1949-29-plitvice",
+      "title": "Zakon o proglašenju Plitvičkih jezera nacionalnim parkom",
+      "source_kind": "Government register copy of the printed Narodne novine",
+      "pdf_pages": 1,
+      "published": "1949-04-09",
+      "printed_item": 103,
+      "commencement_article": "4",
+      "original_commencement": "1949-04-09"
+    },
+    {
+      "record_number": "19",
+      "bioportal_document_id": 7013,
+      "bioportal_area_id": 4349,
+      "official_document_label": "19_akt.pdf",
+      "source_url": "https://bioportal.hr/gis/file/data/101118160320_19_akt.pdf",
+      "cache_path": "19-paklenica.pdf",
+      "bytes": 139179,
+      "sha256": "8a878819d14fd23b2c087f6fa87ba1d2dd51bd53e1dd122f5c37edd98bd75474",
+      "key": "hr-nn-1949-84-paklenica",
+      "title": "Zakon o proglašenju šume Paklenica nacionalnim parkom",
+      "source_kind": "Government register copy of the printed Narodne novine",
+      "pdf_pages": 1,
+      "published": "1949-10-22",
+      "printed_item": null,
+      "commencement_article": "4",
+      "original_commencement": "1949-10-22"
+    },
+    {
+      "record_number": "32",
+      "bioportal_document_id": 7022,
+      "bioportal_area_id": 4395,
+      "official_document_label": "32_akt.pdf",
+      "source_url": "https://bioportal.hr/gis/file/data/101119103313_32_akt.pdf",
+      "cache_path": "32-risnjak.pdf",
+      "bytes": 157917,
+      "sha256": "6c4663814be49ecb9ad5d6ac4915c911f81631d1250e3aef7120113a02997a82",
+      "key": "hr-nn-1953-43-risnjak",
+      "title": "Zakon o proglašenju šume Risnjak nacionalnim parkom",
+      "source_kind": "Government register copy of the printed Narodne novine",
+      "pdf_pages": 1,
+      "published": "1953-09-26",
+      "printed_item": 105,
+      "commencement_article": "3",
+      "original_commencement": "1953-09-26"
+    },
+    {
+      "record_number": "49",
+      "bioportal_document_id": 7233,
+      "bioportal_area_id": 4406,
+      "official_document_label": "49_akt.pdf",
+      "source_url": "https://bioportal.hr/gis/file/data/110209183451_49_akt.pdf",
+      "cache_path": "49-mljet.pdf",
+      "bytes": 222958,
+      "sha256": "82858c189bb751d1dadcdc620acb151f575573a7165cc6315aa9235080c839ae",
+      "key": "hr-nn-1960-49-mljet",
+      "title": "Zakon o proglašenju zapadnog dijela otoka Mljeta nacionalnim parkom",
+      "source_kind": "Government register copy of the printed Narodne novine",
+      "pdf_pages": 2,
+      "published": "1960-12-07",
+      "printed_item": 184,
+      "commencement_article": "3",
+      "original_commencement": "1960-12-15"
+    },
+    {
+      "record_number": "16",
+      "bioportal_document_id": 7151,
+      "bioportal_area_id": 4745,
+      "official_document_label": "16_zakon.pdf",
+      "source_url": "https://bioportal.hr/gis/file/data/101220125704_16_zakon.pdf",
+      "cache_path": "16-dundo.pdf",
+      "bytes": 333847,
+      "sha256": "d8eca14a9c5603db8bc5ade62e3935e6108589821a433f70d7be97ce5f4eb333",
+      "key": "hr-nn-1963-7-dundo",
+      "title": "Zakon o proglašenju šume »Dundo« na Rabu upravljanim prirodnim rezervatom",
+      "source_kind": "Government register copy of the printed Narodne novine",
+      "pdf_pages": 3,
+      "published": "1963-02-21",
+      "printed_item": null,
+      "commencement_article": "9",
+      "original_commencement": "1963-03-01",
+      "scan_note": "The file includes a transcription and a scan of the printed Gazette."
+    },
+    {
+      "record_number": "3",
+      "bioportal_document_id": 7997,
+      "bioportal_area_id": 4429,
+      "official_document_label": "3_akt_izmjena 1.pdf",
+      "source_url": "https://bioportal.hr/gis/file/data/130904090533_3_akt_izmjena%201.pdf",
+      "cache_path": "3-lokrum-first.pdf",
+      "bytes": 108160,
+      "sha256": "bd79a1cc80d376741e2258c6514262b8a8bfd5f29097f245a496773de01ba047",
+      "key": "hr-nn-1963-14-lokrum",
+      "title": "Zakon o proglašenju otoka Lokruma upravljanim prirodnim rezervatom",
+      "source_kind": "Government register copy of the printed Narodne novine",
+      "pdf_pages": 1,
+      "published": "1963-04-06",
+      "printed_item": 64,
+      "commencement_article": "7",
+      "original_commencement": "1963-04-14"
+    },
+    {
+      "record_number": "190",
+      "bioportal_document_id": 7452,
+      "bioportal_area_id": 4424,
+      "official_document_label": "190_akt.pdf",
+      "source_url": "https://bioportal.hr/gis/file/data/110726125533_190_akt.pdf",
+      "cache_path": "190-kopacki.pdf",
+      "bytes": 753397,
+      "sha256": "ec0e3616d6842b4ad1ae4cf4e755e282a213241dddd9fc6ef589dc867f01a11c",
+      "key": "hr-nn-1967-45-kopacki-rit",
+      "title": "Zakon o proglašenju poplavnog područja Kopački rit upravljanim prirodnim rezervatom",
+      "source_kind": "Government register copy of the printed Narodne novine",
+      "pdf_pages": 1,
+      "published": "1967-10-30",
+      "printed_item": 269,
+      "commencement_article": "3",
+      "original_commencement": "1967-11-07"
+    },
+    {
+      "record_number": "212",
+      "bioportal_document_id": 7494,
+      "bioportal_area_id": 4460,
+      "official_document_label": "212_akt.pdf",
+      "source_url": "https://bioportal.hr/gis/file/data/110831152808_212_akt.pdf",
+      "cache_path": "212-kukovi.pdf",
+      "bytes": 1414835,
+      "sha256": "fbd4a8df6e37e3e662b65f4d9c14bfab86658dd6d5f765c80bc6d0fefb81e147",
+      "key": "hr-nn-1969-4-hajducki-rozanski",
+      "title": "Zakon o proglašenju Hajdučkih i Rožanskih kukova strogim prirodnim rezervatom",
+      "source_kind": "Government register copy of the printed Narodne novine",
+      "pdf_pages": 2,
+      "published": "1969-02-03",
+      "printed_item": 26,
+      "commencement_article": "3",
+      "original_commencement": "1969-02-11"
+    }
+  ],
+  "supplementary_scans": [
+    {
+      "record_number": "190",
+      "bioportal_document_id": 7458,
+      "bioportal_area_id": 4424,
+      "official_document_label": "190_zakon 1976.pdf",
+      "source_url": "https://bioportal.hr/gis/file/data/110726125633_190_zakon%201976.pdf",
+      "cache_path": "190-1976.pdf",
+      "bytes": 1046666,
+      "sha256": "f89e2cbb05043c80ed90c033a901b8be992f24c413d1e44af8eb2e1be81dbb81",
+      "source_kind": "Government register scan of the printed Gazette",
+      "paper_locator": "NN 54/1976, article 90",
+      "evidence": "Names Dundo and Lokrum as special forest-vegetation reserves, the narrower Kopački rit as a special zoological reserve and the wider Kopački rit as a nature park."
+    }
+  ],
+  "separate_archival_photo": {
+    "source_url": "https://www.matica.hr/media/uploads/hr/2017-2/hr19b.jpg",
+    "source_kind": "Photograph of State Archives file HR-HDA-278, 779/49, box 1, reproduced by Matica hrvatska",
+    "context": "https://www.matica.hr/hr/519/hrvatski-drzavni-arhiv-27024/",
+    "bytes": 218081,
+    "sha256": "ad40b68eaa2ec473883a23d2ebd82b0cdf85356e41051f5f5a4cff43e365dc5b",
+    "cache_path": null,
+    "redistribution": "Only the source reference and hash are supplied. The archive publishes separate conditions for reproductions and third-party use.",
+    "archive_reproduction_conditions": "https://www.arhiv.hr/Istra%C5%BEite-gradivo/Rad-u-%C4%8Ditaonicama-HDA/Izrada-preslika",
+    "archive_photography_conditions": "https://www.arhiv.hr/Portals/0/Dokumenti/%C4%8Citaonica/Zahtjev%20za%20fotografiranje%20dokumenta%20vlastitom%20kamerom.pdf"
+  }
+}

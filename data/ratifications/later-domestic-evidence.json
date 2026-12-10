@@ -1,0 +1,531 @@
+{
+  "as_of": "2026-12-10",
+  "scope": {
+    "ordinary_annual_titles": 98419,
+    "international_annual_titles": 3620,
+    "international_html_bodies": 1348,
+    "later_ordinary_html_bodies": 2242
+  },
+  "method": "Full normalized domestic-title search in annual titles and the specified archived HTML bodies. Includes inflected Zakon and accent folding. Treaty title leads use exact full title after an entry/termination notice prefix. No inference from absence, treaty status, or a historical application to current domestic status.",
+  "limitations": "Body coverage is limited to archived editions with a recognizable HTML body. Ordinary titles give issue/year only. Abbreviations, OCR errors and statutory changes by general language may escape the search. Targeted government sources supplement the full-title screen.",
+  "publications": [
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2001/15/138",
+      "title": "Zakon o provedbi Sporazuma o stabilizaciji i pridruživanju između Republike Hrvatske i Europskih zajednica i njihovih država članica i Privremenog sporazuma o trgovinskim i s njima povezanim pitanjima između Republike Hrvatske i Europske zajednice",
+      "gazette_publication_date": "2001-12-28",
+      "domestic_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2003_04_8_47.html",
+          "date": "2003-04-25",
+          "field": "international_html_body",
+          "sha256": "0b10f326274214b1068e4f9deb8fb27121b35d8016b7beb1f3cad4a2f4db86e5",
+          "normalized_offset": 9039
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2005_12_12_131.html",
+          "date": "2005-12-29",
+          "field": "international_html_body",
+          "sha256": "41ef08b90ea9f1e83b63789ab3cce781e3874307dbac2e15b3f5f55ec2eff502",
+          "normalized_offset": 3405
+        }
+      ],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2022/2/6",
+      "title": "Zakon o potvrđivanju Protokola uz Sjevernoatlantski Ugovor o pristupanju Republike Finske",
+      "gazette_publication_date": "2022-07-29",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2023_04_5_22.html",
+          "date": "2023-04-26",
+          "notice_title": "Objava podatka o stupanju na snagu Protokola uz Sjevernoatlantski ugovor o pristupanju Republike Finske"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2022/2/7",
+      "title": "Zakon o potvrđivanju Protokola uz Sjevernoatlantski ugovor o pristupanju Kraljevine Švedske",
+      "gazette_publication_date": "2022-07-29",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2024_03_2_18.html",
+          "date": "2024-03-27",
+          "notice_title": "Objava o stupanju na snagu Protokola uz Sjevernoatlantski ugovor o pristupanju Kraljevine Švedske"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/1/1",
+      "title": "Zakon o potvrđivanju Sporazuma između Vlade Republike Hrvatske i Vlade Republike Bugarske o suradnji u slučaju katastrofa",
+      "gazette_publication_date": "2023-01-30",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2023_02_3_14.html",
+          "date": "2023-02-28",
+          "notice_title": "Objava o stupanju na snagu Sporazuma između Vlade Republike Hrvatske i Vlade Republike Bugarske o suradnji u slučaju katastrofa"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/2/9",
+      "title": "Zakon o potvrđivanju Ugovora o osnivanju Europskog stabilizacijskog mehanizma između Kraljevine Belgije, Savezne Republike Njemačke, Republike Estonije, Irske, Helenske Republike, Kraljevine Španjolske, Francuske Republike, Talijanske Republike, Republike Cipra, Velikog Vojvodstva Luksemburga, Malte, Kraljevine Nizozemske, Republike Austrije, Portugalske Republike, Republike Slovenije, Slovačke Republike i Republike Finske",
+      "gazette_publication_date": "2023-02-15",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [
+        {
+          "kind": "ministry_names_statutory_authority",
+          "date": null,
+          "source": "https://mfin.gov.hr/istaknute-teme/medjunarodne-financijske-institucije/110?big=0",
+          "locator": "Finance Ministry, Međunarodne financijske institucije",
+          "finding": "The Finance Ministry cites the domestic law and NN-MU 2/2023 among the authorities for its competence. The page carries no publication date.",
+          "file": "later-evidence/esm-ministry.html",
+          "sha256": "8a63c5bc8abf2f1da67334c3bffe33759a2dcea4d68bc46e1ee49b4265460adf"
+        }
+      ],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/2/10",
+      "title": "Zakon o potvrđivanju Sporazuma o izmjeni Ugovora o osnivanju Europskog stabilizacijskog mehanizma između Kraljevine Belgije, Savezne Republike Njemačke, Republike Estonije, Irske, Helenske Republike, Kraljevine Španjolske, Francuske Republike, Talijanske Republike, Republike Cipra, Republike Latvije, Republike Litve, Velikog Vojvodstva Luksemburga, Republike Malte, Kraljevine Nizozemske, Republike Austrije, Portugalske Republike, Republike Slovenije, Slovačke Republike i Republike Finske",
+      "gazette_publication_date": "2023-02-15",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/2/11",
+      "title": "Zakon o potvrđivanju Ugovora o načelima koja uređuju aktivnosti država u istraživanju i iskorištavanju svemira, uključujući Mjesec i druga nebeska tijela",
+      "gazette_publication_date": "2023-02-15",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/5/18",
+      "title": "Zakon o potvrđivanju Sporazuma između Vlade Republike Hrvatske i Vlade Države Izraela o suradnji u području javne sigurnosti",
+      "gazette_publication_date": "2023-04-26",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2023_06_7_33.html",
+          "date": "2023-06-21",
+          "notice_title": "Objava podatka o stupanju na snagu Sporazuma između Vlade Republike Hrvatske i Vlade Države Izraela o suradnji u području javne sigurnosti"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/6/23",
+      "title": "Zakon o potvrđivanju Okvirnog sporazuma između Vlade Republike Hrvatske i Švicarskog saveznog vijeća o provedbi drugog Švicarskog doprinosa odabranim državama članicama Europske unije za smanjenje ekonomskih i socijalnih nejednakosti unutar Europske unije",
+      "gazette_publication_date": "2023-05-17",
+      "domestic_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2023_06_7_35.html",
+          "date": "2023-06-21",
+          "field": "international_annual_title",
+          "normalized_offset": 30
+        }
+      ],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2023_06_7_32.html",
+          "date": "2023-06-21",
+          "notice_title": "Objava podatka o stupanju na snagu Okvirnog sporazuma između Vlade Republike Hrvatske i Švicarskog saveznog vijeća o provedbi drugog Švicarskog doprinosa odabranim državama članicama Europske unije za smanjenje ekonomskih i socijalnih nejednakosti unutar Europske unije"
+        }
+      ],
+      "later_domestic_witnesses": [
+        {
+          "kind": "promulgation_correction",
+          "date": "2023-06-21",
+          "source": "https://narodne-novine.nn.hr/eli/medunarodni/2023/7/35/pdf",
+          "locator": "NN-MU 7/2023, printed p. 20, item 35",
+          "finding": "The editor corrects Parliament's date of adoption to 5 May 2023 in the promulgation decision.",
+          "file": "register-evidence/swiss-correction.pdf",
+          "sha256": "8b64f785cfd68f8a5821aad9a5c16aaa66241d52f9ecf724d5a21bf429483dc9"
+        },
+        {
+          "kind": "budget_execution_identifies_domestic_law",
+          "date": null,
+          "source": "https://sabor.hr/sites/default/files/uploads/sabor/2026-05-22/084818/4_OBRAZLOZENJE_POSEBNOG_DIJELA_DPRH_2025.pdf",
+          "locator": "2025 budget execution explanatory report published in Parliament's May 2026 dossier, PDF p. 65",
+          "finding": "The explanation describes the second-contribution law as a precondition for allocations and identifies 2024 agreements and 2025 calls. It reports 17 May 2023 as commencement. Article 6 sets an eight-day interval from publication on that date, giving 25 May 2023.",
+          "file": "later-evidence/swiss-budget-2025.pdf",
+          "sha256": "1381fa7573a62fb2bcc0c491442dee9ee295da9d310d989fb60ea0e23d52fe9e"
+        }
+      ],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/6/24",
+      "title": "Zakon o potvrđivanju Ugovora o osnivanju Centra za razvoj financija (CEF)",
+      "gazette_publication_date": "2023-05-17",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/7/27",
+      "title": "Zakon o potvrđivanju Sporazuma o partnerstvu i suradnji između Europske unije i njezinih država članica, s jedne strane, i Republike Singapura, s druge strane",
+      "gazette_publication_date": "2023-06-21",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/8/36",
+      "title": "Zakon o potvrđivanju Sporazuma o europskoj državi sudionici između Republike Hrvatske i Europske svemirske agencije",
+      "gazette_publication_date": "2023-08-04",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2023_10_9_47.html",
+          "date": "2023-10-23",
+          "notice_title": "Objava o stupanju na snagu Sporazuma o europskoj državi sudionici između Republike Hrvatske i Europske svemirske agencije"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/9/40",
+      "title": "Zakon o potvrđivanju Sporazuma između Vlade Republike Hrvatske i Vlade Mađarske o izmjenama i dopunama Sporazuma između Vlade Republike Hrvatske i Vlade Republike Mađarske o suradnji u borbi protiv prekograničnog kriminala",
+      "gazette_publication_date": "2023-10-23",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2023_11_11_54.html",
+          "date": "2023-11-29",
+          "notice_title": "Objava podatka o stupanju na snagu Sporazuma između Vlade Republike Hrvatske i Vlade Mađarske o izmjenama i dopunama Sporazuma između Vlade Republike Hrvatske i Vlade Republike Mađarske o suradnji u borbi protiv prekograničnog kriminala"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/9/42",
+      "title": "Zakon o potvrđivanju Konvencije između Republike Hrvatske i Kneževine Andore o uklanjanju dvostrukog oporezivanja porezima na dohodak i na imovinu te sprječavanju porezne utaje i izbjegavanja plaćanja poreza",
+      "gazette_publication_date": "2023-10-23",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2023_11_11_51.html",
+          "date": "2023-11-29",
+          "notice_title": "Objava podatka o stupanju na snagu Konvencije između Republike Hrvatske i Kneževine Andore o uklanjanju dvostrukog oporezivanja porezima na dohodak i na imovinu te sprječavanju porezne utaje i izbjegavanja plaćanja poreza"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/9/43",
+      "title": "Zakon o potvrđivanju Ugovora o zajmu između Republike Hrvatske i Međunarodne banke za obnovu i razvoj za projekt »Digitalne, inovativne i zelene tehnologije«",
+      "gazette_publication_date": "2023-10-23",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/12/56",
+      "title": "Zakon o potvrđivanju Konvencije između Vlade Republike Hrvatske i Vlade Arapske Republike Egipta o uklanjanju dvostrukog oporezivanja porezima na dohodak i na imovinu te sprječavanju porezne utaje i izbjegavanja plaćanja poreza",
+      "gazette_publication_date": "2023-12-20",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2024_03_2_15.html",
+          "date": "2024-03-27",
+          "notice_title": "Objava o stupanju na snagu Konvencije između Vlade Republike Hrvatske i Vlade Arapske Republike Egipta o uklanjanju dvostrukog oporezivanja porezima na dohodak i na imovinu te sprječavanju porezne utaje i izbjegavanja plaćanja poreza"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": [
+        {
+          "effect": "express_repeal",
+          "affected_eli": "https://narodne-novine.nn.hr/eli/medunarodni/2006/3/32",
+          "source_article": 5,
+          "effective_date": "2023-12-28"
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2023/12/57",
+      "title": "Zakon o potvrđivanju Ugovora između Republike Hrvatske i Republike Cipra o uklanjanju dvostrukog oporezivanja porezima na dohodak i na imovinu te sprječavanju porezne utaje i izbjegavanja plaćanja poreza",
+      "gazette_publication_date": "2023-12-20",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2024_02_1_5.html",
+          "date": "2024-02-28",
+          "notice_title": "Objava o stupanju na snagu Ugovora između Republike Hrvatske i Republike Cipra o uklanjanju dvostrukog oporezivanja porezima na dohodak i na imovinu te sprječavanju porezne utaje i izbjegavanja plaćanja poreza"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2024/6/38",
+      "title": "Zakon o izmjeni Zakona o potvrđivanju Konvencije za zaštitu ljudskih prava i temeljnih sloboda i Protokola br. 1., 4., 6., 7. i 11. uz Konvenciju za zaštitu ljudskih prava i temeljnih sloboda",
+      "gazette_publication_date": "2024-10-30",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": [
+        {
+          "effect": "amendment",
+          "affected_eli": "https://narodne-novine.nn.hr/eli/medunarodni/1997/18/120",
+          "source_article": 1
+        }
+      ]
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2024/7/43",
+      "title": "Zakon o potvrđivanju Ugovora o zajmu između Republike Hrvatske i Međunarodne banke za obnovu i razvoj za Projekt integriranih usluga zemljišne administracije i pravosuđa",
+      "gazette_publication_date": "2024-11-29",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [
+        {
+          "kind": "procurement_notice_invokes_domestic_statute",
+          "date": "2026-11-16",
+          "source": "https://narodne-novine.nn.hr/eli/oglasni/2026/134/pdf",
+          "locator": "NN advertising issue 134/2026, printed p. 2, reference 514-04-04-01-02/04-26-32",
+          "finding": "The project implementation unit invokes the ratification law by name, loan 9645-HR and NN-MU 7/2024 when announcing the Ministry's digitisation contract award. The date is the notice's reference date.",
+          "file": "later-evidence/land-administration-award.pdf",
+          "sha256": "a83001520366213b5776d9d2b29f8441dd242d8df99e0e4cf67472e509810422"
+        }
+      ],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2024/7/44",
+      "title": "Zakon o potvrđivanju Sporazuma o suradnji između Europske unije i njezinih država članica, s jedne strane, i Švicarske Konfederacije, s druge strane o europskim programima satelitske navigacije",
+      "gazette_publication_date": "2024-11-29",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2026_07_5_19.html",
+          "date": "2026-07-31",
+          "notice_title": "Objava podatka o stupanju na snagu Sporazuma o suradnji između Europske unije i njezinih država članica, s jedne strane, i Švicarske Konfederacije, s druge strane o europskim programima satelitske navigacije"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2024/7/45",
+      "title": "Zakon o potvrđivanju Sporazuma između Vlade Republike Hrvatske i Kabineta ministara Ukrajine o suradnji u području protuminskog djelovanja",
+      "gazette_publication_date": "2024-11-29",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2025_12_11_45.html",
+          "date": "2025-12-30",
+          "notice_title": "Objava podatka o stupanju na snagu Sporazuma između Vlade Republike Hrvatske i Kabineta ministara Ukrajine o suradnji u području protuminskog djelovanja"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2024/7/46",
+      "title": "Zakon o potvrđivanju Sporazuma o financiranju ponovne uspostave združenog stalnog postava u Bloku 17 Državnog muzeja Auschwitz-Birkenau",
+      "gazette_publication_date": "2024-11-29",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2025_12_11_46.html",
+          "date": "2025-12-30",
+          "notice_title": "Objava podatka o stupanju na snagu Sporazuma o financiranju ponovne uspostave združenog stalnog postava u Bloku 17 Državnog muzeja Auschwitz-Birkenau"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2025/1/1",
+      "title": "Zakon o potvrđivanju Sporazuma između Republike Hrvatske i Organizacije za gospodarsku suradnju i razvoj o povlasticama, imunitetima i olakšicama odobrenima Organizaciji",
+      "gazette_publication_date": "2025-02-28",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2025/2/8",
+      "title": "Zakon o potvrđivanju Konvencije o osnivanju Europskog sveučilišnog instituta",
+      "gazette_publication_date": "2025-04-07",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2025/2/9",
+      "title": "Zakon o potvrđivanju Protokola iz 1996. uz Konvenciju o sprječavanju onečišćenja mora potapanjem otpada i drugih tvari, 1972., Izmjene i dopune iz 2006. Protokola iz 1996. uz Konvenciju o sprječavanju onečišćenja mora potapanjem otpada i drugih tvari, 1972., Izmjene i dopune iz 2009. Protokola iz 1996. uz Konvenciju o sprječavanju onečišćenja mora potapanjem otpada i drugih tvari, 1972., Izmjene i dopune iz 2013. Protokola iz 1996. uz Konvenciju o sprječavanju onečišćenja mora potapanjem otpada i drugih tvari, 1972., Izmjena i dopuna iz 2022. Protokola iz 1996. uz Konvenciju o sprječavanju onečišćenja mora potapanjem otpada i drugih tvari, 1972.",
+      "gazette_publication_date": "2025-04-07",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2025/3/14",
+      "title": "Zakon o potvrđivanju Ugovora o profesionalnom jamstvu plaćanja između Republike Hrvatske i Europske investicijske banke za Kiepach Go Green proširenje energetske infrastrukture",
+      "gazette_publication_date": "2025-04-14",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2025/3/15",
+      "title": "Zakon o potvrđivanju Ugovora o jamstvu između Republike Hrvatske i Europske banke za obnovu i razvoj za HEP GoGreen Projekt",
+      "gazette_publication_date": "2025-04-14",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2025/3/16",
+      "title": "Zakon o potvrđivanju Ugovora između Republike Hrvatske i Republike Kosova o socijalnoj sigurnosti",
+      "gazette_publication_date": "2025-04-14",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2025/4/18",
+      "title": "Zakon o potvrđivanju Naprednog okvirnog sporazuma između Europske unije i njezinih država članica, s jedne strane, i Republike Čilea, s druge strane",
+      "gazette_publication_date": "2025-05-02",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2025/5/19",
+      "title": "Zakon o potvrđivanju Sporazuma između Vlade Republike Hrvatske i Vlade Republike Kosova o uzajamnom priznavanju i zamjeni vozačkih dozvola",
+      "gazette_publication_date": "2025-05-28",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2025_06_7_28.html",
+          "date": "2025-06-16",
+          "notice_title": "Objava o stupanju na snagu Sporazuma između Vlade Republike Hrvatske i Vlade Republike Kosova o uzajamnom priznavanju i zamjeni vozačkih dozvola"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2025/6/22",
+      "title": "Zakon o potvrđivanju Sporazuma na temelju Konvencije Ujedinjenih naroda o pravu mora o očuvanju i održivom korištenju morske bioraznolikosti na područjima izvan nacionalne jurisdikcije",
+      "gazette_publication_date": "2025-06-06",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2025_10_9_35.html",
+          "date": "2025-10-01",
+          "notice_title": "Objava podatka o stupanju na snagu Sporazuma na temelju Konvencije Ujedinjenih naroda o pravu mora o očuvanju i održivom korištenju morske bioraznolikosti na područjima izvan nacionalne jurisdikcije"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2025/10/38",
+      "title": "Zakon o potvrđivanju Sporazuma između Vlade Republike Hrvatske i Vlade Republike Kosova o suradnji u zaštiti od prirodnih, tehničkih i tehnoloških katastrofa",
+      "gazette_publication_date": "2025-11-26",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2025_12_11_43.html",
+          "date": "2025-12-30",
+          "notice_title": "Objava podatka o stupanju na snagu Sporazuma između Vlade Republike Hrvatske i Vlade Republike Kosova o suradnji u zaštiti od prirodnih, tehničkih i tehnoloških katastrofa"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2025/11/40",
+      "title": "Zakon o potvrđivanju Protokola između Republike Hrvatske i Švicarske Konfederacije kojim se mijenja i dopunjuje Ugovor između Republike Hrvatske i Švicarske Konfederacije o izbjegavanju dvostrukog oporezivanja porezima na dohodak i na imovinu",
+      "gazette_publication_date": "2025-12-30",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2026/1/1",
+      "title": "Zakon o potvrđivanju Pojačanog sprazuma o partnerstvu i suradnji između Europske unije i njezinih država članica, s jedne strane, i Kirgiske Republike, s druge strane",
+      "gazette_publication_date": "2026-02-25",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2026/2/2",
+      "title": "Zakon o potvrđivanju Memoranduma o suglasnosti o provedbi EGP financijskog mehanizma za razdoblje od 2021. do 2028. između Islanda, Kneževine Lihtenštajna, Kraljevine Norveške i Republike Hrvatske",
+      "gazette_publication_date": "2026-03-25",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2026/2/3",
+      "title": "Zakon o potvrđivanju Memoranduma o suglasnosti o provedbi Norveškog financijskog mehanizma za razdoblje od 2021. do 2028. između Kraljevine Norveške i Republike Hrvatske",
+      "gazette_publication_date": "2026-03-25",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2026/5/15",
+      "title": "Zakon o potvrđivanju Izmjena i dopuna Ugovora o energetskoj povelji",
+      "gazette_publication_date": "2026-07-31",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/medunarodni/2026/5/16",
+      "title": "Zakon o potvrđivanju Ugovora između Republike Hrvatske i Organizacije za hranu i poljoprivredu Ujedinjenih naroda o uspostavi Subregionalnog tehničkog ureda Opće komisije za ribarstvo Sredozemlja, za jadransku subregiju, u Republici Hrvatskoj, u Splitu",
+      "gazette_publication_date": "2026-07-31",
+      "domestic_title_hits": [],
+      "treaty_notice_title_hits": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/medunarodni/2026_10_6_26.html",
+          "date": "2026-10-30",
+          "notice_title": "Objava podatka o stupanju na snagu Ugovora između Republike Hrvatske i Organizacije za hranu i poljoprivredu Ujedinjenih naroda o uspostavi Subregionalnog tehničkog ureda Opće komisije za ribarstvo Sredozemlja, za jadransku subregiju, u Republici Hrvatskoj, u Splitu"
+        }
+      ],
+      "later_domestic_witnesses": [],
+      "addresses_earlier_domestic_statute": []
+    }
+  ]
+}
