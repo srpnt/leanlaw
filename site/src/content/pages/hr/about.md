@@ -4,13 +4,11 @@ title: O projektu
 description: Tko stoji iza projekta, kako ga koristiti i kako pomoći.
 ---
 
-<!-- TODO: autori, kontakt, licence -->
-
 **Hrvatski zakoni u Leanu** otvoreni je projekt koji popisuje hrvatsko zakonodavstvo od 1990. i strojno provjerava upućivanja unutar zakona.
 
 ## Autori
 
-TODO — imena, uloge, poveznice.
+🙂
 
 ## Kako pomoći
 
@@ -20,10 +18,7 @@ TODO — imena, uloge, poveznice.
 
 ## Licence
 
-- Podaci: TODO
-- Kod: TODO
-
-Službeni tekstovi propisa nisu predmet autorskog prava. <!-- TODO: potvrditi formulaciju i navesti odredbu -->
+Službeni tekstovi propisa nisu predmet autorskog prava.
 
 ## Odricanje od odgovornosti
 

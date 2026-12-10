@@ -1,7 +1,7 @@
 import type hr from './hr';
 
 const en: typeof hr = {
-  nav: { home: 'Home', data: 'Data', findings: 'Findings', search: 'Search', method: 'How it works', faq: 'FAQ', about: 'About', corrections: 'Corrections', downloads: 'Downloads' },
+  nav: { home: 'Home', data: 'Data', findings: 'Findings', search: 'Search', method: 'How provjera.legal works', faq: 'FAQ', about: 'About', corrections: 'Corrections', downloads: 'Downloads' },
   switchTo: 'Hrvatski',
   skip: 'Skip to content',
   pending: 'Data in preparation',
@@ -68,7 +68,7 @@ const en: typeof hr = {
     likely: 'likely', note: 'A negative finding (“not corrected”) covers only the publications reviewed.',
   },
   search: { title: 'Search', lede: 'Search all records by title. Links go to the official publication.', placeholder: 'e.g. porez na dodanu vrijednost, obvezni odnosi…', all: 'All', showing: (n: string, m: string) => `Showing ${n} of ${m}.`, loading: 'Loading…' },
-  method: { title: 'How it works' },
+  method: { title: 'How provjera.legal works' },
   faq: { title: 'Frequently asked questions', lede: 'Can\'t find an answer? Write to us or open an issue on GitHub.' },
   about: { title: 'About' },
   proven: {

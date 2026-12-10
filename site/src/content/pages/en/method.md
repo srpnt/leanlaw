@@ -1,6 +1,6 @@
 ---
 eyebrow: Methodology
-title: How it works
+title: How provjera.legal works
 description: From the official publication to a Lean check — every step, what it proves and where the limits are.
 ---
 

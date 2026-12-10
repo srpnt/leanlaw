@@ -89,8 +89,9 @@ const textRows = T ? (['date', 'wording', 'deadline'] as const).map((k) => {
   <Section lang={lang} n="08" title={s.proven.title}><ProvenCard lang={lang} /></Section>
 </Base>
 <style>
-  .toc{list-style:none;margin:var(--sp-6) 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:14.5px}
-  .toc a{text-decoration:none;color:var(--ink-2);display:inline-flex;gap:8px;align-items:baseline}
+  .toc{list-style:none;margin:var(--sp-6) 0 0;padding:0;max-width:560px;font-size:15.5px;border-top:1px solid var(--rule)}
+  .toc li{border-bottom:1px solid var(--rule-2)}
+  .toc a{text-decoration:none;color:var(--ink-2);display:grid;grid-template-columns:32px minmax(0,1fr);align-items:baseline;padding:9px 0}
   .toc a:hover{color:var(--ink)}
   .toc span{font:500 11px var(--mono);color:var(--accent)}
   .tt{width:100%;border-collapse:collapse;font-size:14.5px}

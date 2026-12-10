@@ -1,6 +1,6 @@
 ---
 eyebrow: Metodologija
-title: Kako radi
+title: Kako radi provjera.legal
 description: Od službene objave do provjere u Leanu — svaki korak, što dokazuje i gdje su granice.
 ---
 

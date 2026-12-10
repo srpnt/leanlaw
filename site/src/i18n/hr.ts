@@ -1,5 +1,5 @@
 export default {
-  nav: { home: 'Početna', data: 'Podaci', findings: 'Nalazi', search: 'Pretraga', method: 'Kako radi', faq: 'Pitanja', about: 'O projektu', corrections: 'Ispravci', downloads: 'Preuzimanja' },
+  nav: { home: 'Početna', data: 'Podaci', findings: 'Nalazi', search: 'Pretraga', method: 'Kako radi provjera.legal', faq: 'Pitanja', about: 'O projektu', corrections: 'Ispravci', downloads: 'Preuzimanja' },
   switchTo: 'English',
   skip: 'Preskoči na sadržaj',
   pending: 'Podaci u pripremi',
@@ -66,7 +66,7 @@ export default {
     likely: 'vjerojatno', note: 'Negativan nalaz („nije ispravljeno“) odnosi se samo na pregledane objave.',
   },
   search: { title: 'Pretraga', lede: 'Pretražite sve zapise po naslovu. Poveznica vodi na službenu objavu.', placeholder: 'npr. porez na dodanu vrijednost, obvezni odnosi…', all: 'Sve', showing: (n: string, m: string) => `Prikazano ${n} od ${m}.`, loading: 'Učitavanje…' },
-  method: { title: 'Kako radi' },
+  method: { title: 'Kako radi provjera.legal' },
   faq: { title: 'Česta pitanja', lede: 'Ne pronalazite odgovor? Pišite nam ili otvorite pitanje na GitHubu.' },
   about: { title: 'O projektu' },
   proven: {

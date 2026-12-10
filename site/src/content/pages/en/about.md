@@ -4,13 +4,11 @@ title: About
 description: Who is behind the project, how to use it and how to help.
 ---
 
-<!-- TODO: authors, contact, licences -->
-
 **Croatian Law in Lean** is an open project that indexes Croatian legislation since 1990 and machine-checks references within statutes.
 
 ## Authors
 
-TODO — names, roles, links.
+🙂
 
 ## How to help
 
@@ -20,10 +18,7 @@ TODO — names, roles, links.
 
 ## Licences
 
-- Data: TODO
-- Code: TODO
-
-Official texts of legislation are not protected by copyright in Croatia. <!-- TODO: confirm wording and cite the provision -->
+Official texts of legislation are not subject to copyright.
 
 ## Disclaimer
 
