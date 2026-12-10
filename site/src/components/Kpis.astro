@@ -1,0 +1,17 @@
+---
+import { type Lang, fmt } from '../i18n';
+interface Props { items: { n: number | null | undefined; label: string; accent?: boolean }[]; lang: Lang }
+const { items, lang } = Astro.props;
+---
+<dl class="kpis">
+  {items.map((k) => <div class="kpi"><dt class:list={['n tab', { accent: k.accent }]}>{k.n == null ? '—' : fmt(k.n, lang)}</dt><dd>{k.label}</dd></div>)}
+</dl>
+<style>
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);margin:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule)}
+  .kpi{padding:var(--sp-5) var(--sp-5) var(--sp-5) 0}
+  .kpi+.kpi{padding-left:var(--sp-5);border-left:1px solid var(--rule)}
+  .n{font:600 clamp(30px,3.6vw,44px)/1 var(--serif);letter-spacing:-.02em;font-variation-settings:"opsz" 48}
+  .accent{color:var(--accent)}
+  dd{margin:10px 0 0;font-size:13.5px;line-height:1.4;color:var(--ink-2);max-width:26ch}
+  @media (max-width:760px){.kpis{grid-template-columns:1fr 1fr}.kpis .kpi:nth-child(odd){padding-left:0;border-left:0}.kpis .kpi:nth-child(n+3){border-top:1px solid var(--rule)}.kpi{padding:var(--sp-4) var(--sp-3) var(--sp-4) 0}.kpis .kpi:nth-child(even){padding-left:var(--sp-4)}}
+</style>

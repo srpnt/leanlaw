@@ -1,0 +1,49 @@
+---
+/** One markdown file per question: src/content/faq/<lang>/NN-slug.md with frontmatter `q`. */
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { SITE } from '../config';
+import { type Lang, t } from '../i18n';
+const { lang } = Astro.props as { lang: Lang };
+const s = t(lang).faq;
+const all = import.meta.glob<{ frontmatter: { q: string }; Content: any; compiledContent: () => string | Promise<string> }>('../content/faq/*/*.md', { eager: true });
+const items = Object.entries(all).filter(([p]) => p.includes(`/faq/${lang}/`)).sort(([a], [b]) => a.localeCompare(b))
+  .map(([p, m]) => ({ id: p.split('/').pop()!.replace(/^\d+-|\.md$/g, ''), ...m }));
+const answers = await Promise.all(items.map((i) => i.compiledContent()));
+const jsonLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: items.map((i, n) => ({ '@type': 'Question', name: i.frontmatter.q,
+  acceptedAnswer: { '@type': 'Answer', text: answers[n].replace(/<[^>]+>/g, '').trim() } })) };
+---
+<Base lang={lang} page="faq" title={s.title} description={s.lede}>
+  <PageHead eyebrow={`${items.length} ${lang === 'hr' ? 'pitanja' : 'questions'}`} title={s.title}>
+    <p class="lede">{s.lede} <a href={SITE.issues}>GitHub</a></p>
+  </PageHead>
+  <div class="faq">
+    {items.map((i, n) => (
+      <details id={i.id}>
+        <summary><span class="n tab">{String(n + 1).padStart(2, '0')}</span><span class="q">{i.frontmatter.q}</span><span class="pm" aria-hidden="true"></span></summary>
+        <div class="a prose"><i.Content /></div>
+      </details>
+    ))}
+  </div>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <script>
+    const open = () => { const el = location.hash && document.getElementById(location.hash.slice(1)); if (el instanceof HTMLDetailsElement) el.open = true; };
+    addEventListener('hashchange', open); open();
+  </script>
+</Base>
+<style>
+  .faq{max-width:860px;margin-top:var(--sp-6)}
+  details{border-bottom:1px solid var(--rule)}
+  summary{display:grid;grid-template-columns:44px minmax(0,1fr) 20px;gap:var(--sp-3);align-items:baseline;padding:var(--sp-5) 0;cursor:pointer;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  .n{font:500 12px var(--mono);color:var(--accent)}
+  .q{font:600 20px/1.3 var(--serif);font-variation-settings:"opsz" 24}
+  summary:hover .q{text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:.2em}
+  .pm{position:relative;width:14px;height:14px;align-self:center}
+  .pm::before,.pm::after{content:"";position:absolute;left:0;top:6.5px;width:14px;height:1.5px;background:var(--ink-2)}
+  .pm::after{transform:rotate(90deg)}
+  details[open] .pm::after{display:none}
+  .a{padding:0 0 var(--sp-5) 56px}
+  .a :global(p){margin:0 0 .8em}
+  @media (max-width:760px){summary{grid-template-columns:30px minmax(0,1fr) 16px}.q{font-size:18px}.a{padding-left:0}}
+</style>

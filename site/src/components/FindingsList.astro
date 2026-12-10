@@ -1,0 +1,91 @@
+---
+/** Unified findings register: references, dates, wording, deadlines. Filter by family; tier badge; report link. */
+import { type Lang, t } from '../i18n';
+import { SITE } from '../config';
+import { FAMILY, TIER } from '../lib/labels';
+import { type Item, items as allItems } from '../lib/data';
+interface Props { lang: Lang; limit?: number; filters?: boolean; only?: Item['family'] }
+const { lang, limit, filters = true, only } = Astro.props;
+const s = t(lang).findings;
+const order = { reference: 0, deadline: 1, date: 2, wording: 3 } as const;
+let list = allItems(lang).filter((i) => !only || i.family === only)
+  .sort((a, b) => Number(b.confirmed) - Number(a.confirmed) || order[a.family] - order[b.family] || (a.tag.tone === 'open' ? -1 : 1));
+if (limit) list = list.filter((i) => i.confirmed).slice(0, limit);
+const fams = (['reference', 'date', 'wording', 'deadline'] as const).map((f) => ({ f, n: list.filter((i) => i.family === f && i.confirmed).length }));
+const nConfirmed = list.filter((i) => i.confirmed).length;
+const nContext = list.filter((i) => !i.confirmed).length;
+const report = (i: Item) => {
+  const title = `Finding: ${i.id} — ${i.law}`.slice(0, 120);
+  const body = `**Publication / Objava:** ${i.eli}\n**Row / Redak:** ${i.id}\n**Words / Tekst:** ${i.refs.join(' → ')}\n\n- [ ] A real error in the law / Stvarna pogreška\n- [ ] A mistake in this project / Pogreška projekta\n- [ ] Corrected later / Kasnije ispravljeno\n\n**What you checked / Što ste provjerili:**\n`;
+  return `${SITE.issues}/new?labels=finding&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+};
+const mark = (c: string) => c.replace(/[&<>]/g, (x) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[x]!)).replace('⟦', '<mark>').replace('⟧', '</mark>');
+---
+<div class="findings" data-f="all">
+  {filters && (
+    <div class="filters" role="group">
+      <button class="pill" data-set="all" aria-pressed="true">{s.filterAll} · {nConfirmed}</button>
+      {fams.filter((x) => x.n).map((x) => <button class="pill" data-set={x.f} aria-pressed="false">{FAMILY[x.f].short[lang]} · {x.n}</button>)}
+      {nContext > 0 && <button class="pill" data-set="context" aria-pressed="false">{s.filterContext} · {nContext}</button>}
+    </div>
+  )}
+  <div class="card list">
+    {list.map((i) => (
+      <article class="find" data-family={i.family} data-confirmed={String(i.confirmed)} id={i.id}>
+        <div>
+          <a class="law" href={i.eli} target="_blank" rel="noopener">{i.law}</a>
+          <div class="refs">{i.refs.map((r, k) => <>{k > 0 && i.family === 'reference' && ' → '}<span class="ref">{r}</span> </>)}
+            <span class="meta">{i.meta}</span></div>
+        </div>
+        <div class="side">
+          <span class={`tag ${i.tag.tone}`}>{i.tag[lang]}</span>
+          <span class="tier" style={`--c:${TIER[i.tier].color}`} title={lang === 'hr' ? TIER[i.tier].hrLong : TIER[i.tier].enLong}>{TIER[i.tier][lang]}</span>
+        </div>
+        {i.context && <p class="ctx" set:html={mark(i.context)} />}
+        <p class="why">{i.reason}</p>
+        {i.evidence.length > 0 && <div class="ev">{i.evidence.map((e) => <div><a href={e.url} target="_blank" rel="noopener">{e.label}</a>{e.note && ` — ${e.note}`}</div>)}</div>}
+        <a class="report" href={report(i)} target="_blank" rel="noopener">{s.report}</a>
+      </article>
+    ))}
+  </div>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('.findings').forEach((root) => {
+    root.querySelectorAll<HTMLButtonElement>('[data-set]').forEach((b) =>
+      b.addEventListener('click', () => {
+        root.dataset.f = b.dataset.set!;
+        root.querySelectorAll('[data-set]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      }));
+  });
+</script>
+<style>
+  .refs{margin-top:6px}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:var(--sp-4)}
+  .findings .find[data-confirmed=false]{display:none}
+  .findings[data-f=context] .find[data-confirmed=false]{display:grid}
+  .findings[data-f=context] .find[data-confirmed=true]{display:none}
+  .findings[data-f=reference] .find:not([data-family=reference]),
+  .findings[data-f=date] .find:not([data-family=date]),
+  .findings[data-f=wording] .find:not([data-family=wording]),
+  .findings[data-f=deadline] .find:not([data-family=deadline]){display:none}
+  .list{padding:0 var(--sp-5)}
+  .find{border-top:1px solid var(--rule-2);padding:var(--sp-5) 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px var(--sp-5)}
+  .list .find:first-child{border-top:0}
+  .law{font:600 18px/1.3 var(--serif);color:var(--ink);text-decoration:none;font-variation-settings:"opsz" 20}
+  .law:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+  .ref{overflow-wrap:anywhere;font-family:var(--mono);font-size:13px;background:var(--paper-2);padding:2px 6px;border-radius:2px}
+  .meta{color:var(--mute);font-size:13.5px}
+  .side{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+  .tier{font:500 11px/1 var(--sans);color:var(--ink-2);display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+  .tier::before{content:"";width:9px;height:9px;border:1.5px solid var(--c);border-radius:2px}
+  .ctx{grid-column:1/-1;overflow-wrap:anywhere;margin:2px 0 0;font:15px/1.55 var(--serif);color:var(--ink);max-width:var(--measure)}
+  .ctx :global(mark){background:#f6dfe3;color:inherit;padding:0 2px;border-radius:2px}
+  .why{overflow-wrap:anywhere;color:var(--ink-2);font-size:14.5px;line-height:1.55;grid-column:1/-1;margin:2px 0 0;max-width:var(--measure)}
+  .ev{font-size:13px;grid-column:1/-1;color:var(--mute);border-left:1px solid var(--rule);padding-left:var(--sp-3)}
+  .ev a{color:var(--ink-2)}
+  .report{grid-column:1/-1;font-size:12.5px;color:var(--mute);justify-self:start}
+  .tag{font:600 12px/1.3 var(--sans);height:max-content;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;color:var(--ink-2)}
+  .tag::before{content:"";width:7px;height:7px;border-radius:50%;flex:none}
+  .fixed::before{background:var(--c-green)}.open{color:var(--accent)}.open::before{background:var(--accent)}.gone::before{background:var(--c-grey)}
+  @media (max-width:760px){.list{padding:0 var(--sp-4)}.find{grid-template-columns:minmax(0,1fr)}.side{align-items:flex-start;flex-direction:row;flex-wrap:wrap}.tag{white-space:normal}}
+</style>

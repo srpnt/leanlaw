@@ -1,0 +1,24 @@
+---
+/** A titled block. n = section number ("01"). ready={false} renders the "data in preparation" placeholder. */
+import { type Lang, t } from '../i18n';
+interface Props { id?: string; title: string; lede?: string; lang: Lang; ready?: boolean; n?: string; figure?: string }
+const { id, title, lede, lang, ready = true, n } = Astro.props;
+const s = t(lang);
+---
+<section class="block" id={id}>
+  {title && (
+    <div class="head">
+      {n && <span class="n tab">{n}</span>}
+      <h2>{title}</h2>{lede && <p class="lede">{lede}</p>}
+    </div>
+  )}
+  {ready ? <slot /> : <div class="pending"><strong>{s.pending}</strong><span>{s.pendingNote}</span></div>}
+  {ready && Astro.slots.has('note') && <div class="note"><slot name="note" /></div>}
+</section>
+<style>
+  .head{border-top:1px solid var(--ink);padding-top:var(--sp-4);margin-bottom:var(--sp-4)}
+  .n{display:block;font:500 12px/1 var(--mono);color:var(--accent);margin:0 0 var(--sp-3)}
+  .head .lede{margin-bottom:0}
+  .pending{border:1px dashed var(--rule);border-radius:var(--radius);color:var(--mute);text-align:center;padding:var(--sp-7) var(--sp-5);display:flex;flex-direction:column;gap:4px;background:repeating-linear-gradient(135deg,transparent 0 10px,var(--paper-2) 10px 11px)}
+  .pending strong{color:var(--ink-2)}
+</style>

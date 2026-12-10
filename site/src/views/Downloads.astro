@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { type Lang, t, url } from '../i18n';
+import { repoFile } from '../lib/data';
+const { lang } = Astro.props as { lang: Lang };
+const s = t(lang).downloads;
+const hr = lang === 'hr';
+const site = [
+  ['findings.csv', url('/data/findings.csv'), hr ? 'Svi potvrđeni i pregledani nalazi, jedan redak po nalazu' : 'Every confirmed and reviewed finding, one row each'],
+  ['findings.json', url('/data/findings.json'), hr ? 'Isto, kao JSON' : 'The same, as JSON'],
+  ['search.json', url('/data/search.json'), hr ? 'Svih zapisa popisa s naslovom, godinom, statusom i poveznicom' : 'Every census record with title, year, status and link'],
+];
+const repo = [
+  ['results/counts.json', hr ? 'Svi objavljeni brojevi' : 'Every published number'],
+  ['results/kernel-faults.csv.gz', hr ? 'Svako upućivanje čiji cilj nije u indeksu, s teoremom koji to dokazuje' : 'Every reference whose target is not in the index, with the theorem that proves it'],
+  ['results/text/impossible_date.csv', hr ? 'Nemogući datumi s kontekstom i kontrolnim zbrojem teksta' : 'Impossible dates with context and text checksum'],
+  ['results/text/repeated_word.csv', hr ? 'Ponovljene riječi u zakonima' : 'Repeated words in statutes'],
+  ['results/text/deadline_passed.csv', hr ? 'Rokovi istekli prije objave' : 'Deadlines past at publication'],
+  ['results/text/judgments.tsv', hr ? 'Ocjena i razlog za svaki kandidat' : 'Verdict and reason for every candidate'],
+  ['results/cites-ceased.csv', hr ? 'Važeći zakoni koji citiraju zakone koji više ne važe, s datumima' : 'In-force statutes citing ceased statutes, with dates'],
+  ['data/national/status-at-cutoff.tsv', hr ? 'Status svakog zapisa na dan presjeka' : 'Status of every record at the cutoff'],
+  ['data/national/questions-for-review.tsv', hr ? 'Pitanja za pravni pregled' : 'Questions for legal review'],
+  ['sample/sample-200.csv', hr ? 'Slučajni uzorak za dvostruko čitanje' : 'Random sample for the double reading'],
+];
+---
+<Base lang={lang} page="downloads" title={s.title} description={s.lede}>
+  <PageHead eyebrow="CSV · JSON · TSV" title={s.title} lede={s.lede} />
+  <section class="block"><h2>{s.site}</h2>
+    <div class="card"><table class="dl"><tbody>{site.map(([n, href, d]) => <tr><td><a href={href} download><code>{n}</code></a></td><td>{d}</td></tr>)}</tbody></table></div></section>
+  <section class="block"><h2>{s.repo}</h2>
+    <div class="card"><table class="dl"><tbody>{repo.map(([n, d]) => <tr><td><a href={repoFile(n)}><code>{n}</code></a></td><td>{d}</td></tr>)}</tbody></table></div></section>
+</Base>
+<style>
+  .dl{width:100%;border-collapse:collapse;font-size:14.5px}
+  .dl td{padding:12px 16px 12px 0;border-top:1px solid var(--rule-2);vertical-align:top}
+  .dl tr:first-child td{border-top:0}
+  .dl td:first-child{white-space:nowrap;width:40%}
+  @media (max-width:760px){.dl td{display:block;padding:4px 0}.dl tr{display:block;padding:8px 0;border-top:1px solid var(--rule-2)}.dl td{border:0}}
+</style>
