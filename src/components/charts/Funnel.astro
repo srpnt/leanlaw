@@ -5,24 +5,29 @@ interface Props { steps: { n: number; label: string; level: number; color: strin
 const { steps, lang, note } = Astro.props;
 const max = steps[0].n;
 ---
-<div class="funnel">
+<ol class="funnel">
   {steps.map((s) => (
-    <div class="step">
-      <div class="n" style={s.strong ? 'color:var(--c-red)' : ''}>{fmt(s.n, lang)}</div>
-      <div style={`padding-left:${s.level * 16}px`}>
-        <div class="b" style={`width:${Math.max(Math.sqrt(s.n / max) * 100, 1.5)}%;background:${s.color}`}></div>
+    <li class:list={{ strong: s.strong }} style={`--lv:${s.level}`}>
+      <span class="n tab">{fmt(s.n, lang)}</span>
+      <div class="body">
+        <div class="track"><div class="b" style={`width:${Math.max(Math.sqrt(s.n / max) * 100, 0.8)}%;background:${s.color}`}></div></div>
         <div class="t">{s.label}</div>
       </div>
-    </div>
+    </li>
   ))}
-  <p class="foot">{note}</p>
-</div>
+</ol>
+<p class="foot">{note}</p>
 <style>
-  .funnel{display:flex;flex-direction:column;gap:8px}
-  .step{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:center}
-  .n{font-size:24px;font-weight:700;text-align:right;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-  .b{height:16px;border-radius:3px}
-  .t{font-size:14px;margin-top:3px}
-  .foot{font-size:12.5px;color:var(--mute);margin:6px 0 0}
-  @media (max-width:760px){.step{grid-template-columns:84px minmax(0,1fr)}.n{font-size:19px}}
+  .funnel{list-style:none;margin:0;padding:0}
+  li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:var(--sp-5);align-items:start;padding:10px 0;border-top:1px solid var(--rule-2)}
+  li:first-child{border-top:0}
+  .n{font:600 26px/1 var(--serif);text-align:right;letter-spacing:-.02em;font-variation-settings:"opsz" 32;padding-top:2px}
+  .strong .n{color:var(--accent)}
+  .body{padding-left:calc(var(--lv) * 22px)}
+  .track{height:8px}
+  .b{height:8px;border-radius:1px}
+  .t{font-size:14.5px;line-height:1.4;margin-top:6px;color:var(--ink-2)}
+  .strong .t{color:var(--ink);font-weight:600}
+  .foot{font-size:12.5px;color:var(--mute);margin:var(--sp-3) 0 0}
+  @media (max-width:760px){li{grid-template-columns:76px minmax(0,1fr);gap:var(--sp-3)}.n{font-size:20px}.body{padding-left:calc(var(--lv) * 10px)}}
 </style>

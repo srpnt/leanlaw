@@ -1,4 +1,5 @@
 ---
+eyebrow: Metodologija
 title: Kako radi
 description: Od službene objave do provjere u Leanu — svaki korak, što dokazuje i gdje su granice.
 ---
@@ -10,7 +11,7 @@ Projekt ima jednostavan cilj: za svaki zakon objavljen u Narodnim novinama od 19
 ## 1. Izvori
 
 - **Narodne novine** — godišnja kazala službenog dijela, međunarodni ugovori i izvorni HTML ili PDF svake objave.
-- **Središnji katalog službenih dokumenata RH** — državni zapis o statusu propisa (važeći, prestao važiti) i vezama „Izmjene/dopune".
+- **Središnji katalog službenih dokumenata RH** — državni zapis o statusu propisa (važeći, prestao važiti) i vezama „Izmjene/dopune“.
 - **Povijesni izvori** — službeni listovi bivše države za zakone preuzete 1991.
 
 Svaka preuzeta datoteka pohranjena je sa SHA-256 sažetkom, pa se može dokazati da je provjera rađena nad točno tim bajtovima.
@@ -25,15 +26,15 @@ Za svaki zapis bilježi se dokaz o statusu na dan presjeka: oznaka iz kataloga, 
 
 ## 4. Indeks članaka i stavaka
 
-Iz izvorne objave izvlači se popis članaka i izričito označenih stavaka — „(1)", „(2)" i tako dalje. Stariji zakoni često nemaju brojeve stavaka, pa se njihovi stavci ne mogu automatski prebrojati.
+Iz izvorne objave izvlači se popis članaka i izričito označenih stavaka — „(1)“, „(2)“ i tako dalje. Stariji zakoni često nemaju brojeve stavaka, pa se njihovi stavci ne mogu automatski prebrojati.
 
 ## 5. Prepoznavanje upućivanja
 
-Pravila prepoznaju izraze poput „iz stavka 2. ovoga članka" ili „članka 14. ovoga Zakona". Jednoznačna upućivanja idu na provjeru. Rasponi, upute na druge propise i izrazi nejasnog odredišta **odgađaju se**, a ne nagađaju.
+Pravila prepoznaju izraze poput „iz stavka 2. ovoga članka“ ili „članka 14. ovoga Zakona“. Jednoznačna upućivanja idu na provjeru. Rasponi, upute na druge propise i izrazi nejasnog odredišta **odgađaju se**, a ne nagađaju.
 
 ## 6. Provjera u Leanu
 
-[Lean](https://lean-lang.org) je dokazni sustav: program koji provjerava matematičke dokaze. Ovdje dobiva indeks članaka i stavaka te popis upućivanja i za svako upućivanje provjerava postoji li cilj. Lean je strog: provjera prolazi samo ako je svaka tvrdnja točna, bez iznimki i bez „otprilike".
+[Lean](https://lean-lang.org) je dokazni sustav: program koji provjerava matematičke dokaze. Ovdje dobiva indeks članaka i stavaka te popis upućivanja i za svako upućivanje provjerava postoji li cilj. Lean je strog: provjera prolazi samo ako je svaka tvrdnja točna, bez iznimki i bez „otprilike“.
 
 ## 7. Ručni pregled
 
@@ -47,5 +48,5 @@ Lean provjerava ono što dobije. **Ne provjerava** je li indeks točno izvučen 
 
 <!-- TODO: uskladiti s planom autora -->
 - **Provjerena ekstrakcija:** indeks članaka i stavaka izveden ili provjeren u Leanu izravno iz izvorne objave.
-- **Verzije kroz vrijeme:** strojno provjerljiv odgovor na pitanje „koji je tekst vrijedio na dan D".
+- **Verzije kroz vrijeme:** strojno provjerljiv odgovor na pitanje „koji je tekst vrijedio na dan D“.
 - **Sadržaj odabranih zakona:** formalni zapis pravila (rokovi, uvjeti) za uži skup propisa.

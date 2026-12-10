@@ -18,7 +18,7 @@ export default {
     whyTitle: 'Zašto ovo postoji',
     why: [
       ['Zakoni se stalno mijenjaju', 'Većina objava u Narodnim novinama nisu novi zakoni nego izmjene postojećih. Pratiti što vrijedi na određeni dan teško je i pravnicima.'],
-      ['Upute moraju pogađati cilj', '„U skladu sa stavkom 3. članka 15." vrijedi samo ako taj stavak postoji. Projekt to provjerava za desetke tisuća upućivanja.'],
+      ['Upute moraju pogađati cilj', '„U skladu sa stavkom 3. članka 15.“ vrijedi samo ako taj stavak postoji. Projekt to provjerava za desetke tisuća upućivanja.'],
       ['Svaka tvrdnja ima izvor', 'Nalazi su povezani sa službenom objavom, a provjeru može ponoviti bilo tko — računalo ne traži povjerenje.'],
     ],
     highlights: 'Izdvojeno',
@@ -31,10 +31,10 @@ export default {
     kindNote: 'Vrsta objave procijenjena je iz naslova i oznake u katalogu.',
     status: 'Što danas vrijedi?', statusLede: 'Status svakog zapisa na dan presjeka, s dokazom iz Središnjeg kataloga ili samog teksta.',
     statusNote: 'Pravna ocjena statusa dokumentirana je i potkrijepljena izvorom, ali nije Lean dokaz. Grupe su pojednostavljenje za prikaz.',
-    amended: 'Najčešće mijenjani važeći zakoni', amendedLede: 'Broj veza „Izmjene/dopune" u Središnjem katalogu za zakone s aktivnog popisa.',
+    amended: 'Najčešće mijenjani važeći zakoni', amendedLede: 'Broj veza „Izmjene/dopune“ u Središnjem katalogu za zakone s aktivnog popisa.',
     amendedNote: 'Broj veza u katalogu nije nužno jednak broju zakona o izmjenama.',
     refs: 'Upućuje li zakon na nešto što postoji?',
-    refsLede: 'Zakoni često upućuju sami na sebe: „u skladu sa stavkom 2. članka 14. ovoga Zakona". Projekt pronalazi takve izraze i provjerava postoji li taj članak i stavak u istom izdanju.',
+    refsLede: 'Zakoni često upućuju sami na sebe: „u skladu sa stavkom 2. članka 14. ovoga Zakona“. Projekt pronalazi takve izraze i provjerava postoji li taj članak i stavak u istom izdanju.',
     funnel: {
       found: 'izraza nalik upućivanju pronađeno', deferred: 'odgođeno: rasponi, upute na druge propise, nejasno odredište',
       checked: 'jednoznačnih upućivanja provjereno u Leanu', present: 'cilj postoji', flagged: 'cilj nije u indeksu',
@@ -47,7 +47,7 @@ export default {
   findings: {
     title: 'Nalazi', lede: 'Svako mjesto koje je ručno pregledano, s poveznicom na službenu objavu i kasnije izmjene.',
     filterMissing: 'Nepostojeći stavak', filterAll: 'Svi pregledani',
-    likely: 'vjerojatno', note: 'Negativan nalaz („nije ispravljeno") odnosi se samo na pregledane objave.',
+    likely: 'vjerojatno', note: 'Negativan nalaz („nije ispravljeno“) odnosi se samo na pregledane objave.',
   },
   search: { title: 'Pretraga', lede: 'Pretražite sve zapise po naslovu. Poveznica vodi na službenu objavu.', placeholder: 'npr. porez na dodanu vrijednost, obvezni odnosi…', all: 'Sve', showing: (n: string, m: string) => `Prikazano ${n} od ${m}.`, loading: 'Učitavanje…' },
   method: { title: 'Kako radi' },

@@ -1,4 +1,5 @@
 ---
+eyebrow: Project
 title: About
 description: Who is behind the project, how to use it and how to help.
 ---

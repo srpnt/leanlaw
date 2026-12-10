@@ -20,7 +20,7 @@ const en: typeof hr = {
     whyTitle: 'Why this exists',
     why: [
       ['Law keeps changing', 'Most Gazette publications are not new laws but amendments to existing ones. Knowing what applied on a given day is hard even for lawyers.'],
-      ['References must land', '"In accordance with paragraph 3 of Article 15" only works if that paragraph exists. The project checks this for tens of thousands of references.'],
+      ['References must land', '“In accordance with paragraph 3 of Article 15” only works if that paragraph exists. The project checks this for tens of thousands of references.'],
       ['Every claim has a source', 'Findings link to the official publication, and anyone can re-run the check — the computer does not ask for trust.'],
     ],
     highlights: 'Highlights',
@@ -33,10 +33,10 @@ const en: typeof hr = {
     kindNote: 'Publication type is inferred from the title and catalogue classification.',
     status: 'What is in force today?', statusLede: 'Status of each record at the cutoff, with evidence from the Central Catalogue or the text itself.',
     statusNote: 'The status assessment is documented and sourced, but it is not a Lean proof. Groups are a display simplification.',
-    amended: 'Most-amended statutes in force', amendedLede: 'Number of "Amendments/supplements" links in the Central Catalogue for statutes on its active list.',
+    amended: 'Most-amended statutes in force', amendedLede: 'Number of “Amendments/supplements” links in the Central Catalogue for statutes on its active list.',
     amendedNote: 'The catalogue link count is not necessarily the number of amending acts.',
     refs: 'Does the law point at something that exists?',
-    refsLede: 'Statutes often refer to themselves: "in accordance with paragraph 2 of Article 14 of this Act". The project finds such phrases and checks whether that article and paragraph exist in the same edition.',
+    refsLede: 'Statutes often refer to themselves: “in accordance with paragraph 2 of Article 14 of this Act”. The project finds such phrases and checks whether that article and paragraph exist in the same edition.',
     funnel: {
       found: 'reference-like expressions found', deferred: 'deferred: ranges, references to other laws, unclear target',
       checked: 'unambiguous references checked in Lean', present: 'target exists', flagged: 'target not in the index',
@@ -49,7 +49,7 @@ const en: typeof hr = {
   findings: {
     title: 'Findings', lede: 'Every place reviewed by hand, linked to the official publication and later amendments.',
     filterMissing: 'Missing paragraph', filterAll: 'All reviewed',
-    likely: 'likely', note: 'A negative finding ("not corrected") covers only the publications reviewed.',
+    likely: 'likely', note: 'A negative finding (“not corrected”) covers only the publications reviewed.',
   },
   search: { title: 'Search', lede: 'Search all records by title. Links go to the official publication.', placeholder: 'e.g. porez na dodanu vrijednost, obvezni odnosi…', all: 'All', showing: (n: string, m: string) => `Showing ${n} of ${m}.`, loading: 'Loading…' },
   method: { title: 'How it works' },

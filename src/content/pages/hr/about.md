@@ -1,4 +1,5 @@
 ---
+eyebrow: Projekt
 title: O projektu
 description: Tko stoji iza projekta, kako ga koristiti i kako pomoći.
 ---
