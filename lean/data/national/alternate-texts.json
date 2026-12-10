@@ -1,0 +1,86 @@
+{
+  "coverage": {
+    "html_body_available": 5149,
+    "government_archived_gazette_html": 1,
+    "official_gazette_supplement_html": 1,
+    "full_text_in_other_gazette_record": 1,
+    "official_print_html": 3,
+    "alternate_in_original_archive": 2
+  },
+  "short_or_empty_gazette_bodies": [
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/18/344",
+      "title": "Zakon o privremenoj zabrani raspolaganja dijelom društvenih sredstava društveno-političkih zajednica, samoupravnih interesnih zajednica i samoupravnih fondova društvenih djelatnosti i socijalne sigur",
+      "landing_sha256": "122aa48ea8c06b3abbe68584e94d963c7fb82cb7e10e16123083c8c60444bd84",
+      "status": "government_archived_gazette_html",
+      "source": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/18315/www.nn.hr/clanci/sluzbeno/1990/0344.htm",
+      "cache_file": "1990-18-344-government.html",
+      "sha256": "febeab16898c79c2e98506bec02351d066a293e739ee723b86b50a9aa7a145c2",
+      "locator": "Promulgation and Articles 1–9. Article 1 concerns 1990 revenues."
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/2001",
+      "title": "Zakon o Carinskoj tarifi",
+      "landing_sha256": "2713a6cf816efd501b2a95a112d0458beb68f57a37a49aa46547d416bed2c9ae",
+      "status": "official_gazette_supplement_html",
+      "source": "https://narodne-novine.nn.hr/clanci/sluzbeni/dodatni/360956.htm",
+      "cache_file": "1991-53-2001-annex.html",
+      "sha256": "ff99a4481693ec15797035b8d776b9f6d4c1052b58e24549b1277f7e2f00d296",
+      "locator": "NN 53B/1991. The gazette landing page links to the text, including Articles 1–10 and the customs tariff."
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/91/2291",
+      "title": "NN 91A/93 - Zakon o osnovama deviznog sustava, deviznog poslovanja i prometu zlata",
+      "landing_sha256": "bb56b76a070887d0373aa8c444f8f04975c23d5597956c3f44a38b8a3076cae9",
+      "status": "full_text_in_other_gazette_record",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/118/1771/1",
+      "sha256": "28682bc25b2c2bba6e896dfe3b1cae624ca4d75cde4d6c7056a327f1af9b368e",
+      "locator": "Gazette record for the NN 91A/1993 supplement of 11 October. The earlier landing page directs readers to this special issue."
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/153/3744",
+      "title": "Zakon o vodama",
+      "landing_sha256": "e6e18c82bffd854ffabc9cb132eb5d9736225734671c9e26ec87b5225b417c1d",
+      "status": "official_print_html",
+      "source": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2009_12_153_3744.html",
+      "cache_file": "2009-153-3744.html",
+      "sha256": "6d62d24bb87f25928f9b3a10125a4155c4489295c58654217ebf70a9560d4fa4"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/32/707",
+      "title": "Zakon o postupku izvanredne uprave u trgovačkim društvima od sistemskog značaja za Republiku Hrvatsku",
+      "landing_sha256": "15c5d5a2a28d2614ae0c0350a84085310a4ad26d567536e8c8ec99163d326c53",
+      "status": "alternate_in_original_archive",
+      "format": "print_html",
+      "sha256": "1814bdd50936704b7def315a4810fe71af12328713850b89db0888fdeb0ac5de",
+      "source": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2017_04_32_707.html"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/124/2402",
+      "title": "Zakon o izmjenama i dopunama Zakona o izvršavanju Državnog proračuna Republike Hrvatske za 2020. godinu",
+      "landing_sha256": "bb1fe0955ea78d07e949e6c6d8eadb725852b6ce40177bcc3ea3e7592eedc063",
+      "status": "official_print_html",
+      "source": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2020_11_124_2402.html",
+      "cache_file": "2020-124-2402.html",
+      "sha256": "4234e1bdde80ad708dcd159eea60a03bf00001e937ee0abbd8e702b5c9643fe4"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/41/880",
+      "title": "Ispravak Zakona o izmjenama i dopunama Zakona o obrtu",
+      "landing_sha256": "5408bce062535147828b11a6a6d6fcc4b403f8dd742f979eb946a0725e40a862",
+      "status": "official_print_html",
+      "source": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2020_04_41_880.html",
+      "cache_file": "2020-41-880.html",
+      "sha256": "4399aff02b04dca845872fa76dbf2dfda10e699aa4ceeb3fde9a802bfafc9479"
+    },
+    {
+      "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/77/900",
+      "title": "Zakon o provedbi Uredbe (EU) 2023/1805 o upotrebi obnovljivih i niskougljičnih goriva u pomorskom prometu i izmjeni Direktive 2009/16/EZ",
+      "landing_sha256": "f6b39dfa231216fa124f96eed36ba7ff832f944779aaa2bf0c7cbe77948713ff",
+      "status": "alternate_in_original_archive",
+      "format": "pdf",
+      "sha256": "f98c84d4475bbe471fc609b76ce4247640caf1eb2b75cb52d2470214bddd01d1",
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/77/900/pdf"
+    }
+  ]
+}

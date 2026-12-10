@@ -1,0 +1,77 @@
+{
+  "cutoff": "2026-12-10",
+  "census_records": 7112,
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "files": 89,
+    "theorems": 1025
+  },
+  "kernel": {
+    "theorems": 789,
+    "editions": 848,
+    "citations": 57219,
+    "internal": {
+      "checked": 56840,
+      "present": 55398,
+      "noArticle": 0,
+      "noParagraph": 1442
+    },
+    "cross": {
+      "checked": 379,
+      "present": 351,
+      "noArticle": 3,
+      "noParagraph": 25
+    },
+    "block": 400
+  },
+  "text": {
+    "publications_scanned": 97587,
+    "impossible_date": {
+      "found": 38,
+      "by_cohort": {
+        "other": 38
+      },
+      "judged": {
+        "yes": 37,
+        "no": 1
+      }
+    },
+    "repeated_word": {
+      "found": 43,
+      "judged": {
+        "yes": 29,
+        "no": 10,
+        "uncertain": 4
+      }
+    },
+    "deadline_passed": {
+      "found": 11,
+      "judged": {
+        "uncertain": 3,
+        "yes": 6,
+        "no": 2
+      }
+    }
+  },
+  "cites_ceased": {
+    "rows": 109,
+    "by_kind": {
+      "other": 62,
+      "repeal_clause": 17,
+      "transitional": 30
+    },
+    "dated": 90,
+    "born_broken": 5,
+    "born_broken_other": 4,
+    "citing_statutes": 62,
+    "cited_statutes": 61,
+    "median_years_broken": 8.4,
+    "judged": {
+      "stale_candidate": 3,
+      "repeal_clause": 17,
+      "transitional": 73,
+      "historical_reference": 4,
+      "target_status_conflict": 12
+    }
+  }
+}

@@ -1,0 +1,6097 @@
+[
+ {
+  "id": "2600841",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/11/132",
+  "title": "Zakon o proglašenju parka prirode \"Lonjsko polje\"",
+  "html_sha256": "0a7962b2a52bf1d069b2af4b5cb50bd24d5e96f96b6578eea4f4d2c992268005",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 5,
+  "counts": {}
+ },
+ {
+  "id": "2600864",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/15/267",
+  "title": "Zakon o Spomen-području Jasenovac",
+  "html_sha256": "27ca571ba6d8c01cee627ad7d4448c738872f051707d7d062c74f6089ee79b69",
+  "coverage": "scanned",
+  "article_count": 15,
+  "block_count": 49,
+  "counts": {}
+ },
+ {
+  "id": "2601113",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/53/989",
+  "title": "Zakon o prestanku rada društvenog pravobranioca samoupravljanja",
+  "html_sha256": "2afc1143d4b785c7f5485498c81ce274b29faa276340bd5641ba5ddac5eaa0f4",
+  "coverage": "scanned",
+  "article_count": 7,
+  "block_count": 7,
+  "counts": {
+   "review": 14
+  }
+ },
+ {
+  "id": "2601114",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/53/990",
+  "title": "Zakon o prestanku rada sudova udruženog rada",
+  "html_sha256": "8d30610cde9f4d2f6261c4713e0fe4022ea253707b26e66cf271caaf4350cb0d",
+  "coverage": "scanned",
+  "article_count": 8,
+  "block_count": 15,
+  "counts": {
+   "review": 18,
+   "missing_paragraph": 3
+  }
+ },
+ {
+  "id": "2601128",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/55/1067",
+  "title": "Zakon o grbu, zastavi i himni Republike Hrvatske te zastavi i lenti Predsjednika Republike Hrvatske",
+  "html_sha256": "f3ab600975915e08e779165293d669f06314def1228e1c2436034c15ea9d11f6",
+  "coverage": "scanned",
+  "article_count": 31,
+  "block_count": 68,
+  "counts": {
+   "present": 4,
+   "review": 6,
+   "missing_paragraph": 5
+  }
+ },
+ {
+  "id": "2601141",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/58/1136",
+  "title": "Zakon o financiranju javnih potreba",
+  "html_sha256": "8736f6a2b0239756453da165e20c9b6b67b775a3d4a0e0a673428ff916803834",
+  "coverage": "scanned",
+  "article_count": 93,
+  "block_count": 151,
+  "counts": {
+   "review": 23,
+   "missing_paragraph": 18,
+   "present": 3
+  }
+ },
+ {
+  "id": "2601341",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/27/751",
+  "title": "Zakon o izdavanju obveznica za restrukturiranje gospodarstva u Republici Hrvatskoj",
+  "html_sha256": "5354f443414c5719f717a3e931701b3410a4ce9baa13017d4ce5e8b138a812e1",
+  "coverage": "scanned",
+  "article_count": 8,
+  "block_count": 8,
+  "counts": {
+   "present": 2,
+   "review": 6,
+   "missing_paragraph": 1
+  }
+ },
+ {
+  "id": "2601351",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/27/757",
+  "title": "Zakon o \"Nagradi Vladimir Nazor\"",
+  "html_sha256": "8c79d6f0a49fc5992319912e2ad7bd7e9f7dc48a5286bd5b39637a6015ac0ddf",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 11,
+  "counts": {
+   "present": 1,
+   "review": 3
+  }
+ },
+ {
+  "id": "2601421",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/34/946",
+  "title": "Zakon o Hrvatskoj akademiji znanosti i umjetnosti",
+  "html_sha256": "6fcf3ceb4bb95109306cb8b801cb6d568182bbfdb3cf6076deb870874e3c736d",
+  "coverage": "scanned",
+  "article_count": 32,
+  "block_count": 76,
+  "counts": {
+   "review": 3,
+   "present": 3
+  }
+ },
+ {
+  "id": "2601425",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/34/948",
+  "title": "Zakon o ovlaštenju Vlade Republike Hrvatske za donošenje uredbe o uređivanju određenih pitanja u obavljanju zaštite spomenika kulture, knjižničarske i muzejske djelatnosti",
+  "html_sha256": "f3a416abd6ed38b6ea977bc2b5ada72d23b74529af01835ea82a4820d558846f",
+  "coverage": "scanned",
+  "article_count": 2,
+  "block_count": 3,
+  "counts": {}
+ },
+ {
+  "id": "2601427",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/34/949",
+  "title": "Zakon o pravima bivših političkih zatvorenika",
+  "html_sha256": "cd7bc21f8e781ca5dd4b4b06950a5906e96eb7ecf385113f229880dc1d787d6d",
+  "coverage": "scanned",
+  "article_count": 14,
+  "block_count": 27,
+  "counts": {
+   "present": 10,
+   "missing_paragraph": 8,
+   "review": 1
+  }
+ },
+ {
+  "id": "2601429",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/34/953",
+  "title": "Zakon o preuzimanju saveznih zakona iz oblasti radnih odnosa i zapošljavanja koji se u Republici Hrvatskoj primjenjuju kao republički zakoni",
+  "html_sha256": "366eba6dad103b0cae110f65816a0f1f216f9770a525dd853ea234b1f59ae65f",
+  "coverage": "excluded",
+  "reason": "other_or_imported_instrument"
+ },
+ {
+  "id": "2601549",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1272",
+  "title": "Zakon o hrvatskom državljanstvu",
+  "html_sha256": "d3da3bf41a071b60f90c7af0f0b9bf238c921e920d9a6f28120e51e47d3ffff5",
+  "coverage": "scanned",
+  "article_count": 38,
+  "block_count": 99,
+  "counts": {
+   "review": 20,
+   "missing_paragraph": 9,
+   "present": 1
+  }
+ },
+ {
+  "id": "2601560",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1292",
+  "title": "Zakon o preuzimanju saveznih zakona iz oblasti prosvjete i kulture koji se u Republici Hrvatskoj primjenjuju kao republički zakoni",
+  "html_sha256": "38e7458b0b0c0c0066de91aa33e9863bbf77ed9afecc5a33c3789556cacb46f3",
+  "coverage": "excluded",
+  "reason": "other_or_imported_instrument"
+ },
+ {
+  "id": "2601562",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1289",
+  "title": "Zakon o preuzimanju saveznih zakona iz područja organizacije i poslovanja gospodarskih subjekata koji se u Republici Hrvatskoj primjenjuju kao republički zakoni",
+  "html_sha256": "fd8dcd95b2e46d8a20a848f0c380d1d497c6d1a5ef79723fa9e4fc25382ade2a",
+  "coverage": "excluded",
+  "reason": "other_or_imported_instrument"
+ },
+ {
+  "id": "2601584",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1311",
+  "title": "Zakon o preuzimanju Zakona o standardizaciji koji se u Republici Hrvatskoj primjenjuje kao republički zakon",
+  "html_sha256": "bddd9ce8701cc257cf96640c0205ddf14e3de0d30c3baeed12ad4bd03ecf42ba",
+  "coverage": "excluded",
+  "reason": "other_or_imported_instrument"
+ },
+ {
+  "id": "2601698",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/61/1596",
+  "title": "Zakon o utvrđivanju ratne štete",
+  "html_sha256": "7d5d6ed1c44841836d02b81e2fb25e573128239883d5652d1e2d77a5a1aed1ca",
+  "coverage": "excluded",
+  "reason": "no_signature_after_article_body"
+ },
+ {
+  "id": "2601798",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/73/1884",
+  "title": "Zakon o načinu primjene pravnih propisa donesenih prije 6. travnja 1941. godine",
+  "html_sha256": "364e039715ff9303a76c230ec84ac10bc7dcbb016cdff6b1d729d2bb45d22ee6",
+  "coverage": "scanned",
+  "article_count": 3,
+  "block_count": 3,
+  "counts": {
+   "review": 2
+  }
+ },
+ {
+  "id": "2601970",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/22/488",
+  "title": "Zakon o izboru Predsjednika Republike Hrvatske",
+  "html_sha256": "7f9dcbdd14f47fb75005730f955f126d69d95422135d6bcb922ea6cb98d7ec82",
+  "coverage": "scanned",
+  "article_count": 50,
+  "block_count": 90,
+  "counts": {
+   "review": 6,
+   "missing_paragraph": 7,
+   "present": 4
+  }
+ },
+ {
+  "id": "2602072",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/33/818",
+  "title": "Zakon o zaštiti vojnih i civilnih invalida rata",
+  "html_sha256": "347f3320294560f13d6c182f91b8c5983eacdbf7690d344061fe06c86608ab2a",
+  "coverage": "scanned",
+  "article_count": 110,
+  "block_count": 334,
+  "counts": {
+   "missing_paragraph": 2,
+   "review": 149,
+   "present": 1
+  }
+ },
+ {
+  "id": "2602315",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/69/1820",
+  "title": "Zakon o izdavanju obveznica za prikupljanje sredstava za obnovu Republike Hrvatske",
+  "html_sha256": "5776ff05bc71ec5d999874f9baaf8edc081c2840d7f58e965f0c5daf40a4d819",
+  "coverage": "scanned",
+  "article_count": 18,
+  "block_count": 38,
+  "counts": {
+   "missing_paragraph": 5,
+   "present": 2,
+   "review": 2
+  }
+ },
+ {
+  "id": "2602320",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/69/1821",
+  "title": "Zakon o pretvorbi kapitala društava osiguranja i reosiguranja u Republici Hrvatskoj",
+  "html_sha256": "f7f1422f3222eba6f97a32ffe9c3c125edf6c5f29821c8acf605e58dba65d258",
+  "coverage": "scanned",
+  "article_count": 10,
+  "block_count": 20,
+  "counts": {
+   "review": 5,
+   "present": 2,
+   "missing_paragraph": 3
+  }
+ },
+ {
+  "id": "2602643",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/25/439",
+  "title": "Zakon o prihvaćanju članstva Republike Hrvatske u Europskoj banci za obnovu i razvoj",
+  "html_sha256": "85ecdfd406f3a80b92b3246001e82ab776bd09e04f97beefbc7462c1e86b9294",
+  "coverage": "excluded",
+  "reason": "other_or_imported_instrument"
+ },
+ {
+  "id": "2602663",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/27/470",
+  "title": "Zakon o prestanku Zakona o arondaciji",
+  "html_sha256": "92dfd61f0d63c0adf34ffd34fc9c2e65aebb3784277d368bcb34b8851c738822",
+  "coverage": "excluded",
+  "reason": "other_or_imported_instrument"
+ },
+ {
+  "id": "2602664",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/27/469",
+  "title": "Zakon o računanju vremena",
+  "html_sha256": "4f731e4c514a553a5efe53535e1d257f2e4a7543a6dcd49331745eeddd002b75",
+  "coverage": "scanned",
+  "article_count": 3,
+  "block_count": 3,
+  "counts": {
+   "present": 2,
+   "missing_paragraph": 1
+  }
+ },
+ {
+  "id": "2602906",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/76/1550",
+  "title": "Zakon o političkim strankama",
+  "html_sha256": "7b684a0273bba9a1c603e8368409d8f75966a425e20681c0d9ac97428bb06969",
+  "coverage": "scanned",
+  "article_count": 32,
+  "block_count": 101,
+  "counts": {
+   "review": 18,
+   "missing_paragraph": 11
+  }
+ },
+ {
+  "id": "2602908",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/76/1549",
+  "title": "Zakon o tehničkoj kulturi",
+  "html_sha256": "c2d0ba6ef1acd163832e2d797439ea526cff7aeff6360d1bb78fcd92dd6c1066",
+  "coverage": "scanned",
+  "article_count": 47,
+  "block_count": 144,
+  "counts": {
+   "missing_paragraph": 18,
+   "present": 5,
+   "review": 14
+  }
+ },
+ {
+  "id": "2602909",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/76/1548",
+  "title": "Zakon o ustanovama",
+  "html_sha256": "1ec44b7d37d7d58afe9a4413dfb7bbfedd8750a89bd8cb648cc8f8e82012758c",
+  "coverage": "scanned",
+  "article_count": 82,
+  "block_count": 233,
+  "counts": {
+   "missing_paragraph": 14,
+   "review": 38,
+   "present": 2
+  }
+ },
+ {
+  "id": "2602981",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/94/1806",
+  "title": "Zakon o posebnoj pristojbi na uvezenu robu",
+  "html_sha256": "e3af69afeead7f8fab2df46be1e14f7b797d7c5618a26716e9327bf6d2240ca8",
+  "coverage": "scanned",
+  "article_count": 6,
+  "block_count": 6,
+  "counts": {
+   "review": 4
+  }
+ },
+ {
+  "id": "2602982",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/94/1805",
+  "title": "Zakon o prihvaćanju članstva Republike Hrvatske u Inter-američkoj banci za razvoj",
+  "html_sha256": "b320287dd9ae311eb796c6cefffd0b35784cfad38dcfc399f3cfec3145634545",
+  "coverage": "excluded",
+  "reason": "other_or_imported_instrument"
+ },
+ {
+  "id": "2602985",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/96/1882",
+  "title": "Zakon o dodjeljivanju stalnih novčanih nadoknada zaslužnim osobama",
+  "html_sha256": "e4a3b5b116936ecfb6c0121108b9ac5d971252d4e4639f889648abab5510f194",
+  "coverage": "scanned",
+  "article_count": 8,
+  "block_count": 8,
+  "counts": {
+   "missing_paragraph": 1,
+   "present": 5,
+   "review": 2
+  }
+ },
+ {
+  "id": "2602988",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/96/1878",
+  "title": "Zakon o državnim maticama",
+  "html_sha256": "5b9601f872bcc2f15dea62b59f8e1f4e3511c8d36e40a7ab546922e9b1889aaf",
+  "coverage": "scanned",
+  "article_count": 57,
+  "block_count": 179,
+  "counts": {
+   "review": 21,
+   "missing_paragraph": 7,
+   "present": 3
+  }
+ },
+ {
+  "id": "2602989",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/96/1886",
+  "title": "Zakon o isplati mirovina korisnicima koji su mirovinu ostvarili u republikama bivše Socijalističke Federativne Republike Jugoslavije",
+  "html_sha256": "80bbea35b04dda51dbffa4804e732968c7d48685eec2fe8a0431393cb3a76bd4",
+  "coverage": "excluded",
+  "reason": "no_signature_after_article_body"
+ },
+ {
+  "id": "2603034",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/106/2031",
+  "title": "Zakon o načinu i uvjetima podmirivanja obveza po kreditima međunarodnih financijskih organizacija odobrenim korisnicima iz Republike Hrvatske",
+  "html_sha256": "47f9d9adb32154b783802c2d475ffe67d20fd9207bad04df7045a88fc653c57e",
+  "coverage": "scanned",
+  "article_count": 9,
+  "block_count": 23,
+  "counts": {
+   "present": 6,
+   "missing_paragraph": 6,
+   "review": 8
+  }
+ },
+ {
+  "id": "2603035",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/106/2032",
+  "title": "Zakon o načinu likvidacije poslovanja glavnih filijala Jugobanke d.d. Beograd koje su poslovale na teritoriju Republike Hrvatske",
+  "html_sha256": "075f7526a4c17d261baadd900e32ee223cd3a88646e7e4307fa7ade4bb2a3443",
+  "coverage": "scanned",
+  "article_count": 8,
+  "block_count": 27,
+  "counts": {
+   "review": 10
+  }
+ },
+ {
+  "id": "2603037",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/106/2034",
+  "title": "Zakon o prekidu prekršajnog postupka u predmetima po propisima o deviznom poslovanju koje je preuzela Republika Hrvatska",
+  "html_sha256": "e71853d9e9c5c8473575bdc2cc93370a0885cc343338479b5e9b182be03c43b6",
+  "coverage": "excluded",
+  "reason": "no_signature_after_article_body"
+ },
+ {
+  "id": "2603038",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/106/2028",
+  "title": "Zakon o pretvaranju deviznih depozita građana u javni dug Republike Hrvatske",
+  "html_sha256": "5fa57d3a198352006426f7af2a35d0dad61cc789715546027f08f928d9808a7a",
+  "coverage": "scanned",
+  "article_count": 18,
+  "block_count": 81,
+  "counts": {
+   "review": 16,
+   "missing_paragraph": 7,
+   "present": 7
+  }
+ },
+ {
+  "id": "2603157",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/2/12",
+  "title": "Zakon o Hrvatskom autoklubu",
+  "html_sha256": "7f4938446d47ee49332445de0392f68031a96d7738e7377c550ef7b0ee195bc9",
+  "coverage": "scanned",
+  "article_count": 17,
+  "block_count": 24,
+  "counts": {
+   "review": 12
+  }
+ },
+ {
+  "id": "2603205",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/9/160",
+  "title": "Zakon o ništavnosti određenih vrsta ugovora o osiguranju i ugovora o kreditu",
+  "html_sha256": "ec5afc50270059a4efd877090df6369b366a2e6439bf820b78669af1ccbd8cf1",
+  "coverage": "scanned",
+  "article_count": 9,
+  "block_count": 9,
+  "counts": {
+   "review": 5,
+   "present": 3
+  }
+ },
+ {
+  "id": "2603206",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/9/157",
+  "title": "Zakon o odvjetništvu",
+  "html_sha256": "77efac73c8469b0b9b61d5de74b8d8c5d9c3483d682d6ece4cf3bb86419e3576",
+  "coverage": "scanned",
+  "article_count": 88,
+  "block_count": 313,
+  "counts": {
+   "present": 21,
+   "review": 15,
+   "missing_paragraph": 1
+  }
+ },
+ {
+  "id": "2603227",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/11/202",
+  "title": "Zakon o Hrvatskom domovinskom fondu",
+  "html_sha256": "244bd0c9a031cb06795b5396aa31e54f8e40d1e9b5740ea3681925595ea6d433",
+  "coverage": "scanned",
+  "article_count": 21,
+  "block_count": 34,
+  "counts": {
+   "review": 9,
+   "missing_paragraph": 4
+  }
+ },
+ {
+  "id": "2603353",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/29/509",
+  "title": "Zakon o zabrani raspolaganja i preuzimanju sredstava određenih pravnih osoba na teritoriju Republike Hrvatske",
+  "html_sha256": "5f121edb8266581b71447258f775dbd6ffb05e2b547b1d02919352d4425adf21",
+  "coverage": "excluded",
+  "reason": "other_or_imported_instrument"
+ },
+ {
+  "id": "2603678",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/72/1249",
+  "title": "Zakon o javnobilježničkim pristojbama",
+  "html_sha256": "21f06074ef4abfeed2d4c58447199c501bf3935bd50e493eb7f043472cd26b01",
+  "coverage": "scanned",
+  "article_count": 39,
+  "block_count": 97,
+  "counts": {
+   "missing_paragraph": 6,
+   "review": 9,
+   "present": 2
+  }
+ },
+ {
+  "id": "2603684",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/74/1288",
+  "title": "Zakon o čeku",
+  "html_sha256": "b95b226cd31a0a6447fb332d4add28f1d8a5ec1242f6fc85bc3aa546f1180919",
+  "coverage": "scanned",
+  "article_count": 30,
+  "block_count": 39,
+  "counts": {
+   "review": 38,
+   "present": 10
+  }
+ },
+ {
+  "id": "2603829",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/98/1719",
+  "title": "Zakon o Nacionalnoj klasifikaciji djelatnosti",
+  "html_sha256": "ce6fec507949ac9371b4d13eb7593c01d08e90272c4dba1d1f7946c0d6089d10",
+  "coverage": "scanned",
+  "article_count": 13,
+  "block_count": 13,
+  "counts": {
+   "present": 6,
+   "review": 12,
+   "missing_paragraph": 2
+  }
+ },
+ {
+  "id": "2603875",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/9/124",
+  "title": "Zakon o zaštiti poduzeća i drugih pravnih osoba sa privremeno zaposjednutih područja Republike Hrvatske",
+  "html_sha256": "2d8d6d34b46b47ed808ec01ab6b58c126a198a44d965fbe56ee31fdccc7ae4f4",
+  "coverage": "scanned",
+  "article_count": 5,
+  "block_count": 5,
+  "counts": {
+   "present": 1
+  }
+ },
+ {
+  "id": "2604028",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/33/646",
+  "title": "Zakon o državnom pečatu Republike Hrvatske",
+  "html_sha256": "8738d8cb0359a210dc9d61a69bfdb379eca1e88432ac158123c994603926df0a",
+  "coverage": "scanned",
+  "article_count": 9,
+  "block_count": 15,
+  "counts": {
+   "review": 1
+  }
+ },
+ {
+  "id": "2604032",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/33/647",
+  "title": "Zakon o pečatima i žigovima s grbom Republike Hrvatske",
+  "html_sha256": "2d11ddffa027bf4e991b9af4fe984d24eaca22fa25f2a04905224b781fb29936",
+  "coverage": "scanned",
+  "article_count": 25,
+  "block_count": 58,
+  "counts": {
+   "missing_paragraph": 18,
+   "review": 31
+  }
+ },
+ {
+  "id": "2604175",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/56/1077",
+  "title": "Zakon o sanaciji određenih poduzeća",
+  "html_sha256": "c02caa6f545f3c5d21832aba2450785ce2e559f3461c0324d09d7e6e7c053c2c",
+  "coverage": "scanned",
+  "article_count": 13,
+  "block_count": 29,
+  "counts": {
+   "present": 3,
+   "missing_paragraph": 7,
+   "review": 2
+  }
+ },
+ {
+  "id": "2604216",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/69/1202",
+  "title": "Zakon o izbornim jedinicama za izbor članova predstavničkih tijela novoustrojenih jedinica lokalne samouprave i uprave na području Zagrebačke županije",
+  "html_sha256": "61337485632b8d13a6ab7dc08c806d97aa153ae2f055a4f701d9cbbeb4dded57",
+  "coverage": "scanned",
+  "article_count": 6,
+  "block_count": 274,
+  "counts": {}
+ },
+ {
+  "id": "2604430",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/108/1779",
+  "title": "Zakon o hrvatskim državnim nagradama za znanost",
+  "html_sha256": "e73627532e2ec42c768592f658f0d02f25ab8e745f1d4b533e89fe17f300cd75",
+  "coverage": "scanned",
+  "article_count": 23,
+  "block_count": 57,
+  "counts": {
+   "missing_paragraph": 1,
+   "review": 5,
+   "present": 3
+  }
+ },
+ {
+  "id": "2604438",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/108/1778",
+  "title": "Zakon o zapaljivim tekućinama i plinovima",
+  "html_sha256": "9f70c6a79d9f36d4fcc65831a4466b4b0137083c52afbb0dd3c8a38ff3d95cf8",
+  "coverage": "scanned",
+  "article_count": 28,
+  "block_count": 151,
+  "counts": {
+   "present": 14,
+   "review": 56
+  }
+ },
+ {
+  "id": "2604501",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/11/155",
+  "title": "Zakon o Jadroliniji, Rijeka",
+  "html_sha256": "b722c0e1b204ba304d46d807b7e9e8da4fac93a25f3ec398c247cdbf110552a2",
+  "coverage": "scanned",
+  "article_count": 25,
+  "block_count": 118,
+  "counts": {
+   "review": 8,
+   "present": 8
+  }
+ },
+ {
+  "id": "2604581",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/24/430",
+  "title": "Zakon o istražnim povjerenstvima",
+  "html_sha256": "5a4fa78876989e212c3359e6653d1b413e26b95b0bf3a8fabf29ce878ef2c256",
+  "coverage": "scanned",
+  "article_count": 26,
+  "block_count": 56,
+  "counts": {
+   "review": 4,
+   "missing_paragraph": 8,
+   "present": 1
+  }
+ },
+ {
+  "id": "2604619",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/28/542",
+  "title": "Zakon o sklapanju i izvršavanju međunarodnih ugovora",
+  "html_sha256": "e381497bc377c26fd472b51afb5333554cfaa46c2531e69c45cdcf233c3b1d5d",
+  "coverage": "scanned",
+  "article_count": 44,
+  "block_count": 141,
+  "counts": {
+   "review": 11,
+   "missing_paragraph": 7,
+   "present": 4
+  }
+ },
+ {
+  "id": "2604646",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/32/654",
+  "title": "Ustavni zakon o suradnji Republike Hrvatske s Međunarodnim kaznenim sudom",
+  "html_sha256": "2ae2bf895dc43a9fbdfe0a089f1e626f00e70baf973ae6aba52c80b1d3ab1f44",
+  "coverage": "scanned",
+  "article_count": 36,
+  "block_count": 82,
+  "counts": {
+   "missing_paragraph": 11,
+   "review": 22
+  }
+ },
+ {
+  "id": "2604653",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/33/673",
+  "title": "Zakon o referendumu i drugim oblicima osobnog sudjelovanja u obavljanju državne vlasti i lokalne samouprave",
+  "html_sha256": "7bed9b13c221567d9a7ea6d2dd706d7669cbd049487e9f33da9804d69587b2c0",
+  "coverage": "scanned",
+  "article_count": 68,
+  "block_count": 213,
+  "counts": {
+   "review": 7,
+   "missing_paragraph": 6,
+   "present": 2
+  }
+ },
+ {
+  "id": "2604656",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/34/697",
+  "title": "Zakon o načinu i uvjetima podmirivanja obveza po kreditima i drugim poslovima iz sporazuma s vladama članicama Pariškog kluba",
+  "html_sha256": "3b760d3db2a2ddf86107038dd8de89399fcd033fef973feda3a5d77e61975272",
+  "coverage": "scanned",
+  "article_count": 12,
+  "block_count": 27,
+  "counts": {
+   "review": 21,
+   "missing_paragraph": 3
+  }
+ },
+ {
+  "id": "2604708",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/43/839",
+  "title": "Zakon o pravima samostalnih umjetnika i poticanju kulturnog i umjetničkog stvaralaštva",
+  "html_sha256": "5e7e2ce6b65833045eca249704c76c7021a55a857cd53b599895a206b2217cc3",
+  "coverage": "scanned",
+  "article_count": 29,
+  "block_count": 60,
+  "counts": {
+   "review": 14,
+   "present": 4,
+   "missing_paragraph": 7
+  }
+ },
+ {
+  "id": "2604718",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/44/853",
+  "title": "Zakon o slobodnim zonama",
+  "html_sha256": "3153d1366e3e93e2f3d92c4516a22ffdad49d1de9c7baf47df329369a8be0b65",
+  "coverage": "scanned",
+  "article_count": 45,
+  "block_count": 167,
+  "counts": {
+   "missing_paragraph": 41,
+   "present": 10,
+   "review": 27
+  }
+ },
+ {
+  "id": "2604751",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/48/918",
+  "title": "Zakon o vanjskim poslovima",
+  "html_sha256": "cf152bda0c1105d7276c393cea18f0b0d9c84bb80b564daa3ec1f6c422606a0f",
+  "coverage": "scanned",
+  "article_count": 74,
+  "block_count": 270,
+  "counts": {
+   "review": 30,
+   "present": 5,
+   "missing_paragraph": 22
+  }
+ },
+ {
+  "id": "2604888",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/80/1390",
+  "title": "Zakon o općem oprostu",
+  "html_sha256": "34817eb436838207d97e26883bd50e2ede8d48c51e67ba2f070055f8dc106798",
+  "coverage": "scanned",
+  "article_count": 7,
+  "block_count": 15,
+  "counts": {
+   "missing_paragraph": 2,
+   "present": 2,
+   "review": 31
+  }
+ },
+ {
+  "id": "2604896",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/81/1399",
+  "title": "Zakon o Hrvatskom registru brodova",
+  "html_sha256": "1239b4deb8f8329fd29a105a4d6f89e50ee47945dc6e4a6d63043eefe8a92d04",
+  "coverage": "scanned",
+  "article_count": 23,
+  "block_count": 81,
+  "counts": {
+   "review": 9,
+   "present": 4,
+   "missing_paragraph": 2
+  }
+ },
+ {
+  "id": "2604925",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/87/1517",
+  "title": "Zakon o preuzimanju dijela duga po novom financijskom sporazumu iz 1988. godine te o izdavanju obveznica Republike Hrvatske radi zamjene toga duga",
+  "html_sha256": "57fb69c5a60de48faac76b1a32ace8114b63c871b513efa6fa63aba8ad0e55df",
+  "coverage": "excluded",
+  "reason": "other_or_imported_instrument"
+ },
+ {
+  "id": "2604926",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/87/1516",
+  "title": "Zakon o ugovorima o prijevozu u željezničkom prometu",
+  "html_sha256": "53a4e7e657c59a582704a11b5a8976f77d3a552c062847aa6ec6f5861066a693",
+  "coverage": "scanned",
+  "article_count": 80,
+  "block_count": 289,
+  "counts": {
+   "missing_paragraph": 16,
+   "review": 12,
+   "present": 5
+  }
+ },
+ {
+  "id": "2604949",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/91/1598",
+  "title": "Zakon o najmu stanova",
+  "html_sha256": "770e5c0eaef36f31d68a7420eb218526fa9c3145c41ab1ef766ed2006cdc79c6",
+  "coverage": "scanned",
+  "article_count": 54,
+  "block_count": 155,
+  "counts": {
+   "present": 34,
+   "review": 33
+  }
+ },
+ {
+  "id": "2604950",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/91/1596",
+  "title": "Zakon o vlasništvu i drugim stvarnim pravima",
+  "html_sha256": "cd5629578d42d04c5ef55850fb23cd5ceb78a9a13fd3ddc1db10911fb20040dc",
+  "coverage": "excluded",
+  "reason": "no_identifiable_law_heading_before_first_article"
+ },
+ {
+  "id": "2604960",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/92/1600",
+  "title": "Zakon o naknadi za imovinu oduzetu za vrijeme jugoslavenske komunističke vladavine",
+  "html_sha256": "7f5eef44b13dc2692af131116e7260eed3bb7f236c4fdfd0b9fcb660585a8151",
+  "coverage": "excluded",
+  "reason": "no_signature_after_article_body"
+ },
+ {
+  "id": "2604991",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/100/1963",
+  "title": "Zakon o obilježavanju mjesta masovnih grobnica žrtava iz Domovinskog rata",
+  "html_sha256": "4c58d213c26f8c8f2648a6ca397829a7b321fd184ba92bff2964ce82dfd820f0",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 18,
+  "counts": {
+   "present": 5,
+   "missing_paragraph": 2
+  }
+ },
+ {
+  "id": "2605069",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/108/2091",
+  "title": "Zakon o zaštiti tajnosti podataka",
+  "html_sha256": "325fb24ca9322f60cde3131a9bd568e76fa573a56d0cbdf4230da422c3dc8b80",
+  "coverage": "scanned",
+  "article_count": 36,
+  "block_count": 126,
+  "counts": {
+   "review": 4,
+   "missing_paragraph": 5,
+   "present": 4
+  }
+ },
+ {
+  "id": "2605145",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/10/152",
+  "title": "Zakon o predškolskom odgoju i naobrazbi",
+  "html_sha256": "048ffa72bf5bfce10222b5b4bd703605d856bc4bc785502d4aacdd65cec55065",
+  "coverage": "scanned",
+  "article_count": 61,
+  "block_count": 244,
+  "counts": {
+   "review": 29,
+   "present": 25
+  }
+ },
+ {
+  "id": "2605204",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/20/278",
+  "title": "Zakon o usklađivanju mirovina i drugih novčanih primanja iz mirovinskog i invalidskog osiguranja, te upravljanju fondovima mirovinskog i invalidskog osiguranja",
+  "html_sha256": "47ad4390cbe569c169960ca1ffec0bd75988660aed66eb924a440f92eb872586",
+  "coverage": "scanned",
+  "article_count": 7,
+  "block_count": 17,
+  "counts": {
+   "review": 28,
+   "present": 4,
+   "missing_paragraph": 3
+  }
+ },
+ {
+  "id": "2605413",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/54/820",
+  "title": "Zakon o pučkim otvorenim učilištima",
+  "html_sha256": "63da665748bcab2fa16e76087a0ce18a331a09ab7953ee449600ec8433604702",
+  "coverage": "scanned",
+  "article_count": 8,
+  "block_count": 12,
+  "counts": {
+   "missing_paragraph": 6,
+   "review": 6
+  }
+ },
+ {
+  "id": "2605473",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/70/1210",
+  "title": "Zakon o pretvorbi prava na društvenim sredstvima bivših društveno-političkih organizacija",
+  "html_sha256": "13454f3f61aa071f59a6de8113a0cbce69cd37692163cd537e1be499a27ec677",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 19,
+  "counts": {
+   "present": 13,
+   "review": 1,
+   "missing_paragraph": 5
+  }
+ },
+ {
+  "id": "2605489",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/73/1258",
+  "title": "Zakon o iznimnim mjerama kontrole cijena",
+  "html_sha256": "91ad8aa239b5523bc0ef4ac7d0b03c89d8f3629fd7bf48745f5a0675c7e8f95e",
+  "coverage": "scanned",
+  "article_count": 20,
+  "block_count": 49,
+  "counts": {
+   "missing_paragraph": 15,
+   "present": 1,
+   "review": 13
+  }
+ },
+ {
+  "id": "2605490",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/73/1257",
+  "title": "Zakon o Plovputu, Split",
+  "html_sha256": "207722eff6480a363ab0cc0e4dec8df18762697a2cc2c407ddf98110f3bd4cd6",
+  "coverage": "scanned",
+  "article_count": 25,
+  "block_count": 120,
+  "counts": {
+   "review": 3,
+   "missing_paragraph": 15
+  }
+ },
+ {
+  "id": "2605492",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/73/1256",
+  "title": "Zakon o stručno-pedagoškom nadzoru",
+  "html_sha256": "ba08b7cd6331fe9deb70ac3c242e5ba3dc6d129b32c4bf24f7e26c1a8e116dbc",
+  "coverage": "scanned",
+  "article_count": 15,
+  "block_count": 56,
+  "counts": {
+   "missing_paragraph": 9,
+   "present": 2,
+   "review": 1
+  }
+ },
+ {
+  "id": "2605598",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/104/1606",
+  "title": "Zakon o konvalidaciji",
+  "html_sha256": "77690d57bcfdc09467a1fc731cf7b9010062fde1c34e7d2efbc4dce2ae4ba6f6",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 4,
+  "counts": {
+   "review": 3
+  }
+ },
+ {
+  "id": "2605617",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/109/1659",
+  "title": "Zakon o privatizacijskim investicijskim fondovima",
+  "html_sha256": "33e187c130fb6530ab13904ceea3b0e1bc62cebc14716963d642cdcc2d69eb0a",
+  "coverage": "scanned",
+  "article_count": 42,
+  "block_count": 207,
+  "counts": {
+   "review": 72,
+   "present": 14
+  }
+ },
+ {
+  "id": "2605618",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/109/1660",
+  "title": "Zakon o stambenoj štednji i državnom poticanju stambene štednje",
+  "html_sha256": "735b7be167fe28384572f631745e01cfb2d8acc0892b182fe2d2dd5cdd0f3dce",
+  "coverage": "scanned",
+  "article_count": 33,
+  "block_count": 134,
+  "counts": {
+   "present": 15,
+   "review": 28,
+   "missing_paragraph": 1
+  }
+ },
+ {
+  "id": "2605620",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/110/1669",
+  "title": "Zakon o kaznenom postupku",
+  "html_sha256": "441c70fc123b3047e4a0f03deb1d1d7063871d60140db293f4269e33d90f6ff9",
+  "coverage": "scanned",
+  "article_count": 505,
+  "block_count": 1747,
+  "counts": {
+   "present": 258,
+   "review": 325,
+   "missing_paragraph": 2
+  }
+ },
+ {
+  "id": "2605697",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/131/1888",
+  "title": "Zakon o zaštiti sorti poljoprivrednog bilja",
+  "html_sha256": "593cc0854f752055125b30954d484350f97005138c6dae69b61191df154cc80e",
+  "coverage": "scanned",
+  "article_count": 52,
+  "block_count": 180,
+  "counts": {
+   "review": 4,
+   "present": 32
+  }
+ },
+ {
+  "id": "2605830",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/19/2290",
+  "title": "Zakon o grobljima",
+  "html_sha256": "3f2b13cf0f8bb2ce0792b8901a50f39975e79f5e4d89055dc637bd2eb269e678",
+  "coverage": "scanned",
+  "article_count": 22,
+  "block_count": 72,
+  "counts": {
+   "present": 5,
+   "review": 8
+  }
+ },
+ {
+  "id": "2605832",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/19/2270",
+  "title": "Zakon o osnutku Hrvatske kontrole zračne plovidbe",
+  "html_sha256": "d4a901b80462c3fde2442ca692f3a37121bfb1d778ecbd6cdd44c85533bef7e5",
+  "coverage": "scanned",
+  "article_count": 33,
+  "block_count": 158,
+  "counts": {
+   "present": 8,
+   "review": 11
+  }
+ },
+ {
+  "id": "2605834",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/19/2280",
+  "title": "Zakon o zračnim lukama",
+  "html_sha256": "0933c0195b1f6eb53b255778e41cfc34accf987f187fe18c927fcb1939cd4ce3",
+  "coverage": "scanned",
+  "article_count": 23,
+  "block_count": 51,
+  "counts": {
+   "review": 12,
+   "present": 13
+  }
+ },
+ {
+  "id": "2606048",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/68/814",
+  "title": "Zakon o hidrografskoj djelatnosti",
+  "html_sha256": "b66d332f08c62a3f452a266f601c63fbaf039116a26bebeee520f454b9ab6f18",
+  "coverage": "scanned",
+  "article_count": 56,
+  "block_count": 162,
+  "counts": {
+   "present": 11,
+   "missing_paragraph": 14,
+   "review": 15
+  }
+ },
+ {
+  "id": "2606174",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/88/1192",
+  "title": "Zakon o sredstvima za doplatak za djecu",
+  "html_sha256": "8441cf60b72e1d984996d90a604bc146376165514ac2dea929bf7ef67d0318d8",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 6,
+  "counts": {
+   "review": 5
+  }
+ },
+ {
+  "id": "2606281",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/101/1395",
+  "title": "Zakon o obvezama i pravima državnih dužnosnika",
+  "html_sha256": "0a89afc9a2cff67ae35726d4914c38b0dc0c474c60ead95c8de0b55b2bb96a19",
+  "coverage": "scanned",
+  "article_count": 23,
+  "block_count": 111,
+  "counts": {
+   "missing_paragraph": 7,
+   "present": 8,
+   "review": 6
+  }
+ },
+ {
+  "id": "2606362",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/132/1597",
+  "title": "Zakon o obveznim i stvarnopravnim odnosima u zračnom prometu",
+  "html_sha256": "39485edb4d8772daaabf0e7a38fd595385292c9ee863a99b38759e95068cb748",
+  "coverage": "scanned",
+  "article_count": 187,
+  "block_count": 783,
+  "counts": {
+   "present": 129,
+   "review": 63
+  }
+ },
+ {
+  "id": "2606411",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/143/1760",
+  "title": "Zakon o odgovornosti za nuklearnu štetu",
+  "html_sha256": "35c57e5a7c5c372dbda86ba039bc3e8bf7644f895947f3b89afe46231b7d9cc5",
+  "coverage": "scanned",
+  "article_count": 30,
+  "block_count": 110,
+  "counts": {
+   "review": 11,
+   "present": 15
+  }
+ },
+ {
+  "id": "2606509",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/162/1994",
+  "title": "Zakon o listi profesionalnih bolesti",
+  "html_sha256": "f04d6073b2ba4fbe94aaf8441d38aae62083a3ae181e7488e539d3f988f9d9ba",
+  "coverage": "scanned",
+  "article_count": 5,
+  "block_count": 172,
+  "counts": {
+   "review": 3,
+   "present": 2
+  }
+ },
+ {
+  "id": "2606511",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/162/1996",
+  "title": "Zakon o najvišoj mirovini",
+  "html_sha256": "2148396554b25983aa70ac2429211bdb9186aab205a5e3539d7d6602c8ffb9ba",
+  "coverage": "scanned",
+  "article_count": 3,
+  "block_count": 4,
+  "counts": {
+   "review": 1,
+   "present": 2
+  }
+ },
+ {
+  "id": "2606613",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/10/245",
+  "title": "Zakon o plaćama sudaca i drugih pravosudnih dužnosnika",
+  "html_sha256": "ddc08fd2a2fd3f305f5e3264b0e61a3cb7ab493d2e45116a42a2083580d8326c",
+  "coverage": "scanned",
+  "article_count": 13,
+  "block_count": 106,
+  "counts": {
+   "review": 10,
+   "present": 4,
+   "missing_paragraph": 2
+  }
+ },
+ {
+  "id": "2606670",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/19/399",
+  "title": "Zakon o posebnim pravima iz mirovinskog osiguranja i prava po osnovi nezaposlenosti zaposlenika u Istarskim ugljenokopima \"Tupljak\" d. d. Labin",
+  "html_sha256": "2be4da733136d2419799e45d174b40049a71ac96153afdcfc3899f240a4a2684",
+  "coverage": "scanned",
+  "article_count": 7,
+  "block_count": 13,
+  "counts": {
+   "review": 10,
+   "present": 4
+  }
+ },
+ {
+  "id": "2606882",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/45/872",
+  "title": "Zakon o Parku prirode \"Kopački rit\"",
+  "html_sha256": "b05fff10cf77a1d426e8b9b3d29273264f9dd1920fe927eac1dd6ab84c58c33d",
+  "coverage": "scanned",
+  "article_count": 3,
+  "block_count": 5,
+  "counts": {}
+ },
+ {
+  "id": "2606883",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/45/871",
+  "title": "Zakon o proglašenju Parka prirode \"Papuk\"",
+  "html_sha256": "3248bbde6073c0d3b65af9f1a5beff89da8654cf86f517affd44cc1d2b48a7c1",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 6,
+  "counts": {}
+ },
+ {
+  "id": "2606884",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/45/870",
+  "title": "Zakon o proglašenju Parka prirode \"Učka\"",
+  "html_sha256": "36ebdae37ebf2de9731613a4119bfabafbe992bdac2ef6866fdbdb3d7fc0c234",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 6,
+  "counts": {}
+ },
+ {
+  "id": "2606973",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/58/1067",
+  "title": "Zakon o proglašenju Nacionalnog parka \"Sjeverni Velebit\"",
+  "html_sha256": "e8155303b9fca02babd4a08002bc1997aa0f0a98b1aff6e71c4e32d6f12ea022",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 7,
+  "counts": {
+   "review": 2
+  }
+ },
+ {
+  "id": "2606974",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/58/1068",
+  "title": "Zakon o proglašenju Žumberka i Samoborskog gorja parkom prirode",
+  "html_sha256": "c26264b56d6090c6e8dd801c2c1fedb6ae316d705ac5cd77e0b74e22c9acc518",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 6,
+  "counts": {}
+ },
+ {
+  "id": "2607024",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/65/1195",
+  "title": "Zakon o privatizaciji Hrvatskih telekomunikacija",
+  "html_sha256": "34cb223df682c04a9cd71e32d14946935694d5894e83d87f2143c44cee919677",
+  "coverage": "excluded",
+  "reason": "embedded_legislative_amendment_wording"
+ },
+ {
+  "id": "2607050",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/69/1285",
+  "title": "Zakon o duhanu",
+  "html_sha256": "cc355e603ecddd0131143b197f14609b0c3955bf217ed3430d6514221b27efa8",
+  "coverage": "scanned",
+  "article_count": 46,
+  "block_count": 170,
+  "counts": {
+   "present": 11,
+   "missing_paragraph": 34,
+   "review": 33
+  }
+ },
+ {
+  "id": "2607051",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/69/1284",
+  "title": "Zakon o zaštiti i očuvanju kulturnih dobara",
+  "html_sha256": "4eadf444d36c7f3255ac5ff3b077b14c0fd5f0def04956712c579731dadf2092",
+  "coverage": "scanned",
+  "article_count": 127,
+  "block_count": 489,
+  "counts": {
+   "present": 21,
+   "missing_paragraph": 81,
+   "review": 57
+  }
+ },
+ {
+  "id": "2607119",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/77/1366",
+  "title": "Zakon o proglašenju Parka prirode \"Vransko jezero\"",
+  "html_sha256": "6212b3e2929c06cd3ddb2f8d574dbb37e6ea46eaf0a42cfc43ef87a8576f609b",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 6,
+  "counts": {}
+ },
+ {
+  "id": "2607120",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/77/1365",
+  "title": "Zakon o putnim ispravama hrvatskih državljana",
+  "html_sha256": "1939fe653e7b28aedadef8736e9a1ce2b4b5283fd3aa182c3d9048f446a6432c",
+  "coverage": "scanned",
+  "article_count": 61,
+  "block_count": 210,
+  "counts": {
+   "missing_paragraph": 27,
+   "review": 34,
+   "present": 3
+  }
+ },
+ {
+  "id": "2607238",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/99/1644",
+  "title": "Ustavni zakon o Ustavnom sudu Republike Hrvatske",
+  "html_sha256": "92aac851705d1f5b0d2860ed54ba76eec7261f3e8e78a210bdac98a5895d12af",
+  "coverage": "scanned",
+  "article_count": 96,
+  "block_count": 231,
+  "counts": {
+   "present": 5,
+   "review": 11
+  }
+ },
+ {
+  "id": "2607325",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/116/1854",
+  "title": "Zakon o izborima zastupnika u Hrvatski državni sabor",
+  "html_sha256": "29b65eab8f9d35f8248497ea1859395e0d3d6c79db8fe9cf6c16a84610fbc4de",
+  "coverage": "scanned",
+  "article_count": 109,
+  "block_count": 330,
+  "counts": {
+   "review": 10,
+   "missing_paragraph": 11,
+   "present": 4
+  }
+ },
+ {
+  "id": "2607405",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/128/2020",
+  "title": "Zakon o javnom okupljanju",
+  "html_sha256": "a240a4c79cf5c5ef3f6ab803e1bdc39825adc1fa0a46d0783fadd5ff2022d0a2",
+  "coverage": "scanned",
+  "article_count": 39,
+  "block_count": 134,
+  "counts": {
+   "missing_paragraph": 10,
+   "review": 22,
+   "present": 7
+  }
+ },
+ {
+  "id": "2607407",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/128/2011",
+  "title": "Zakon o pravima iz mirovinskog osiguranja djelatnih vojnih osoba, policijskih službenika i ovlaštenih službenih osoba",
+  "html_sha256": "405c30d9549c059bd65548e686dcdf50f1042927bdcd3d2395b0dd2163088073",
+  "coverage": "scanned",
+  "article_count": 19,
+  "block_count": 87,
+  "counts": {
+   "review": 50,
+   "present": 12
+  }
+ },
+ {
+  "id": "2607408",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/128/2021",
+  "title": "Zakon o preoblikovanju Javnog poduzeća Narodne novine",
+  "html_sha256": "e1784fed144dc7fabf3153c9c036d839bd3d4a6a6f547fa89e11e4476003ac49",
+  "coverage": "scanned",
+  "article_count": 8,
+  "block_count": 10,
+  "counts": {
+   "review": 5
+  }
+ },
+ {
+  "id": "2607878",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/51/1129",
+  "title": "Zakon o odgoju i obrazovanju na jeziku i pismu nacionalnih manjina",
+  "html_sha256": "3e0db04ef9e9dabad2daab40e3aeac489a86bca31f1b3185742dee9f653e421d",
+  "coverage": "scanned",
+  "article_count": 21,
+  "block_count": 32,
+  "counts": {
+   "present": 3,
+   "missing_paragraph": 5,
+   "review": 3
+  }
+ },
+ {
+  "id": "2607879",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/51/1128",
+  "title": "Zakon o uporabi jezika i pisma nacionalnih manjina u Republici Hrvatskoj",
+  "html_sha256": "a7bbc06b36db0d294fdc0e80f3d456bbfff5c6fbdccfff1b59ece3e77e2e805b",
+  "coverage": "scanned",
+  "article_count": 30,
+  "block_count": 79,
+  "counts": {
+   "review": 13,
+   "missing_paragraph": 6
+  }
+ },
+ {
+  "id": "2607913",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/55/1212",
+  "title": "Zakon o posebnom porezu na naftne derivate",
+  "html_sha256": "cbd94ad892d7e327a621dedd65df325d02c2f9abe4b7a8e2a8ee969c4b34ee9d",
+  "coverage": "scanned",
+  "article_count": 27,
+  "block_count": 130,
+  "counts": {
+   "present": 31,
+   "review": 39
+  }
+ },
+ {
+  "id": "2607914",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/55/1211",
+  "title": "Zakon o pravima i dužnostima zastupnika u Hrvatskom državnom saboru",
+  "html_sha256": "8a8369e056e1007ce6fed1fc79724ea748275884489de0f904ebc23097b52c7b",
+  "coverage": "scanned",
+  "article_count": 24,
+  "block_count": 57,
+  "counts": {
+   "review": 12,
+   "missing_paragraph": 13
+  }
+ },
+ {
+  "id": "2608207",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/97/1911",
+  "title": "Zakon o rješavanju potraživanja prema poduzećima i drugim pravnim osobama s područja Republike Hrvatske oslobođenih akcijama \"Bljesak\" i \"Oluja\" i područja istočne Hrvatske koja su integrirana u postupku mirne reintegracije",
+  "html_sha256": "48b532fc3f39d4f2e69d9878257d12c46017d75110cea649949f6aad290569df",
+  "coverage": "scanned",
+  "article_count": 7,
+  "block_count": 10,
+  "counts": {
+   "present": 4
+  }
+ },
+ {
+  "id": "2608208",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/97/1912",
+  "title": "Zakon o uvjetima odobravanja kredita i zajmova određenih pravnih osoba",
+  "html_sha256": "e83d1fe80de856e6ff39f30f128151d7f6d544f5449fa99b72c0a38bdb2f0334",
+  "coverage": "scanned",
+  "article_count": 5,
+  "block_count": 7,
+  "counts": {
+   "present": 4
+  }
+ },
+ {
+  "id": "2608360",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/117/2252",
+  "title": "Zakon o davanju ovlasti Državnoj agenciji za osiguranje štednih uloga i sanaciju banaka za izdavanje obveznica",
+  "html_sha256": "9735fc824ff3fd07a8498504bab4ed272556d0d6d4b9ba0e53dc598f5a6c4fd4",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 5,
+  "counts": {
+   "review": 1,
+   "present": 1
+  }
+ },
+ {
+  "id": "2608421",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/127/2354",
+  "title": "Zakon o poreznom savjetništvu",
+  "html_sha256": "2a589bf3562c58bc7ccfaa3b422584f18dd0c7db0b970cf0c42f0c596b9f576d",
+  "coverage": "scanned",
+  "article_count": 33,
+  "block_count": 144,
+  "counts": {
+   "present": 16,
+   "review": 15
+  }
+ },
+ {
+  "id": "2608424",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/127/2357",
+  "title": "Zakon o povećanju mirovina radi otklanjanja razlika u razini mirovina ostvarenih u različitim razdobljima",
+  "html_sha256": "5daffe57ab8c86f1fc7fc069060591dc67eea7c0ae03f76350e7be1698ec706e",
+  "coverage": "scanned",
+  "article_count": 8,
+  "block_count": 31,
+  "counts": {
+   "present": 8,
+   "review": 4
+  }
+ },
+ {
+  "id": "2608698",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/27/472",
+  "title": "Zakon o plaćama u javnim službama",
+  "html_sha256": "e74bcccc8e9bdbb9c6dbad5ab2d3726cdad91d52198ab32371caa2ebd10e1ec2",
+  "coverage": "scanned",
+  "article_count": 17,
+  "block_count": 50,
+  "counts": {
+   "review": 15,
+   "missing_paragraph": 1
+  }
+ },
+ {
+  "id": "2608703",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/28/488",
+  "title": "Ustavni zakon za provedbu Ustava Republike Hrvatske",
+  "html_sha256": "f7b55e950f8ef87353a631d101fa7122c2f5c80c46607cec4809b363e38a1b67",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 11,
+  "counts": {
+   "review": 5
+  }
+ },
+ {
+  "id": "2608740",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/33/569",
+  "title": "Zakon o lokalnoj i područnoj (regionalnoj) samoupravi",
+  "html_sha256": "a065d2fc022ce656be37e11114bee1b3163c9d32a09a6600764fc7bf38ceab93",
+  "coverage": "scanned",
+  "article_count": 101,
+  "block_count": 328,
+  "counts": {
+   "missing_paragraph": 31,
+   "review": 22,
+   "present": 2
+  }
+ },
+ {
+  "id": "2608831",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/44/728",
+  "title": "Zakon o obnovi i razvoju Grada Vukovara",
+  "html_sha256": "a8187f3a9d905e6e2022086ece6b10bd971b2775b3373c1f05da9f87a6027221",
+  "coverage": "scanned",
+  "article_count": 33,
+  "block_count": 110,
+  "counts": {
+   "missing_paragraph": 15,
+   "review": 17,
+   "present": 3
+  }
+ },
+ {
+  "id": "2608832",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/44/727",
+  "title": "Zakon o reviziji pretvorbe i privatizacije",
+  "html_sha256": "80991b8142b675d489de4cf8110f15fdae106d34b0d41d9b1156097ad7b55f5a",
+  "coverage": "scanned",
+  "article_count": 22,
+  "block_count": 99,
+  "counts": {
+   "missing_paragraph": 8,
+   "review": 32,
+   "present": 2
+  }
+ },
+ {
+  "id": "2608883",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/53/843",
+  "title": "Zakon o sustavu obrane od tuče",
+  "html_sha256": "e2df1871f2628eac18dc7f3165841f4a462352d06d6d64bcf2f52d6de13a9129",
+  "coverage": "scanned",
+  "article_count": 19,
+  "block_count": 78,
+  "counts": {
+   "review": 11,
+   "present": 8
+  }
+ },
+ {
+  "id": "2608977",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/62/1001",
+  "title": "Zakon o Gradu Zagrebu",
+  "html_sha256": "990081ed3eda0ba56db91d9f5b9227f484d751ad6cfd40581e5bc912b26045e7",
+  "coverage": "scanned",
+  "article_count": 29,
+  "block_count": 85,
+  "counts": {
+   "review": 8,
+   "missing_paragraph": 11,
+   "present": 1
+  }
+ },
+ {
+  "id": "2609229",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/88/1498",
+  "title": "Zakon o arbitraži",
+  "html_sha256": "1eb5e0e65cfb31d156f935da618593c892395c8d7301cd3b678f9dd3b5470e29",
+  "coverage": "scanned",
+  "article_count": 52,
+  "block_count": 271,
+  "counts": {
+   "review": 70,
+   "present": 22
+  }
+ },
+ {
+  "id": "2609263",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/94/1588",
+  "title": "Zakon o doplatku za djecu",
+  "html_sha256": "2c556a7c388a1eb7d70270833c9e2a8a4a8775adddc80a7ac6b5caa84a13e680",
+  "coverage": "scanned",
+  "article_count": 41,
+  "block_count": 90,
+  "counts": {
+   "review": 7,
+   "present": 6
+  }
+ },
+ {
+  "id": "2609280",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/96/1612",
+  "title": "Zakon o Hrvatskoj izvještajnoj novinskoj agenciji",
+  "html_sha256": "98a404a3b53fe0fcd0970cae4de97a5c46bd7bef5c611ecf4dd52ada1d39fb20",
+  "coverage": "scanned",
+  "article_count": 40,
+  "block_count": 131,
+  "counts": {
+   "present": 1,
+   "review": 7
+  }
+ },
+ {
+  "id": "2609348",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/107/1756",
+  "title": "Zakon o suzbijanju zlouporabe opojnih droga",
+  "html_sha256": "b93bd75e63d34256e37e8ab173d1dc70d95a7c0699248250ed2e86f8cc5837ee",
+  "coverage": "scanned",
+  "article_count": 68,
+  "block_count": 308,
+  "counts": {
+   "review": 122,
+   "present": 67
+  }
+ },
+ {
+  "id": "2609361",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/109/1794",
+  "title": "Zakon o društveno poticanoj stanogradnji",
+  "html_sha256": "f4673adba1dff7d555027a308505ef0cde52083c2f6c5ca1d796d8f439c4c606",
+  "coverage": "scanned",
+  "article_count": 34,
+  "block_count": 113,
+  "counts": {
+   "review": 10,
+   "present": 17
+  }
+ },
+ {
+  "id": "2609433",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/117/1953",
+  "title": "Zakon o Financijskoj agenciji",
+  "html_sha256": "2bebc9dc43ea539821f91ab866bd26f350e143d3c995d775f8fbd45e02b1d7b0",
+  "coverage": "scanned",
+  "article_count": 27,
+  "block_count": 100,
+  "counts": {
+   "review": 5
+  }
+ },
+ {
+  "id": "2609440",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/117/1955",
+  "title": "Zakon o naplati dospjelih a nenaplaćenih poreza, carina, doprinosa i državnih jamstava",
+  "html_sha256": "82afffc3e95d9e7b709a2d377a0639ea9a9c4236b42a9498698d8b64f561d8a6",
+  "coverage": "scanned",
+  "article_count": 16,
+  "block_count": 77,
+  "counts": {
+   "present": 18,
+   "review": 5
+  }
+ },
+ {
+  "id": "2609443",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/117/1957",
+  "title": "Zakon o sanaciji studentskih centara",
+  "html_sha256": "84a4f66fb2aee14ad79da2da88555019882de4244cdde9ecf768c90bc39aa355",
+  "coverage": "scanned",
+  "article_count": 8,
+  "block_count": 12,
+  "counts": {
+   "present": 2,
+   "review": 3
+  }
+ },
+ {
+  "id": "2609795",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/29/630",
+  "title": "Zakon o poticanju razvoja malog gospodarstva",
+  "html_sha256": "d39b6470f7b0bbdea8cb03d6621469c4f9a7795a0cab86ea0eba5c40a2e6235a",
+  "coverage": "scanned",
+  "article_count": 30,
+  "block_count": 162,
+  "counts": {
+   "present": 28,
+   "review": 12
+  }
+ },
+ {
+  "id": "2609832",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/32/696",
+  "title": "Zakon o privatizaciji INA - Industrije nafte d.d.",
+  "html_sha256": "c08e744900929ed6d3a68046a3502dd47fe382fc4b3d7c18c909b15cc41b806c",
+  "coverage": "scanned",
+  "article_count": 14,
+  "block_count": 53,
+  "counts": {
+   "review": 16,
+   "present": 3
+  }
+ },
+ {
+  "id": "2609837",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/33/709",
+  "title": "Zakon o obrani",
+  "html_sha256": "453e064f23d519986815d4d5d6f31ad367de69278e023c033fd08a6839db2ca1",
+  "coverage": "scanned",
+  "article_count": 149,
+  "block_count": 698,
+  "counts": {
+   "missing_paragraph": 60,
+   "review": 100,
+   "present": 6
+  }
+ },
+ {
+  "id": "2609838",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/33/712",
+  "title": "Zakon o proizvodnji, remontu i prometu naoružanja i vojne opreme",
+  "html_sha256": "d0f26d1e0bc62f118119fe9e596651e37eddadc1ae7a1114abcc64c3400ceaa8",
+  "coverage": "scanned",
+  "article_count": 44,
+  "block_count": 157,
+  "counts": {
+   "review": 41,
+   "missing_paragraph": 17,
+   "present": 5
+  }
+ },
+ {
+  "id": "2609920",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/45/912",
+  "title": "Zakon o pravu na dodatak uz mirovinu određenih kategorija korisnika mirovine",
+  "html_sha256": "853d12972b8486b27b8f61ada932d121584bfd9be1b9433b3dc2f112ecb64cbf",
+  "coverage": "scanned",
+  "article_count": 13,
+  "block_count": 30,
+  "counts": {
+   "review": 5,
+   "present": 6
+  }
+ },
+ {
+  "id": "2610165",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/83/1361",
+  "title": "Zakon o osnivanju Sveučilišta u Zadru",
+  "html_sha256": "81283534c8139501406ac27b42955d3a05da87be701bd8e16681f5b5291d5769",
+  "coverage": "scanned",
+  "article_count": 15,
+  "block_count": 46,
+  "counts": {
+   "review": 3,
+   "present": 4
+  }
+ },
+ {
+  "id": "2610166",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/83/1359",
+  "title": "Zakon o pravnom položaju vjerskih zajednica",
+  "html_sha256": "a2a7374c4fcd8d52e4d944580c6cc1ce4c3f5275c069ef8c9e44989042cdc1fa",
+  "coverage": "scanned",
+  "article_count": 32,
+  "block_count": 102,
+  "counts": {
+   "review": 11,
+   "present": 3
+  }
+ },
+ {
+  "id": "2610662",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/150/2442",
+  "title": "Zakon o porezu na premije osiguranja od automobilske odgovornosti i premije kasko osiguranja cestovnih vozila",
+  "html_sha256": "5c242f12316a5989ce4a0f763bd8c96c6b7f8375e6b7202ae5c98b291fd91b07",
+  "coverage": "scanned",
+  "article_count": 15,
+  "block_count": 33,
+  "counts": {
+   "present": 2,
+   "review": 7
+  }
+ },
+ {
+  "id": "2610713",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/155/2532",
+  "title": "Ustavni zakon o pravima nacionalnih manjina",
+  "html_sha256": "b6a3d831d67552c7aedb328ca2439e92d43a99e300fa62cc4fcecbabcef0e270",
+  "coverage": "scanned",
+  "article_count": 45,
+  "block_count": 177,
+  "counts": {
+   "review": 28,
+   "present": 12
+  }
+ },
+ {
+  "id": "2610893",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/25/363",
+  "title": "Zakon o civilnoj službi",
+  "html_sha256": "474df715ab2a3774af6c0edc95654579aa301434f21d7e07ee1894e43569b71a",
+  "coverage": "scanned",
+  "article_count": 51,
+  "block_count": 177,
+  "counts": {
+   "review": 16,
+   "missing_paragraph": 22,
+   "present": 5
+  }
+ },
+ {
+  "id": "2611056",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/48/604",
+  "title": "Zakon o nasljeđivanju",
+  "html_sha256": "8a98d3d17728b68f7ea55fa0bd29a9e7f7ef4ac6c1164a7f7953c18798557647",
+  "coverage": "scanned",
+  "article_count": 260,
+  "block_count": 1032,
+  "counts": {
+   "present": 50,
+   "review": 42
+  }
+ },
+ {
+  "id": "2611240",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/87/1055",
+  "title": "Zakon o popisu poljoprivrede 2003",
+  "html_sha256": "355c4663ff74a7b4d5cc8595530b246b4f3a12ecc025348ae2d31484c7a167a0",
+  "coverage": "scanned",
+  "article_count": 44,
+  "block_count": 177,
+  "counts": {
+   "present": 4,
+   "review": 9,
+   "missing_paragraph": 15
+  }
+ },
+ {
+  "id": "2611319",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/96/1217",
+  "title": "Zakon o deviznom poslovanju",
+  "html_sha256": "1c48ad3304ba58e9aa8bbe5a294407ca58deb6977ee56aea1ed516dd7ac0ce51",
+  "coverage": "scanned",
+  "article_count": 80,
+  "block_count": 398,
+  "counts": {
+   "present": 52,
+   "review": 72
+  }
+ },
+ {
+  "id": "2611322",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/96/1223",
+  "title": "Zakon o Leksikografskom zavodu Miroslav Krleža",
+  "html_sha256": "17e21d4129b6117c7ecc481ddf11342b7e4a1ad000c6ef44b76fe4a0c631bbf7",
+  "coverage": "scanned",
+  "article_count": 24,
+  "block_count": 83,
+  "counts": {
+   "review": 2
+  }
+ },
+ {
+  "id": "2611323",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/96/1222",
+  "title": "Zakon o Nagradi za promicanje prava djeteta",
+  "html_sha256": "7b94b22cc746a34883719d10b5ac9eea774a5ef122168f22ed15aba21d61e777",
+  "coverage": "scanned",
+  "article_count": 12,
+  "block_count": 17,
+  "counts": {
+   "review": 1
+  }
+ },
+ {
+  "id": "2611393",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/107/1405",
+  "title": "Zakon o Fondu za zaštitu okoliša i energetsku učinkovitost",
+  "html_sha256": "3a41b6ef3530e8eb70dcc0d14a41a095b980e5e8d297015067fc346023364a2d",
+  "coverage": "scanned",
+  "article_count": 44,
+  "block_count": 210,
+  "counts": {
+   "review": 19,
+   "present": 19
+  }
+ },
+ {
+  "id": "2611459",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/113/1550",
+  "title": "Zakon o priznavanju svojti šumskog drveća i grmlja",
+  "html_sha256": "ea36e400e896d82cbfacd10625630dab263e8aead801550695507e23c5ed1bf2",
+  "coverage": "scanned",
+  "article_count": 30,
+  "block_count": 96,
+  "counts": {
+   "review": 9,
+   "missing_paragraph": 10,
+   "present": 9
+  }
+ },
+ {
+  "id": "2611488",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/117/1637",
+  "title": "Zakon o odgovornosti Republike Hrvatske za štetu nastalu u bivšoj SFRJ za koju je odgovarala bivša SFRJ",
+  "html_sha256": "98735fbf7241a4a04c3a532f0f834dcb2c34b59f658bf4392d10e2114e083f87",
+  "coverage": "scanned",
+  "article_count": 7,
+  "block_count": 9,
+  "counts": {
+   "present": 2,
+   "review": 4
+  }
+ },
+ {
+  "id": "2611489",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/117/1636",
+  "title": "Zakon o odgovornosti Republike Hrvatske za štetu uzrokovanu od pripadnika hrvatskih oružanih i redarstvenih snaga tijekom Domovinskog rata",
+  "html_sha256": "08f48437647d734d10ad13695540219d0a0f3a939f55f25b3040a55e158c94b3",
+  "coverage": "scanned",
+  "article_count": 6,
+  "block_count": 14,
+  "counts": {
+   "present": 1,
+   "review": 4
+  }
+ },
+ {
+  "id": "2611490",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/117/1635",
+  "title": "Zakon o odgovornosti za štetu nastalu uslijed terorističkih akata i javnih demonstracija",
+  "html_sha256": "b9b91622ff8e7c1e41ad809852d2d66a7f67465d964ec2094929008c06a19315",
+  "coverage": "scanned",
+  "article_count": 12,
+  "block_count": 22,
+  "counts": {
+   "present": 2,
+   "review": 4
+  }
+ },
+ {
+  "id": "2611491",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/117/1634",
+  "title": "Zakon o sprječavanju nereda na športskim natjecanjima",
+  "html_sha256": "714207cbaa2bdd9d1700ae8496cb9e209f993336d8352d63b8024a7015344a69",
+  "coverage": "scanned",
+  "article_count": 43,
+  "block_count": 151,
+  "counts": {
+   "review": 29,
+   "present": 15
+  }
+ },
+ {
+  "id": "2611517",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/121/1707",
+  "title": "Zakon o liječništvu",
+  "html_sha256": "7e049ce1e7c2169a5686be6ae65bb9a9d123977d42126adb53d84fd62600fd85",
+  "coverage": "scanned",
+  "article_count": 63,
+  "block_count": 294,
+  "counts": {
+   "review": 17,
+   "missing_paragraph": 16,
+   "present": 5
+  }
+ },
+ {
+  "id": "2611519",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/121/1711",
+  "title": "Zakon o ljekarništvu",
+  "html_sha256": "f467a497682993536b210aef8991f8767a210b4a8f6a67d23ef5a7b3db74b9e6",
+  "coverage": "scanned",
+  "article_count": 61,
+  "block_count": 210,
+  "counts": {
+   "present": 3,
+   "missing_paragraph": 15,
+   "review": 21
+  }
+ },
+ {
+  "id": "2611520",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/121/1709",
+  "title": "Zakon o medicinsko-biokemijskoj djelatnosti",
+  "html_sha256": "1914f3710d87cd4979fe4855b2bf9e202949ab48e2d8e71f5b4faf9ac3fc268a",
+  "coverage": "scanned",
+  "article_count": 63,
+  "block_count": 237,
+  "counts": {
+   "missing_paragraph": 15,
+   "review": 15,
+   "present": 3
+  }
+ },
+ {
+  "id": "2611521",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/121/1710",
+  "title": "Zakon o sestrinstvu",
+  "html_sha256": "40530cde1f31960dc48d8739878a5b971ee5c65b637ab0b2270662155eeddfc4",
+  "coverage": "scanned",
+  "article_count": 37,
+  "block_count": 148,
+  "counts": {
+   "missing_paragraph": 8,
+   "present": 3,
+   "review": 10
+  }
+ },
+ {
+  "id": "2611522",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/121/1708",
+  "title": "Zakon o stomatološkoj djelatnosti",
+  "html_sha256": "d1620f11f98cb0610f7764ae04c06a44cf7f3e5536e47faf25419ab791f5efe2",
+  "coverage": "scanned",
+  "article_count": 70,
+  "block_count": 240,
+  "counts": {
+   "review": 16,
+   "present": 13
+  }
+ },
+ {
+  "id": "2611682",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/151/2178",
+  "title": "Zakon o odgovornosti pravnih osoba za kaznena djela",
+  "html_sha256": "881391ad395ecf7e4835ade0e2b78349679a7b793abe59342ccd6cf0225fd5a0",
+  "coverage": "scanned",
+  "article_count": 37,
+  "block_count": 127,
+  "counts": {
+   "review": 12,
+   "present": 8
+  }
+ },
+ {
+  "id": "2611715",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/158/2259",
+  "title": "Zakon o akreditaciji",
+  "html_sha256": "84e0fc41a71a11a5007d54f294f62ce286c07d0fa91605f17662155adac3464f",
+  "coverage": "scanned",
+  "article_count": 15,
+  "block_count": 46,
+  "counts": {
+   "review": 6,
+   "present": 5
+  }
+ },
+ {
+  "id": "2611746",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/163/2345",
+  "title": "Zakon o osnivanju Sveučilišta u Dubrovniku",
+  "html_sha256": "75082adc7131087c6c941cffb9c48ce28dc1e644822583cc93ea3fe587101d27",
+  "coverage": "scanned",
+  "article_count": 15,
+  "block_count": 51,
+  "counts": {
+   "review": 3,
+   "present": 4
+  }
+ },
+ {
+  "id": "2611748",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/163/2340",
+  "title": "Zakon o zaštiti svjedoka",
+  "html_sha256": "45aaba2d7745c734ea6a49a5cbe7b861959b88541f4858afd27b87903b4d7d9d",
+  "coverage": "scanned",
+  "article_count": 51,
+  "block_count": 163,
+  "counts": {
+   "review": 17,
+   "missing_paragraph": 14,
+   "present": 3
+  }
+ },
+ {
+  "id": "2611798",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/173/2504",
+  "title": "Zakon o elektroničkoj trgovini",
+  "html_sha256": "5ae9b8f082734bdeec177ec82479cebf399a845ecf30149c733dfee562a0f4ce",
+  "coverage": "scanned",
+  "article_count": 25,
+  "block_count": 141,
+  "counts": {
+   "review": 17,
+   "present": 9
+  }
+ },
+ {
+  "id": "2611799",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/173/2498",
+  "title": "Zakon o industrijskom dizajnu",
+  "html_sha256": "8e20be7b2a9c1eec14af6f58c5b1d4d30d94da7e60480a1827bad87c5d03b0b5",
+  "coverage": "scanned",
+  "article_count": 63,
+  "block_count": 301,
+  "counts": {
+   "review": 38,
+   "present": 37
+  }
+ },
+ {
+  "id": "2611805",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/173/2503",
+  "title": "Zakon o Nacionalnoj zakladi za razvoj civilnoga društva",
+  "html_sha256": "32c7dc6da26baef332b035b73a959df7c5ed17a108ccd4aa95d7c09ccf32f333",
+  "coverage": "scanned",
+  "article_count": 21,
+  "block_count": 67,
+  "counts": {
+   "review": 15,
+   "present": 3
+  }
+ },
+ {
+  "id": "2611808",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/173/2496",
+  "title": "Zakon o oznakama zemljopisnog podrijetla i oznakama izvornosti proizvoda i usluga",
+  "html_sha256": "68213659d38f03b1e841643f86fc33b32d6df37db527d19b337edb64d9fd536e",
+  "coverage": "scanned",
+  "article_count": 59,
+  "block_count": 294,
+  "counts": {
+   "present": 19,
+   "review": 21
+  }
+ },
+ {
+  "id": "2611810",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/173/2497",
+  "title": "Zakon o zaštiti topografija poluvodičkih proizvoda",
+  "html_sha256": "54301c340281910a61edca4c678aeb941bfa25ad87d4312684d006123987648d",
+  "coverage": "scanned",
+  "article_count": 27,
+  "block_count": 116,
+  "counts": {
+   "present": 15,
+   "review": 11
+  }
+ },
+ {
+  "id": "2611825",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/175/2553",
+  "title": "Zakon o pomilovanju",
+  "html_sha256": "dd0652343a045e7ba82a448e6fa4225feff5a54b1d3d4a759e058fd6570e8807",
+  "coverage": "scanned",
+  "article_count": 15,
+  "block_count": 42,
+  "counts": {
+   "present": 4,
+   "review": 3
+  }
+ },
+ {
+  "id": "2611826",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/175/2554",
+  "title": "Zakon o primjeni Statuta Međunarodnoga kaznenog suda i progonu za kaznena djela protiv međunarodnoga ratnog i humanitarnog prava",
+  "html_sha256": "0c2744c5623be66f0dae9c96910b7fb6b226a9dd512d7161c0e7a449876ac0b7",
+  "coverage": "scanned",
+  "article_count": 50,
+  "block_count": 188,
+  "counts": {
+   "review": 56,
+   "present": 29
+  }
+ },
+ {
+  "id": "2612503",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/59/1324",
+  "title": "Zakon o medijima",
+  "html_sha256": "46fe29d6b3e2ce78a4c9daefa0940c9066a63c494b9a3e30b0baeace9fc06438",
+  "coverage": "scanned",
+  "article_count": 70,
+  "block_count": 317,
+  "counts": {
+   "review": 29,
+   "present": 45
+  }
+ },
+ {
+  "id": "2612638",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/94/1773",
+  "title": "Zakon o kamatama",
+  "html_sha256": "0f69817c8860bbeb25b1498b1a704266e89d9e7a7742a32d92850d1766e7a1de",
+  "coverage": "scanned",
+  "article_count": 13,
+  "block_count": 55,
+  "counts": {
+   "present": 5,
+   "review": 7
+  }
+ },
+ {
+  "id": "2612639",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/94/1774",
+  "title": "Zakon o postupku primopredaje vlasti",
+  "html_sha256": "bcd1fd5286646c65d7833abdce61bfb059729f00e6b44e31f512c1bedd8ab9c0",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 21,
+  "counts": {
+   "missing_paragraph": 8,
+   "review": 1
+  }
+ },
+ {
+  "id": "2612712",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/105/2022",
+  "title": "Zakon o posebnim pravima predsjednika Republike Hrvatske po prestanku obnašanja dužnosti",
+  "html_sha256": "33d78c45069446adb3d502027e92c550b1ea33f27bf4e424a11f66e46f4da207",
+  "coverage": "scanned",
+  "article_count": 8,
+  "block_count": 10,
+  "counts": {
+   "review": 4
+  }
+ },
+ {
+  "id": "2612713",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/105/2024",
+  "title": "Zakon o provođenju Odluke Ustavnog suda Republike Hrvatske od 12. svibnja 1998 [radi obeštećenja korisnika mirovina]",
+  "html_sha256": "f37076df210b91d9eaa0427318354a1e8717f539204b12f4c5b5642a05511abb",
+  "coverage": "scanned",
+  "article_count": 7,
+  "block_count": 15,
+  "counts": {
+   "review": 31,
+   "present": 2
+  }
+ },
+ {
+  "id": "2612714",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/105/2021",
+  "title": "Zakon o sigurnosti prometa na cestama",
+  "html_sha256": "1eb743b2af069d13d1636beb76e0937c5beff228bcef7718236368423c925f02",
+  "coverage": "scanned",
+  "article_count": 314,
+  "block_count": 1594,
+  "counts": {
+   "present": 279,
+   "review": 216
+  }
+ },
+ {
+  "id": "2612923",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/141/2469",
+  "title": "Zakon o zabrani uporabe, stvaranja zaliha, proizvodnje i prijenosa protupješačkih mina i o njihovom uništenju",
+  "html_sha256": "8fbf38ae4cdfcd2ad072b35568bc634675e4ae3d562efc039d96d6379381b0b9",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 45,
+  "counts": {
+   "missing_paragraph": 13,
+   "review": 8,
+   "present": 1
+  }
+ },
+ {
+  "id": "2612960",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/151/2623",
+  "title": "Zakon o Nacionalnom centru za vanjsko vrednovanje obrazovanja",
+  "html_sha256": "d2bfaf19a0c9ba498fdabfeb93a1c151ab896884f3d513a452d76fbed00f77b4",
+  "coverage": "scanned",
+  "article_count": 17,
+  "block_count": 81,
+  "counts": {
+   "review": 7,
+   "present": 3
+  }
+ },
+ {
+  "id": "2613074",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/169/2953",
+  "title": "Zakon o zaštiti prava pacijenata",
+  "html_sha256": "4e7436c9c5a32b73a499be5c2c12f1e7ad5c70befd26ed1ed4309ff18e1bb60f",
+  "coverage": "scanned",
+  "article_count": 46,
+  "block_count": 164,
+  "counts": {
+   "missing_paragraph": 25,
+   "present": 1,
+   "review": 32
+  }
+ },
+ {
+  "id": "2613135",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/177/3067",
+  "title": "Zakon o porezu na dobit",
+  "html_sha256": "47beb66001798a176921d2ff261315dbe84ef0ee38ddc9662ba5ae4d4ccbbdef",
+  "coverage": "scanned",
+  "article_count": 41,
+  "block_count": 291,
+  "counts": {
+   "review": 29,
+   "present": 37
+  }
+ },
+ {
+  "id": "2613140",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/177/3080",
+  "title": "Zakon o uzimanju i presađivanju dijelova ljudskog tijela u svrhu liječenja",
+  "html_sha256": "535758515f96bbee46fa62ad653fc0f86c8cd803161fa388fa3b30c55b3c5de1",
+  "coverage": "scanned",
+  "article_count": 41,
+  "block_count": 135,
+  "counts": {
+   "missing_paragraph": 15,
+   "review": 29,
+   "present": 5
+  }
+ },
+ {
+  "id": "2613146",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/178/3085",
+  "title": "Zakon o Hrvatskom memorijalno-dokumentacijskom centru Domovinskog rata",
+  "html_sha256": "db2a3396e14d45b6d0d5721730e6a69b0dcb300b36b56601e35c6c04396d0566",
+  "coverage": "scanned",
+  "article_count": 21,
+  "block_count": 64,
+  "counts": {
+   "review": 4,
+   "present": 1,
+   "missing_paragraph": 1
+  }
+ },
+ {
+  "id": "2613149",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/178/3086",
+  "title": "Zakon o međunarodnoj pravnoj pomoći u kaznenim stvarima",
+  "html_sha256": "aec6aa7927ad049199c361f528d596ca4ca15ec34af442533450d866f25a27a6",
+  "coverage": "scanned",
+  "article_count": 84,
+  "block_count": 344,
+  "counts": {
+   "present": 57,
+   "review": 40
+  }
+ },
+ {
+  "id": "2613177",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/181/3142",
+  "title": "Pomorski zakonik",
+  "html_sha256": "9a8e31302aa20e7cb3ebfc21a0aa36110d7ce49a639af4f7b9e853bbda6ef631",
+  "coverage": "scanned",
+  "article_count": 1032,
+  "block_count": 3415,
+  "counts": {
+   "review": 863,
+   "present": 384,
+   "missing_paragraph": 4
+  }
+ },
+ {
+  "id": "2613524",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/35/707",
+  "title": "Zakon o obveznim odnosima",
+  "html_sha256": "2094f8ffecefdb6237db2a6722e8e7abe9562828dc78b731e84b983f12e4d2b7",
+  "coverage": "scanned",
+  "article_count": 1165,
+  "block_count": 4208,
+  "counts": {
+   "present": 52,
+   "review": 76
+  }
+ },
+ {
+  "id": "2613685",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/54/1033",
+  "title": "Zakon o zastupanju u području prava industrijskog vlasništva",
+  "html_sha256": "bdcde8d1561f837ef7bebd95341f59249a7f7664b140dcbcf5652784af62ab30",
+  "coverage": "scanned",
+  "article_count": 24,
+  "block_count": 105,
+  "counts": {
+   "review": 27,
+   "present": 21
+  }
+ },
+ {
+  "id": "2614113",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/121/2249",
+  "title": "Zakon o Upisniku sudskih i javnobilježničkih osiguranja tražbina vjerovnika na pokretnim stvarima i pravima",
+  "html_sha256": "56d203aeb652ac4d7b9d8360a47b9652cc8917c378df3cd5716b8000b3fa3188",
+  "coverage": "scanned",
+  "article_count": 45,
+  "block_count": 220,
+  "counts": {
+   "present": 28,
+   "review": 26
+  }
+ },
+ {
+  "id": "2614114",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/121/2250",
+  "title": "Zakon o Zakladi policijske solidarnosti",
+  "html_sha256": "bfa12fbca976914e2e2192466c8310216bf3742fcb5c27661cd8fe12c7a30653",
+  "coverage": "scanned",
+  "article_count": 25,
+  "block_count": 72,
+  "counts": {
+   "review": 8,
+   "missing_paragraph": 1,
+   "present": 1
+  }
+ },
+ {
+  "id": "2614252",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/140/2639",
+  "title": "Zakon o Hrvatskoj agenciji za nadzor financijskih usluga",
+  "html_sha256": "c538067564cad05828f06bc362e4e1fea61dbef29e7f73cf2d3d36cbeae8ed4d",
+  "coverage": "scanned",
+  "article_count": 28,
+  "block_count": 178,
+  "counts": {
+   "review": 89,
+   "present": 11
+  }
+ },
+ {
+  "id": "2614258",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/140/2644",
+  "title": "Zakon o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja",
+  "html_sha256": "e990dd3c5cf586c1a5652e6ce8634f79b7ccc1a1a2b82f389a6307ef3e381df7",
+  "coverage": "scanned",
+  "article_count": 109,
+  "block_count": 638,
+  "counts": {
+   "review": 188,
+   "present": 183
+  }
+ },
+ {
+  "id": "2614372",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/151/2921",
+  "title": "Zakon o obveznim osiguranjima u prometu",
+  "html_sha256": "2641be79ef9c926460d0f1b763966485cd35a39dac6f18b6efe5765f5d45bb98",
+  "coverage": "scanned",
+  "article_count": 72,
+  "block_count": 485,
+  "counts": {
+   "present": 146,
+   "review": 98
+  }
+ },
+ {
+  "id": "2614398",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/153/2963",
+  "title": "Zakon o podjeli trgovačkog društva HŽ - Hrvatske željeznice d.o.o.",
+  "html_sha256": "7ab44ec2c48dc339fd9118cfb0c800bf94af7f6972906026dffe0789031da7a3",
+  "coverage": "scanned",
+  "article_count": 10,
+  "block_count": 25,
+  "counts": {
+   "missing_paragraph": 14,
+   "present": 6,
+   "review": 23
+  }
+ },
+ {
+  "id": "2614399",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/153/2965",
+  "title": "Zakon o posebnim pravima iz mirovinskog osiguranja zaposlenika na poslovima razminiranja",
+  "html_sha256": "bda2e77a4e4c5baec521c8b1dce4c347e243fb18527a26eb56ba62a605644b6c",
+  "coverage": "scanned",
+  "article_count": 5,
+  "block_count": 7,
+  "counts": {
+   "present": 1,
+   "review": 3
+  }
+ },
+ {
+  "id": "2614588",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/22/528",
+  "title": "Zakon o Hrvatskoj komori inženjera šumarstva i drvne tehnologije",
+  "html_sha256": "54cb08ac5350e39d8e660bc2f164459b01567519c97c9a7723845db68dc15b36",
+  "coverage": "scanned",
+  "article_count": 44,
+  "block_count": 219,
+  "counts": {
+   "present": 10,
+   "review": 9
+  }
+ },
+ {
+  "id": "2614589",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/22/527",
+  "title": "Zakon o prodaji stanova namijenjenih za nadstojnika stambene zgrade",
+  "html_sha256": "4a2555f22a1a2c283797868a93fc36b338c043a1babd54665c26f4d442cb774a",
+  "coverage": "scanned",
+  "article_count": 21,
+  "block_count": 74,
+  "counts": {
+   "review": 23,
+   "present": 18
+  }
+ },
+ {
+  "id": "2614803",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/44/1081",
+  "title": "Zakon o Državnom izbornom povjerenstvu Republike Hrvatske",
+  "html_sha256": "128b95ce30b69755094386bb7fce091ac83e1f96608f73ac182482d9dfee7388",
+  "coverage": "scanned",
+  "article_count": 31,
+  "block_count": 95,
+  "counts": {
+   "missing_paragraph": 5,
+   "present": 1,
+   "review": 14
+  }
+ },
+ {
+  "id": "2614936",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/58/1376",
+  "title": "Zakon o sustavu provedbe programa Europske unije i sustavu provedbe projekata financiranih iz sredstava zajmova i darovnica iz ostalih inozemnih izvora",
+  "html_sha256": "a3214d4393f4920a1ef9c4e934f199d18543f255cc80d88ddbb36874778ac994",
+  "coverage": "scanned",
+  "article_count": 25,
+  "block_count": 61,
+  "counts": {
+   "review": 10,
+   "present": 37
+  }
+ },
+ {
+  "id": "2615099",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/79/1915",
+  "title": "Zakon o Hrvatskoj gorskoj službi spašavanja",
+  "html_sha256": "f71f10b49e691e6f910d2eaeba69bbafe2ca8c4f873d852f2f48e0116327f023",
+  "coverage": "scanned",
+  "article_count": 28,
+  "block_count": 109,
+  "counts": {
+   "present": 8,
+   "review": 12
+  }
+ },
+ {
+  "id": "2615102",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/79/1916",
+  "title": "Zakon o krvi i krvnim pripravcima",
+  "html_sha256": "356bc922e8d2836f4980799e4c859956c980affbf191911985cf2dd0100e5929",
+  "coverage": "scanned",
+  "article_count": 49,
+  "block_count": 169,
+  "counts": {
+   "review": 33,
+   "present": 10,
+   "missing_paragraph": 23
+  }
+ },
+ {
+  "id": "2615103",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/79/1912",
+  "title": "Zakon o sigurnosno-obavještajnom sustavu Republike Hrvatske",
+  "html_sha256": "d90afa546e05a50ec7bda859f7d8ce4ff229863f20b1fbbdb0cb3c1b23ac22ef",
+  "coverage": "scanned",
+  "article_count": 126,
+  "block_count": 406,
+  "counts": {
+   "present": 51,
+   "review": 85
+  }
+ },
+ {
+  "id": "2615104",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/79/1913",
+  "title": "Zakon o Zakladi hrvatskih branitelja iz Domovinskog rata i članova njihovih obitelji",
+  "html_sha256": "cf3ae46d7105782638bfd253b545f55068c08fb2d2a13ed83db97908f1890033",
+  "coverage": "scanned",
+  "article_count": 25,
+  "block_count": 67,
+  "counts": {
+   "review": 13,
+   "missing_paragraph": 1,
+   "present": 1
+  }
+ },
+ {
+  "id": "2615163",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/85/2020",
+  "title": "Zakon o Agenciji za odgoj i obrazovanje",
+  "html_sha256": "68114c5778dabc72b9571027b604bea5ea042a14c8935b3b361dcadacee9a6d0",
+  "coverage": "scanned",
+  "article_count": 28,
+  "block_count": 110,
+  "counts": {
+   "present": 2,
+   "review": 8
+  }
+ },
+ {
+  "id": "2615164",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/85/2016",
+  "title": "Zakon o dobrovoljnom zdravstvenom osiguranju",
+  "html_sha256": "04f3da6b0ebafe27af7b5a7a9c7aa731f6166e0eccd4db055dca77e42417f3dc",
+  "coverage": "scanned",
+  "article_count": 40,
+  "block_count": 80,
+  "counts": {
+   "review": 38,
+   "present": 7,
+   "missing_paragraph": 5
+  }
+ },
+ {
+  "id": "2615177",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/86/2045",
+  "title": "Zakon o područjima županija, gradova i općina u Republici Hrvatskoj",
+  "html_sha256": "018795ae63130ec2c7d75c662b63105faed86f755a35999142b9c80ec93a6fb0",
+  "coverage": "scanned",
+  "article_count": 39,
+  "block_count": 119,
+  "counts": {
+   "review": 4,
+   "missing_paragraph": 3
+  }
+ },
+ {
+  "id": "2615299",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/111/2450",
+  "title": "Zakon o osnivanju Sveučilišta u Puli",
+  "html_sha256": "2c2540a21dc333319348db21250c8215bbfcd163fe8ef1f3070d66bce3b7612b",
+  "coverage": "scanned",
+  "article_count": 16,
+  "block_count": 54,
+  "counts": {
+   "review": 3,
+   "present": 4
+  }
+ },
+ {
+  "id": "2615300",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/111/2451",
+  "title": "Zakon o proglašenju Parka prirode \"Lastovsko otočje\"",
+  "html_sha256": "0dce7b1ac615a7f2794a9de1d3df8a6e432f508ceede3f909f8ac18d9ee67325",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 7,
+  "counts": {}
+ },
+ {
+  "id": "2615536",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/138/3109",
+  "title": "Zakon o Hrvatskoj banci za obnovu i razvitak",
+  "html_sha256": "cfa9d0a72586eee16b775881185b097aba82d5ba6658724d621872cec0b0ee7a",
+  "coverage": "scanned",
+  "article_count": 25,
+  "block_count": 115,
+  "counts": {
+   "present": 5,
+   "review": 10
+  }
+ },
+ {
+  "id": "2615570",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/141/3187",
+  "title": "Zakon o kreditnim unijama",
+  "html_sha256": "caa01d9ae2c99d1b3129e1fd6719bcc4f92d691724f3179544868396d7a9daf7",
+  "coverage": "scanned",
+  "article_count": 88,
+  "block_count": 598,
+  "counts": {
+   "present": 81,
+   "review": 112
+  }
+ },
+ {
+  "id": "2616172",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/58/1863",
+  "title": "Zakon o volonterstvu",
+  "html_sha256": "a6bc65bced38350b9da46b2c0409e96a5df43abd0d1e54d02b33b6eb5acc03d6",
+  "coverage": "scanned",
+  "article_count": 40,
+  "block_count": 239,
+  "counts": {
+   "present": 14,
+   "review": 21
+  }
+ },
+ {
+  "id": "2616209",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/63/1958",
+  "title": "Zakon o biocidnim pripravcima",
+  "html_sha256": "655bd17f4e7353eca177215f8dbe10092178c346485f9f73e15ebb3603b5caa7",
+  "coverage": "scanned",
+  "article_count": 69,
+  "block_count": 497,
+  "counts": {
+   "review": 62,
+   "missing_paragraph": 69,
+   "present": 18
+  }
+ },
+ {
+  "id": "2616293",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/71/2182",
+  "title": "Zakon o studentskom zboru i drugim studentskim organizacijama",
+  "html_sha256": "b3abafa50aa1c3fee34cf7c804c53a58d9382c8023daafc26071870f6f1983f4",
+  "coverage": "scanned",
+  "article_count": 21,
+  "block_count": 142,
+  "counts": {
+   "review": 15,
+   "present": 5
+  }
+ },
+ {
+  "id": "2616343",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/76/2396",
+  "title": "Zakon o financijskom osiguranju",
+  "html_sha256": "7d4ffe796083661e94d24a467bcf3bc0ea793e339612e41fd6233eac075a4a0d",
+  "coverage": "scanned",
+  "article_count": 14,
+  "block_count": 72,
+  "counts": {
+   "present": 8,
+   "review": 5
+  }
+ },
+ {
+  "id": "2616359",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/76/2397",
+  "title": "Zakon o Muzejima Ivana Meštrovića",
+  "html_sha256": "a3c7b11eaa03adaf78ee7feed6247d11b36268e5e741cc7c00d15680329cd188",
+  "coverage": "scanned",
+  "article_count": 20,
+  "block_count": 61,
+  "counts": {
+   "review": 16,
+   "present": 1,
+   "missing_paragraph": 3
+  }
+ },
+ {
+  "id": "2616409",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/79/2478",
+  "title": "Zakon o dodatku na mirovine ostvarene prema Zakonu o mirovinskom osiguranju",
+  "html_sha256": "6c0abde24f24854f9359179ee9f41ba70be70dee3feb7417221a494dfc840563",
+  "coverage": "scanned",
+  "article_count": 7,
+  "block_count": 28,
+  "counts": {
+   "review": 10,
+   "present": 2
+  }
+ },
+ {
+  "id": "2616410",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/79/2481",
+  "title": "Zakon o Hrvatskoj komori inženjera tehnologije prometa i transporta",
+  "html_sha256": "020350150ce390d9eb2ceda9d5290b8b7ce3f97aaa7099286f759c64e2815957",
+  "coverage": "scanned",
+  "article_count": 35,
+  "block_count": 120,
+  "counts": {
+   "present": 10,
+   "review": 10
+  }
+ },
+ {
+  "id": "2616411",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/79/2484",
+  "title": "Zakon o informacijskoj sigurnosti",
+  "html_sha256": "3b9fab3a334769b10182b581e742f2e25ecac6bb02ef84f3a2e43c47e67ddba9",
+  "coverage": "scanned",
+  "article_count": 30,
+  "block_count": 107,
+  "counts": {
+   "present": 15,
+   "review": 17
+  }
+ },
+ {
+  "id": "2616421",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/79/2477",
+  "title": "Zakon o obeštećenju radnika profesionalno izloženih azbestu",
+  "html_sha256": "d3b434ab368af46d30ce71c942cbf1b12fa164c38979381cbded50e30cef6e04",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 37,
+  "counts": {
+   "present": 3,
+   "review": 5,
+   "missing_paragraph": 2
+  }
+ },
+ {
+  "id": "2616422",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/79/2475",
+  "title": "Zakon o obveznom zdravstvenom nadzoru radnika profesionalno izloženih azbestu",
+  "html_sha256": "78aa61683c70cfeb0d9f61df833743bc8849922f8f3d159ee1486bf38a60248a",
+  "coverage": "scanned",
+  "article_count": 13,
+  "block_count": 33,
+  "counts": {
+   "review": 6,
+   "missing_paragraph": 2,
+   "present": 1
+  }
+ },
+ {
+  "id": "2616423",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/79/2480",
+  "title": "Zakon o prijevozu opasnih tvari",
+  "html_sha256": "668a7ce7ef950355e398f5a2a06256670a807d0a0b6ed6cf1247564db87ba37c",
+  "coverage": "scanned",
+  "article_count": 66,
+  "block_count": 492,
+  "counts": {
+   "review": 143,
+   "present": 110
+  }
+ },
+ {
+  "id": "2616425",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/79/2483",
+  "title": "Zakon o tajnosti podataka",
+  "html_sha256": "c9568075e5119df899eb8571c9c2d81d9ce7037805faeb68a18f6013b8f313be",
+  "coverage": "scanned",
+  "article_count": 35,
+  "block_count": 101,
+  "counts": {
+   "present": 15,
+   "review": 17
+  }
+ },
+ {
+  "id": "2616427",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/79/2476",
+  "title": "Zakon o uvjetima za stjecanje prava na starosnu mirovinu radnika profesionalno izloženih azbestu",
+  "html_sha256": "27b70df61a41afacdac259a7bd7ba062e67512c21f34acd37cf3eb150ccf10cf",
+  "coverage": "scanned",
+  "article_count": 8,
+  "block_count": 15,
+  "counts": {
+   "review": 5,
+   "present": 4
+  }
+ },
+ {
+  "id": "2616429",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/79/2486",
+  "title": "Zakon o zaštiti pučanstva od zaraznih bolesti",
+  "html_sha256": "4b4af02ee14bae7d94a821b24076f4c23bc960ec2aa52db9861a3166d79159d4",
+  "coverage": "scanned",
+  "article_count": 84,
+  "block_count": 430,
+  "counts": {
+   "missing_paragraph": 33,
+   "review": 73,
+   "present": 5
+  }
+ },
+ {
+  "id": "2616653",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/107/3125",
+  "title": "Prekršajni zakon",
+  "html_sha256": "ac213b35ec0c5f39eaebe7df0285601aa62eeaf986767f8e3748a499ad765e5b",
+  "coverage": "scanned",
+  "article_count": 258,
+  "block_count": 1619,
+  "counts": {
+   "present": 174,
+   "review": 197,
+   "missing_paragraph": 1
+  }
+ },
+ {
+  "id": "2616658",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/107/3132",
+  "title": "Zakon o Fondu za financiranje razgradnje i zbrinjavanja radioaktivnog otpada i istrošenoga nuklearnog goriva Nuklearne elektrane Krško",
+  "html_sha256": "14e5a16a099475a2cee3f2045832486f93e8994f70b784ee365242418848decd",
+  "coverage": "scanned",
+  "article_count": 25,
+  "block_count": 98,
+  "counts": {
+   "review": 6,
+   "present": 6
+  }
+ },
+ {
+  "id": "2616671",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/107/3128",
+  "title": "Zakon o posredovanju u prometu nekretnina",
+  "html_sha256": "64e68a5de09bab93f6d352f36fdc5702ec0578f7705ba8088d90c6e19dc53bc3",
+  "coverage": "scanned",
+  "article_count": 40,
+  "block_count": 202,
+  "counts": {
+   "review": 29,
+   "present": 27
+  }
+ },
+ {
+  "id": "2616672",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/107/3127",
+  "title": "Zakon o pravobranitelju za osobe s invaliditetom",
+  "html_sha256": "0411affa286c27c5c7b556016ff1e5bd39a9cb46fb5a2869728ed40c37b16e1e",
+  "coverage": "scanned",
+  "article_count": 28,
+  "block_count": 70,
+  "counts": {
+   "present": 6,
+   "review": 2
+  }
+ },
+ {
+  "id": "2616673",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/107/3130",
+  "title": "Zakon o uvođenju Europskog društva - Societas Europea (SE) i Europskoga gospodarskoga interesnog udruženja (EGIU)",
+  "html_sha256": "04378850f39bacd0239927671d2fac3221f10b14b4e0f88632798361adfbe3a7",
+  "coverage": "scanned",
+  "article_count": 47,
+  "block_count": 250,
+  "counts": {
+   "review": 129,
+   "present": 11
+  }
+ },
+ {
+  "id": "2616709",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/109/3177",
+  "title": "Zakon o državnoj potpori za obrazovanje i izobrazbu",
+  "html_sha256": "9ce4b5a337bc2dcd4fde7410e05336efd701a0d44ee35abf32d6896f3212ff67",
+  "coverage": "scanned",
+  "article_count": 13,
+  "block_count": 52,
+  "counts": {
+   "review": 5,
+   "present": 3
+  }
+ },
+ {
+  "id": "2616715",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/109/3173",
+  "title": "Zakon o preuzimanju dioničkih društava",
+  "html_sha256": "de184a59ed6640c7d2fbc3c410532f372311540a5b38147595067e35e621c1c1",
+  "coverage": "excluded",
+  "reason": "other_or_imported_instrument"
+ },
+ {
+  "id": "2617624",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/53/1782",
+  "title": "Zakon o provedbi Uredbe (EZ) broj 1907/2006 Europskog parlamenta i Vijeća EZ o registraciji, evaluaciji, autorizaciji i ograničavanju kemikalija",
+  "html_sha256": "91773e249ae930c0efcfaf5646d3552b28bcb5f11f48de2b35ca2ff80ed1cf99",
+  "coverage": "scanned",
+  "article_count": 9,
+  "block_count": 104,
+  "counts": {
+   "review": 221,
+   "missing_paragraph": 4
+  }
+ },
+ {
+  "id": "2617684",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/60/2033",
+  "title": "Zakon o osobnom identifikacijskom broju",
+  "html_sha256": "d148c7c4e08e5693159188928c8b572c52508b781e9bfeb251ad0ede5aae814f",
+  "coverage": "scanned",
+  "article_count": 21,
+  "block_count": 52,
+  "counts": {
+   "review": 7,
+   "present": 4
+  }
+ },
+ {
+  "id": "2617716",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/63/2124",
+  "title": "Zakon o uvođenju Europske zadruge - Societas Cooperativa Europaea (SCE)",
+  "html_sha256": "f105db54cc81e827c1666664b7a3dcea6f9f4e92f848ea4045573af7277fb75e",
+  "coverage": "scanned",
+  "article_count": 12,
+  "block_count": 36,
+  "counts": {
+   "review": 9
+  }
+ },
+ {
+  "id": "2617850",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/75/2484",
+  "title": "Zakon o Hrvatskoj narodnoj banci",
+  "html_sha256": "d942a61976d6837ab32ff606e8bf77d3388359bdb92a1c02a747e4e9e6bc3ff7",
+  "coverage": "scanned",
+  "article_count": 119,
+  "block_count": 570,
+  "counts": {
+   "review": 91,
+   "present": 60
+  }
+ },
+ {
+  "id": "2617890",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/80/2603",
+  "title": "Zakon o novčanoj naknadi žrtvama kaznenih djela",
+  "html_sha256": "0662212666b79a92dd36df81269b8b673484b9925e3ed6f3ef0a94d448675030",
+  "coverage": "scanned",
+  "article_count": 50,
+  "block_count": 241,
+  "counts": {
+   "review": 20,
+   "present": 17
+  }
+ },
+ {
+  "id": "2617917",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/82/2663",
+  "title": "Zakon o ravnopravnosti spolova",
+  "html_sha256": "2a06fdea3b0de202cad0e31fcee5e5f00086f9bda31bff4f9fb304374753e8aa",
+  "coverage": "scanned",
+  "article_count": 45,
+  "block_count": 164,
+  "counts": {
+   "present": 36,
+   "review": 13
+  }
+ },
+ {
+  "id": "2617931",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/84/2718",
+  "title": "Zakon o veterinarsko-medicinskim proizvodima",
+  "html_sha256": "1a1dccb856018c0c919d8abe158b9b6bd2f81691430c2ed9516710df548bafd3",
+  "coverage": "scanned",
+  "article_count": 93,
+  "block_count": 586,
+  "counts": {
+   "review": 92,
+   "present": 121
+  }
+ },
+ {
+  "id": "2617943",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/85/2731",
+  "title": "Zakon o Financijskom inspektoratu Republike Hrvatske",
+  "html_sha256": "f6bb46d7330362ca0082393e97b9c76074975ed33b829df10bb0fd719756886b",
+  "coverage": "scanned",
+  "article_count": 45,
+  "block_count": 173,
+  "counts": {
+   "review": 20,
+   "present": 23
+  }
+ },
+ {
+  "id": "2617948",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/85/2729",
+  "title": "Zakon o sigurnosnim provjerama",
+  "html_sha256": "f2744329e058556b44441dfe474525a9dcc79da9038382359722bd232b8a02a0",
+  "coverage": "scanned",
+  "article_count": 46,
+  "block_count": 142,
+  "counts": {
+   "present": 5,
+   "review": 10,
+   "missing_paragraph": 17
+  }
+ },
+ {
+  "id": "2617949",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/85/2728",
+  "title": "Zakon o suzbijanju diskriminacije",
+  "html_sha256": "e8a8a641c5838ff80d39608bcf8d7a4a71f954102cebda5f28ca5a94ff0963b4",
+  "coverage": "scanned",
+  "article_count": 31,
+  "block_count": 147,
+  "counts": {
+   "present": 38,
+   "review": 17
+  }
+ },
+ {
+  "id": "2617981",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/86/2750",
+  "title": "Zakon o područjima posebne državne skrbi",
+  "html_sha256": "77851e52d1a9990100b1280df5423bc17f2bbf8ca0d4c69d38a0623d42b5e576",
+  "coverage": "scanned",
+  "article_count": 35,
+  "block_count": 152,
+  "counts": {
+   "present": 28,
+   "review": 71
+  }
+ },
+ {
+  "id": "2617982",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/86/2752",
+  "title": "Zakon o službenicima i namještenicima u lokalnoj i područnoj (regionalnoj) samoupravi",
+  "html_sha256": "cce3204559c2c0f320de960aa443188e1c70a306ca8746fbbde8b1b209fe9e3d",
+  "coverage": "scanned",
+  "article_count": 129,
+  "block_count": 638,
+  "counts": {
+   "missing_paragraph": 42,
+   "review": 39,
+   "present": 2
+  }
+ },
+ {
+  "id": "2617990",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/87/2789",
+  "title": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi",
+  "html_sha256": "4807d16de4c91448920429e4c95c1ea02f5216ad38cc31ee28a4422757ad4296",
+  "coverage": "scanned",
+  "article_count": 167,
+  "block_count": 877,
+  "counts": {
+   "present": 128,
+   "review": 85
+  }
+ },
+ {
+  "id": "2617993",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/87/2790",
+  "title": "Zakon o trgovini",
+  "html_sha256": "d6672257cb55fcf6d95ce8b570b6c637790a29a65a10d68881146af7f93e3141",
+  "coverage": "scanned",
+  "article_count": 84,
+  "block_count": 408,
+  "counts": {
+   "review": 118,
+   "present": 65
+  }
+ },
+ {
+  "id": "2618244",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/120/3437",
+  "title": "Zakon o fizioterapeutskoj djelatnosti",
+  "html_sha256": "176ec5704be0c1d3f9a27aa1f185fa5597a93a689467395b1f494b7a221dc456",
+  "coverage": "scanned",
+  "article_count": 36,
+  "block_count": 157,
+  "counts": {
+   "review": 11,
+   "present": 2,
+   "missing_paragraph": 4
+  }
+ },
+ {
+  "id": "2618245",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/120/3436",
+  "title": "Zakon o primaljstvu",
+  "html_sha256": "97303216ace5f96879ca560001c8bcceb5da23a6158a0c2f218bcef345cd79c2",
+  "coverage": "scanned",
+  "article_count": 37,
+  "block_count": 150,
+  "counts": {
+   "missing_paragraph": 12,
+   "review": 13,
+   "present": 1
+  }
+ },
+ {
+  "id": "2618531",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/149/4096",
+  "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2009. godinu",
+  "html_sha256": "c66155fb5e88f0b381b996071c3aaca3d2952984461c2c9d29590d262e4af01b",
+  "coverage": "scanned",
+  "article_count": 51,
+  "block_count": 173,
+  "counts": {
+   "present": 13,
+   "review": 74
+  }
+ },
+ {
+  "id": "2618955",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/24/528",
+  "title": "Zakon o privatnim detektivima",
+  "html_sha256": "90d722184c89d08df7709a08237ab20cf979f325729cf1db40157256e5e7228f",
+  "coverage": "scanned",
+  "article_count": 41,
+  "block_count": 176,
+  "counts": {
+   "missing_paragraph": 15,
+   "review": 43,
+   "present": 2
+  }
+ },
+ {
+  "id": "2619040",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/30/649",
+  "title": "Zakon o općoj sigurnosti proizvoda",
+  "html_sha256": "fc294740f39735079632ce6ff1892ebd3efcc7babef652fa304a9df340a6cf5b",
+  "coverage": "scanned",
+  "article_count": 21,
+  "block_count": 132,
+  "counts": {
+   "review": 36,
+   "present": 24
+  }
+ },
+ {
+  "id": "2619041",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/30/651",
+  "title": "Zakon o osnivanju Agencije za plaćanja u poljoprivredi, ribarstvu i ruralnom razvoju",
+  "html_sha256": "b0bf9c74ed2c55fc56931bba2ce6a52158424cef9fd2967728120c6583e7e9d4",
+  "coverage": "scanned",
+  "article_count": 19,
+  "block_count": 61,
+  "counts": {
+   "present": 8,
+   "review": 8
+  }
+ },
+ {
+  "id": "2619042",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/30/652",
+  "title": "Zakon o strukovnom obrazovanju",
+  "html_sha256": "cf9f0603b88559374fe350bf5e54582272fdaff1346fc7d4b218bc867d863a0b",
+  "coverage": "scanned",
+  "article_count": 44,
+  "block_count": 296,
+  "counts": {
+   "review": 8,
+   "present": 19
+  }
+ },
+ {
+  "id": "2619043",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/30/648",
+  "title": "Zakon o zaštiti od buke",
+  "html_sha256": "5a814b272bbfedc068bf4aa46ea9caed6b96a560fa547465494e27c5b9501951",
+  "coverage": "scanned",
+  "article_count": 27,
+  "block_count": 130,
+  "counts": {
+   "review": 36,
+   "missing_paragraph": 26,
+   "present": 1
+  }
+ },
+ {
+  "id": "2619168",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/39/872",
+  "title": "Zakon o osnovici plaće u javnim službama",
+  "html_sha256": "505f4d196a7f3af37ccac90c78d3288452e497b4270a004e4b7185370801c9aa",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 4,
+  "counts": {
+   "review": 4
+  }
+ },
+ {
+  "id": "2619220",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/43/984",
+  "title": "Zakon o nedopuštenom oglašavanju",
+  "html_sha256": "05fa08e2125171260cf6e1856c94dc4511189950eea622b4ac888e1d01657b28",
+  "coverage": "scanned",
+  "article_count": 17,
+  "block_count": 69,
+  "counts": {
+   "present": 21,
+   "review": 12
+  }
+ },
+ {
+  "id": "2619262",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/47/1065",
+  "title": "Zakon o općem upravnom postupku",
+  "html_sha256": "43041d9195db93f5aeafcae9e6700fb54864b3ad218ebc5b372ebb38c2baad21",
+  "coverage": "scanned",
+  "article_count": 171,
+  "block_count": 768,
+  "counts": {
+   "review": 24
+  }
+ },
+ {
+  "id": "2619459",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/65/1454",
+  "title": "Zakon o biogorivima za prijevoz",
+  "html_sha256": "340944ecd897a223dfd9251a27c1abb7d3e8b7b5bc58d054790fc58f992de1a0",
+  "coverage": "scanned",
+  "article_count": 39,
+  "block_count": 274,
+  "counts": {
+   "present": 36,
+   "review": 36
+  }
+ },
+ {
+  "id": "2619583",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/75/1784",
+  "title": "Zakon o šumskom reprodukcijskom materijalu",
+  "html_sha256": "513661b859b3b0c48b085603a65c7f2523fc459c8060ea51d9df408e91727c4e",
+  "coverage": "scanned",
+  "article_count": 68,
+  "block_count": 509,
+  "counts": {
+   "review": 119,
+   "present": 3
+  }
+ },
+ {
+  "id": "2619600",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/76/1835",
+  "title": "Zakon o policijskim poslovima i ovlastima",
+  "html_sha256": "ec1926b39f0be0d6405aa99b67b3c5be71f3f4548d69484f851ca5e8794d6fb9",
+  "coverage": "scanned",
+  "article_count": 106,
+  "block_count": 547,
+  "counts": {
+   "review": 46,
+   "present": 42
+  }
+ },
+ {
+  "id": "2619601",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/76/1834",
+  "title": "Zakon o Uredu za suzbijanje korupcije i organiziranog kriminaliteta",
+  "html_sha256": "92b76829eae0da21e725c368188feaba2140d2804407bbd0b6f2e5f045ade250",
+  "coverage": "scanned",
+  "article_count": 71,
+  "block_count": 277,
+  "counts": {
+   "review": 131,
+   "present": 80,
+   "missing_paragraph": 3
+  }
+ },
+ {
+  "id": "2619628",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/79/1878",
+  "title": "Zakon o uskladištenju i skladišnici za žitarice i industrijsko bilje",
+  "html_sha256": "76054503aa8b25d34da03ccd324486234602049d9064f90cbcd202cffbffc98a",
+  "coverage": "scanned",
+  "article_count": 26,
+  "block_count": 114,
+  "counts": {
+   "present": 19,
+   "review": 4
+  }
+ },
+ {
+  "id": "2619629",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/79/1877",
+  "title": "Zakon o zaštiti tržišnog natjecanja",
+  "html_sha256": "d20684047fb492cd78b8493190ac698375418f3a9c5cd34eda0b483b727e3554",
+  "coverage": "scanned",
+  "article_count": 79,
+  "block_count": 567,
+  "counts": {
+   "present": 182,
+   "review": 109
+  }
+ },
+ {
+  "id": "2619691",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/86/2123",
+  "title": "Zakon o smanjenju mirovina određenih prema Zakonu o pravima i dužnostima zastupnika u Hrvatskom saboru",
+  "html_sha256": "8798bce2f4fe9079b063ac003fed5dc68da6ff68da5f6952c5e8cd8630ca7e44",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 4,
+  "counts": {
+   "review": 4
+  }
+ },
+ {
+  "id": "2619701",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/87/2127",
+  "title": "Zakon o djelatnostima u zdravstvu",
+  "html_sha256": "55a42da7d2ac1346a14ae890a27e64cd6a944f286f083899fb84bfcb4082c0e2",
+  "coverage": "scanned",
+  "article_count": 88,
+  "block_count": 380,
+  "counts": {
+   "present": 3,
+   "review": 25,
+   "missing_paragraph": 19
+  }
+ },
+ {
+  "id": "2619702",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/87/2128",
+  "title": "Zakon o igrama na sreću",
+  "html_sha256": "ff40c5aef53681527f57e6a0679f4f61f95d791115c1d6368e349850fa20ef59",
+  "coverage": "scanned",
+  "article_count": 81,
+  "block_count": 550,
+  "counts": {
+   "present": 79,
+   "review": 97
+  }
+ },
+ {
+  "id": "2620316",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/149/3637",
+  "title": "Zakon o uređenju tržišta poljoprivrednih proizvoda",
+  "html_sha256": "203cf30239cb95da0201c43e6b72619637f5ea26dffd9ada0a22164e7669deaf",
+  "coverage": "scanned",
+  "article_count": 39,
+  "block_count": 266,
+  "counts": {
+   "present": 35,
+   "review": 44
+  }
+ },
+ {
+  "id": "2620331",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/151/3696",
+  "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2010. godinu",
+  "html_sha256": "9e219e9f458d8fb6a21f6407f18f50f0b52263842eccecf0b15e914f01928d1f",
+  "coverage": "scanned",
+  "article_count": 50,
+  "block_count": 167,
+  "counts": {
+   "present": 42,
+   "review": 34
+  }
+ },
+ {
+  "id": "2620369",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/153/3745",
+  "title": "Zakon o financiranju vodnoga gospodarstva",
+  "html_sha256": "6675c2da73f40cf28a8798501977efd3be74e2b28883684f1df148c7257c75d8",
+  "coverage": "scanned",
+  "article_count": 98,
+  "block_count": 321,
+  "counts": {
+   "review": 122,
+   "present": 22,
+   "missing_paragraph": 40
+  }
+ },
+ {
+  "id": "2620700",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/20/484",
+  "title": "Zakon o jamstvenom fondu za gospodarski oporavak i razvitak",
+  "html_sha256": "3b5e44416ca0a21e0822738c2e8068f5141c38533fc0ebe01fbfbc6cb6e6ee61",
+  "coverage": "scanned",
+  "article_count": 20,
+  "block_count": 49,
+  "counts": {
+   "present": 5,
+   "review": 2
+  }
+ },
+ {
+  "id": "2620731",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/24/573",
+  "title": "Zakon o Agenciji za strukovno obrazovanje i obrazovanje odraslih",
+  "html_sha256": "b5cfe82f65a47ba1922a1ad959658ed44d9f3c0d3502a2dbc1a195e97cd6dc30",
+  "coverage": "scanned",
+  "article_count": 21,
+  "block_count": 117,
+  "counts": {
+   "review": 17,
+   "present": 2
+  }
+ },
+ {
+  "id": "2620768",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/28/665",
+  "title": "Zakon o plaćama u lokalnoj i područnoj (regionalnoj) samoupravi",
+  "html_sha256": "a492fe5892dc366d45f80cb21a55474d24783403b32bbf1566f140f4a3f607e8",
+  "coverage": "scanned",
+  "article_count": 27,
+  "block_count": 58,
+  "counts": {
+   "missing_paragraph": 9,
+   "present": 7,
+   "review": 12
+  }
+ },
+ {
+  "id": "2621219",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/71/2136",
+  "title": "Zakon o Hrvatskom Crvenom križu",
+  "html_sha256": "4efb8f7f2f5b0d893b7a11d55b5a00c3c17ab5ee1f4bbad57400c6c867f2120b",
+  "coverage": "scanned",
+  "article_count": 48,
+  "block_count": 155,
+  "counts": {
+   "missing_paragraph": 18,
+   "review": 18,
+   "present": 5
+  }
+ },
+ {
+  "id": "2621476",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/91/2569",
+  "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+  "html_sha256": "a1f5cd7b8bea447add3793fb6bc0e52295e819f9093b5d3c738053cfdaeb04ef",
+  "coverage": "scanned",
+  "article_count": 133,
+  "block_count": 866,
+  "counts": {
+   "present": 217,
+   "review": 134
+  }
+ },
+ {
+  "id": "2621478",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/91/2571",
+  "title": "Zakon o zaštiti od neionizirajućeg zračenja",
+  "html_sha256": "d4ca094ad05f52b85dcea800a31fc69c6f4a0152ca19f610d97a90f3653ccb05",
+  "coverage": "scanned",
+  "article_count": 36,
+  "block_count": 127,
+  "counts": {
+   "review": 25,
+   "present": 4,
+   "missing_paragraph": 14
+  }
+ },
+ {
+  "id": "2621479",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2590",
+  "title": "Zakon o državnoj potpori poljoprivredi i ruralnom razvoju",
+  "html_sha256": "a9c3494af43610c8a6b8f59f0b2464398095c0909a630064c44a534a3671b831",
+  "coverage": "scanned",
+  "article_count": 84,
+  "block_count": 485,
+  "counts": {
+   "review": 67,
+   "present": 49
+  }
+ },
+ {
+  "id": "2621480",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2591",
+  "title": "Zakon o izborima zastupnika iz Republike Hrvatske u Europski parlament",
+  "html_sha256": "6fd3201371e9e9eee2a35ffda577ea47b42e79ca0f9baea161432db737e10688",
+  "coverage": "scanned",
+  "article_count": 86,
+  "block_count": 286,
+  "counts": {
+   "review": 17,
+   "missing_paragraph": 14,
+   "present": 3
+  }
+ },
+ {
+  "id": "2621486",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2587",
+  "title": "Zakon o popisu stanovništva, kućanstava i stanova u Republici Hrvatskoj 2011. godine",
+  "html_sha256": "b9e62516a1a644df1a18425a4f26868193ee886ce8c21b1642442242fdac2856",
+  "coverage": "scanned",
+  "article_count": 50,
+  "block_count": 186,
+  "counts": {
+   "review": 15,
+   "present": 17,
+   "missing_paragraph": 10
+  }
+ },
+ {
+  "id": "2621487",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2592",
+  "title": "Zakon o pravu državljana drugih država članica Europske unije u izborima za predstavnička tijela jedinica lokalne i područne (regionalne) samouprave",
+  "html_sha256": "d05b5a979a6e0a54e64677e339c134bd273c4ac08418e2f16da4829d1cc65643",
+  "coverage": "scanned",
+  "article_count": 8,
+  "block_count": 14,
+  "counts": {
+   "review": 2,
+   "missing_paragraph": 4
+  }
+ },
+ {
+  "id": "2621489",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2588",
+  "title": "Zakon o zaštiti od požara",
+  "html_sha256": "1903ec02e1e6015a93f0bcf9660131dc33c73306eac275341b8f7707c62df9f3",
+  "coverage": "scanned",
+  "article_count": 72,
+  "block_count": 365,
+  "counts": {
+   "present": 76,
+   "review": 70
+  }
+ },
+ {
+  "id": "2621675",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/116/3051",
+  "title": "Zakon o Državnom sudbenom vijeću",
+  "html_sha256": "747428464878ebaa3388cc517bc86d3cfe8dff8b22cf587816eab31eed89c185",
+  "coverage": "scanned",
+  "article_count": 103,
+  "block_count": 365,
+  "counts": {
+   "review": 23,
+   "present": 14
+  }
+ },
+ {
+  "id": "2621723",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/121/3143",
+  "title": "Ustavni zakon za provedbu Ustava Republike Hrvatske",
+  "html_sha256": "e66e1b8fce04334a6b71b84d6aa0f17d922b268e72b1013a938b9ab221d67bd4",
+  "coverage": "scanned",
+  "article_count": 9,
+  "block_count": 23,
+  "counts": {
+   "review": 1,
+   "missing_paragraph": 1
+  }
+ },
+ {
+  "id": "2621762",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/124/3204",
+  "title": "Zakon o prestanku rada Agencije za promicanje izvoza i ulaganja",
+  "html_sha256": "6218e4ec0645301e4185f309572b675f93eb7693e11dccfa73b869d1f3080f93",
+  "coverage": "scanned",
+  "article_count": 7,
+  "block_count": 13,
+  "counts": {
+   "review": 5,
+   "present": 2
+  }
+ },
+ {
+  "id": "2621873",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/137/3515",
+  "title": "Zakon o Hrvatskoj radioteleviziji",
+  "html_sha256": "c619e83bca5987f07d8353e10ab4b680927c962330e08b3837d75e29c84c9736",
+  "coverage": "scanned",
+  "article_count": 59,
+  "block_count": 394,
+  "counts": {
+   "present": 101,
+   "review": 69
+  }
+ },
+ {
+  "id": "2621898",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/139/3540",
+  "title": "Zakon o odgodi usklađivanja mirovina u razdoblju od 1. siječnja do 31. prosinca 2011. godine",
+  "html_sha256": "c68c2e87d0684ed1e25fd44076a7100bda4de2716b74a777d9b2d4bb04ec81f9",
+  "coverage": "scanned",
+  "article_count": 2,
+  "block_count": 2,
+  "counts": {
+   "review": 3
+  }
+ },
+ {
+  "id": "2621907",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/140/3574",
+  "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2011. godinu",
+  "html_sha256": "07b462292fd84509e86d6894b0c526d5e506e786bd5dbefb92abca8d2e9c041e",
+  "coverage": "scanned",
+  "article_count": 52,
+  "block_count": 165,
+  "counts": {
+   "present": 38,
+   "review": 43
+  }
+ },
+ {
+  "id": "2622171",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/18/311",
+  "title": "Zakon o Nacionalnom preventivnom mehanizmu za sprečavanje mučenja i drugih okrutnih, neljudskih ili ponižavajućih postupaka ili kažnjavanja",
+  "html_sha256": "58df5759748e87e8afa8f48558aad9f96f6c6a3a797a592f918fd41e461c058b",
+  "coverage": "scanned",
+  "article_count": 13,
+  "block_count": 30,
+  "counts": {
+   "present": 6,
+   "review": 5
+  }
+ },
+ {
+  "id": "2622336",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/31/678",
+  "title": "Zakon o subvencioniranju i državnom jamstvu stambenih kredita",
+  "html_sha256": "a0473b2039fbc3305421b38b551bcacc976c6f99a4214e6d3f44555105df604b",
+  "coverage": "scanned",
+  "article_count": 38,
+  "block_count": 102,
+  "counts": {
+   "missing_paragraph": 18,
+   "present": 3,
+   "review": 14
+  }
+ },
+ {
+  "id": "2622383",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/34/765",
+  "title": "Zakon o jamstvenom fondu za poticaj gospodarskom razvitku",
+  "html_sha256": "1ddbe1128d30be60f48e208b7a3cb252e33496219e9b494c1deaafd632068783",
+  "coverage": "scanned",
+  "article_count": 20,
+  "block_count": 45,
+  "counts": {
+   "present": 12,
+   "review": 1
+  }
+ },
+ {
+  "id": "2622384",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/34/762",
+  "title": "Zakon o policiji",
+  "html_sha256": "576ec9f1f22d0b367cbf658447b13aac09bc4d358b37a2eb3a34d0a82ef8ef95",
+  "coverage": "scanned",
+  "article_count": 128,
+  "block_count": 512,
+  "counts": {
+   "review": 49,
+   "missing_paragraph": 42,
+   "present": 7
+  }
+ },
+ {
+  "id": "2622386",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/34/764",
+  "title": "Zakon o zadrugama",
+  "html_sha256": "5ed47a2bd86e3b3fbb415355ae5676778c07a963527cc1ba7d841fe64a2d2b53",
+  "coverage": "scanned",
+  "article_count": 79,
+  "block_count": 359,
+  "counts": {
+   "present": 19,
+   "review": 40
+  }
+ },
+ {
+  "id": "2622514",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/45/1046",
+  "title": "Zakon o posebnoj mjeri naplate poreznog duga uzrokovanoga gospodarskom krizom",
+  "html_sha256": "c5d5911861ae2a2bd84063d81754acd4974e36376b26424cc343188d94c59bb6",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 41,
+  "counts": {
+   "present": 5,
+   "review": 3
+  }
+ },
+ {
+  "id": "2622662",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/57/1253",
+  "title": "Zakon o nezastarijevanju kaznenih djela ratnog profiterstva i kaznenih djela iz procesa pretvorbe i privatizacije",
+  "html_sha256": "bfc90398754dad8598c7c4fc02c81e35897275c4f64f29d91a1b8f8bf9cd49ac",
+  "coverage": "scanned",
+  "article_count": 8,
+  "block_count": 42,
+  "counts": {
+   "review": 59,
+   "present": 2
+  }
+ },
+ {
+  "id": "2622726",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/61/1351",
+  "title": "Zakon o prosvjetnoj inspekciji",
+  "html_sha256": "104e23c368905da6ff51fda97b0558606b1ffbd089a816e65379acb343dbd747",
+  "coverage": "scanned",
+  "article_count": 50,
+  "block_count": 228,
+  "counts": {
+   "present": 24,
+   "review": 43
+  }
+ },
+ {
+  "id": "2622727",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/61/1350",
+  "title": "Zakon o uređenju prava i obveza brodogradilišta u postupku restrukturiranja",
+  "html_sha256": "2b535cf94d94c8cc939059232809286ac945896b6caecc707edc0669820325f2",
+  "coverage": "scanned",
+  "article_count": 9,
+  "block_count": 17,
+  "counts": {
+   "review": 4,
+   "present": 13
+  }
+ },
+ {
+  "id": "2622728",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/61/1349",
+  "title": "Zakon o zabrani i sprječavanju obavljanja neregistrirane djelatnosti",
+  "html_sha256": "2216d20ddce51db2e33dea5f9a59a6ab9fd2d45deb6b272fbecbdfe5bd3193eb",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 51,
+  "counts": {
+   "present": 20,
+   "review": 18
+  }
+ },
+ {
+  "id": "2622901",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/80/1700",
+  "title": "Zakon o Registru vijeća, koordinacija vijeća i predstavnika nacionalnih manjina",
+  "html_sha256": "c4d213f846952351b58b0cea7ce569649e896d93c4b2e926a1b41ecd2abc2a46",
+  "coverage": "scanned",
+  "article_count": 28,
+  "block_count": 105,
+  "counts": {
+   "review": 9
+  }
+ },
+ {
+  "id": "2622902",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/80/1704",
+  "title": "Zakon o uređivanju imovinskopravnih odnosa u svrhu izgradnje infrastrukturnih građevina",
+  "html_sha256": "3de3652fd45689f63c1aba53173280cc0267acf94d489531f31b3c43312041ee",
+  "coverage": "scanned",
+  "article_count": 6,
+  "block_count": 11,
+  "counts": {
+   "present": 3,
+   "review": 1
+  }
+ },
+ {
+  "id": "2622903",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/80/1702",
+  "title": "Zakon o uslugama",
+  "html_sha256": "039a759b8ba1c6a596205d3701ffaf1ad1b81c6f8924371c002a7b1a4f92093c",
+  "coverage": "scanned",
+  "article_count": 39,
+  "block_count": 290,
+  "counts": {
+   "review": 37,
+   "present": 32
+  }
+ },
+ {
+  "id": "2622923",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/84/1790",
+  "title": "Zakon o cestama",
+  "html_sha256": "31be602ad7f8e7918c8fcf096d03a21ac9cfc5f2147d65d6bb60435b6534c558",
+  "coverage": "scanned",
+  "article_count": 143,
+  "block_count": 888,
+  "counts": {
+   "present": 165,
+   "review": 172
+  }
+ },
+ {
+  "id": "2622930",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/84/1791",
+  "title": "Zakon o obeštećenju radnika trgovačkog društva Salonit d.d. u stečaju Vranjic",
+  "html_sha256": "c67abe18aaeb6453056adec1437e4a88d16e3baa19e5a12a8d2eb760a1b8e441",
+  "coverage": "scanned",
+  "article_count": 7,
+  "block_count": 14,
+  "counts": {
+   "present": 11,
+   "review": 1
+  }
+ },
+ {
+  "id": "2622932",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/84/1792",
+  "title": "Zakon o sudovima za mladež",
+  "html_sha256": "565b276c67c550e78785c27b8e7c3181ad1084808d5e9389f970a3c0d2cdcc34",
+  "coverage": "scanned",
+  "article_count": 128,
+  "block_count": 485,
+  "counts": {
+   "review": 173,
+   "present": 61
+  }
+ },
+ {
+  "id": "2623016",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/90/1920",
+  "title": "Zakon o zakladi \"Kultura nova\"",
+  "html_sha256": "12184fee3fea7086df3dc89a139ee52b0a7b37f061f594632a8d4dfd8fcdce25",
+  "coverage": "scanned",
+  "article_count": 23,
+  "block_count": 86,
+  "counts": {
+   "present": 4,
+   "review": 1
+  }
+ },
+ {
+  "id": "2623298",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/124/2470",
+  "title": "Zakon o ništetnosti određenih pravnih akata pravosudnih tijela bivše JNA, bivše SFRJ i Republike Srbije",
+  "html_sha256": "b4c61d5e5167ece986d40163e9c7e678a76290759f58e42e70467a7d0ce67b98",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 26,
+  "counts": {
+   "review": 23,
+   "present": 1
+  }
+ },
+ {
+  "id": "2623299",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/124/2471",
+  "title": "Zakon o odnosima Republike Hrvatske s Hrvatima izvan Republike Hrvatske",
+  "html_sha256": "cbb8821a883c9d394c3d919bb545a703e3763dc4cbb82f7af00954a8b93eb9cd",
+  "coverage": "scanned",
+  "article_count": 71,
+  "block_count": 233,
+  "counts": {
+   "review": 18,
+   "missing_paragraph": 6
+  }
+ },
+ {
+  "id": "2623300",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/125/2498",
+  "title": "Kazneni zakon",
+  "html_sha256": "655a46b768e6e8f930476428109df448437ff989e54225621aab19ba6bf36798",
+  "coverage": "scanned",
+  "article_count": 387,
+  "block_count": 2363,
+  "counts": {
+   "present": 424,
+   "review": 283
+  }
+ },
+ {
+  "id": "2623307",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/125/2500",
+  "title": "Zakon o zakupu i kupoprodaji poslovnoga prostora",
+  "html_sha256": "8090f161a2a169dec98b2de6c1c978517f1604b99d775dee43fe1fd42b3aa939",
+  "coverage": "scanned",
+  "article_count": 46,
+  "block_count": 155,
+  "counts": {
+   "present": 42,
+   "review": 15
+  }
+ },
+ {
+  "id": "2623370",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/130/2602",
+  "title": "Zakon o umjetničkom obrazovanju",
+  "html_sha256": "27971e78d955e1ad16a67ba809f696941bbd58d001450b47aa29bc1803e090dd",
+  "coverage": "scanned",
+  "article_count": 29,
+  "block_count": 158,
+  "counts": {
+   "review": 8,
+   "present": 11
+  }
+ },
+ {
+  "id": "2623590",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/150/3084",
+  "title": "Zakon o Vladi Republike Hrvatske",
+  "html_sha256": "34172a9f562472d7d7a59eba8ffd4d90ef261bc56a2efbd7c13b2749192b4e16",
+  "coverage": "scanned",
+  "article_count": 39,
+  "block_count": 115,
+  "counts": {
+   "present": 5,
+   "missing_paragraph": 1,
+   "review": 2
+  }
+ },
+ {
+  "id": "2623779",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/24/627",
+  "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2012. godinu",
+  "html_sha256": "063e3577af06ff8a295590b8ab5eed88f4779994e651b253a683d6298788f7fa",
+  "coverage": "scanned",
+  "article_count": 50,
+  "block_count": 160,
+  "counts": {
+   "review": 32,
+   "present": 37
+  }
+ },
+ {
+  "id": "2624176",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/59/1456",
+  "title": "Zakon o konačnosti namire u platnim sustavima i sustavima za namiru financijskih instrumenata",
+  "html_sha256": "6b8ee78742e7d3329b6dba55380e0a6a5810eb5b339ce2954dc08c0db49b611c",
+  "coverage": "scanned",
+  "article_count": 17,
+  "block_count": 102,
+  "counts": {
+   "review": 29,
+   "present": 10
+  }
+ },
+ {
+  "id": "2624332",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/76/1761",
+  "title": "Zakon o pučkom pravobranitelju",
+  "html_sha256": "cdabd73df9cf2dad98587979593753c8b486d428389ae95aefcb314650bb70d3",
+  "coverage": "scanned",
+  "article_count": 38,
+  "block_count": 164,
+  "counts": {
+   "review": 16,
+   "present": 23
+  }
+ },
+ {
+  "id": "2624350",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/78/1833",
+  "title": "Zakon o javno-privatnom partnerstvu",
+  "html_sha256": "3c996cad1aed58fbfba1dabc20d4c7569164b4e084b3e9c70b3d29f272f3e8ab",
+  "coverage": "scanned",
+  "article_count": 41,
+  "block_count": 241,
+  "counts": {
+   "review": 28,
+   "present": 23
+  }
+ },
+ {
+  "id": "2624351",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/78/1834",
+  "title": "Zakon o uspostavi institucionalnog okvira za korištenje strukturnih instrumenata Europske unije u Republici Hrvatskoj",
+  "html_sha256": "6991218e368ffec5fac090d1ccd1914015a5bb25a5b30dda4e0851ad93d77413",
+  "coverage": "scanned",
+  "article_count": 14,
+  "block_count": 166,
+  "counts": {
+   "review": 11,
+   "present": 3
+  }
+ },
+ {
+  "id": "2624435",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/86/1962",
+  "title": "Zakon o medicinski pomognutoj oplodnji",
+  "html_sha256": "5b83129aa56f97268f2dbfeed7f922dca36b39876596a967fd02b3e03ce96974",
+  "coverage": "scanned",
+  "article_count": 64,
+  "block_count": 407,
+  "counts": {
+   "review": 69,
+   "present": 63
+  }
+ },
+ {
+  "id": "2624436",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/86/1963",
+  "title": "Zakon o postupanju s nezakonito izgrađenim zgradama",
+  "html_sha256": "85e6804d55466fe5daf49bf568490d38eb487f85ed65426c955d68d778f22636",
+  "coverage": "scanned",
+  "article_count": 47,
+  "block_count": 229,
+  "counts": {
+   "present": 31,
+   "review": 41
+  }
+ },
+ {
+  "id": "2624597",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/108/2361",
+  "title": "Zakon o financijskom poslovanju i predstečajnoj nagodbi",
+  "html_sha256": "93d9e5990012ac8137e090ec2eeb64b3e07824ae4b570e1bd82d830cfc8bc5c7",
+  "coverage": "scanned",
+  "article_count": 93,
+  "block_count": 615,
+  "counts": {
+   "review": 61,
+   "present": 59,
+   "missing_paragraph": 1
+  }
+ },
+ {
+  "id": "2624633",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/112/2421",
+  "title": "Ovršni zakon",
+  "html_sha256": "b1f8d6cce32383ec7a996e3885265f33470fb66c0e260663b3e549887c31c022",
+  "coverage": "scanned",
+  "article_count": 371,
+  "block_count": 1912,
+  "counts": {
+   "present": 366,
+   "review": 291
+  }
+ },
+ {
+  "id": "2624735",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/118/2550",
+  "title": "Zakon o osobnom imenu",
+  "html_sha256": "81aa996256de7e7a0eac452e609b7f84f60b436ab9168fcdac4678395c208faa",
+  "coverage": "scanned",
+  "article_count": 14,
+  "block_count": 51,
+  "counts": {
+   "missing_paragraph": 3,
+   "review": 12,
+   "present": 1
+  }
+ },
+ {
+  "id": "2624751",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/120/2583",
+  "title": "Zakon o energiji",
+  "html_sha256": "8c9d72e6fda46ce2ba502ae22b3e849333c73994ae88c628b896fa157ed1ec97",
+  "coverage": "scanned",
+  "article_count": 58,
+  "block_count": 342,
+  "counts": {
+   "review": 57,
+   "present": 53
+  }
+ },
+ {
+  "id": "2624758",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/120/2584",
+  "title": "Zakon o regulaciji energetskih djelatnosti",
+  "html_sha256": "b9cc92b59bb8e91e04456db44f3e9fdcfccbe435ddf3236e96594c26b8752d44",
+  "coverage": "scanned",
+  "article_count": 44,
+  "block_count": 240,
+  "counts": {
+   "review": 37,
+   "present": 17
+  }
+ },
+ {
+  "id": "2624872",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/133/2822",
+  "title": "Zakon o fiskalizaciji u prometu gotovinom",
+  "html_sha256": "249080e3d3e3ae0c5be4691eeb631df50b450bbd888b6f3f781fce60ae092df6",
+  "coverage": "scanned",
+  "article_count": 39,
+  "block_count": 182,
+  "counts": {
+   "review": 57,
+   "present": 45
+  }
+ },
+ {
+  "id": "2624875",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/133/2823",
+  "title": "Zakon o izvršavanju sankcija izrečenih maloljetnicima za kaznena djela i prekršaje",
+  "html_sha256": "6791f209b97bb4cb3f528f24f7b56d9a9c777e588cb6fb5c44a66a7c7c232243",
+  "coverage": "scanned",
+  "article_count": 65,
+  "block_count": 288,
+  "counts": {
+   "review": 43,
+   "present": 13
+  }
+ },
+ {
+  "id": "2624911",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/136/2877",
+  "title": "Zakon o sanaciji javnih ustanova",
+  "html_sha256": "01d9c301868461fe4bb133f218baaa06f4bfb8743d2e8921c0e3fb50e33fd00b",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 43,
+  "counts": {
+   "present": 21,
+   "review": 4
+  }
+ },
+ {
+  "id": "2624942",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/139/2944",
+  "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2013. godinu",
+  "html_sha256": "66ce1a276035cd4d92c6b4ecb9004c2ccc513a735daa4de0a187972ab536cbe5",
+  "coverage": "scanned",
+  "article_count": 48,
+  "block_count": 158,
+  "counts": {
+   "review": 31,
+   "present": 36
+  }
+ },
+ {
+  "id": "2624983",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/143/3028",
+  "title": "Zakon o istraživanju, uređenju i održavanju vojnih groblja, groblja žrtava Drugog svjetskog rata i poslijeratnog razdoblja",
+  "html_sha256": "a806760f0245f2a874b8b19c9b8c742c1bd790a14df53e934270de241623aa35",
+  "coverage": "scanned",
+  "article_count": 43,
+  "block_count": 138,
+  "counts": {
+   "present": 30,
+   "review": 32
+  }
+ },
+ {
+  "id": "2624991",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/143/3030",
+  "title": "Zakon o pravnim posljedicama osude, kaznenoj evidenciji i rehabilitaciji",
+  "html_sha256": "d430c2c86e518ee7950149147b4e9b4bb11a48b39df97601c62660a7ceb2b176",
+  "coverage": "scanned",
+  "article_count": 37,
+  "block_count": 168,
+  "counts": {
+   "review": 41,
+   "present": 26
+  }
+ },
+ {
+  "id": "2624994",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/143/3026",
+  "title": "Zakon o uskrati isplate pojedinih materijalnih prava zaposlenima u javnim službama",
+  "html_sha256": "175c14f641727d25d0bacef9efa941b3862fc7f65ffc1ceb028ef989231b02b7",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 5,
+  "counts": {
+   "review": 4
+  }
+ },
+ {
+  "id": "2625017",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/144/3074",
+  "title": "Zakon o lokalnim izborima",
+  "html_sha256": "827cd981a240807cbf1ba29126b665ab3c4ba61a1db34bc2951e5136538cd1df",
+  "coverage": "scanned",
+  "article_count": 142,
+  "block_count": 762,
+  "counts": {
+   "review": 49,
+   "present": 31
+  }
+ },
+ {
+  "id": "2625018",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/144/3069",
+  "title": "Zakon o poštanskim uslugama",
+  "html_sha256": "7f9a9fe051c271cfa5e1f5970ff63b308a005ee99f57734f6f3effa1853faeac",
+  "coverage": "scanned",
+  "article_count": 74,
+  "block_count": 606,
+  "counts": {
+   "review": 91,
+   "present": 124
+  }
+ },
+ {
+  "id": "2625019",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/144/3072",
+  "title": "Zakon o prebivalištu",
+  "html_sha256": "5f8b4b4252a5258da067fe8ad5e653498335f71cf79aaa8853699bdfb62640e3",
+  "coverage": "scanned",
+  "article_count": 22,
+  "block_count": 116,
+  "counts": {
+   "missing_paragraph": 19,
+   "review": 26,
+   "present": 2
+  }
+ },
+ {
+  "id": "2625020",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/144/3071",
+  "title": "Zakon o presađivanju ljudskih organa u svrhu liječenja",
+  "html_sha256": "c3cae91bd6767c44ee94eb3314ae9c9a0c6711307e3a126c62bdf412d42cf6c4",
+  "coverage": "scanned",
+  "article_count": 40,
+  "block_count": 192,
+  "counts": {
+   "review": 39,
+   "present": 28
+  }
+ },
+ {
+  "id": "2625021",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/144/3070",
+  "title": "Zakon o primjeni ljudskih tkiva i stanica",
+  "html_sha256": "43e368f10e0fd1c21489f87a2f76f8648873191012fd6ea9843c4972427e0bbe",
+  "coverage": "scanned",
+  "article_count": 57,
+  "block_count": 242,
+  "counts": {
+   "review": 53,
+   "present": 47
+  }
+ },
+ {
+  "id": "2625022",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/144/3073",
+  "title": "Zakon o registru birača",
+  "html_sha256": "0111c0f1c86cebdf13ffd2a04db4f1e71051e90408755380669556179685db8d",
+  "coverage": "scanned",
+  "article_count": 68,
+  "block_count": 265,
+  "counts": {
+   "review": 12,
+   "present": 39
+  }
+ },
+ {
+  "id": "2625181",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/15/241",
+  "title": "Zakon o posebnom porezu na motorna vozila",
+  "html_sha256": "62bf6fbbc657b3c6a6543d6d3eb5867d6b0a94851eff16fb7b053ac64511754e",
+  "coverage": "scanned",
+  "article_count": 37,
+  "block_count": 424,
+  "counts": {
+   "review": 61,
+   "present": 53
+  }
+ },
+ {
+  "id": "2625212",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/18/293",
+  "title": "Zakon o Državnoj komisiji za kontrolu postupaka javne nabave",
+  "html_sha256": "81ea8bc7fd5bc99435f44a5279613d5ee85cf6c188d1d42e02c7e9f74976b802",
+  "coverage": "scanned",
+  "article_count": 23,
+  "block_count": 128,
+  "counts": {
+   "review": 18,
+   "present": 7
+  }
+ },
+ {
+  "id": "2625213",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/18/294",
+  "title": "Zakon o kemikalijama",
+  "html_sha256": "63a1eb0ec0b68e09c5739f51cd5fd561c7712aeafb421e513f669786d906c369",
+  "coverage": "scanned",
+  "article_count": 40,
+  "block_count": 214,
+  "counts": {
+   "present": 30,
+   "review": 94
+  }
+ },
+ {
+  "id": "2625215",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/18/298",
+  "title": "Zakon o provedbi Uredbe (EZ) broj 1829/2003 Europskoga parlamenta i Vijeća od 22. rujna 2003. godine o genetski modificiranoj hrani i hrani za životinje i Uredbe (EZ) broj 1830/2003 Europskoga parlamenta i Vijeća od 22. rujna 2003. godine o sljedivosti i označavanju genetski modificiranih organizama i sljedivosti hrane i hrane za životinje proizvedenih od genetski modificiranih organizama kojom se izmjenjuje i dopunjuje Direktiva 2001/18/EZ",
+  "html_sha256": "75f94a02b242eaa8a13ccb27b30dee2439f3ad628880f6f5d5951f9e8e978d6d",
+  "coverage": "scanned",
+  "article_count": 9,
+  "block_count": 40,
+  "counts": {
+   "review": 77,
+   "present": 4
+  }
+ },
+ {
+  "id": "2625255",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/22/359",
+  "title": "Zakon o Hrvatskom kvalifikacijskom okviru",
+  "html_sha256": "eec41c1349d0b9d075177c063c55434893b66cfdb912a5ad43a9d9ed1a6bc357",
+  "coverage": "scanned",
+  "article_count": 23,
+  "block_count": 240,
+  "counts": {
+   "review": 18,
+   "present": 10
+  }
+ },
+ {
+  "id": "2625298",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/25/404",
+  "title": "Zakon o materijalima i predmetima koji dolaze u neposredan dodir s hranom",
+  "html_sha256": "fd68242625fb99eb84e4e21581573b94bf44f361c8986895310ccd5eb7e5d01f",
+  "coverage": "scanned",
+  "article_count": 10,
+  "block_count": 67,
+  "counts": {
+   "review": 97,
+   "present": 5
+  }
+ },
+ {
+  "id": "2625299",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/25/403",
+  "title": "Zakon o pravu na pristup informacijama",
+  "html_sha256": "4c5a056dd5b42cec66ad9f3e34fc48addf4c7a31fe0962512fcb074069b4756a",
+  "coverage": "scanned",
+  "article_count": 72,
+  "block_count": 404,
+  "counts": {
+   "review": 47,
+   "present": 30
+  }
+ },
+ {
+  "id": "2625347",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/28/473",
+  "title": "Zakon o sudovima",
+  "html_sha256": "11c2ea4c069812fb895ee1c41f4117121f151b9a2da29f987e84bfa7465feadc",
+  "coverage": "scanned",
+  "article_count": 146,
+  "block_count": 627,
+  "counts": {
+   "present": 34,
+   "review": 38
+  }
+ },
+ {
+  "id": "2625446",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/37/668",
+  "title": "Zakon o dadiljama",
+  "html_sha256": "a2ecca1db1455982f47104fb379d7812ef4d01e107956f989ebfdbcf0de3a62c",
+  "coverage": "scanned",
+  "article_count": 48,
+  "block_count": 201,
+  "counts": {
+   "review": 53,
+   "present": 69
+  }
+ },
+ {
+  "id": "2625475",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/39/723",
+  "title": "Zakon o hrani za posebne prehrambene potrebe",
+  "html_sha256": "4bd5d882c4aa540b268f9a4f0075f8aa3c14fd1b09361ca0d220e1ae55d5ef1c",
+  "coverage": "scanned",
+  "article_count": 21,
+  "block_count": 146,
+  "counts": {
+   "review": 85,
+   "present": 30
+  }
+ },
+ {
+  "id": "2625478",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/39/721",
+  "title": "Zakon o kontaminantima",
+  "html_sha256": "59e46942ae5221f1ced41689c4f8d0e2b601e65372c39bd575d5ccdfa5d08b2d",
+  "coverage": "scanned",
+  "article_count": 12,
+  "block_count": 94,
+  "counts": {
+   "review": 82,
+   "present": 19
+  }
+ },
+ {
+  "id": "2625481",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/39/719",
+  "title": "Zakon o predmetima opće uporabe",
+  "html_sha256": "d4849d70b2bc9189dd4c62a1a925df6521304ddc7da4c5ba9a5be7bca4cecd51",
+  "coverage": "scanned",
+  "article_count": 52,
+  "block_count": 209,
+  "counts": {
+   "present": 62,
+   "review": 74
+  }
+ },
+ {
+  "id": "2625482",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/39/725",
+  "title": "Zakon o prehrambenim aditivima, aromama i prehrambenim enzimima",
+  "html_sha256": "950af22e3ff8d6029a4b03b349e3db8209fabf015a545d219be6b234e2ef2714",
+  "coverage": "scanned",
+  "article_count": 18,
+  "block_count": 131,
+  "counts": {
+   "review": 145,
+   "present": 26
+  }
+ },
+ {
+  "id": "2625483",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/39/722",
+  "title": "Zakon o prehrambenim i zdravstvenim tvrdnjama te hrani obogaćenoj nutrijentima",
+  "html_sha256": "6e651e7f219ff916ee4a0231dec8fafe7b968eaa8e271931da68564af8fc65aa",
+  "coverage": "scanned",
+  "article_count": 16,
+  "block_count": 139,
+  "counts": {
+   "review": 157,
+   "present": 16
+  }
+ },
+ {
+  "id": "2625484",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/39/726",
+  "title": "Zakon o provedbi Uredbe (EU) br. 528/2012 Europskoga parlamenta i Vijeća u vezi sa stavljanjem na raspolaganje na tržištu i uporabi biocidnih proizvoda",
+  "html_sha256": "ad9cf0f4d5233f311ca836ed0811f0de63d20bf95cad376a3bab9b02b2e2bcd1",
+  "coverage": "scanned",
+  "article_count": 25,
+  "block_count": 105,
+  "counts": {
+   "review": 100,
+   "present": 9
+  }
+ },
+ {
+  "id": "2625684",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/54/1076",
+  "title": "Zakon o osnivanju Agencije za istraživanje nesreća u zračnom, pomorskom i željezničkom prometu",
+  "html_sha256": "80e00886d8d4604262c84c50b01c110634211b02916796ab3936ebd3ed12d003",
+  "coverage": "excluded",
+  "reason": "embedded_legislative_amendment_wording"
+ },
+ {
+  "id": "2625686",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/54/1081",
+  "title": "Zakon o provedbi Uredbe (EU) br. 236/2012 Europskog parlamenta i Vijeća od 14. ožujka 2012. godine o kratkoj prodaji i određenim aspektima kreditnih izvedenica na osnovi nastanka statusa neispunjavanja obveza",
+  "html_sha256": "f23f4a7c7aa2a8854c05f33caf575bc9ab0288c180091fd3fbfe3a7ff61ff12f",
+  "coverage": "scanned",
+  "article_count": 19,
+  "block_count": 126,
+  "counts": {
+   "review": 183,
+   "present": 5
+  }
+ },
+ {
+  "id": "2625687",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/54/1080",
+  "title": "Zakon o provedbi Uredbe (EU) br. 648/2012 Europskog parlamenta i Vijeća od 4. srpnja 2012. godine o OTC izvedenicama, središnjoj drugoj ugovornoj strani i trgovinskom repozitoriju",
+  "html_sha256": "1040fe2bb862ed02b7e64316bd50dfe7acb66daaf59c7e179cc216ec389bec38",
+  "coverage": "scanned",
+  "article_count": 22,
+  "block_count": 201,
+  "counts": {
+   "review": 291,
+   "present": 10
+  }
+ },
+ {
+  "id": "2625689",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/54/1078",
+  "title": "Zakon o provedbi uredbi Europske unije o koordinaciji sustava socijalne sigurnosti",
+  "html_sha256": "21c44451e63a16d34e43e1b3e84c98164b069e08ec7339d168f37451fecac123",
+  "coverage": "scanned",
+  "article_count": 16,
+  "block_count": 97,
+  "counts": {
+   "review": 27,
+   "present": 1
+  }
+ },
+ {
+  "id": "2625701",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/55/1116",
+  "title": "Zakon o naplati poreznog duga fizičkih osoba",
+  "html_sha256": "71dcac3ee75b46d9f5d91086a1da6e32f201202ba8f3ddc06cf04b22ab59e5ad",
+  "coverage": "scanned",
+  "article_count": 17,
+  "block_count": 75,
+  "counts": {
+   "present": 24,
+   "review": 9
+  }
+ },
+ {
+  "id": "2625709",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/56/1136",
+  "title": "Zakon o informiranju potrošača o hrani",
+  "html_sha256": "f1ff7329a9269df8c7cf61682a6c20224a0400f198e1c2f25133efa2c0e2efd6",
+  "coverage": "scanned",
+  "article_count": 14,
+  "block_count": 121,
+  "counts": {
+   "review": 174,
+   "present": 14
+  }
+ },
+ {
+  "id": "2625723",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/56/1134",
+  "title": "Zakon o kritičnim infrastrukturama",
+  "html_sha256": "450054a57b0e75875b4af3e65b516c0cba69c6e125aa582793b6e27d92210ecb",
+  "coverage": "scanned",
+  "article_count": 26,
+  "block_count": 102,
+  "counts": {
+   "review": 9,
+   "present": 11
+  }
+ },
+ {
+  "id": "2625724",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/56/1135",
+  "title": "Zakon o Nacionalnoj infrastrukturi prostornih podataka",
+  "html_sha256": "9d174a02730be4593b1c7fae78ca33e91c98f39b7f095f9d416fac8fa2fadef5",
+  "coverage": "scanned",
+  "article_count": 37,
+  "block_count": 291,
+  "counts": {
+   "review": 27,
+   "present": 26
+  }
+ },
+ {
+  "id": "2625726",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/56/1133",
+  "title": "Zakon o rudarstvu",
+  "html_sha256": "e69f9306a3c0dd028f2c978ecec017c8cd7005b64dff0485e2f2a71e02875c80",
+  "coverage": "scanned",
+  "article_count": 175,
+  "block_count": 1104,
+  "counts": {
+   "present": 164,
+   "review": 152
+  }
+ },
+ {
+  "id": "2625843",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/68/1346",
+  "title": "Zakon o carinskoj službi",
+  "html_sha256": "6506b95881b8b724dcb8f9ba134e5a9a5078bffaccca136ef59d269e56f9c449",
+  "coverage": "scanned",
+  "article_count": 125,
+  "block_count": 613,
+  "counts": {
+   "present": 66,
+   "review": 59
+  }
+ },
+ {
+  "id": "2625908",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/72/1435",
+  "title": "Zakon o posebnom porezu na kavu i bezalkoholna pića",
+  "html_sha256": "e8434fa4acc92a955f7be003d8605d1dd581759e8e01656866a20ad459809c16",
+  "coverage": "scanned",
+  "article_count": 37,
+  "block_count": 267,
+  "counts": {
+   "review": 56,
+   "present": 29
+  }
+ },
+ {
+  "id": "2625909",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/72/1436",
+  "title": "Zakon o transparentnosti tokova javnih sredstava",
+  "html_sha256": "f7d75b5563c70f0931c0b5cad01f4fffefdc4692d82ebac59fd6a85f8bcd9023",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 85,
+  "counts": {
+   "review": 10,
+   "present": 12
+  }
+ },
+ {
+  "id": "2625921",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/73/1452",
+  "title": "Zakon o obrani",
+  "html_sha256": "a1b357065b40a0386e548090011735740b159e54ad746b1ecc1ec647eee07c53",
+  "coverage": "scanned",
+  "article_count": 128,
+  "block_count": 615,
+  "counts": {
+   "present": 82,
+   "review": 64
+  }
+ },
+ {
+  "id": "2625922",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/73/1451",
+  "title": "Zakon o porezu na dodanu vrijednost",
+  "html_sha256": "3221aef61cfb72242be8b4af3863b893e9d0660f9f175cf6180c49e0cdd50094",
+  "coverage": "scanned",
+  "article_count": 143,
+  "block_count": 1097,
+  "counts": {
+   "review": 307,
+   "present": 194
+  }
+ },
+ {
+  "id": "2625923",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/73/1453",
+  "title": "Zakon o službi u Oružanim snagama Republike Hrvatske",
+  "html_sha256": "b8ff446956c6160787037b2a2cb5ea486d9a21fcad3d33e8ee26c9f47d38eb99",
+  "coverage": "scanned",
+  "article_count": 236,
+  "block_count": 1241,
+  "counts": {
+   "review": 94,
+   "present": 159
+  }
+ },
+ {
+  "id": "2625960",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/75/1505",
+  "title": "Zakon o radnom vremenu, obveznim odmorima mobilnih radnika i uređajima za bilježenje u cestovnom prijevozu",
+  "html_sha256": "68c114cd3ca4491b8638b1701eda9302022202d8e53ae593e5574ebf0075a289",
+  "coverage": "scanned",
+  "article_count": 58,
+  "block_count": 480,
+  "counts": {
+   "review": 168,
+   "present": 73
+  }
+ },
+ {
+  "id": "2625977",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/76/1523",
+  "title": "Zakon o građevnim proizvodima",
+  "html_sha256": "98d4d5f23bbdca8d9f278eef1002188fc01a30ed5a6b237686ab29ac9a5d5c24",
+  "coverage": "scanned",
+  "article_count": 95,
+  "block_count": 584,
+  "counts": {
+   "review": 314,
+   "present": 90
+  }
+ },
+ {
+  "id": "2625985",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/76/1522",
+  "title": "Zakon o lijekovima",
+  "html_sha256": "a41753ba75fdd3533d17f33cdf7a1f7639988e155acb72b6918c9b95bde5bf2c",
+  "coverage": "scanned",
+  "article_count": 245,
+  "block_count": 1435,
+  "counts": {
+   "review": 319,
+   "present": 212
+  }
+ },
+ {
+  "id": "2625986",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/76/1521",
+  "title": "Zakon o medicinskim proizvodima",
+  "html_sha256": "3ca37a9bf23a69b6435156d104fe8b72a91d14cdfe7ca0b4ed8091d68fa6f520",
+  "coverage": "scanned",
+  "article_count": 94,
+  "block_count": 509,
+  "counts": {
+   "review": 92,
+   "present": 56
+  }
+ },
+ {
+  "id": "2626064",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/80/1665",
+  "title": "Zakon o nadzoru prometa robe vojne namjene i nevojnih ubojnih sredstava",
+  "html_sha256": "c0499b1610447691e42661e9d371d496bf3840c345701bda5e2576f9207fe878",
+  "coverage": "scanned",
+  "article_count": 89,
+  "block_count": 412,
+  "counts": {
+   "review": 95,
+   "present": 99
+  }
+ },
+ {
+  "id": "2626065",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/80/1656",
+  "title": "Zakon o normizaciji",
+  "html_sha256": "08491fac74084cb3a912bac5e799d766dad78e85f4459d3cb521743473d722a6",
+  "coverage": "scanned",
+  "article_count": 21,
+  "block_count": 81,
+  "counts": {
+   "review": 17,
+   "present": 5
+  }
+ },
+ {
+  "id": "2626066",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/80/1667",
+  "title": "Zakon o obveznom zdravstvenom osiguranju i zdravstvenoj zaštiti stranaca u Republici Hrvatskoj",
+  "html_sha256": "240f6195b96ac68e2d5a1d6c7e6ff5a21a4c39300a4721649187085f21210290",
+  "coverage": "scanned",
+  "article_count": 43,
+  "block_count": 127,
+  "counts": {
+   "review": 38,
+   "present": 50
+  }
+ },
+ {
+  "id": "2626070",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/80/1664",
+  "title": "Zakon o provedbi Uredbe (EZ) br. 1107/2009 o stavljanju na tržište sredstava za zaštitu bilja",
+  "html_sha256": "a336db5f9fc2696a44202eb1d4f496f7a019056e86cdf3c506e4076e2bcbdf0e",
+  "coverage": "scanned",
+  "article_count": 17,
+  "block_count": 116,
+  "counts": {
+   "review": 94,
+   "present": 12
+  }
+ },
+ {
+  "id": "2626071",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/80/1663",
+  "title": "Zakon o provedbi Uredbe (EZ) br. 396/2005 o maksimalnim razinama ostataka pesticida u i na hrani i hrani za životinje biljnog i životinjskog podrijetla",
+  "html_sha256": "67a89c06a3147b9ccdc75ba3833360ea65852b466a4c30410bbd6f6cb40896e0",
+  "coverage": "scanned",
+  "article_count": 19,
+  "block_count": 92,
+  "counts": {
+   "review": 88,
+   "present": 10
+  }
+ },
+ {
+  "id": "2626072",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/80/1668",
+  "title": "Zakon o provedbi uredbi Europske unije iz područja prekursora za droge",
+  "html_sha256": "ccb8c68688ccf5601eeb3e74006a217e5a833e8094b6e0d07ead34f9d2040ff9",
+  "coverage": "scanned",
+  "article_count": 15,
+  "block_count": 60,
+  "counts": {
+   "review": 102,
+   "present": 3
+  }
+ },
+ {
+  "id": "2626074",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/80/1655",
+  "title": "Zakon o tržištu toplinske energije",
+  "html_sha256": "29e8883a8726335c1004a954599993ce720987683ce08802a3c85350204a245a",
+  "coverage": "scanned",
+  "article_count": 58,
+  "block_count": 565,
+  "counts": {
+   "review": 107,
+   "present": 106
+  }
+ },
+ {
+  "id": "2626076",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/80/1659",
+  "title": "Zakon o zaštiti okoliša",
+  "html_sha256": "5c90992aa6548c70234ef1e1ec0ae5b4a36c0c1768c629e5f0bbbdbfed9b3b85",
+  "coverage": "scanned",
+  "article_count": 279,
+  "block_count": 1843,
+  "counts": {
+   "review": 405,
+   "present": 297
+  }
+ },
+ {
+  "id": "2626108",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/81/1703",
+  "title": "Zakon o provedbi Uredbe (EZ) br. 1946/2003 o prekograničnom prijenosu genetski modificiranih organizama",
+  "html_sha256": "2a3173da8fc4a5bbf058b6fea545fb3f5eb052e5c22a53380ac3acb43c956a33",
+  "coverage": "scanned",
+  "article_count": 12,
+  "block_count": 40,
+  "counts": {
+   "review": 45,
+   "present": 6
+  }
+ },
+ {
+  "id": "2626111",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/81/1698",
+  "title": "Zakon o suradnji Hrvatskoga sabora i Vlade Republike Hrvatske u europskim poslovima",
+  "html_sha256": "84fd2e3b02479f8b4981f3aa63af34f5cb46ca3c708239308be6a76278229d11",
+  "coverage": "scanned",
+  "article_count": 17,
+  "block_count": 80,
+  "counts": {
+   "review": 13,
+   "missing_paragraph": 15,
+   "present": 1
+  }
+ },
+ {
+  "id": "2626136",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/83/1738",
+  "title": "Zakon o nadzoru državne granice",
+  "html_sha256": "de2f4c36e075ef634e49fff911d4c633152b044106373d57ea1a4a44f449b487",
+  "coverage": "scanned",
+  "article_count": 49,
+  "block_count": 270,
+  "counts": {
+   "review": 72,
+   "present": 37
+  }
+ },
+ {
+  "id": "2626282",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/93/2072",
+  "title": "Zakon o unapređenju poduzetničke infrastrukture",
+  "html_sha256": "07b43abe215fe271d5fee41645b552df942bfecb78d8e50ea6df3f39b0afc509",
+  "coverage": "scanned",
+  "article_count": 33,
+  "block_count": 151,
+  "counts": {
+   "present": 26,
+   "review": 28
+  }
+ },
+ {
+  "id": "2626293",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/94/2124",
+  "title": "Zakon o naplati poreznog duga uzrokovanog gospodarskom krizom",
+  "html_sha256": "6ed8fb82b590f31caada508081760b760ddc1325afd60e216db553ebcb662302",
+  "coverage": "scanned",
+  "article_count": 13,
+  "block_count": 54,
+  "counts": {
+   "present": 8,
+   "review": 4
+  }
+ },
+ {
+  "id": "2626295",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/94/2125",
+  "title": "Zakon o prekograničnom prometu i trgovini divljim vrstama",
+  "html_sha256": "dd3515762c0030ccd515b8115381a44161cf3d2eb0cb21367d4c7977b7fe4851",
+  "coverage": "scanned",
+  "article_count": 47,
+  "block_count": 393,
+  "counts": {
+   "review": 262,
+   "present": 59
+  }
+ },
+ {
+  "id": "2626296",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/94/2126",
+  "title": "Zakon o provedbi Uredbe Komisije (EZ) br. 1234/2008 o ispitivanju izmjena uvjeta odobrenja za stavljanje veterinarsko-medicinskih proizvoda u promet",
+  "html_sha256": "b446da962f4e93bb90e1bb7868d96c9d63ac699528f02f3b2bca03beb5780cde",
+  "coverage": "scanned",
+  "article_count": 23,
+  "block_count": 94,
+  "counts": {
+   "review": 102,
+   "present": 36
+  }
+ },
+ {
+  "id": "2626590",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/123/2626",
+  "title": "Zakon o Zakladi \"Hrvatska kuća - Croatia House\"",
+  "html_sha256": "82a36efa144c3a1715725e0a5639590c7fb07ce27348ca03a08f16f7b0bac1de",
+  "coverage": "scanned",
+  "article_count": 19,
+  "block_count": 82,
+  "counts": {
+   "present": 2,
+   "review": 2
+  }
+ },
+ {
+  "id": "2626620",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/125/2676",
+  "title": "Zakon o provedbi uredbi Europske unije o zaštiti životinja",
+  "html_sha256": "022bc47455d5566f9d45d1b798fccda7732a58e354dcd391bf1bb1fbe149e495",
+  "coverage": "scanned",
+  "article_count": 36,
+  "block_count": 250,
+  "counts": {
+   "review": 366,
+   "present": 40
+  }
+ },
+ {
+  "id": "2626648",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/127/2751",
+  "title": "Zakon o gospodarenju kemikalijama sadržanim u Konvenciji o zabrani razvijanja, proizvodnje, gomilanja i korištenja kemijskog oružja i o njegovu uništenju",
+  "html_sha256": "8abf4a304b83f4523d560d3b8b22ea2145e755dc7d652119e0723b17a69e2bb8",
+  "coverage": "scanned",
+  "article_count": 28,
+  "block_count": 190,
+  "counts": {
+   "review": 30,
+   "present": 12
+  }
+ },
+ {
+  "id": "2626655",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/127/2754",
+  "title": "Zakon o provedbi Uredbe Vijeća (EZ) br. 4/2009 u području nadležnosti, mjerodavnog prava, priznanja i izvršenja odluka te suradnji u stvarima koje se odnose na obveze uzdržavanja",
+  "html_sha256": "bde1db5cb2a03f22017f9677807338aebe685a7cb23d0b2adca7ecb3b1c2fe07",
+  "coverage": "scanned",
+  "article_count": 6,
+  "block_count": 37,
+  "counts": {
+   "review": 5
+  }
+ },
+ {
+  "id": "2626656",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/127/2753",
+  "title": "Zakon o provedbi Uredbe (EU) br. 181/2011 Europskog parlamenta i Vijeća od 16. veljače 2011. o pravima putnika u prijevozu autobusima i izmjeni Uredbe (EZ) br. 2006/2004",
+  "html_sha256": "2f01cec8000ea61bf57f6d7f03a8a8423d65afe6bb5d6e3c6f79a64421ab62ba",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 44,
+  "counts": {
+   "review": 41,
+   "present": 4
+  }
+ },
+ {
+  "id": "2626809",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/141/3011",
+  "title": "Zakon o leasingu",
+  "html_sha256": "a2a66f7e348d4320108516ebfdcc70737639767b2de864b6e9c240514c608f95",
+  "coverage": "scanned",
+  "article_count": 137,
+  "block_count": 1029,
+  "counts": {
+   "review": 251,
+   "present": 136
+  }
+ },
+ {
+  "id": "2626810",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/141/3012",
+  "title": "Zakon o radiološkoj i nuklearnoj sigurnosti",
+  "html_sha256": "07b18df3f3e299a0d178699b16e74472782e1a34639f15804222e3e36a2f9e1b",
+  "coverage": "scanned",
+  "article_count": 102,
+  "block_count": 607,
+  "counts": {
+   "review": 149,
+   "present": 81
+  }
+ },
+ {
+  "id": "2626836",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/143/3064",
+  "title": "Zakon o besplatnoj pravnoj pomoći",
+  "html_sha256": "32849a697a327ca40ee05fa0de37de679af74ee959e2618496c4b312fa0309db",
+  "coverage": "scanned",
+  "article_count": 55,
+  "block_count": 292,
+  "counts": {
+   "present": 31,
+   "review": 36
+  }
+ },
+ {
+  "id": "2626843",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/143/3065",
+  "title": "Zakon o obrtu",
+  "html_sha256": "22c9bab388daf4a0b7e2253656a9fc7b96e37ff629e734e48e4b8be4d276d6d6",
+  "coverage": "scanned",
+  "article_count": 101,
+  "block_count": 435,
+  "counts": {
+   "present": 91,
+   "review": 101
+  }
+ },
+ {
+  "id": "2626963",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/153/3223",
+  "title": "Zakon o doživotnoj otpremnini odnosno dokupu mirovine",
+  "html_sha256": "5d172e79686b72c5fd3e127f97203e25607d0646045a4be25e1b043b1c673f67",
+  "coverage": "scanned",
+  "article_count": 38,
+  "block_count": 225,
+  "counts": {
+   "review": 55,
+   "present": 22
+  }
+ },
+ {
+  "id": "2626964",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/153/3221",
+  "title": "Zakon o gradnji",
+  "html_sha256": "1e7bcc7fd2c4d7913e975e67321cd430458df0497049c43bff6ea9e03639a6b2",
+  "coverage": "scanned",
+  "article_count": 203,
+  "block_count": 1095,
+  "counts": {
+   "review": 270,
+   "present": 118
+  }
+ },
+ {
+  "id": "2626965",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/153/3222",
+  "title": "Zakon o građevinskoj inspekciji",
+  "html_sha256": "7c8546a4cb6b0b6f3ea274ec5524b6337b3f80392b662a4a10bdadc48d0614ce",
+  "coverage": "scanned",
+  "article_count": 67,
+  "block_count": 297,
+  "counts": {
+   "present": 54,
+   "review": 32
+  }
+ },
+ {
+  "id": "2626969",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/153/3220",
+  "title": "Zakon o prostornom uređenju",
+  "html_sha256": "4fe8a3783a3675aff2c4a25985ec650a3e30e8245dd89de1aa2f6e7b13cbf160",
+  "coverage": "scanned",
+  "article_count": 205,
+  "block_count": 1028,
+  "counts": {
+   "present": 100,
+   "review": 76
+  }
+ },
+ {
+  "id": "2627022",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/157/3290",
+  "title": "Zakon o mirovinskom osiguranju",
+  "html_sha256": "f1c09ea5e33641644e888e64fe3607b7ae6a9b463a7a0e1dc060093130739217",
+  "coverage": "scanned",
+  "article_count": 192,
+  "block_count": 1044,
+  "counts": {
+   "review": 167,
+   "present": 217
+  }
+ },
+ {
+  "id": "2627023",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/157/3291",
+  "title": "Zakon o prikupljanju, obradi, povezivanju, korištenju i razmjeni podataka o primicima i javnim davanjima po osiguranicima",
+  "html_sha256": "7ccaac56f58219cda7eedbae8d5abe236fd904cabeeafd03507a46bead0ab423",
+  "coverage": "scanned",
+  "article_count": 20,
+  "block_count": 113,
+  "counts": {
+   "review": 13,
+   "present": 13
+  }
+ },
+ {
+  "id": "2627024",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/157/3292",
+  "title": "Zakon o profesionalnoj rehabilitaciji i zapošljavanju osoba s invaliditetom",
+  "html_sha256": "68d9723b603f93f05f16d92dc9642bd209fed7cfcfba542aeb2de4aaa333effe",
+  "coverage": "scanned",
+  "article_count": 49,
+  "block_count": 227,
+  "counts": {
+   "present": 25,
+   "review": 33
+  }
+ },
+ {
+  "id": "2627061",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/159/3328",
+  "title": "Zakon o kreditnim institucijama",
+  "html_sha256": "3dea53fa545353f967aa88c7d0d79196251bb8465df0d4cb11c113467308d872",
+  "coverage": "scanned",
+  "article_count": 390,
+  "block_count": 3159,
+  "counts": {
+   "review": 1124,
+   "present": 518
+  }
+ },
+ {
+  "id": "2627062",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/159/3330",
+  "title": "Zakon o Središnjem registru osiguranika",
+  "html_sha256": "6b504cc70047a41483cef8cb69683bb65741835f212e0bd0c4f3364335224013",
+  "coverage": "scanned",
+  "article_count": 37,
+  "block_count": 189,
+  "counts": {
+   "review": 29,
+   "present": 21
+  }
+ },
+ {
+  "id": "2627063",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/159/3329",
+  "title": "Zakon o Vijeću za financijsku stabilnost",
+  "html_sha256": "eba46e9182c6ae5385757662bc9e225fdc2ff64751c4357c392fc4036b954206",
+  "coverage": "scanned",
+  "article_count": 20,
+  "block_count": 109,
+  "counts": {
+   "present": 10,
+   "review": 6
+  }
+ },
+ {
+  "id": "2627263",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/14/267",
+  "title": "Zakon o osnivanju Agencije za ugljikovodike",
+  "html_sha256": "5e3c206f090ced085d1d5b44b638feb95824c0435c914ebac91f2f982e6c1aaf",
+  "coverage": "scanned",
+  "article_count": 22,
+  "block_count": 70,
+  "counts": {
+   "review": 6,
+   "present": 3
+  }
+ },
+ {
+  "id": "2627295",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/19/362",
+  "title": "Zakon o dobrovoljnim mirovinskim fondovima",
+  "html_sha256": "0be77034ae01b199e88a0c61383895712bfa131c557ee36cdaae609fa330268c",
+  "coverage": "scanned",
+  "article_count": 327,
+  "block_count": 2249,
+  "counts": {
+   "review": 485,
+   "present": 264,
+   "missing_paragraph": 2
+  }
+ },
+ {
+  "id": "2627300",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/19/360",
+  "title": "Zakon o tržištu nafte i naftnih derivata",
+  "html_sha256": "feecf942bd5f0d9f00bbc8da36a5e8605bc1215d035cc0a2a1c48d48c8e52f2b",
+  "coverage": "scanned",
+  "article_count": 34,
+  "block_count": 257,
+  "counts": {
+   "review": 63,
+   "present": 25
+  }
+ },
+ {
+  "id": "2627329",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/22/400",
+  "title": "Zakon o inspekciji cestovnog prometa i cesta",
+  "html_sha256": "ce4694829dfdfff5dbf9537fc0674d0d0198ed704d1ec8c612959137ecb0912a",
+  "coverage": "scanned",
+  "article_count": 40,
+  "block_count": 165,
+  "counts": {
+   "present": 18,
+   "review": 21
+  }
+ },
+ {
+  "id": "2627331",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/22/399",
+  "title": "Zakon o mirovinskim osiguravajućim društvima",
+  "html_sha256": "e44a305920b6c27c499e7647cd6bbe7b049473e6d9ef817a607b4170d9932e5c",
+  "coverage": "scanned",
+  "article_count": 213,
+  "block_count": 1493,
+  "counts": {
+   "review": 370,
+   "present": 210
+  }
+ },
+ {
+  "id": "2627546",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/41/726",
+  "title": "Zakon o provedbi Uredbe (EU) br. 649/2012 o izvozu i uvozu opasnih kemikalija",
+  "html_sha256": "e20f55d7cfb5e81c1bbff58e4406356c4ca5edd92c341447612a0ff980e75ca9",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 58,
+  "counts": {
+   "review": 68,
+   "present": 3
+  }
+ },
+ {
+  "id": "2627547",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/41/724",
+  "title": "Zakon o savjetima mladih",
+  "html_sha256": "f36e7fc78958c8b79c09f34d420128f7ee90aa3a6ff542299893d85d3a6e5d64",
+  "coverage": "scanned",
+  "article_count": 30,
+  "block_count": 149,
+  "counts": {
+   "present": 12,
+   "review": 9
+  }
+ },
+ {
+  "id": "2627624",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/47/873",
+  "title": "Zakon o državnim potporama",
+  "html_sha256": "fc5b04ae64cc6b27548c5f67e6573a4f8635837e0ebb6ac33f5024dfbd1d86d7",
+  "coverage": "scanned",
+  "article_count": 21,
+  "block_count": 126,
+  "counts": {
+   "present": 31,
+   "review": 27
+  }
+ },
+ {
+  "id": "2627895",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/71/1334",
+  "title": "Zakon o zaštiti na radu",
+  "html_sha256": "1893569605d5416b18b0b308e0384ee5b28b6c998745a473815fb5d5fd2c2260",
+  "coverage": "scanned",
+  "article_count": 106,
+  "block_count": 831,
+  "counts": {
+   "review": 153,
+   "present": 78
+  }
+ },
+ {
+  "id": "2627940",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/74/1389",
+  "title": "Zakon o izvlaštenju i određivanju naknade",
+  "html_sha256": "bec6ae4ec134facaa4869800d0ef064563542e984e714c28e6808bce85b4d25b",
+  "coverage": "scanned",
+  "article_count": 64,
+  "block_count": 244,
+  "counts": {
+   "present": 39,
+   "review": 32
+  }
+ },
+ {
+  "id": "2627941",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/74/1391",
+  "title": "Zakon o mjeriteljstvu",
+  "html_sha256": "b0443aa5bb3188fbcfc782d4b9267c714ea420f7d6210d7fe8ae35480f168e40",
+  "coverage": "scanned",
+  "article_count": 72,
+  "block_count": 501,
+  "counts": {
+   "review": 148,
+   "present": 26
+  }
+ },
+ {
+  "id": "2627942",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/74/1392",
+  "title": "Zakon o provedbi uredbi Europske unije o Europskoj grupaciji za teritorijalnu suradnju",
+  "html_sha256": "5e1fbfbef1827186c622764c881c626f110c6de6df475ed95a5e1b6656112019",
+  "coverage": "scanned",
+  "article_count": 14,
+  "block_count": 43,
+  "counts": {
+   "review": 35,
+   "present": 2
+  }
+ },
+ {
+  "id": "2627943",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/74/1390",
+  "title": "Zakon o udrugama",
+  "html_sha256": "e319871ae9f3f8b66b99a8418ae27e33bb42221c4d34f13018bba8b6d9f2ec5c",
+  "coverage": "scanned",
+  "article_count": 60,
+  "block_count": 324,
+  "counts": {
+   "present": 21,
+   "review": 50
+  }
+ },
+ {
+  "id": "2627962",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/76/1414",
+  "title": "Zakon o zaštiti osoba s duševnim smetnjama",
+  "html_sha256": "b2b373aab23e84df7954b22b8424c57dd1e39fca809710ca83afe798cb9662a6",
+  "coverage": "scanned",
+  "article_count": 84,
+  "block_count": 366,
+  "counts": {
+   "review": 81,
+   "present": 73
+  }
+ },
+ {
+  "id": "2628072",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/85/1688",
+  "title": "Zakon o jedinstvenom tijelu vještačenja",
+  "html_sha256": "0ec206ba48bce64b89599d5b2e7fcc957790fe1381af3b73043cd3e334a3b17c",
+  "coverage": "scanned",
+  "article_count": 14,
+  "block_count": 54,
+  "counts": {
+   "present": 15,
+   "review": 10
+  }
+ },
+ {
+  "id": "2628139",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/92/1840",
+  "title": "Zakon o državnoj informacijskoj infrastrukturi",
+  "html_sha256": "0a37225c2143eaf2bf578da37259be6def03b77a8ea9708a99cba287076ab6be",
+  "coverage": "scanned",
+  "article_count": 23,
+  "block_count": 133,
+  "counts": {
+   "review": 10,
+   "present": 7
+  }
+ },
+ {
+  "id": "2628145",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/92/1837",
+  "title": "Zakon o privremenom uzdržavanju",
+  "html_sha256": "a0cb2798aefcf66c411c447a4e1915efa25a3665a99589cc5cf93d8f9fb4d815",
+  "coverage": "scanned",
+  "article_count": 41,
+  "block_count": 149,
+  "counts": {
+   "review": 9,
+   "present": 33
+  }
+ },
+ {
+  "id": "2628146",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/92/1839",
+  "title": "Zakon o provedbi Uredbe ( EU) br. 606/2013 Europskog parlamenta i Vijeća od 12. lipnja 2013. o uzajamnom priznavanju zaštitnih mjera u građanskim stvarima",
+  "html_sha256": "8c3b129df020dd51dc4ed3f6e72110f3627e9e936f29e1e83d687ab8b3022275",
+  "coverage": "scanned",
+  "article_count": 10,
+  "block_count": 23,
+  "counts": {
+   "review": 18,
+   "present": 2
+  }
+ },
+ {
+  "id": "2628147",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/92/1838",
+  "title": "Zakon o uspostavi institucionalnog okvira za provedbu europskih strukturnih i investicijskih fondova u Republici Hrvatskoj u financijskom razdoblju od 2014./2020.",
+  "html_sha256": "655686c271954881c208a2c0b5f4ef1334edffd074fc632d033a93464c76e936",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 84,
+  "counts": {
+   "review": 72,
+   "present": 1
+  }
+ },
+ {
+  "id": "2628148",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/92/1836",
+  "title": "Zakon o životnom partnerstvu osoba istog spola",
+  "html_sha256": "6e95ba5ccbba9208a995f4242aae10d39ca1d1f06d4033a9a045a55d07ddce81",
+  "coverage": "scanned",
+  "article_count": 82,
+  "block_count": 316,
+  "counts": {
+   "present": 25,
+   "review": 19
+  }
+ },
+ {
+  "id": "2628153",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/93/1874",
+  "title": "Zakon o europskim radničkim vijećima",
+  "html_sha256": "ed33f5b77151fbc0bd28f9ea9036120d8b7ce8342923a475d21cac5219dd35d1",
+  "coverage": "scanned",
+  "article_count": 37,
+  "block_count": 194,
+  "counts": {
+   "present": 45,
+   "review": 46
+  }
+ },
+ {
+  "id": "2628157",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/93/1872",
+  "title": "Zakon o radu",
+  "html_sha256": "1fda1025301a9447bbb47d6498a17b6c51183ac771af02d7acb2b05c7ccf7fd2",
+  "coverage": "scanned",
+  "article_count": 235,
+  "block_count": 1442,
+  "counts": {
+   "review": 302,
+   "present": 241
+  }
+ },
+ {
+  "id": "2628158",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/93/1875",
+  "title": "Zakon o reprezentativnosti udruga poslodavaca i sindikata",
+  "html_sha256": "7587c0854512c6ee1296f2aece1dcddbf2e82267117725247c646ff7ae806d34",
+  "coverage": "scanned",
+  "article_count": 33,
+  "block_count": 185,
+  "counts": {
+   "review": 47,
+   "present": 55
+  }
+ },
+ {
+  "id": "2628159",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/93/1876",
+  "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+  "html_sha256": "33357c91c2727faa85a1a8b6a2a6a64bbf7426fc8ccf653d19bbd219d4039642",
+  "coverage": "scanned",
+  "article_count": 40,
+  "block_count": 233,
+  "counts": {
+   "present": 61,
+   "review": 48
+  }
+ },
+ {
+  "id": "2628176",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/94/1883",
+  "title": "Zakon o faktoringu",
+  "html_sha256": "c6d2b7d44b4ed1cee34a094b090d32ec3ea785651b3ec3a84fb9263eacf1e232",
+  "coverage": "scanned",
+  "article_count": 118,
+  "block_count": 871,
+  "counts": {
+   "review": 148,
+   "present": 125
+  }
+ },
+ {
+  "id": "2628451",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/121/2300",
+  "title": "Zakon o financijskom poslovanju i računovodstvu neprofitnih organizacija",
+  "html_sha256": "8402bbe6a0aefeb2613d6156beddf47267819ebe2438fce0da3d8f8ef23195f5",
+  "coverage": "scanned",
+  "article_count": 49,
+  "block_count": 317,
+  "counts": {
+   "review": 54,
+   "present": 40
+  }
+ },
+ {
+  "id": "2628507",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/127/2399",
+  "title": "Zakon o energetskoj učinkovitosti",
+  "html_sha256": "091da99b7903c64969f418c230e209885fb0284e8571a1b63dcd66c3a56cfe27",
+  "coverage": "scanned",
+  "article_count": 47,
+  "block_count": 447,
+  "counts": {
+   "review": 86,
+   "present": 45
+  }
+ },
+ {
+  "id": "2628712",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/147/2751",
+  "title": "Zakon o regionalnom razvoju Republike Hrvatske",
+  "html_sha256": "4c4ed5a5e2f0da4570bb4f36dae15330f5854a87c421d5b61b9c1f6e8f33b2cc",
+  "coverage": "scanned",
+  "article_count": 53,
+  "block_count": 343,
+  "counts": {
+   "review": 36,
+   "present": 58
+  }
+ },
+ {
+  "id": "2628791",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/152/2856",
+  "title": "Zakon o provedbi Uredbe (EU) br. 650/2012 Europskog parlamenta i Vijeća od 4. srpnja 2012. o nadležnosti, mjerodavnom pravu, priznavanju i izvršavanju odluka i prihvaćanju i izvršavanju javnih isprava u nasljednim stvarima i o uspostavi Europske potvrde o nasljeđivanju",
+  "html_sha256": "7bffbfa07819d3f77ffe73ffe534b312d233b04c065752233e71dc59274b890d",
+  "coverage": "scanned",
+  "article_count": 14,
+  "block_count": 59,
+  "counts": {
+   "review": 58,
+   "present": 2
+  }
+ },
+ {
+  "id": "2629165",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/30/611",
+  "title": "Zakon o osiguranju",
+  "html_sha256": "5b340c32798a5aa639e1e8efb0ccad2bc1afead3cf2fce34e3fa4527c506d574",
+  "coverage": "scanned",
+  "article_count": 464,
+  "block_count": 4167,
+  "counts": {
+   "review": 1267,
+   "present": 712
+  }
+ },
+ {
+  "id": "2629248",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/36/733",
+  "title": "Zakon o nadzoru predmeta od plemenitih kovina",
+  "html_sha256": "019406208c6f7d3722dcd6a03895830f7736e8c12e56dbc769d51a51b40e9118",
+  "coverage": "scanned",
+  "article_count": 45,
+  "block_count": 216,
+  "counts": {
+   "review": 55,
+   "present": 21,
+   "missing_paragraph": 2
+  }
+ },
+ {
+  "id": "2629249",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/36/732",
+  "title": "Zakon o pogrebničkoj djelatnosti",
+  "html_sha256": "e4828f7f57ae6ce7e997aa4154b8531c64dd64b7ba6aaad7fbb821326e2459e1",
+  "coverage": "scanned",
+  "article_count": 29,
+  "block_count": 122,
+  "counts": {
+   "review": 28,
+   "present": 17
+  }
+ },
+ {
+  "id": "2629250",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/36/734",
+  "title": "Zakon o uskrati isplate pojedinih materijalnih prava zaposlenima u javnim službama",
+  "html_sha256": "732965ebfb2e4806e4aa16f61418a4e0bb27e567849ab0b0d636341c219c38d1",
+  "coverage": "scanned",
+  "article_count": 4,
+  "block_count": 5,
+  "counts": {
+   "review": 4
+  }
+ },
+ {
+  "id": "2629391",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/51/995",
+  "title": "Zakon o Hrvatskoj agronomskoj komori",
+  "html_sha256": "1f6d13a238b1be92e71886386a3e23ae789aa8364df28a1638b24db7e7b28121",
+  "coverage": "scanned",
+  "article_count": 44,
+  "block_count": 227,
+  "counts": {
+   "present": 22,
+   "review": 16
+  }
+ },
+ {
+  "id": "2629456",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/56/1093",
+  "title": "Zakon o pojednostavljenju razmjene podataka između tijela država članica Europske unije nadležnih za provedbu zakona",
+  "html_sha256": "ed332384b3daa308a762e919dab82b1c8dc7ac771eb0b5df343465b0789a2564",
+  "coverage": "scanned",
+  "article_count": 15,
+  "block_count": 59,
+  "counts": {
+   "present": 7,
+   "review": 14
+  }
+ },
+ {
+  "id": "2629457",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/56/1094",
+  "title": "Zakon o provedbi Uredbe (EU) br. 258/2012 o provedbi članka 10. Protokola Ujedinjenih naroda o vatrenom oružju, utvrđivanju odobrenja za izvoz vatrenog oružja, mjera za uvoz i provoz vatrenog oružja, njegovih dijelova i komponenata i streljiva",
+  "html_sha256": "704855c8b1fdb01756edae7640f2fe44176703fe4eaf28c4a201423adebbe5eb",
+  "coverage": "scanned",
+  "article_count": 14,
+  "block_count": 47,
+  "counts": {
+   "review": 56
+  }
+ },
+ {
+  "id": "2629458",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/56/1092",
+  "title": "Zakon o zaštiti novčarskih institucija",
+  "html_sha256": "1292a2009bc73530f4c217baf5ef30e6904d17db98f39deac54e01dbf466ca91",
+  "coverage": "scanned",
+  "article_count": 47,
+  "block_count": 494,
+  "counts": {
+   "present": 1,
+   "review": 186
+  }
+ },
+ {
+  "id": "2629507",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/62/1189",
+  "title": "Zakon o osobnoj iskaznici",
+  "html_sha256": "aa968be12126e66d1eaed32756b53ef478ce58451c6580b37225139a2e9bd1f8",
+  "coverage": "scanned",
+  "article_count": 35,
+  "block_count": 145,
+  "counts": {
+   "present": 25,
+   "review": 23
+  }
+ },
+ {
+  "id": "2629529",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/64/1221",
+  "title": "Zakon o pravima žrtava seksualnog nasilja za vrijeme oružane agresije na Republiku Hrvatsku u Domovinskom ratu",
+  "html_sha256": "072924694325e34a2118b882fbcbba7017b6d293a62834f8f4e3ee9b74584faa",
+  "coverage": "scanned",
+  "article_count": 41,
+  "block_count": 172,
+  "counts": {
+   "present": 37,
+   "review": 12
+  }
+ },
+ {
+  "id": "2629530",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/64/1222",
+  "title": "Zakon o prijenosu osnivačkih prava nad Sveučilištem Sjever na Republiku Hrvatsku",
+  "html_sha256": "4138fa72ae49ab7d0f6a54a2c0ebbb65150c402e4590bad350262687e25d97b3",
+  "coverage": "scanned",
+  "article_count": 5,
+  "block_count": 8,
+  "counts": {
+   "review": 7
+  }
+ },
+ {
+  "id": "2629600",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/70/1328",
+  "title": "Zakon o međunarodnoj i privremenoj zaštiti",
+  "html_sha256": "d23440f5ef510bcea4779da80d6a04ecf51fac37fd70fbb9f4a74e8801fad7cb",
+  "coverage": "scanned",
+  "article_count": 98,
+  "block_count": 758,
+  "counts": {
+   "review": 131,
+   "present": 152
+  }
+ },
+ {
+  "id": "2629603",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/71/1365",
+  "title": "Stečajni zakon",
+  "html_sha256": "96e6cd3fe3c056bed4f5f1b5ab2e8cf7c4e3d03808cc445c98750749edab9f7d",
+  "coverage": "scanned",
+  "article_count": 446,
+  "block_count": 2196,
+  "counts": {
+   "review": 237,
+   "present": 307
+  }
+ },
+ {
+  "id": "2629693",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/78/1490",
+  "title": "Zakon o komori arhitekata i komorama inženjera u graditeljstvu i prostornom uređenju",
+  "html_sha256": "3654d826ae954a664fc38605203b3f524ed8c649bf22dc9f47481b6f0e10bf2e",
+  "coverage": "scanned",
+  "article_count": 71,
+  "block_count": 312,
+  "counts": {
+   "present": 11,
+   "review": 15
+  }
+ },
+ {
+  "id": "2629694",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/78/1489",
+  "title": "Zakon o poslovima i djelatnostima prostornog uređenja i gradnje",
+  "html_sha256": "7ae468762f9667eb7371d884eaff873cd72b40b85f90beba8d15eac629dfeb18",
+  "coverage": "scanned",
+  "article_count": 111,
+  "block_count": 345,
+  "counts": {
+   "review": 72,
+   "present": 62
+  }
+ },
+ {
+  "id": "2629695",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/78/1491",
+  "title": "Zakon o procjeni vrijednosti nekretnina",
+  "html_sha256": "3cf6f28739585025b260dea3872fab5087c7809407cec4b8928543d6053158c0",
+  "coverage": "scanned",
+  "article_count": 73,
+  "block_count": 416,
+  "counts": {
+   "review": 41,
+   "present": 31
+  }
+ },
+ {
+  "id": "2629698",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/78/1492",
+  "title": "Zakon o sustavu unutarnjih kontrola u javnom sektoru",
+  "html_sha256": "11ac1f876ba7be6ec9c7f954d6738d764877da97df5cd5482de5e9b9e8a68b00",
+  "coverage": "scanned",
+  "article_count": 56,
+  "block_count": 276,
+  "counts": {
+   "present": 29,
+   "review": 48
+  }
+ },
+ {
+  "id": "2629730",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/82/1570",
+  "title": "Zakon o hrvatskom znakovnom jeziku i ostalim sustavima komunikacije gluhih i gluhoslijepih osoba u Republici Hrvatskoj",
+  "html_sha256": "64b5876bdf3e836a36c895eeb6d0f69f80f5fcf98995af3c92d610f24fdce93f",
+  "coverage": "scanned",
+  "article_count": 17,
+  "block_count": 44,
+  "counts": {
+   "present": 4
+  }
+ },
+ {
+  "id": "2629739",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/82/1569",
+  "title": "Zakon o reguliranim profesijama i priznavanju inozemnih stručnih kvalifikacija",
+  "html_sha256": "e049479da8f969d3216a5a87c49bfe9076a18398b1fc69781601e23c89ecc368",
+  "coverage": "scanned",
+  "article_count": 98,
+  "block_count": 713,
+  "counts": {
+   "review": 404,
+   "present": 90
+  }
+ },
+ {
+  "id": "2629740",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/82/1567",
+  "title": "Zakon o sustavu civilne zaštite",
+  "html_sha256": "242bc5a4fd84e76008362614154ee72f6d9ca219d33768da372c46470361b5c4",
+  "coverage": "scanned",
+  "article_count": 101,
+  "block_count": 547,
+  "counts": {
+   "review": 83,
+   "present": 27
+  }
+ },
+ {
+  "id": "2629741",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/82/1571",
+  "title": "Zakon o Zakladi \"Hrvatska za djecu\"",
+  "html_sha256": "bde90384bc0aacb470b453a3e76e48128c49bb3f54dbbd900eba9c55c3facfbe",
+  "coverage": "scanned",
+  "article_count": 27,
+  "block_count": 83,
+  "counts": {
+   "review": 26,
+   "present": 2
+  }
+ },
+ {
+  "id": "2629787",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/85/1648",
+  "title": "Zakon o ugostiteljskoj djelatnosti",
+  "html_sha256": "74d71687e9c43dfe095849caf662559c6e9e602ddefb866154aabe9db41a07f5",
+  "coverage": "scanned",
+  "article_count": 63,
+  "block_count": 438,
+  "counts": {
+   "review": 188,
+   "present": 91
+  }
+ },
+ {
+  "id": "2629933",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/100/1936",
+  "title": "Zakon o stečaju potrošača",
+  "html_sha256": "bfadece5db1327bd24efd0c21bf25f581f1d5501c1048f7d85cb7a13063c6611",
+  "coverage": "scanned",
+  "article_count": 81,
+  "block_count": 449,
+  "counts": {
+   "review": 26,
+   "present": 49
+  }
+ },
+ {
+  "id": "2629965",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/103/1992",
+  "title": "Obiteljski zakon",
+  "html_sha256": "5b5990ba6c80a6b95b84bba1435ca6c08349504357f83e4fcdaa72dc2182f167",
+  "coverage": "scanned",
+  "article_count": 562,
+  "block_count": 2616,
+  "counts": {
+   "review": 357,
+   "present": 458
+  }
+ },
+ {
+  "id": "2630070",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/110/2120",
+  "title": "Zakon o osnivanju Sveučilišta u Slavonskom Brodu",
+  "html_sha256": "aaac7b8e32b995471d94380ae39ebbdd4ccc0e2b4dc7587701e5b889fa23ac43",
+  "coverage": "scanned",
+  "article_count": 18,
+  "block_count": 63,
+  "counts": {
+   "review": 10,
+   "present": 4
+  }
+ },
+ {
+  "id": "2630071",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/110/2122",
+  "title": "Zakon o protuminskom djelovanju",
+  "html_sha256": "049eac38f0403cf901a160ca2dec41dab9884b0c5ce2a866bab66738ba349b82",
+  "coverage": "scanned",
+  "article_count": 146,
+  "block_count": 839,
+  "counts": {
+   "review": 265,
+   "present": 157,
+   "missing_paragraph": 1
+  }
+ },
+ {
+  "id": "2630618",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/26/783",
+  "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2016. godinu",
+  "html_sha256": "1d2685aeda0d9dd8c38fecb86ab0c2666527e5e77f76cb62c5e7b7da43c8f419",
+  "coverage": "scanned",
+  "article_count": 53,
+  "block_count": 182,
+  "counts": {
+   "review": 51,
+   "present": 39
+  }
+ },
+ {
+  "id": "2630741",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/40/1045",
+  "title": "Zakon o provedbi carinskog zakonodavstva Europske unije",
+  "html_sha256": "ffcc3c8d03c30553cf68292b1757a5e67a41cc86f5eae1173d4f9da9550e7b12",
+  "coverage": "scanned",
+  "article_count": 79,
+  "block_count": 482,
+  "counts": {
+   "review": 349,
+   "present": 8
+  }
+ },
+ {
+  "id": "2630794",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/44/1135",
+  "title": "Zakon o otvorenim investicijskim fondovima s javnom ponudom",
+  "html_sha256": "02e44e74a38b702cc020195f8981407c8d5f2840fe55b2463b9b8a90306caf68",
+  "coverage": "scanned",
+  "article_count": 410,
+  "block_count": 3048,
+  "counts": {
+   "review": 696,
+   "present": 485
+  }
+ },
+ {
+  "id": "2630795",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/44/1134",
+  "title": "Zakon o provedbi Uredbe (EU) br. 909/2014 Europskog parlamenta i Vijeća od 23. srpnja 2014. o poboljšanju namire vrijednosnih papira u Europskoj uniji i o središnjim depozitorijima vrijednosnih papira te izmjeni direktiva 98/26/EZ i 2014/65/EU te Uredbe (EU) br. 236/2012",
+  "html_sha256": "d8a9cb87b17fbea573fc4971b7e25c72f2c726bf487a51ca5fba74c157e70486",
+  "coverage": "scanned",
+  "article_count": 25,
+  "block_count": 220,
+  "counts": {
+   "review": 375,
+   "present": 29
+  }
+ },
+ {
+  "id": "2630860",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/50/1335",
+  "title": "Zakon o provedbi Uredbe (EZ) br. 1060/2009 Europskog parlamenta i Vijeća od 16. rujna 2009. o agencijama za kreditni rejting",
+  "html_sha256": "905e17a6e25e656fef967c9abaca233d93b25755ad327b47280969574c7ae51f",
+  "coverage": "scanned",
+  "article_count": 11,
+  "block_count": 65,
+  "counts": {
+   "review": 50,
+   "present": 14
+  }
+ },
+ {
+  "id": "2630861",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/50/1333",
+  "title": "Zakon o provedbi uredbi Europske unije iz područja platnog prometa",
+  "html_sha256": "28d5dc4082ae804ff55747211193fe0195516ee9603614a074b2074799a55de2",
+  "coverage": "scanned",
+  "article_count": 19,
+  "block_count": 174,
+  "counts": {
+   "review": 238,
+   "present": 28
+  }
+ },
+ {
+  "id": "2631401",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/115/2524",
+  "title": "Zakon o lokalnim porezima",
+  "html_sha256": "70a2cc6860629076cfc28bacbbc1f4ae6ff7c382be5cc7baca05b093d7380bac",
+  "coverage": "scanned",
+  "article_count": 70,
+  "block_count": 496,
+  "counts": {
+   "review": 66,
+   "present": 63
+  }
+ },
+ {
+  "id": "2631404",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/115/2525",
+  "title": "Zakon o porezu na dohodak",
+  "html_sha256": "29bb272b601fc5ce4e515cd581568b5eee9010711e6779db010a72419a94a3f2",
+  "coverage": "scanned",
+  "article_count": 99,
+  "block_count": 837,
+  "counts": {
+   "review": 191,
+   "present": 261
+  }
+ },
+ {
+  "id": "2631842",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/32/707",
+  "title": "Zakon o postupku izvanredne uprave u trgovačkim društvima od sistemskog značaja za Republiku Hrvatsku",
+  "html_sha256": "15c5d5a2a28d2614ae0c0350a84085310a4ad26d567536e8c8ec99163d326c53",
+  "coverage": "excluded",
+  "reason": "no_signature_after_article_body"
+ },
+ {
+  "id": "2632276",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/70/1660",
+  "title": "Zakon o zaštiti od nasilja u obitelji",
+  "html_sha256": "68048884e33c3ff338488e163c4c48632b1f165a7a36a6cf37c4a8eeae96143c",
+  "coverage": "scanned",
+  "article_count": 31,
+  "block_count": 128,
+  "counts": {
+   "review": 32,
+   "present": 22
+  }
+ },
+ {
+  "id": "2633539",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/67/1361",
+  "title": "Zakon o područjima i sjedištima državnih odvjetništava",
+  "html_sha256": "b1e0e5790f8254b58ecdd83d26145f9445883bb930073bd514b31b67d3ef155d",
+  "coverage": "scanned",
+  "article_count": 9,
+  "block_count": 96,
+  "counts": {
+   "present": 1,
+   "review": 2
+  }
+ },
+ {
+  "id": "2633802",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/99/1913",
+  "title": "Zakon o lovstvu",
+  "html_sha256": "f79d96b1b1117496d5e141f689a858e0ebd932211270293d27937b0e06aa199b",
+  "coverage": "scanned",
+  "article_count": 107,
+  "block_count": 843,
+  "counts": {
+   "present": 104,
+   "review": 199
+  }
+ },
+ {
+  "id": "2634033",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/115/2241",
+  "title": "Zakon o uzgoju domaćih životinja",
+  "html_sha256": "84a9172d12ee57b7832cc16b54acab4bcd0aa00d0d59bf35cb0eca7be508d307",
+  "coverage": "scanned",
+  "article_count": 40,
+  "block_count": 375,
+  "counts": {
+   "review": 200,
+   "present": 53
+  }
+ },
+ {
+  "id": "2634904",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/66/1285",
+  "title": "Zakon o vodama",
+  "html_sha256": "a38ef454e3d1332e67ba90d517018cf02ecae341cfcf6475662fd26c87f93b4c",
+  "coverage": "scanned",
+  "article_count": 254,
+  "block_count": 1806,
+  "counts": {
+   "review": 397,
+   "present": 365,
+   "missing_paragraph": 1
+  }
+ },
+ {
+  "id": "2638507",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/144/2459",
+  "title": "Zakon o plovidbi i lukama unutarnjih voda",
+  "html_sha256": "f93b2bbfd44a178a54779070ddd9ce810e3db409dfe12ef96c8cf22c1b891706",
+  "coverage": "scanned",
+  "article_count": 376,
+  "block_count": 1886,
+  "counts": {
+   "review": 414,
+   "present": 297
+  }
+ },
+ {
+  "id": "2638724",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/21/221",
+  "title": "Zakon o postupku notifikacije u području tehničkih propisa i propisa o uslugama informacijskog društva (TRIS)",
+  "html_sha256": "1eb28e6bcf7d46bb45252642523e5a92719ad27d1cb7d145b48f9d9e21bd2e40",
+  "coverage": "scanned",
+  "article_count": 22,
+  "block_count": 127,
+  "counts": {
+   "review": 36,
+   "present": 14
+  }
+ },
+ {
+  "id": "3018293",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/151/2330",
+  "title": "Zakon o osiguravanju kvalitete u visokom obrazovanju i znanosti",
+  "html_sha256": "3340dcd3146a01d405d4f0824c22cf2162d4d8c1f915f363e9c2ccd1ecd17e13",
+  "coverage": "scanned",
+  "article_count": 52,
+  "block_count": 423,
+  "counts": {
+   "review": 29,
+   "present": 44
+  }
+ },
+ {
+  "id": "3137401",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/77/900",
+  "title": "Zakon o provedbi Uredbe (EU) 2023/1805 o upotrebi obnovljivih i niskougljičnih goriva u pomorskom prometu i izmjeni Direktive 2009/16/EZ",
+  "html_sha256": "f6b39dfa231216fa124f96eed36ba7ff832f944779aaa2bf0c7cbe77948713ff",
+  "coverage": "excluded",
+  "reason": "no_signature_after_article_body"
+ },
+ {
+  "id": "3140138",
+  "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/114/1368",
+  "title": "Zakon o provedbi Uredbe (EU) 2024/1781 Europskog parlamenta i Vijeća od 13. lipnja 2024. o uspostavi okvira za utvrđivanje zahtjeva za ekološki dizajn održivih proizvoda, izmjeni Direktive (EU) 2020/1828 i Uredbe (EU) 2023/1542 te stavljanju izvan snage Direktive 2009/125/EZ",
+  "html_sha256": "2dff107512fb34b6bdf9c48d93f7fd8ce71b4c2f1add386554270b8133487639",
+  "coverage": "scanned",
+  "article_count": 33,
+  "block_count": 262,
+  "counts": {
+   "review": 358,
+   "present": 47
+  }
+ }
+]

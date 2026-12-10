@@ -1,0 +1,15 @@
+{
+  "2020_03_1_1.html": {
+    "domestic_article": "7",
+    "domestic_condition_anchor": "danom stupanja na snagu Odluke Europske središnje banke o uspostavi bliske suradnje",
+    "decision": "Decision (EU) 2020/1016 of the European Central Bank (ECB/2020/31)",
+    "decision_eli": "https://eur-lex.europa.eu/eli/dec/2020/1016/oj",
+    "decision_article": "6",
+    "decision_publication": "OJ L 224 I, 13 July 2020, pp. 4–6",
+    "decision_publication_date": "2020-07-13",
+    "days_after_decision_publication": 14,
+    "source": "https://op.europa.eu/o/opportal-service/download-handler?identifier=8576bba5-c514-11ea-b3a4-01aa75ed71a1&format=pdf&language=hr",
+    "source_file": "ecb-2020-1016.pdf",
+    "sha256": "c0392b5439cbea4aadcb1c852edb7924335f92e9819164e1f59d080d443bb4b1"
+  }
+}

@@ -1,0 +1,1326 @@
+{
+  "as_of": "2026-12-10",
+  "scope": "Historic Croatian parliamentary designations missing from the primary Central Catalogue candidate set. Coverage includes all national parks, nature parks and strict reserves, plus reserve leads and an issuer check of all published protected areas.",
+  "ministry_register": {
+    "description": "https://mingo.gov.hr/o-ministarstvu-1065/djelokrug-4925/zastita-prirode/zasticena-podrucja/upisnik-zasticenih-podrucja/1199",
+    "national_spatial_data_directory": "https://registri.nipp.hr/izvori/101",
+    "layers": [
+      {
+        "url": "https://services.bioportal.hr/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=dzzpnpis%3Azasticeno_podrucje_poligoni&propertyName=zasticeno_podrucje_id%2Ckategorija_zastite%2Cnaziv%2Cnaziv_akt%2Cbroj_registra%2Cdatum_proglasenja%2Cdatum_ukidanja%2Cstatus_zp%2Ctijelo%2Cnapomena%2Cpodkategorija_zastite&outputFormat=application%2Fjson",
+        "returned": 331,
+        "wfs_timestamp": "2026-12-10T13:20:36.366Z",
+        "capture_sha256": "c80e64c1e453abbfac1d3ad53f026cb3fb194c4aa069076edaa7694c63e303f1"
+      },
+      {
+        "url": "https://services.bioportal.hr/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=dzzpnpis%3Azasticeno_podrucje_tocke&propertyName=zasticeno_podrucje_id%2Ckategorija_zastite%2Cnaziv%2Cnaziv_akt%2Cbroj_registra%2Cdatum_proglasenja%2Cdatum_ukidanja%2Cstatus_zp%2Ctijelo%2Cnapomena%2Cpodkategorija_zastite&outputFormat=application%2Fjson",
+        "returned": 82,
+        "wfs_timestamp": "2026-12-10T13:21:16.749Z",
+        "capture_sha256": "288a26202284ba3905dc2edf2706ad56874c2b476e8127690735657aecee5e00"
+      }
+    ],
+    "unique_areas": 413,
+    "by_category": {
+      "Nacionalni park": 8,
+      "Park prirode": 13,
+      "Park šuma": 27,
+      "Posebni rezervat": 82,
+      "Regionalni park": 2,
+      "Spomenik parkovne arhitekture": 119,
+      "Spomenik prirode": 80,
+      "Strogi rezervat": 2,
+      "Značajni krajobraz": 80
+    },
+    "interpretation": "The two WFS layers contain separate unique register numbers. The designation date and authority in the record may refer to an earlier protection instrument. The GML date strings are preserved verbatim and cannot determine the day of legal commencement.",
+    "designation_histories": {
+      "rpc": "https://bioportal.hr/gis/router",
+      "method": "POST",
+      "request": {
+        "type": "rpc",
+        "action": "zasticenaPodrucjaController",
+        "method": "getZasticenaPodrucja",
+        "tid": 1,
+        "data": [
+          {
+            "page": 1,
+            "start": 0,
+            "limit": 500
+          }
+        ]
+      },
+      "records": 507,
+      "status_counts": {
+        "1": 413,
+        "2": 76,
+        "3": 18
+      },
+      "capture_sha256": "107837199d8d38c50d71ccbfaf790f62b14ddbbb5b1bbf5dea0329497ee04016",
+      "scope": "The active public records match all 413 unique WFS area numbers. Primary and supplementary designations were screened for parliamentary laws. Outside the 23 national parks, nature parks and strict reserves, the four sites whose fields name a law are Dundo, Lokrum, Kopački rit and the upper Krka watercourse. The last cites the already represented Krka National Park law."
+    }
+  },
+  "continuity": {
+    "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/80/1658",
+    "locator": "Nature Protection Act, articles 129, 234(2) and 239",
+    "evidence": "The Ministry keeps the register. Article 234(2) continues the protection of previously protected areas; article 239 addresses historical boundaries. These provisions validate continuity of protection. Individual historical provisions can have been replaced, reclassified or repealed."
+  },
+  "historic_statute_status": "Each listed omission has corroboration for the historic parliamentary act and current legal protection. Current whole-act or provision-by-provision force has not been independently certified.",
+  "records": [
+    {
+      "key": "hr-nn-1949-29-plitvice",
+      "title": "Zakon o proglašenju Plitvičkih jezera nacionalnim parkom",
+      "gazette": "NN",
+      "year": 1949,
+      "issue": 29,
+      "catalogue_root_id": null,
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4287,
+        "kategorija_zastite": "Nacionalni park",
+        "podkategorija_zastite": "",
+        "naziv": "PLITVIČKA JEZERA",
+        "naziv_akt": "Plitvička jezera",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "18",
+        "datum_proglasenja": "1949-04-07Z",
+        "tijelo": "PREZIDIJUM SABORA NARODNE REPUBLIKE HRVATSKE"
+      },
+      "case": "Parliament substantially amended the 1949 designation in 1997. The national park remains in the statutory protected-area register.",
+      "direct_original_scan_urls": [
+        "https://bioportal.hr/gis/file/data/101118151727_18_akt.pdf"
+      ],
+      "later_instruments": [
+        "NN 34/1965",
+        "NN 13/1997 item 202"
+      ],
+      "evidence": [
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/13/202",
+          "locator": "Article 1 and article 2",
+          "evidence": "Replaces articles 1 and 2 of the 1949 law, expressly referencing NN 29/1949 and 34/1965."
+        },
+        {
+          "url": "https://np-plitvicka-jezera.hr/wp-content/uploads/2019/10/Plitvice-Lakes-NP-Management-Plan.pdf#page=24",
+          "locator": "Management plan 2019–2028, section 1.5",
+          "evidence": "Identifies the 1949 Act of proclamation and 1997 extension."
+        },
+        {
+          "url": "https://np-plitvicka-jezera.hr/wp-content/uploads/2017/10/NPplitvice-plan-upravljanja.pdf#page=8",
+          "locator": "Management plan, title particulars",
+          "evidence": "Specifies NN 29/1949 and 34/1965 as designation sources."
+        },
+        {
+          "url": "https://www.matica.hr/hr/519/hrvatski-drzavni-arhiv-27024/",
+          "locator": "Croatian State Archives, HR-HDA-278, Prezidijum Sabora NRH, 779/49, box 1",
+          "evidence": "Exhibition article reproduces a photographed archival page. The caption dates this archival document 7 April 1949. This archival date and the separate park proclamation date are distinct."
+        }
+      ],
+      "ministry_designation_history": {
+        "area_id": 4287,
+        "proglasenjeId": 9583,
+        "tijelo": "PREZIDIJUM SABORA NARODNE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju Plitvičkih jezera nacionalnim parkom",
+        "glasilo": "NN 29/49",
+        "datumProglasenja": "08.04.1949",
+        "ostalaProglasenja": "Rješenje o upisu 12.06.1961.\n\nZakon o izmjenama Zakona o proglašenju Plitvičkih jezera nacionalnim parkom (NN 13/97)"
+      },
+      "original_publication": {
+        "source_url": "https://bioportal.hr/gis/file/data/101118151727_18_akt.pdf",
+        "published": "1949-04-09",
+        "printed_item": 103,
+        "commencement_article": "4",
+        "original_commencement": "1949-04-09",
+        "sha256": "2127f3bdc553f0d2d2e06092c24dc27ed9c6b12390fda6530fd1ad234aa01bf7"
+      }
+    },
+    {
+      "key": "hr-nn-1949-84-paklenica",
+      "title": "Zakon o proglašenju šume Paklenica nacionalnim parkom",
+      "gazette": "NN",
+      "year": 1949,
+      "issue": 84,
+      "catalogue_root_id": null,
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4349,
+        "kategorija_zastite": "Nacionalni park",
+        "podkategorija_zastite": "",
+        "naziv": "PAKLENICA",
+        "naziv_akt": "Šuma Paklenica sa dijelovima kanjona Velika i Mala Paklenica",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "19",
+        "datum_proglasenja": "1949-10-18Z",
+        "tijelo": "PREZIDIJUM SABORA NARODNE REPUBLIKE HRVATSKE"
+      },
+      "case": "Parliament amended the 1949 designation in 1997. The national park remains in the statutory protected-area register.",
+      "direct_original_scan_urls": [
+        "https://bioportal.hr/gis/file/data/101118160320_19_akt.pdf",
+        "https://faolex.fao.org/docs/pdf/cro185831.pdf"
+      ],
+      "later_instruments": [
+        "NN 34/1965",
+        "NN 54/1976",
+        "NN 15/1997 item 214"
+      ],
+      "evidence": [
+        {
+          "url": "https://faolex.fao.org/docs/pdf/cro185831.pdf",
+          "locator": "Original NN 84/1949 p. 240, articles 1–4, right column",
+          "evidence": "The printed statute designates the park and sets its initial boundaries. Article 4 governs commencement."
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/15/214",
+          "locator": "Article 1 and article 2",
+          "evidence": "Replaces articles 1 and 2 of the 1949 law, expressly referencing NN 84/1949, 34/1965 and 54/1976."
+        }
+      ],
+      "ministry_designation_history": {
+        "area_id": 4349,
+        "proglasenjeId": 9645,
+        "tijelo": "PREZIDIJUM SABORA NARODNE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju šume Paklenica nacionalnim parkom",
+        "glasilo": "NN 84/49",
+        "datumProglasenja": "19.10.1949",
+        "ostalaProglasenja": "Rješenje o upisu, 12.06.1961. \n\nZakon o izmjenama Zakona o proglašenju šume Paklenica nacionalnim parkom (NN 15/97)"
+      },
+      "original_publication": {
+        "source_url": "https://bioportal.hr/gis/file/data/101118160320_19_akt.pdf",
+        "published": "1949-10-22",
+        "printed_item": null,
+        "commencement_article": "4",
+        "original_commencement": "1949-10-22",
+        "sha256": "8a878819d14fd23b2c087f6fa87ba1d2dd51bd53e1dd122f5c37edd98bd75474"
+      }
+    },
+    {
+      "key": "hr-nn-1953-43-risnjak",
+      "title": "Zakon o proglašenju šume Risnjak nacionalnim parkom",
+      "gazette": "NN",
+      "year": 1953,
+      "issue": 43,
+      "catalogue_root_id": null,
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4395,
+        "kategorija_zastite": "Nacionalni park",
+        "podkategorija_zastite": "",
+        "naziv": "RISNJAK",
+        "naziv_akt": "Šuma Risnjak",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "32",
+        "datum_proglasenja": "1953-09-14Z",
+        "tijelo": "SABOR NARODNE REPUBLIKE HRVATSKE"
+      },
+      "case": "Parliament amended the 1953 designation in 1997. The ministry's park management plan identifies both instruments as the legal basis.",
+      "direct_original_scan_urls": [
+        "https://bioportal.hr/gis/file/data/101119103313_32_akt.pdf"
+      ],
+      "later_instruments": [
+        "NN 54/1976",
+        "NN 13/1997 item 201"
+      ],
+      "evidence": [
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/13/201",
+          "locator": "Article 1 and article 2",
+          "evidence": "Replaces articles 1 and 2 of the 1953 law, expressly citing NN 43/1953 and 54/1976."
+        },
+        {
+          "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA%20ZA%20ZA%C5%A0TITU%20PRIRODE/NATURA%202000/PU%206159%20NP%20Risnjak.pdf#page=9",
+          "locator": "Management plan, table of designations",
+          "evidence": "Identifies statute NN 43/1953 and amending law NN 13/1997 for registered area 32."
+        }
+      ],
+      "ministry_designation_history": {
+        "area_id": 4395,
+        "proglasenjeId": 9689,
+        "tijelo": "SABOR NARODNE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju šume Risnjak nacionalnim parkom",
+        "glasilo": "NN 43/53",
+        "datumProglasenja": "15.09.1953",
+        "ostalaProglasenja": "Rješenje o upisu, 12.06.1961.\n\nZakon o izmjenama Zakona o proglašenju šume Risnjak nacionalnim parkom (NN 13/97)"
+      },
+      "original_publication": {
+        "source_url": "https://bioportal.hr/gis/file/data/101119103313_32_akt.pdf",
+        "published": "1953-09-26",
+        "printed_item": 105,
+        "commencement_article": "3",
+        "original_commencement": "1953-09-26",
+        "sha256": "6c4663814be49ecb9ad5d6ac4915c911f81631d1250e3aef7120113a02997a82"
+      }
+    },
+    {
+      "key": "hr-nn-1960-49-mljet",
+      "title": "Zakon o proglašenju zapadnog dijela otoka Mljeta nacionalnim parkom",
+      "gazette": "NN",
+      "year": 1960,
+      "issue": 49,
+      "catalogue_root_id": null,
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4406,
+        "kategorija_zastite": "Nacionalni park",
+        "podkategorija_zastite": "",
+        "naziv": "MLJET",
+        "naziv_akt": "Zapadni dio otoka Mljeta",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "49",
+        "datum_proglasenja": "1960-11-11Z",
+        "tijelo": "SABOR NARODNE REPUBLIKE HRVATSKE"
+      },
+      "case": "The public park institution publishes the historic designation. Parliament replaced its boundary provision in 1997.",
+      "direct_original_scan_urls": [
+        "https://bioportal.hr/gis/file/data/110209183451_49_akt.pdf",
+        "https://np-mljet.hr/wp-content/uploads/2020/dokumenti/Zakon-o-Proglasenju-NP-MLjet-NN-49-60.pdf",
+        "https://faolex.fao.org/docs/pdf/cro138458.pdf"
+      ],
+      "later_instruments": [
+        "NN 54/1976",
+        "NN 13/1997 item 200"
+      ],
+      "evidence": [
+        {
+          "url": "https://np-mljet.hr/temeljni-akti-i-odluke/",
+          "locator": "Temeljni akti i odluke",
+          "evidence": "Park authority lists the designation statute and links the original scan."
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/13/200",
+          "locator": "Article 1",
+          "evidence": "Replaces article 2 of the 1960 law, expressly citing NN 49/1960 and 54/1976."
+        }
+      ],
+      "ministry_designation_history": {
+        "area_id": 4406,
+        "proglasenjeId": 9700,
+        "tijelo": "SABOR NARODNE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju zapadnog dijela otoka Mljeta nacionalnim parkom",
+        "glasilo": "NN 49/60",
+        "datumProglasenja": "12.11.1960",
+        "ostalaProglasenja": "Rješenje o upisu, 12.06.1961.\n\nZakon o izmjenama Zakona o proglašenju zapadnog dijela otoka Mljeta nacionalnim parkom (NN 13/97)"
+      },
+      "original_publication": {
+        "source_url": "https://bioportal.hr/gis/file/data/110209183451_49_akt.pdf",
+        "published": "1960-12-07",
+        "printed_item": 184,
+        "commencement_article": "3",
+        "original_commencement": "1960-12-15",
+        "sha256": "82858c189bb751d1dadcdc620acb151f575573a7165cc6315aa9235080c839ae"
+      }
+    },
+    {
+      "key": "hr-nn-1963-7-dundo",
+      "title": "Zakon o proglašenju šume »Dundo« na Rabu upravljanim prirodnim rezervatom",
+      "gazette": "NN",
+      "year": 1963,
+      "issue": 7,
+      "catalogue_root_id": null,
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4745,
+        "kategorija_zastite": "Posebni rezervat",
+        "podkategorija_zastite": "Šumske vegetacije",
+        "naziv": "DUNDO",
+        "naziv_akt": "Šuma \"Dundo\" na otoku Rabu",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "16",
+        "datum_proglasenja": "1949-02-24Z",
+        "tijelo": "ZEMALJSKI ZAVOD ZA ZAŠTITU PRIRODE"
+      },
+      "case": "The Forest Reserve had an earlier 1949 administrative designation. The Sabor statute in NN 7/1963 designated the managed reserve. The present register lists it as a special reserve. Later legal effects on individual original provisions require comparison.",
+      "direct_original_scan_urls": [
+        "https://bioportal.hr/gis/file/data/101220125704_16_zakon.pdf",
+        "https://faolex.fao.org/docs/pdf/cro185833.pdf"
+      ],
+      "later_instruments": [],
+      "evidence": [
+        {
+          "url": "https://faolex.fao.org/docs/pdf/cro185833.pdf",
+          "locator": "Original NN 7/1963 pp. 60–61, articles 1, 2 and 9",
+          "evidence": "Parliament adopted the statute on 25 January 1963. Articles 1 and 2 designate and locate the reserve. Article 9 provides for commencement on the eighth day after publication on 21 February 1963."
+        },
+        {
+          "url": "https://ju-priroda.hr/zasticena-podrucja-pgz/suma-dundo/",
+          "locator": "Dokument o proglašenju zaštite",
+          "evidence": "Identifies original administrative decision 32/49."
+        },
+        {
+          "url": "https://zavod.pgz.hr/SN_JLS/Izvjesca_o_stanju_u_prostoru/Grad%20Rab_IZ_28_12_2022.pdf#page=92",
+          "locator": "City of Rab spatial report, section 2.5.2",
+          "evidence": "Identifies the subsequent statute in NN 7/1963."
+        },
+        {
+          "url": "https://bioportal.hr/gis/file/data/110726125633_190_zakon%201976.pdf",
+          "locator": "NN 54/1976 article 90",
+          "evidence": "Names Dundo and Lokrum as special forest-vegetation reserves, the narrower Kopački rit as a special zoological reserve and the wider Kopački rit as a nature park."
+        }
+      ],
+      "ministry_designation_history": {
+        "area_id": 4745,
+        "proglasenjeId": 10037,
+        "tijelo": "ZEMALJSKI ZAVOD ZA ZAŠTITU PRIRODE",
+        "akt": "Odluka o proglašenju br. 32/49.",
+        "glasilo": null,
+        "datumProglasenja": "25.02.1949",
+        "ostalaProglasenja": "Rješenje o upisu, 20.08.1963.\nZakon o proglašenju šume \"Dundo\" na Rabu upravljanim prirodnim rezervatom, NN 7/63\nZakon o zaštiti prirode, NN 54/76"
+      },
+      "original_publication": {
+        "source_url": "https://bioportal.hr/gis/file/data/101220125704_16_zakon.pdf",
+        "published": "1963-02-21",
+        "printed_item": null,
+        "commencement_article": "9",
+        "original_commencement": "1963-03-01",
+        "sha256": "d8eca14a9c5603db8bc5ade62e3935e6108589821a433f70d7be97ce5f4eb333"
+      }
+    },
+    {
+      "key": "hr-nn-1963-14-lokrum",
+      "title": "Zakon o proglašenju otoka Lokruma upravljanim prirodnim rezervatom",
+      "gazette": "NN",
+      "year": 1963,
+      "issue": 14,
+      "catalogue_root_id": null,
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4429,
+        "kategorija_zastite": "Posebni rezervat",
+        "podkategorija_zastite": "Šumske vegetacije",
+        "naziv": "LOKRUM",
+        "naziv_akt": "Otok Lokrum",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "3",
+        "datum_proglasenja": "1948-02-26Z",
+        "tijelo": "ZEMALJSKI ZAVOD ZA ZAŠTITU PRIRODNIH RIJETKOSTI"
+      },
+      "case": "Lokrum's earlier 1948 administrative designation, 1961 registration and 1963 statute are separate events. The authority traces reclassification to article 90 of NN 54/1976. The current register records a special reserve.",
+      "direct_original_scan_urls": [
+        "https://bioportal.hr/gis/file/data/130904090533_3_akt_izmjena%201.pdf"
+      ],
+      "later_instruments": [
+        "NN 54/1976 art. 90 (category change)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.lokrum.hr/storage/documents/2025/11/Prijedlog%20Plana%20upravljanja_Lokrum.pdf#page=9",
+          "locator": "Public reserve authority 2026–2035 management plan, consultation draft, section 1.2.1, printed p. 6",
+          "evidence": "Specifies the historic protection sequences and cites NN 14/1963 by title. It identifies article 90 of NN 54/1976 as the basis for reclassification."
+        },
+        {
+          "url": "https://www.zzpudnz.hr/Portals/0/2_dubrovnik_I/9_PPUG_DU_02_OB.pdf#page=113",
+          "locator": "Dubrovnik city spatial plan, explanation and protected sites",
+          "evidence": "Identifies the designation in NN 14 published 6 April 1963."
+        },
+        {
+          "url": "https://hrcak.srce.hr/file/147693#page=43",
+          "locator": "A. Petak, published bibliography, entry 507",
+          "evidence": "Provides the paper locator, NN 14/1963, p. 107."
+        },
+        {
+          "url": "https://bioportal.hr/gis/file/data/110726125633_190_zakon%201976.pdf",
+          "locator": "NN 54/1976 article 90",
+          "evidence": "Names Dundo and Lokrum as special forest-vegetation reserves, the narrower Kopački rit as a special zoological reserve and the wider Kopački rit as a nature park."
+        }
+      ],
+      "ministry_designation_history": {
+        "area_id": 4429,
+        "proglasenjeId": 9723,
+        "tijelo": "ZEMALJSKI ZAVOD ZA ZAŠTITU PRIRODNIH RIJETKOSTI",
+        "akt": "Odluka br. 221/48",
+        "glasilo": null,
+        "datumProglasenja": "27.02.1948",
+        "ostalaProglasenja": "Rješenje o upisu, 09.12.1961.\nZakon o proglašenju otoka Lokruma upravljanim prirodnim rezervatom, NN 14/63\nZakon o zaštiti prirode, NN 54/76"
+      },
+      "original_publication": {
+        "source_url": "https://bioportal.hr/gis/file/data/130904090533_3_akt_izmjena%201.pdf",
+        "published": "1963-04-06",
+        "printed_item": 64,
+        "commencement_article": "7",
+        "original_commencement": "1963-04-14",
+        "sha256": "bd79a1cc80d376741e2258c6514262b8a8bfd5f29097f245a496773de01ba047"
+      }
+    },
+    {
+      "key": "hr-nn-1967-45-kopacki-rit",
+      "title": "Zakon o proglašenju poplavnog područja Kopački rit upravljanim prirodnim rezervatom",
+      "gazette": "NN",
+      "year": 1967,
+      "issue": 45,
+      "catalogue_root_id": null,
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4424,
+        "kategorija_zastite": "Posebni rezervat",
+        "podkategorija_zastite": "Zoološki",
+        "naziv": "KOPAČKI RIT - REZERVAT",
+        "naziv_akt": "Uže područje upravljanog prirodnog rezervata \"Kopački rit\"",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "190",
+        "datum_proglasenja": "1967-11-06Z",
+        "tijelo": "SABOR SR HRVATSKE"
+      },
+      "case": "The narrower zoological reserve and the surrounding nature park have separate register numbers. Parliament designated the wider area a nature park in 1999. The 2024–2033 management plan identifies the 1967 statute in the history of the reserve.",
+      "direct_original_scan_urls": [
+        "https://bioportal.hr/gis/file/data/110726125533_190_akt.pdf"
+      ],
+      "later_instruments": [
+        "NN 48/1971 (boundary instrument)",
+        "NN 49/1973 (boundary instrument)",
+        "NN 45/1999 item 872 (wider area)"
+      ],
+      "evidence": [
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/23/427",
+          "locator": "Part VI, item 14",
+          "evidence": "Identifies the historic statute and its issue."
+        },
+        {
+          "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA%20ZA%20ZA%C5%A0TITU%20PRIRODE/NATURA%202000/PU%20008%20Kopa%C4%8Dki%20rit.pdf#page=17",
+          "locator": "Management plan 2024–2033, identification of protected sites",
+          "evidence": "Identifies NN 45/1967; discusses the 1971 and 1973 boundary instruments and reserve within the park."
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/45/872",
+          "locator": "Articles 1–3",
+          "evidence": "The new law designates the wider area of the existing managed reserve a nature park and sets boundaries. The ministerial register still lists the narrower reserve as a separate entity."
+        },
+        {
+          "url": "https://bioportal.hr/gis/file/data/110726125633_190_zakon%201976.pdf",
+          "locator": "NN 54/1976 article 90",
+          "evidence": "Names Dundo and Lokrum as special forest-vegetation reserves, the narrower Kopački rit as a special zoological reserve and the wider Kopački rit as a nature park."
+        }
+      ],
+      "ministry_designation_history": {
+        "area_id": 4424,
+        "proglasenjeId": 9718,
+        "tijelo": "SABOR SR HRVATSKE",
+        "akt": "Zakon o proglašenju br. 1051-1967",
+        "glasilo": "45/67",
+        "datumProglasenja": "07.11.1967",
+        "ostalaProglasenja": "Zakon o zaštiti prirode, NN 54/76"
+      },
+      "original_publication": {
+        "source_url": "https://bioportal.hr/gis/file/data/110726125533_190_akt.pdf",
+        "published": "1967-10-30",
+        "printed_item": 269,
+        "commencement_article": "3",
+        "original_commencement": "1967-11-07",
+        "sha256": "ec0e3616d6842b4ad1ae4cf4e755e282a213241dddd9fc6ef589dc867f01a11c"
+      }
+    },
+    {
+      "key": "hr-nn-1969-4-hajducki-rozanski",
+      "title": "Zakon o proglašenju Hajdučkih i Rožanskih kukova strogim prirodnim rezervatom",
+      "gazette": "NN",
+      "year": 1969,
+      "issue": 4,
+      "catalogue_root_id": null,
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4460,
+        "kategorija_zastite": "Strogi rezervat",
+        "podkategorija_zastite": "",
+        "naziv": "HAJDUČKI I ROŽANSKI KUKOVI",
+        "naziv_akt": "Hajdučki i Rožanski kukovi na Velebitu",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "212",
+        "datum_proglasenja": "1969-02-10Z",
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE"
+      },
+      "case": "The protected-area register and ministry identify one of Croatia's two current strict reserves. The 1996 national programme cites the original designation law and its 1976 publication history.",
+      "direct_original_scan_urls": [
+        "https://bioportal.hr/gis/file/data/110831152808_212_akt.pdf"
+      ],
+      "later_instruments": [
+        "NN 54/1976 (cited by the 1996 national programme)"
+      ],
+      "evidence": [
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/23/427",
+          "locator": "Part VI, item 15",
+          "evidence": "Expressly identifies the Sabor statute, NN 4/1969 and 54/1976."
+        },
+        {
+          "url": "https://mingo.gov.hr/o-ministarstvu-1065/djelokrug/uprava-za-zastitu-prirode-1180/zasticena-podrucja/strogi-rezervati/1190",
+          "locator": "Strogi rezervati",
+          "evidence": "Lists this strict reserve and Bijele i Samarske stijene."
+        },
+        {
+          "url": "https://poljoprivreda.gov.hr/UserDocsImages/dokumenti/sume/sumarstvo/procjena_utjecaja_2016-2025/Nacrt_SGOP-a_Republike_Hrvatske.pdf#page=211",
+          "locator": "State forestry plan, protected areas",
+          "evidence": "Describes the strict reserve within Northern Velebit National Park."
+        }
+      ],
+      "ministry_designation_history": {
+        "area_id": 4460,
+        "proglasenjeId": 9754,
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju br. 2225-1968.",
+        "glasilo": "NN 04/69",
+        "datumProglasenja": "11.02.1969",
+        "ostalaProglasenja": "Rješenje o utvrđenju granica, NN 45/69"
+      },
+      "original_publication": {
+        "source_url": "https://bioportal.hr/gis/file/data/110831152808_212_akt.pdf",
+        "published": "1969-02-03",
+        "printed_item": 26,
+        "commencement_article": "3",
+        "original_commencement": "1969-02-11",
+        "sha256": "fbd4a8df6e37e3e662b65f4d9c14bfab86658dd6d5f765c80bc6d0fefb81e147"
+      }
+    }
+  ],
+  "parks_and_strict_reserves": [
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4287,
+        "kategorija_zastite": "Nacionalni park",
+        "podkategorija_zastite": "",
+        "naziv": "PLITVIČKA JEZERA",
+        "naziv_akt": "Plitvička jezera",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "18",
+        "datum_proglasenja": "1949-04-07Z",
+        "tijelo": "PREZIDIJUM SABORA NARODNE REPUBLIKE HRVATSKE"
+      },
+      "omitted_statute_key": "hr-nn-1949-29-plitvice",
+      "ministry_designation_history": {
+        "area_id": 4287,
+        "proglasenjeId": 9583,
+        "tijelo": "PREZIDIJUM SABORA NARODNE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju Plitvičkih jezera nacionalnim parkom",
+        "glasilo": "NN 29/49",
+        "datumProglasenja": "08.04.1949",
+        "ostalaProglasenja": "Rješenje o upisu 12.06.1961.\n\nZakon o izmjenama Zakona o proglašenju Plitvičkih jezera nacionalnim parkom (NN 13/97)"
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4349,
+        "kategorija_zastite": "Nacionalni park",
+        "podkategorija_zastite": "",
+        "naziv": "PAKLENICA",
+        "naziv_akt": "Šuma Paklenica sa dijelovima kanjona Velika i Mala Paklenica",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "19",
+        "datum_proglasenja": "1949-10-18Z",
+        "tijelo": "PREZIDIJUM SABORA NARODNE REPUBLIKE HRVATSKE"
+      },
+      "omitted_statute_key": "hr-nn-1949-84-paklenica",
+      "ministry_designation_history": {
+        "area_id": 4349,
+        "proglasenjeId": 9645,
+        "tijelo": "PREZIDIJUM SABORA NARODNE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju šume Paklenica nacionalnim parkom",
+        "glasilo": "NN 84/49",
+        "datumProglasenja": "19.10.1949",
+        "ostalaProglasenja": "Rješenje o upisu, 12.06.1961. \n\nZakon o izmjenama Zakona o proglašenju šume Paklenica nacionalnim parkom (NN 15/97)"
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4395,
+        "kategorija_zastite": "Nacionalni park",
+        "podkategorija_zastite": "",
+        "naziv": "RISNJAK",
+        "naziv_akt": "Šuma Risnjak",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "32",
+        "datum_proglasenja": "1953-09-14Z",
+        "tijelo": "SABOR NARODNE REPUBLIKE HRVATSKE"
+      },
+      "omitted_statute_key": "hr-nn-1953-43-risnjak",
+      "ministry_designation_history": {
+        "area_id": 4395,
+        "proglasenjeId": 9689,
+        "tijelo": "SABOR NARODNE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju šume Risnjak nacionalnim parkom",
+        "glasilo": "NN 43/53",
+        "datumProglasenja": "15.09.1953",
+        "ostalaProglasenja": "Rješenje o upisu, 12.06.1961.\n\nZakon o izmjenama Zakona o proglašenju šume Risnjak nacionalnim parkom (NN 13/97)"
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4406,
+        "kategorija_zastite": "Nacionalni park",
+        "podkategorija_zastite": "",
+        "naziv": "MLJET",
+        "naziv_akt": "Zapadni dio otoka Mljeta",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "49",
+        "datum_proglasenja": "1960-11-11Z",
+        "tijelo": "SABOR NARODNE REPUBLIKE HRVATSKE"
+      },
+      "omitted_statute_key": "hr-nn-1960-49-mljet",
+      "ministry_designation_history": {
+        "area_id": 4406,
+        "proglasenjeId": 9700,
+        "tijelo": "SABOR NARODNE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju zapadnog dijela otoka Mljeta nacionalnim parkom",
+        "glasilo": "NN 49/60",
+        "datumProglasenja": "12.11.1960",
+        "ostalaProglasenja": "Rješenje o upisu, 12.06.1961.\n\nZakon o izmjenama Zakona o proglašenju zapadnog dijela otoka Mljeta nacionalnim parkom (NN 13/97)"
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4460,
+        "kategorija_zastite": "Strogi rezervat",
+        "podkategorija_zastite": "",
+        "naziv": "HAJDUČKI I ROŽANSKI KUKOVI",
+        "naziv_akt": "Hajdučki i Rožanski kukovi na Velebitu",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "212",
+        "datum_proglasenja": "1969-02-10Z",
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE"
+      },
+      "omitted_statute_key": "hr-nn-1969-4-hajducki-rozanski",
+      "ministry_designation_history": {
+        "area_id": 4460,
+        "proglasenjeId": 9754,
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju br. 2225-1968.",
+        "glasilo": "NN 04/69",
+        "datumProglasenja": "11.02.1969",
+        "ostalaProglasenja": "Rješenje o utvrđenju granica, NN 45/69"
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4423,
+        "kategorija_zastite": "Park prirode",
+        "podkategorija_zastite": "",
+        "naziv": "KOPAČKI RIT",
+        "naziv_akt": "Poplavno područje Kopački rit",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "327",
+        "datum_proglasenja": "1977-01-01Z",
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE"
+      },
+      "catalogue_root_id": "2606882",
+      "law_title": "Zakon o Parku prirode \"Kopački rit\"",
+      "year": 1999,
+      "issue": 45,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2606882",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/18315/www.nn.hr/clanci/sluzbeno/1999/0872.htm",
+      "ministry_designation_history": {
+        "area_id": 4423,
+        "proglasenjeId": 9717,
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o zaštiti prirode",
+        "glasilo": "NN 54/76",
+        "datumProglasenja": "02.01.1977",
+        "ostalaProglasenja": "1. Zakon o proglašenju poplavnog područja Kopački rit upravljanim prirodnim rezervatom, NN 45/67\n2. Zakon o Parku prirode \"Kopački rit\", NN 45/99"
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4589,
+        "kategorija_zastite": "Nacionalni park",
+        "podkategorija_zastite": "",
+        "naziv": "KORNATI",
+        "naziv_akt": "Kornati",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "333",
+        "datum_proglasenja": "1980-08-12Z",
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE"
+      },
+      "catalogue_root_id": "2600608",
+      "law_title": "Zakon o nacionalnom parku \"Kornati\"",
+      "year": 1980,
+      "issue": 31,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2600608",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024298.pdf",
+      "ministry_designation_history": {
+        "area_id": 4589,
+        "proglasenjeId": 9883,
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o nacionalnom parku \"Kornati“",
+        "glasilo": "NN 31/80",
+        "datumProglasenja": "13.08.1980",
+        "ostalaProglasenja": "1. Odluka o proglašenju Kornatskog otočja rezervatom prirodnog predjela, NN 31/67\n2. Zakon o izmjenama Zakona o nacionalnom parku \"Kornati“, NN 14/88\n3. Zakon o izmjeni Zakona o nacionalnom parku \"Kornati“, NN 13/97"
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4596,
+        "kategorija_zastite": "Park prirode",
+        "podkategorija_zastite": "",
+        "naziv": "BIOKOVO",
+        "naziv_akt": "Planina Biokovo",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "335",
+        "datum_proglasenja": "1981-06-23Z",
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE"
+      },
+      "catalogue_root_id": "2600621",
+      "law_title": "Zakon o proglašenju planine Biokovo parkom prirode",
+      "year": 1981,
+      "issue": 24,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2600621",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024118.pdf",
+      "ministry_designation_history": {
+        "area_id": 4596,
+        "proglasenjeId": 9890,
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju planine Biokovo parkom prirode",
+        "glasilo": "NN 24/81",
+        "datumProglasenja": "24.06.1981",
+        "ostalaProglasenja": null
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4594,
+        "kategorija_zastite": "Park prirode",
+        "podkategorija_zastite": "",
+        "naziv": "MEDVEDNICA",
+        "naziv_akt": "Zapadni dio Medvednice",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "336",
+        "datum_proglasenja": "1981-06-23Z",
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE"
+      },
+      "catalogue_root_id": "2600623",
+      "law_title": "Zakon o proglašenju zapadnog dijela Medvednice parkom prirode",
+      "year": 1981,
+      "issue": 24,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2600623",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024131.pdf",
+      "ministry_designation_history": {
+        "area_id": 4594,
+        "proglasenjeId": 9888,
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju zapadnog dijela Medvednice parkom prirode",
+        "glasilo": "NN 24/81",
+        "datumProglasenja": "24.06.1981",
+        "ostalaProglasenja": "Zakon o izmjenama Zakona o proglašenju zapadnog dijela Medvednice parkom prirode, NN 25/09"
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4595,
+        "kategorija_zastite": "Park prirode",
+        "podkategorija_zastite": "",
+        "naziv": "VELEBIT",
+        "naziv_akt": "Planina Velebit",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "337",
+        "datum_proglasenja": "1981-06-23Z",
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE"
+      },
+      "catalogue_root_id": "2600622",
+      "law_title": "Zakon o proglašenju planine Velebit parkom prirode",
+      "year": 1981,
+      "issue": 24,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2600622",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024133.pdf",
+      "ministry_designation_history": {
+        "area_id": 4595,
+        "proglasenjeId": 9889,
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju planine Velebit parkom prirode",
+        "glasilo": "NN 24/81",
+        "datumProglasenja": "24.06.1981",
+        "ostalaProglasenja": null
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4605,
+        "kategorija_zastite": "Nacionalni park",
+        "podkategorija_zastite": "",
+        "naziv": "BRIJUNI",
+        "naziv_akt": "Nacionalni park i spomen područje Brioni",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "345",
+        "datum_proglasenja": "1983-11-08Z",
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE"
+      },
+      "catalogue_root_id": "2600640",
+      "law_title": "Zakon o Nacionalnom parku i spomen području Brioni",
+      "year": 1983,
+      "issue": 46,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2600640",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024292.pdf",
+      "ministry_designation_history": {
+        "area_id": 4605,
+        "proglasenjeId": 9899,
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o Nacionalnom parku i spomen-području Brioni",
+        "glasilo": "NN 46/83",
+        "datumProglasenja": "09.11.1983",
+        "ostalaProglasenja": "1. Zakon o izmjenama Zakona o Nacionalnom parku i spomen-području Brioni, NN 57/89\n2. Zakon o Nacionalnom parku i spomen-području Brioni (prečišćeni tekst), NN 5/90\n3. Zakon o izmjenama Zakona o Nacionalnom parku i spomen području Brioni, NN 45/99"
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4611,
+        "kategorija_zastite": "Strogi rezervat",
+        "podkategorija_zastite": "",
+        "naziv": "BIJELE I SAMARSKE STIJENE",
+        "naziv_akt": "Bijele i Samarske stijene na Velikoj Kapeli",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "350",
+        "datum_proglasenja": "1985-02-19Z",
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE"
+      },
+      "catalogue_root_id": "2600664",
+      "law_title": "Zakon o proglašenju Bijelih i Samarskih stijena strogim rezervatom",
+      "year": 1985,
+      "issue": 5,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2600664",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024140.pdf",
+      "ministry_designation_history": {
+        "area_id": 4611,
+        "proglasenjeId": 9905,
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju br. 5571-1984.",
+        "glasilo": "NN 05/85",
+        "datumProglasenja": "20.02.1985",
+        "ostalaProglasenja": "Sabor Socijalističke Republike Hrvatske\nIzmjene i dopune Zakona o proglašenju Bijelih i Samarskih stijena strogim rezervatom\nNN 10/85"
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4612,
+        "kategorija_zastite": "Nacionalni park",
+        "podkategorija_zastite": "",
+        "naziv": "KRKA",
+        "naziv_akt": "Krka",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "351",
+        "datum_proglasenja": "1985-02-19Z",
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE"
+      },
+      "catalogue_root_id": "2600665",
+      "law_title": "Zakon o proglašenju Nacionalnog parka \"Krka\"",
+      "year": 1985,
+      "issue": 5,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2600665",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024149.pdf",
+      "ministry_designation_history": {
+        "area_id": 4612,
+        "proglasenjeId": 9906,
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju Nacionalnog parka \"Krka\"",
+        "glasilo": "NN 5/85",
+        "datumProglasenja": "20.02.1985",
+        "ostalaProglasenja": "1. Zakon o izmjeni Zakona o proglašenju Nacionalnog parka \"Krka\", NN 9/88\n2. Zakon o izmjenama Zakona o proglašenju Nacionalnog parka \"Krka“, NN 13/97"
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4634,
+        "kategorija_zastite": "Park prirode",
+        "podkategorija_zastite": "",
+        "naziv": "TELAŠĆICA",
+        "naziv_akt": "Telašćica",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "368",
+        "datum_proglasenja": "1988-04-12Z",
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE"
+      },
+      "catalogue_root_id": "2600740",
+      "law_title": "Zakon o proglašenju parka prirode \"Telašćica\"",
+      "year": 1988,
+      "issue": 14,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2600740",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/18255/www.hidra.hr/hidrarad/pobirac-upload/CD-1947-2000/024136.pdf",
+      "ministry_designation_history": {
+        "area_id": 4634,
+        "proglasenjeId": 9928,
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju parka prirode \"Telašćica\"",
+        "glasilo": "NN 14/88",
+        "datumProglasenja": "13.04.1988",
+        "ostalaProglasenja": null
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4638,
+        "kategorija_zastite": "Park prirode",
+        "podkategorija_zastite": "",
+        "naziv": "LONJSKO POLJE",
+        "naziv_akt": "Lonjsko polje",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "377",
+        "datum_proglasenja": "1990-03-27Z",
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE"
+      },
+      "catalogue_root_id": "2600841",
+      "law_title": "Zakon o proglašenju parka prirode \"Lonjsko polje\"",
+      "year": 1990,
+      "issue": 11,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2600841",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/18315/www.nn.hr/clanci/sluzbeno/1990/0132.htm",
+      "ministry_designation_history": {
+        "area_id": 4638,
+        "proglasenjeId": 9932,
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE",
+        "akt": "Zakon o proglašenju parka prirode \"Lonjsko polje\"",
+        "glasilo": "NN 11/90",
+        "datumProglasenja": "28.03.1990",
+        "ostalaProglasenja": null
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4682,
+        "kategorija_zastite": "Park prirode",
+        "podkategorija_zastite": "",
+        "naziv": "PAPUK",
+        "naziv_akt": "Papuk",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "411",
+        "datum_proglasenja": "1999-05-18Z",
+        "tijelo": "ZASTUPNIČKI DOM HRVATSKOG DRŽAVNOG SABORA"
+      },
+      "catalogue_root_id": "2606883",
+      "law_title": "Zakon o proglašenju Parka prirode \"Papuk\"",
+      "year": 1999,
+      "issue": 45,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2606883",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/18315/www.nn.hr/clanci/sluzbeno/1999/0871.htm",
+      "ministry_designation_history": {
+        "area_id": 4682,
+        "proglasenjeId": 9974,
+        "tijelo": "ZASTUPNIČKI DOM HRVATSKOG DRŽAVNOG SABORA",
+        "akt": "Zakon o proglašenju parka prirode \"Papuk\"",
+        "glasilo": "NN 45/99",
+        "datumProglasenja": "19.05.1999",
+        "ostalaProglasenja": null
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4683,
+        "kategorija_zastite": "Park prirode",
+        "podkategorija_zastite": "",
+        "naziv": "UČKA",
+        "naziv_akt": "Učka i dio Ćićarije",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "412",
+        "datum_proglasenja": "1999-05-18Z",
+        "tijelo": "ZASTUPNIČKI DOM HRVATSKOG DRŽAVNOG SABORA"
+      },
+      "catalogue_root_id": "2606884",
+      "law_title": "Zakon o proglašenju Parka prirode \"Učka\"",
+      "year": 1999,
+      "issue": 45,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2606884",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/18315/www.nn.hr/clanci/sluzbeno/1999/0870.htm",
+      "ministry_designation_history": {
+        "area_id": 4683,
+        "proglasenjeId": 9975,
+        "tijelo": "ZASTUPNIČKI DOM HRVATSKOG DRŽAVNOG SABORA",
+        "akt": "Zakon o proglašenju parka prirode \"Učka\"",
+        "glasilo": "NN 45/99",
+        "datumProglasenja": "19.05.1999",
+        "ostalaProglasenja": null
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4684,
+        "kategorija_zastite": "Park prirode",
+        "podkategorija_zastite": "",
+        "naziv": "ŽUMBERAK - SAMOBORSKO GORJE",
+        "naziv_akt": "Žumberak i Samoborsko gorje",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "413",
+        "datum_proglasenja": "1999-06-16Z",
+        "tijelo": "ZASTUPNIČKI DOM HRVATSKOG DRŽAVNOG SABORA"
+      },
+      "catalogue_root_id": "2606974",
+      "law_title": "Zakon o proglašenju Žumberka i Samoborskog gorja parkom prirode",
+      "year": 1999,
+      "issue": 58,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2606974",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/18315/www.nn.hr/clanci/sluzbeno/1999/1068.htm",
+      "ministry_designation_history": {
+        "area_id": 4684,
+        "proglasenjeId": 9976,
+        "tijelo": "ZASTUPNIČKI DOM HRVATSKOG DRŽAVNOG SABORA",
+        "akt": "Zakon o proglašenju Žumberka i Samoborskog gorja parkom prirode",
+        "glasilo": "NN 58/99",
+        "datumProglasenja": "17.06.1999",
+        "ostalaProglasenja": null
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4685,
+        "kategorija_zastite": "Nacionalni park",
+        "podkategorija_zastite": "",
+        "naziv": "SJEVERNI VELEBIT",
+        "naziv_akt": "Sjeverni Velebit",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "414",
+        "datum_proglasenja": "1999-06-16Z",
+        "tijelo": "ZASTUPNIČKI DOM HRVATSKOG DRŽAVNOG SABORA"
+      },
+      "catalogue_root_id": "2606973",
+      "law_title": "Zakon o proglašenju Nacionalnog parka \"Sjeverni Velebit\"",
+      "year": 1999,
+      "issue": 58,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2606973",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/18315/www.nn.hr/clanci/sluzbeno/1999/1067.htm",
+      "ministry_designation_history": {
+        "area_id": 4685,
+        "proglasenjeId": 9977,
+        "tijelo": "ZASTUPNIČKI DOM HRVATSKOG DRŽAVNOG SABORA",
+        "akt": "Zakon o proglašenju nacionalnog parka \"Sjeverni Velebit\"",
+        "glasilo": "NN 58/99",
+        "datumProglasenja": "17.06.1999",
+        "ostalaProglasenja": null
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4698,
+        "kategorija_zastite": "Park prirode",
+        "podkategorija_zastite": "",
+        "naziv": "VRANSKO JEZERO",
+        "naziv_akt": "Vransko jezero i njegovo priobalje",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "425",
+        "datum_proglasenja": "1999-07-28Z",
+        "tijelo": "ZASTUPNIČKI DOM HRVATSKOGA DRŽAVNOG SABORA"
+      },
+      "catalogue_root_id": "2607119",
+      "law_title": "Zakon o proglašenju Parka prirode \"Vransko jezero\"",
+      "year": 1999,
+      "issue": 77,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2607119",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/18315/www.nn.hr/clanci/sluzbeno/1999/1366.htm",
+      "ministry_designation_history": {
+        "area_id": 4698,
+        "proglasenjeId": 9990,
+        "tijelo": "ZASTUPNIČKI DOM HRVATSKOGA DRŽAVNOG SABORA",
+        "akt": "Zakon o proglašenju Parka prirode \"Vransko jezero\"",
+        "glasilo": "NN 77/99",
+        "datumProglasenja": "29.07.1999",
+        "ostalaProglasenja": null
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4736,
+        "kategorija_zastite": "Park prirode",
+        "podkategorija_zastite": "",
+        "naziv": "LASTOVSKO OTOČJE",
+        "naziv_akt": "Lastovsko otočje",
+        "napomena": "31.08.2005. područje je preventivno zaštićeno.",
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "462",
+        "datum_proglasenja": "2006-10-18Z",
+        "tijelo": "HRVATSKI SABOR"
+      },
+      "catalogue_root_id": "2615300",
+      "law_title": "Zakon o proglašenju Parka prirode \"Lastovsko otočje\"",
+      "year": 2006,
+      "issue": 111,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2615300",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/18315/www.nn.hr/clanci/sluzbeno/2006/2451.htm",
+      "ministry_designation_history": {
+        "area_id": 4736,
+        "proglasenjeId": 10028,
+        "tijelo": "HRVATSKI SABOR",
+        "akt": "Zakon o proglašenju Parka prirode \"Lastovsko otočje\", KLASA: 351-01/06-01/05",
+        "glasilo": "NN 111/06",
+        "datumProglasenja": "19.10.2006",
+        "ostalaProglasenja": null
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 11125,
+        "kategorija_zastite": "Park prirode",
+        "podkategorija_zastite": "",
+        "naziv": "DINARA",
+        "naziv_akt": "Dinara",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "480",
+        "datum_proglasenja": "2021-02-19Z",
+        "tijelo": "Hrvatski Sabor"
+      },
+      "catalogue_root_id": "2637356",
+      "law_title": "Zakon o proglašenju Parka prirode \"Dinara\"",
+      "year": 2021,
+      "issue": 14,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2637356",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/221605/narodne-novine.nn.hr/clanci/sluzbeni/full/2021_02_14_271.html",
+      "ministry_designation_history": {
+        "area_id": 11125,
+        "proglasenjeId": 11126,
+        "tijelo": "Hrvatski Sabor",
+        "akt": "Zakon o proglašenju Parka prirode »Dinara«",
+        "glasilo": "NN 14/2021",
+        "datumProglasenja": "20.02.2021",
+        "ostalaProglasenja": null
+      }
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 11334,
+        "kategorija_zastite": "Park prirode",
+        "podkategorija_zastite": "",
+        "naziv": "ZAGORSKE GORE",
+        "naziv_akt": "Zagorske gore",
+        "napomena": "Područje Maceljske gore, Ravne gore, Strahinjščice, Ivanščice i Bednjanskog kraja proglašava se Parkom prirode »Zagorske gore«.",
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "487",
+        "datum_proglasenja": "2026-03-25Z",
+        "tijelo": "Hrvatski Sabor"
+      },
+      "catalogue_root_id": "3135293",
+      "law_title": "Zakon o proglašenju Parka prirode »Zagorske gore«",
+      "year": 2026,
+      "issue": 27,
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/3135293",
+      "original_publication": "https://sredisnjikatalogrh.gov.hr/indigo/wh/sdurdd-pprh/narodne-novine.nn.hr/clanci/sluzbeni/full/2026_03_27_303.html",
+      "ministry_designation_history": {
+        "area_id": 11334,
+        "proglasenjeId": 11335,
+        "tijelo": "Hrvatski Sabor",
+        "akt": "Zakon o proglašenju Parka prirode »Zagorske gore«, \"Narodne novine\" broj, 27/2026.",
+        "glasilo": "27/2026",
+        "datumProglasenja": "26.03.2026",
+        "ostalaProglasenja": null
+      }
+    }
+  ],
+  "other_sabor_issuer_designations": [
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4588,
+        "kategorija_zastite": "Posebni rezervat",
+        "podkategorija_zastite": "Ornitološki",
+        "naziv": "CRNA MLAKA",
+        "naziv_akt": "Područje oko Crne mlake",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "332",
+        "datum_proglasenja": "1980-07-22Z",
+        "tijelo": "IZVRŠNO VIJEĆE SABORA SRH"
+      },
+      "publication": "NN 28/1980",
+      "role": "Executive Council designation decision 5081-509-1980.",
+      "source": "https://mingo.gov.hr/UserDocsImages/UPRAVA%20ZA%20ZA%C5%A0TITU%20PRIRODE/NATURA%202000/PU%206045%20Pokupski%20bazen.pdf#page=10"
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4539,
+        "kategorija_zastite": "Značajni krajobraz",
+        "podkategorija_zastite": "",
+        "naziv": "BIJELI POTOCI - KAMENSKO",
+        "naziv_akt": "Područje Bijeli potoci - Kamensko na Ličkoj Plješivici",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "285",
+        "datum_proglasenja": "1972-11-10Z",
+        "tijelo": "SABOR SOCIJALISTIČKE REPUBLIKE HRVATSKE"
+      },
+      "publication": "NN 45/1972",
+      "role": "Sabor decision designating the landscape and memorial reserve.",
+      "source": "https://mdc.hr/hr/muzeji/propisi-i-smjernice/zakoni-i-pravilnici/"
+    },
+    {
+      "protected_area_record": {
+        "zasticeno_podrucje_id": 4415,
+        "kategorija_zastite": "Značajni krajobraz",
+        "podkategorija_zastite": "",
+        "naziv": "SITSKO-ŽUTSKA OTOČNA SKUPINA",
+        "naziv_akt": "Kornatsko otočje",
+        "napomena": null,
+        "datum_ukidanja": null,
+        "status_zp": 1,
+        "broj_registra": "182",
+        "datum_proglasenja": "1967-07-31Z",
+        "tijelo": "IZVRŠNO VIJEĆE SABORA"
+      },
+      "publication": "NN 31/1967",
+      "role": "Executive Council decision 3178/2-238-1967 formerly covering the larger Kornati group.",
+      "source": "https://np-kornati.hr/index.php?Itemid=248&id=59&lang=hr&option=com_content&view=article"
+    }
+  ],
+  "issuer_screen": "All 413 published sites were screened by designating authority. The additional named Sabor or Sabor Executive Council sites were established by decisions. A current register entry can cite an earlier administrative act, as for Dundo and Lokrum. Other historic statutory overlays cannot be excluded from this field alone.",
+  "national_historical_sources": [
+    {
+      "url": "https://mpudt.gov.hr/najcesca-pitanja-i-odgovori/29117",
+      "locator": "Pravni propisi",
+      "evidence": "The Ministry says its collection includes surviving legislation in predecessor gazettes in addition to the electronic Narodne novine."
+    },
+    {
+      "url": "https://narodne-novine.nn.hr/data_access_hr.aspx",
+      "locator": "Data access",
+      "evidence": "The gazette documents its online materials from 1990 and its annual metadata exports."
+    },
+    {
+      "url": "https://www.sabor.hr/hr/o-saboru/ustrojstvo-sabora/knjiznica/zbirke",
+      "locator": "Zbirka službenih publikacija",
+      "evidence": "The Parliament library holds Narodne novine and former Yugoslav official publications."
+    },
+    {
+      "url": "https://nsk.hr/zbirke/zbirke-u-citaonicama/zbirka-sluzbenih-publikacija/",
+      "locator": "Zbirka službenih publikacija",
+      "evidence": "The national library maintains an official publications collection for archival retrieval."
+    }
+  ],
+  "national_coverage_limit": "No additional official nationwide in-force register with independently verified exhaustive coverage of the 1940s–1970s at the cutoff was located. Parliamentary and library collections establish an avenue for inspecting original publications. The protected-area register covers its own sector.",
+  "scan_receipt_file": "park-source-receipts.json"
+}

@@ -1,0 +1,298 @@
+[
+  {
+    "year": 1990,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=1990&type=csv",
+    "last_issue": 59,
+    "total_rows": 1200,
+    "selected_rows": 302,
+    "normalized_cutoff_rows_sha256": "9f7861d4d78e9a8f1e5d00f58197ca7b0499bef908c413126679cb7760994a3f"
+  },
+  {
+    "year": 1991,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=1991&type=csv",
+    "last_issue": 73,
+    "total_rows": 1884,
+    "selected_rows": 285,
+    "normalized_cutoff_rows_sha256": "85ca8ee811ea29a8a37fbc8469a0588cfcb8a8f62afb57fbdbc8a2487351226c"
+  },
+  {
+    "year": 1992,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=1992&type=csv",
+    "last_issue": 91,
+    "total_rows": 2400,
+    "selected_rows": 293,
+    "normalized_cutoff_rows_sha256": "3e8cbff3b6d68c4f782cf9b971d74712a9dbc4731873fb08e4dec1c742359861"
+  },
+  {
+    "year": 1993,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=1993&type=csv",
+    "last_issue": 118,
+    "total_rows": 2287,
+    "selected_rows": 303,
+    "normalized_cutoff_rows_sha256": "99ad2497e010a1c570e7974448c6f3beab722f2998efa049d048f9c6b0e3427b"
+  },
+  {
+    "year": 1994,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=1994&type=csv",
+    "last_issue": 98,
+    "total_rows": 1722,
+    "selected_rows": 265,
+    "normalized_cutoff_rows_sha256": "96b8b9d1ced4b96d31ebe16ba10cce2bf6fd50623e9a39e5c2d2ce05bd8bc802"
+  },
+  {
+    "year": 1995,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=1995&type=csv",
+    "last_issue": 109,
+    "total_rows": 1785,
+    "selected_rows": 274,
+    "normalized_cutoff_rows_sha256": "11a2ca1f59a776f138ed590b7965175ccabea7376d018a1ce24b9b4e91929a56"
+  },
+  {
+    "year": 1996,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=1996&type=csv",
+    "last_issue": 111,
+    "total_rows": 1969,
+    "selected_rows": 267,
+    "normalized_cutoff_rows_sha256": "c8da6f4b0d60702e73b9e6ae94e33569304cbe4d89972b2551ddc5ecdb802f94"
+  },
+  {
+    "year": 1997,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=1997&type=csv",
+    "last_issue": 142,
+    "total_rows": 2105,
+    "selected_rows": 241,
+    "normalized_cutoff_rows_sha256": "92869333e3a93b18a3d8b1bea693c5dc4183414ef17ecf126bdbfeabf822556d"
+  },
+  {
+    "year": 1998,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=1998&type=csv",
+    "last_issue": 167,
+    "total_rows": 2090,
+    "selected_rows": 281,
+    "normalized_cutoff_rows_sha256": "2a9d0fb66450aaa9a1a948523216710214ddf4ffd4385ee0e56d980c4d9fee05"
+  },
+  {
+    "year": 1999,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=1999&type=csv",
+    "last_issue": 149,
+    "total_rows": 2169,
+    "selected_rows": 322,
+    "normalized_cutoff_rows_sha256": "a84769400ade785a8d0b92d1acf620e5e33478b2db1d3ace1468bb4b3e2d5978"
+  },
+  {
+    "year": 2000,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2000&type=csv",
+    "last_issue": 132,
+    "total_rows": 2478,
+    "selected_rows": 306,
+    "normalized_cutoff_rows_sha256": "0ad3ccdbf54832e351e0757a22b8b6e209070dcfb1fbd8d9ab89bf1a7d056070"
+  },
+  {
+    "year": 2001,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2001&type=csv",
+    "last_issue": 119,
+    "total_rows": 2036,
+    "selected_rows": 347,
+    "normalized_cutoff_rows_sha256": "1806403ed2106e55386b98b969616983628926c7e23a02b8adb9a697e8ed5bd8"
+  },
+  {
+    "year": 2002,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2002&type=csv",
+    "last_issue": 158,
+    "total_rows": 2577,
+    "selected_rows": 214,
+    "normalized_cutoff_rows_sha256": "5622e33676858679e718e97d61bd53c830f59a227613b7436013983c7dfcbfa7"
+  },
+  {
+    "year": 2003,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2003&type=csv",
+    "last_issue": 204,
+    "total_rows": 3115,
+    "selected_rows": 457,
+    "normalized_cutoff_rows_sha256": "f955d73695d1d57a0258ed19919b46888a3e8c7ba00a8f997331f71ad5440060"
+  },
+  {
+    "year": 2004,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2004&type=csv",
+    "last_issue": 189,
+    "total_rows": 3247,
+    "selected_rows": 624,
+    "normalized_cutoff_rows_sha256": "a7f18b7083d96e34ec4adb7d1dd7fe203ad6c6e4eade7489ad6025b1d6e9de18"
+  },
+  {
+    "year": 2005,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2005&type=csv",
+    "last_issue": 155,
+    "total_rows": 3029,
+    "selected_rows": 699,
+    "normalized_cutoff_rows_sha256": "d3cb26d01a199f1cb0d0615dd8079a7c387c2161a1ed204f2515731bb8c79e74"
+  },
+  {
+    "year": 2006,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2006&type=csv",
+    "last_issue": 144,
+    "total_rows": 3259,
+    "selected_rows": 842,
+    "normalized_cutoff_rows_sha256": "e3b0e991d17fab2e46102166af13bbad148470fa86ef724c535f90ee437138a9"
+  },
+  {
+    "year": 2007,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2007&type=csv",
+    "last_issue": 134,
+    "total_rows": 3859,
+    "selected_rows": 978,
+    "normalized_cutoff_rows_sha256": "8d021b5ab53c34accd87197d859fd63ab3f255877cde4519f7c764f0f898e54d"
+  },
+  {
+    "year": 2008,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2008&type=csv",
+    "last_issue": 156,
+    "total_rows": 4332,
+    "selected_rows": 503,
+    "normalized_cutoff_rows_sha256": "2702ec7cb6a2e7d82e8b23ae9dbb350faa247b0d11701838de6c91cafb38782b"
+  },
+  {
+    "year": 2009,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2009&type=csv",
+    "last_issue": 158,
+    "total_rows": 3960,
+    "selected_rows": 463,
+    "normalized_cutoff_rows_sha256": "c48db426c3a0faeb237e7ff708369ee9456c1c1c437e8db907f76d15710c2992"
+  },
+  {
+    "year": 2010,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2010&type=csv",
+    "last_issue": 148,
+    "total_rows": 3250,
+    "selected_rows": 339,
+    "normalized_cutoff_rows_sha256": "eae4285318e5cf6db3f6eb2f3d55476cee22cbfd26222a4b540278afad4a9f92"
+  },
+  {
+    "year": 2011,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2011&type=csv",
+    "last_issue": 154,
+    "total_rows": 3251,
+    "selected_rows": 358,
+    "normalized_cutoff_rows_sha256": "aee2ea2267d56b914fc9e1fe536e655084c0148e9c1960b67960e170f3136933"
+  },
+  {
+    "year": 2012,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2012&type=csv",
+    "last_issue": 147,
+    "total_rows": 3183,
+    "selected_rows": 288,
+    "normalized_cutoff_rows_sha256": "64aa1ed4c63efad51646c42b29f5fe9a50abc6370f8ab23ee614d0bbbd6b76af"
+  },
+  {
+    "year": 2013,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2013&type=csv",
+    "last_issue": 160,
+    "total_rows": 3374,
+    "selected_rows": 473,
+    "normalized_cutoff_rows_sha256": "7764f798b3033028ceddb5a174b5673d51ebb3058f823999787e8585d79a9024"
+  },
+  {
+    "year": 2014,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2014&type=csv",
+    "last_issue": 157,
+    "total_rows": 2986,
+    "selected_rows": 324,
+    "normalized_cutoff_rows_sha256": "9743251bdacfb693ffb3898610f1ef5ae93fef1f00a4e2f930f886dfc234e065"
+  },
+  {
+    "year": 2015,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2015&type=csv",
+    "last_issue": 141,
+    "total_rows": 2652,
+    "selected_rows": 242,
+    "normalized_cutoff_rows_sha256": "f5a99738d2bf420e77370ab6c560f76302f80aceeb8e2d566b014843619b8445"
+  },
+  {
+    "year": 2016,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2016&type=csv",
+    "last_issue": 123,
+    "total_rows": 2739,
+    "selected_rows": 171,
+    "normalized_cutoff_rows_sha256": "2e6777190d0c672dfb5af26452b784263e15c8c8e2f83a0f283fb08adea6988c"
+  },
+  {
+    "year": 2017,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2017&type=csv",
+    "last_issue": 132,
+    "total_rows": 3077,
+    "selected_rows": 204,
+    "normalized_cutoff_rows_sha256": "da563648eeae9b0dd6e23f7aec6eea8546407f2d6ba071c4af959fb393121a30"
+  },
+  {
+    "year": 2018,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2018&type=csv",
+    "last_issue": 120,
+    "total_rows": 2438,
+    "selected_rows": 294,
+    "normalized_cutoff_rows_sha256": "daba8b17494c33176944bdd4190b7c70af7d729e6e794af739d18ca7c7f9dfd8"
+  },
+  {
+    "year": 2019,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2019&type=csv",
+    "last_issue": 129,
+    "total_rows": 2631,
+    "selected_rows": 280,
+    "normalized_cutoff_rows_sha256": "f199514a26939d71d1b8d6e3b8a60aced9128434ee736552a842795910630df5"
+  },
+  {
+    "year": 2020,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2020&type=csv",
+    "last_issue": 148,
+    "total_rows": 2910,
+    "selected_rows": 231,
+    "normalized_cutoff_rows_sha256": "b370e9f840cd8c3946f2315bce50d49927e5b89de2dc313d0f43a416329b6f42"
+  },
+  {
+    "year": 2021,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2021&type=csv",
+    "last_issue": 147,
+    "total_rows": 2563,
+    "selected_rows": 181,
+    "normalized_cutoff_rows_sha256": "dfd44864a8f1d4bac0a999573cde60a582ee9eea449461271afafcdf5f5d756f"
+  },
+  {
+    "year": 2022,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2022&type=csv",
+    "last_issue": 156,
+    "total_rows": 2556,
+    "selected_rows": 276,
+    "normalized_cutoff_rows_sha256": "a4ba71efe01d1741f796cf974d9e4ac9c788882f20bf9cdd703566e13f8f11b6"
+  },
+  {
+    "year": 2023,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2023&type=csv",
+    "last_issue": 158,
+    "total_rows": 2531,
+    "selected_rows": 232,
+    "normalized_cutoff_rows_sha256": "1fbb2f370c7920e92072abdc3f6435b88549862907d991f459b3457cb64c0962"
+  },
+  {
+    "year": 2024,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2024&type=csv",
+    "last_issue": 155,
+    "total_rows": 2576,
+    "selected_rows": 231,
+    "normalized_cutoff_rows_sha256": "73b25ea719435e06fe0d83faf74be3a755d785c733b158d7a3f0187e6b75fe4a"
+  },
+  {
+    "year": 2025,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2025&type=csv",
+    "last_issue": 158,
+    "total_rows": 2404,
+    "selected_rows": 186,
+    "normalized_cutoff_rows_sha256": "58c8faeadac6a24e850ea290b30b5ae0c30c7ed2f48e62586039e7f2b4ba54df"
+  },
+  {
+    "year": 2026,
+    "url": "https://narodne-novine.nn.hr/get_index_file.aspx?year=2026&type=csv",
+    "last_issue": 142,
+    "total_rows": 1795,
+    "selected_rows": 167,
+    "normalized_cutoff_rows_sha256": "5fad682cb27533cd8c6e81d9a229dce1c881c2024f8ca6acdf2426013fd62a18"
+  }
+]

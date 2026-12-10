@@ -1,0 +1,62 @@
+[
+  {
+    "register_id": "2627061",
+    "register_title": "Zakon o kreditnim institucijama (NN 159/2013)",
+    "publication_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/159/3328",
+    "as_of": "2026-12-10",
+    "status": "repealed",
+    "event_date": "2026-03-13",
+    "evidence_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/22/254",
+    "evidence_article": "389",
+    "evidence_article_sha256": "cbb55470f0e62dc3a47f720279f172fa9936d8597b75b7ebbbd59f9cf0f0c205",
+    "commencement_article": "390"
+  },
+  {
+    "register_id": "2625687",
+    "register_title": "Zakon o provedbi Uredbe (EU) br. 648/2012 Europskog parlamenta i Vijeća od 4. srpnja 2012. godine o OTC izvedenicama, središnjoj drugoj ugovornoj strani i trgovinskom repozitoriju (NN 054/2013) - NE VAŽI!",
+    "publication_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/54/1080",
+    "as_of": "2026-12-10",
+    "status": "repealed",
+    "event_date": "2026-06-17",
+    "evidence_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/59/726",
+    "evidence_article": "46",
+    "evidence_article_sha256": "ba72cca2a112a5ee780132fee93ab17098b57c9fc551f1df53120fceef330103",
+    "commencement_article": "47"
+  },
+  {
+    "register_id": "2617931",
+    "register_title": "Zakon o veterinarsko-medicinskim proizvodima (NN 084/2008)",
+    "publication_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/84/2718",
+    "as_of": "2026-12-10",
+    "status": "repealed",
+    "event_date": "2026-07-29",
+    "evidence_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/69/831",
+    "evidence_article": "141",
+    "evidence_article_sha256": "93ddf1c45b9431f41a3a5cafc39678f1988af87b5ba68b5fe663fe255b24da68",
+    "commencement_article": "142"
+  },
+  {
+    "register_id": "2633382",
+    "register_title": "Zakon o istraživanju i eksploataciji ugljikovodika (NN 052/2018)",
+    "publication_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/52/1024",
+    "as_of": "2026-12-10",
+    "status": "repealed",
+    "event_date": "2026-10-15",
+    "evidence_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/114/1367",
+    "evidence_article": "196",
+    "evidence_article_sha256": "91de74bff450c00380693d55e17f0f1f9e8c6169abd7e6922d45f46412d99a06",
+    "commencement_article": "197"
+  },
+  {
+    "register_id": "3141456",
+    "register_title": "Zakon o provedbi Uredbe (EU) 2023/1230 Europskog parlamenta i Vijeća od 14. lipnja 2023. o strojevima te stavljanju izvan snage Direktive 2006/42/EZ Europskog parlamenta i Vijeća i Direktive Vijeća 73/361/EEZ (NN 128/2026)",
+    "publication_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/128/1515",
+    "as_of": "2026-12-10",
+    "status": "future",
+    "event_date": "2027-01-20",
+    "evidence_eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/128/1515",
+    "evidence_article": "30",
+    "evidence_article_sha256": "43930e1e8a49278372b1fee05d2874f5eccf8a3a07b97d3b6e8b47b0bd3a95d9",
+    "commencement_article": "30"
+  }
+]

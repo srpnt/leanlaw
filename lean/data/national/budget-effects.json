@@ -1,0 +1,1053 @@
+{
+  "as_of": "2026-12-10",
+  "basis": [
+    {
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/87/2791",
+      "articles": "6(1)–(5), 14(1)–(2)",
+      "finding": "The earlier Budget Act makes the budget annual, with provision for obligations already incurred in earlier years, and defines the distinct annual execution statute."
+    },
+    {
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/144/2457",
+      "articles": "8(1), 9, 48",
+      "finding": "The current Budget Act defines the fiscal year, multiannual projections and procedures for assuming obligations payable in subsequent years."
+    }
+  ],
+  "scope": "All 17 prior-year budget-execution records flagged by the primary catalogue cohort. Each record cites the original act, its available catalogue-linked amendments and following-year statutory evidence. Fiscal years 2009–2025 are represented. The separately repealed first 2022 enactment is outside the 17.",
+  "interpretation": "An expired fiscal year closes the year's ordinary spending authorisation. An obligation assumed during that year can have a separate life. An identified successor obligation or preserved implementing rule supplies evidence of that limited effect. No general whole-act repeal of these 17 editions was established from the reviewed acts. The existence of an outstanding debt, or the continued applicability of every original provision, would require further facts.",
+  "records": [
+    {
+      "id": "2618531",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2009. godinu",
+      "fiscal_year": 2009,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/149/4096",
+      "original_sha256": "c66155fb5e88f0b381b996071c3aaca3d2952984461c2c9d29590d262e4af01b",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2618531",
+      "commenced": "2009-01-01",
+      "last_day_of_budget_year": "2009-12-31",
+      "disposition": "budget_year_closed_case_specific_effects",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/149/4096",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/149/4096",
+          "articles": "51",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/149/4096",
+          "articles": "8",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2010 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/149/4096",
+          "articles": "31(17)",
+          "finding": "The Ministry may agree instalment repayment of a debt arising from state guarantees with the government's consent. Actual collection depends on the agreement and the outstanding debt."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/149/4096",
+          "articles": "49(3)",
+          "finding": "The article measures the period for bringing offence proceedings from the date of the offence."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/151/3696",
+          "articles": "1, 50",
+          "finding": "The successor covers the 2010 budget and specifies its own commencement."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2009/44/1029",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2009/86/2122",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2009/95/2369"
+      ],
+      "source_notes": []
+    },
+    {
+      "id": "2620331",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2010. godinu",
+      "fiscal_year": 2010,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/151/3696",
+      "original_sha256": "9e219e9f458d8fb6a21f6407f18f50f0b52263842eccecf0b15e914f01928d1f",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2620331",
+      "commenced": "2010-01-01",
+      "last_day_of_budget_year": "2010-12-31",
+      "disposition": "budget_year_closed_case_specific_effects",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/151/3696",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/151/3696",
+          "articles": "50",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/151/3696",
+          "articles": "8",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2011 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/151/3696",
+          "articles": "31(17)",
+          "finding": "The Ministry may agree instalment repayment of a debt arising from state guarantees with the government's consent. Actual collection depends on the agreement and the outstanding debt."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/151/3696",
+          "articles": "48(3)",
+          "finding": "The article measures the period for bringing offence proceedings from the date of the offence."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/140/3574",
+          "articles": "1, 52",
+          "finding": "The successor covers the 2011 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/140/3574",
+          "articles": "50(1)–(2)",
+          "finding": "The successor applies articles 35 and 36 of the 2010 law to VAT refunds on 2010 firefighting and research equipment."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2010/103/2804"
+      ],
+      "source_notes": []
+    },
+    {
+      "id": "2621907",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2011. godinu",
+      "fiscal_year": 2011,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/140/3574",
+      "original_sha256": "07b462292fd84509e86d6894b0c526d5e506e786bd5dbefb92abca8d2e9c041e",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2621907",
+      "commenced": "2011-01-01",
+      "last_day_of_budget_year": "2011-12-31",
+      "disposition": "budget_year_closed_case_specific_effects",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/140/3574",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/140/3574",
+          "articles": "52",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/140/3574",
+          "articles": "8",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2012 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/140/3574",
+          "articles": "32(17)",
+          "finding": "The Ministry may agree instalment repayment of a debt arising from state guarantees with the government's consent. Actual collection depends on the agreement and the outstanding debt."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/140/3574",
+          "articles": "48(3)",
+          "finding": "The article measures the period for bringing offence proceedings from the date of the offence."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/24/627",
+          "articles": "1, 50",
+          "finding": "The successor covers the 2012 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/24/627",
+          "articles": "7",
+          "finding": "The following budget legislation expressly permits execution of qualifying projects carried from the previous fiscal year."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/24/627",
+          "articles": "49–50",
+          "finding": "The March 2012 law expressly ends the first-quarter provisional financing decision. This clause targets that decision."
+        }
+      ],
+      "catalogue_linked_amendments": [],
+      "source_notes": []
+    },
+    {
+      "id": "2623779",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2012. godinu",
+      "fiscal_year": 2012,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/24/627",
+      "original_sha256": "063e3577af06ff8a295590b8ab5eed88f4779994e651b253a683d6298788f7fa",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2623779",
+      "commenced": "2012-03-01",
+      "last_day_of_budget_year": "2012-12-31",
+      "disposition": "budget_year_closed_case_specific_effects",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/24/627",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/24/627",
+          "articles": "50",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/24/627",
+          "articles": "7",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2013 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/24/627",
+          "articles": "30(17)",
+          "finding": "The Ministry may agree instalment repayment of a debt arising from state guarantees with the government's consent. Actual collection depends on the agreement and the outstanding debt."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/24/627",
+          "articles": "46(3)",
+          "finding": "The article measures the period for bringing offence proceedings from the date of the offence."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/139/2944",
+          "articles": "1, 48",
+          "finding": "The successor covers the 2013 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/139/2944",
+          "articles": "7",
+          "finding": "The following budget legislation expressly permits execution of qualifying projects carried from the previous fiscal year."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2012/132/2819"
+      ],
+      "source_notes": []
+    },
+    {
+      "id": "2624942",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2013. godinu",
+      "fiscal_year": 2013,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/139/2944",
+      "original_sha256": "66ce1a276035cd4d92c6b4ecb9004c2ccc513a735daa4de0a187972ab536cbe5",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2624942",
+      "commenced": "2013-01-01",
+      "last_day_of_budget_year": "2013-12-31",
+      "disposition": "budget_year_closed_case_specific_effects",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/139/2944",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/139/2944",
+          "articles": "48",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/139/2944",
+          "articles": "7",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2014 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/139/2944",
+          "articles": "10",
+          "finding": "Governs the assumption of contractual obligations with payments falling due in later years. Applicability to a specific contract depends on its formation, approvals and terms."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/152/3219",
+          "articles": "1, 49",
+          "finding": "The successor covers the 2014 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/152/3219",
+          "articles": "8",
+          "finding": "The following budget legislation expressly permits execution of qualifying projects carried from the previous fiscal year."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2013/53/1075",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2013/145/3112"
+      ],
+      "source_notes": []
+    },
+    {
+      "id": "2626950",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2014. godinu",
+      "fiscal_year": 2014,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/152/3219",
+      "original_sha256": "274007bd7cf1f96c99b10418c1bc5628198bc60bbfd65452069919c2ad29dc43",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2626950",
+      "commenced": "2014-01-01",
+      "last_day_of_budget_year": "2014-12-31",
+      "disposition": "budget_year_closed_case_specific_effects",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/152/3219",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/152/3219",
+          "articles": "49",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/152/3219",
+          "articles": "8",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2015 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/152/3219",
+          "articles": "11",
+          "finding": "Governs the assumption of contractual obligations with payments falling due in later years. Applicability to a specific contract depends on its formation, approvals and terms."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/148/2781",
+          "articles": "1, 46",
+          "finding": "The successor covers the 2015 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/148/2781",
+          "articles": "8",
+          "finding": "The following budget legislation expressly permits execution of qualifying projects carried from the previous fiscal year."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2014/39/688",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2014/141/2671"
+      ],
+      "source_notes": []
+    },
+    {
+      "id": "2628720",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2015. godinu",
+      "fiscal_year": 2015,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/148/2781",
+      "original_sha256": "3366e0ecc7c60288960c993f0c56d9cf812431555271d37a985da36fb027cefb",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2628720",
+      "commenced": "2015-01-01",
+      "last_day_of_budget_year": "2015-12-31",
+      "disposition": "budget_year_closed_case_specific_effects",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/148/2781",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/148/2781",
+          "articles": "46",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/148/2781",
+          "articles": "8",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2016 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/148/2781",
+          "articles": "11",
+          "finding": "Governs the assumption of contractual obligations with payments falling due in later years. Applicability to a specific contract depends on its formation, approvals and terms."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/26/783",
+          "articles": "1, 53",
+          "finding": "The successor covers the 2016 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/26/783",
+          "articles": "8",
+          "finding": "The following budget legislation expressly permits execution of qualifying projects carried from the previous fiscal year."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/26/783",
+          "articles": "51",
+          "finding": "The implementing rule for prisons' own revenue adopted under article 38(4) of the 2015 law continues pending a replacement."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2015/103/2027"
+      ],
+      "source_notes": []
+    },
+    {
+      "id": "2630618",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2016. godinu",
+      "fiscal_year": 2016,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/26/783",
+      "original_sha256": "1d2685aeda0d9dd8c38fecb86ab0c2666527e5e77f76cb62c5e7b7da43c8f419",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2630618",
+      "commenced": "2016-03-25",
+      "last_day_of_budget_year": "2016-12-31",
+      "disposition": "budget_year_closed_case_specific_effects",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/26/783",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/26/783",
+          "articles": "53",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/26/783",
+          "articles": "8",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2017 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/26/783",
+          "articles": "11",
+          "finding": "Governs the assumption of contractual obligations with payments falling due in later years. Applicability to a specific contract depends on its formation, approvals and terms."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/119/2606",
+          "articles": "1, 54",
+          "finding": "The successor covers the 2017 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/119/2606",
+          "articles": "9",
+          "finding": "The following budget legislation expressly permits execution of qualifying projects carried from the previous fiscal year."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/119/2606",
+          "articles": "53(1)",
+          "finding": "Continues the regulation governing claims from loans and called state guarantees issued under article 35 of the 2016 law, pending replacement."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2016/111/2451"
+      ],
+      "source_notes": []
+    },
+    {
+      "id": "2631443",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2017. godinu",
+      "fiscal_year": 2017,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/119/2606",
+      "original_sha256": "81538146430a2f449b2b59b67a7ca6938776f7d3160cacd11d2e2497aff65c88",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2631443",
+      "commenced": "2017-01-01",
+      "last_day_of_budget_year": "2017-12-31",
+      "disposition": "budget_year_closed_case_specific_effects",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/119/2606",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/119/2606",
+          "articles": "54",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/119/2606",
+          "articles": "9",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2018 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/119/2606",
+          "articles": "12",
+          "finding": "Governs the assumption of contractual obligations with payments falling due in later years. Applicability to a specific contract depends on its formation, approvals and terms."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/124/2819",
+          "articles": "1, 55",
+          "finding": "The successor covers the 2018 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/124/2819",
+          "articles": "9",
+          "finding": "The following budget legislation expressly permits execution of qualifying projects carried from the previous fiscal year."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/124/2819",
+          "articles": "53(1)",
+          "finding": "Expressly requires the January 2018 payment of December 2017 local-government aid pursuant to article 52 of the 2017 law."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2017/113/2643"
+      ],
+      "source_notes": []
+    },
+    {
+      "id": "2632772",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2018. godinu",
+      "fiscal_year": 2018,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/124/2819",
+      "original_sha256": "d3b97d55bae811ed79c77d244cba1354d54550cb53b540bae35c11c4d024b444",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2632772",
+      "commenced": "2018-01-01",
+      "last_day_of_budget_year": "2018-12-31",
+      "disposition": "budget_year_closed_case_specific_effects",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/124/2819",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/124/2819",
+          "articles": "55",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/124/2819",
+          "articles": "9",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2019 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/124/2819",
+          "articles": "12",
+          "finding": "Governs the assumption of contractual obligations with payments falling due in later years. Applicability to a specific contract depends on its formation, approvals and terms."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/113/2198",
+          "articles": "1, 54",
+          "finding": "The successor covers the 2019 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/113/2198",
+          "articles": "10",
+          "finding": "The following budget legislation expressly permits execution of qualifying projects carried from the previous fiscal year."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/113/2198",
+          "articles": "53",
+          "finding": "Carries rules on specified public claims and institutional revenues into the following year, subject to replacement."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2018/108/2091"
+      ],
+      "source_notes": []
+    },
+    {
+      "id": "2633970",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2019. godinu",
+      "fiscal_year": 2019,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/113/2198",
+      "original_sha256": "b9858c14a3fc1c71d7493b2688d37e68a5e4339f8db22b78f5872f5e8281501e",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2633970",
+      "commenced": "2019-01-01",
+      "last_day_of_budget_year": "2019-12-31",
+      "disposition": "budget_year_closed_conditional_rule_continuation",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/113/2198",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/113/2198",
+          "articles": "54",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/113/2198",
+          "articles": "10",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2020 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/113/2198",
+          "articles": "13",
+          "finding": "Governs the assumption of contractual obligations with payments falling due in later years. Applicability to a specific contract depends on its formation, approvals and terms."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/117/2345",
+          "articles": "1, 60",
+          "finding": "The successor covers the 2020 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/117/2345",
+          "articles": "11",
+          "finding": "The following budget legislation expressly permits execution of qualifying projects carried from the previous fiscal year."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/54/1033",
+          "articles": "preamble, 1 and 5",
+          "finding": "The Culture Ministry's rule on institutional revenues invokes article 42(4) of the 2019 budget execution law."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/152/2277",
+          "articles": "71(2)",
+          "finding": "The 2026 law expressly keeps that rule in force until the replacement rule takes effect. No successor with the identified institutional-revenue title was found in the annual Gazette metadata through the cutoff."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2019/111/2239"
+      ],
+      "source_notes": []
+    },
+    {
+      "id": "2635417",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2020. godinu",
+      "fiscal_year": 2020,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/117/2345",
+      "original_sha256": "1b2216122357d5c5c3230d254b673e3f8bb8dfef13fc5618ff652973f7be8545",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2635417",
+      "commenced": "2020-01-01",
+      "last_day_of_budget_year": "2020-12-31",
+      "disposition": "budget_year_closed_2026_loan_liabilities",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/117/2345",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/117/2345",
+          "articles": "60",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/117/2345",
+          "articles": "11",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2021 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/117/2345",
+          "articles": "14",
+          "finding": "Governs the assumption of contractual obligations with payments falling due in later years. Applicability to a specific contract depends on its formation, approvals and terms."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/135/2591",
+          "articles": "1, 70",
+          "finding": "The successor covers the 2021 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/135/2591",
+          "articles": "15",
+          "finding": "The following budget legislation expressly permits execution of qualifying projects carried from the previous fiscal year."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/32/694",
+          "articles": "2",
+          "finding": "Adds article 24a authorising interest-free public loans."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/42/884",
+          "articles": "1",
+          "finding": "Replaces article 24a and authorises ministerial implementation."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/46/929",
+          "articles": "preamble and 1–3",
+          "finding": "The implementing instruction expressly invokes article 24a(3)."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/124/2402",
+          "articles": "5",
+          "finding": "Separately adds article 24b for municipalities that experienced a fall in 2020 revenue."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/152/2277",
+          "articles": "36(1)–(7), 70(2)",
+          "finding": "Governs repayment of qualifying outstanding public loans, including loans under the 2020 instruction, through 2027. Article 70(2) keeps specified repayment provisions of that instruction in force during 2026."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2020/32/694",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2020/42/884",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2020/58/1175",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2020/124/2402"
+      ],
+      "source_notes": []
+    },
+    {
+      "id": "2636988",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2021. godinu",
+      "fiscal_year": 2021,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/135/2591",
+      "original_sha256": "2f268f859d1d936f680afb532201c98b53adaa7a2c6f6b11e11f995f24a0043d",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2636988",
+      "commenced": "2021-01-01",
+      "last_day_of_budget_year": "2021-12-31",
+      "disposition": "budget_year_closed_2026_loan_liabilities",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/135/2591",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/135/2591",
+          "articles": "70",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/135/2591",
+          "articles": "15",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2022 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/135/2591",
+          "articles": "18",
+          "finding": "Governs the assumption of contractual obligations with payments falling due in later years. Applicability to a specific contract depends on its formation, approvals and terms."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/140/2371",
+          "articles": "1 and final provision",
+          "finding": "The first 2022 enactment covers the 2022 budget. NN 62/2022 subsequently replaces that enactment during the same budget year."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/135/2591",
+          "articles": "30",
+          "finding": "Authorises the government to award interest-free loans to local and regional authorities."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/136/2238",
+          "articles": "preamble, I–IV",
+          "finding": "The decision awarding revenue-loss loans explicitly relies on article 30 of the 2021 statute."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/149/2159",
+          "articles": "70(2)",
+          "finding": "Ends application of that award decision on commencement of the 2024 law."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/152/2277",
+          "articles": "36(10)–(11)",
+          "finding": "The later statute still governs unpaid balances on loans made under that decision, including payment in 2026 and a 2027 deadline."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2021/69/1333",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2021/122/2105"
+      ],
+      "source_notes": []
+    },
+    {
+      "id": "2639110",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2022. godinu",
+      "fiscal_year": 2022,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/62/905",
+      "original_sha256": "8972cc97820f3b5fd65c2f746c823d378ad321ee8fd8842c60a5bd83ad98b374",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2639110",
+      "commenced": "2022-06-03",
+      "last_day_of_budget_year": "2022-12-31",
+      "disposition": "budget_year_closed_2026_guarantee_liabilities",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/62/905",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/62/905",
+          "articles": "68",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/62/905",
+          "articles": "15",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2023 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/62/905",
+          "articles": "19",
+          "finding": "Governs the assumption of contractual obligations with payments falling due in later years. Applicability to a specific contract depends on its formation, approvals and terms."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/62/905",
+          "articles": "50",
+          "finding": "Authorises guarantees under public support programmes."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/62/905",
+          "articles": "67(2), 68",
+          "finding": "Repeals a different statute covering the same budget year, the original NN 140/2021. The reviewed row is the replacement published in NN 62/2022."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/145/2206",
+          "articles": "1, 69",
+          "finding": "The successor covers the 2023 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/145/2206",
+          "articles": "19",
+          "finding": "The following budget legislation expressly permits execution of qualifying projects carried from the previous fiscal year."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/152/2277",
+          "articles": "64(1)",
+          "finding": "Specifically identifies guarantees issued under article 50 of the 2022 execution law. Implementers must assess nonpayment risk and plan for potential liabilities in their financial plans."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/131/1977",
+          "articles": "1",
+          "finding": "The 2022 amendment identifies its base as NN 62/22. The 2026 guarantee recital prints NN 66/22 for the same title, article and subsequent amendment."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2022/131/1977"
+      ],
+      "source_notes": [
+        "The 2026 budget act's citation of NN 66/22 differs from the original publication in NN 62/22. The original, amending law and substantive guarantee provision are individually identified."
+      ]
+    },
+    {
+      "id": "3018189",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2023. godinu",
+      "fiscal_year": 2023,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/145/2206",
+      "original_sha256": "b1d513461a1b7ced081964ef8d7286e8e2cf509884578a2533721e8dcdf8682c",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/3018189",
+      "commenced": "2023-01-01",
+      "last_day_of_budget_year": "2023-12-31",
+      "disposition": "budget_year_closed_2026_guarantee_liabilities",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/145/2206",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/145/2206",
+          "articles": "69",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/145/2206",
+          "articles": "19",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2024 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/145/2206",
+          "articles": "23",
+          "finding": "Governs the assumption of contractual obligations with payments falling due in later years. Applicability to a specific contract depends on its formation, approvals and terms."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/145/2206",
+          "articles": "56",
+          "finding": "Authorises guarantees under public support programmes."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/145/2206",
+          "articles": "35",
+          "finding": "Addresses repayment of outstanding interest-free public loans."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/149/2159",
+          "articles": "1, 71",
+          "finding": "The successor covers the 2024 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/149/2159",
+          "articles": "19",
+          "finding": "The following budget legislation expressly permits execution of qualifying projects carried from the previous fiscal year."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/152/2277",
+          "articles": "64(1)",
+          "finding": "Specifically identifies guarantees issued under article 56 of the 2023 execution law. Implementers must assess nonpayment risk and plan for potential liabilities in their financial plans."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/129/1793",
+          "articles": "4",
+          "finding": "Amends article 35 to provide a 2027 repayment deadline for designated outstanding loans."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/152/2277",
+          "articles": "36",
+          "finding": "The 2026 act sets the terms for repayment of outstanding balances. Some categories have a final deadline in 2027."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2023/63/1046",
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2023/129/1793"
+      ],
+      "source_notes": []
+    },
+    {
+      "id": "3109731",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2024. godinu",
+      "fiscal_year": 2024,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/149/2159",
+      "original_sha256": "05d83bbe7a08594fc8b2eadcce766bf348c0a792eaccca47700b47c371a7d60e",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/3109731",
+      "commenced": "2024-01-01",
+      "last_day_of_budget_year": "2024-12-31",
+      "disposition": "budget_year_closed_2026_guarantee_liabilities",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/149/2159",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/149/2159",
+          "articles": "71",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/149/2159",
+          "articles": "19",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2025 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/149/2159",
+          "articles": "23",
+          "finding": "Governs the assumption of contractual obligations with payments falling due in later years. Applicability to a specific contract depends on its formation, approvals and terms."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/149/2159",
+          "articles": "55",
+          "finding": "Authorises guarantees under public support programmes."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/149/2159",
+          "articles": "34",
+          "finding": "Addresses repayment of outstanding interest-free public loans."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/149/2458",
+          "articles": "1, 72",
+          "finding": "The successor covers the 2025 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/149/2458",
+          "articles": "20",
+          "finding": "The following budget legislation expressly permits execution of qualifying projects carried from the previous fiscal year."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/152/2277",
+          "articles": "64(1)",
+          "finding": "Specifically identifies guarantees issued under article 55 of the 2024 execution law. Implementers must assess nonpayment risk and plan for potential liabilities in their financial plans."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/152/2277",
+          "articles": "36",
+          "finding": "The 2026 act sets the terms for repayment of outstanding balances. Some categories have a final deadline in 2027."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2024/125/2090"
+      ],
+      "source_notes": []
+    },
+    {
+      "id": "3121209",
+      "title": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2025. godinu",
+      "fiscal_year": 2025,
+      "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/149/2458",
+      "original_sha256": "9aeaff7c87fe5826874627583c3c4dacbc81ae23c111aab026872e9dc4c57f48",
+      "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/3121209",
+      "commenced": "2025-01-01",
+      "last_day_of_budget_year": "2025-12-31",
+      "disposition": "budget_year_closed_2026_guarantee_liabilities",
+      "whole_act_repeal_established": false,
+      "own_provisions": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/149/2458",
+          "articles": "1",
+          "finding": "Identifies the national budget for the named year and the powers, revenues, expenditures and obligations connected to its execution."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/149/2458",
+          "articles": "72",
+          "finding": "Original commencement clause."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/149/2458",
+          "articles": "20",
+          "finding": "Qualifying EU-financed activities and capital projects may be carried forward to 2026 under the article's conditions."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/149/2458",
+          "articles": "24",
+          "finding": "Governs the assumption of contractual obligations with payments falling due in later years. Applicability to a specific contract depends on its formation, approvals and terms."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/149/2458",
+          "articles": "56",
+          "finding": "Authorises guarantees under public support programmes."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/149/2458",
+          "articles": "36",
+          "finding": "Addresses repayment of outstanding interest-free public loans."
+        }
+      ],
+      "successor_and_implementing_evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/152/2277",
+          "articles": "1, 72",
+          "finding": "The successor covers the 2026 budget and specifies its own commencement."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/152/2277",
+          "articles": "64(1)",
+          "finding": "Specifically identifies guarantees issued under article 56 of the 2025 execution law. Implementers must assess nonpayment risk and plan for potential liabilities in their financial plans."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/152/2277",
+          "articles": "36",
+          "finding": "The 2026 act sets the terms for repayment of outstanding balances. Some categories have a final deadline in 2027."
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/152/2277",
+          "articles": "23(11), 31(3), 70(6)",
+          "finding": "The successor addresses previously approved commitments due in 2026, counts earlier borrowing consents usable from 2026 and expressly maintains the 2025 monthly payment-planning instruction."
+        }
+      ],
+      "catalogue_linked_amendments": [
+        "https://narodne-novine.nn.hr/eli/sluzbeni/2025/134/1973"
+      ],
+      "source_notes": []
+    }
+  ]
+}

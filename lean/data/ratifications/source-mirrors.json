@@ -1,0 +1,65 @@
+{
+  "1997_06_8_44.html": {
+    "register_id": "2585072",
+    "register_record": "https://sredisnjikatalogrh.gov.hr/api/search/2585072?catalog=1",
+    "source": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/33322/www.nn.hr/clanci/medjunarodni/1997/044.htm",
+    "sha256": "7a55f53ee3d2ac2c10010cf1fe1c4e405e2423b2fb5952173ed61ff475f38c5c",
+    "reason": "Official gazette HTML reports that the text is unavailable; the Central Catalogue preserves the historic gazette publication."
+  },
+  "2001_07_8_141.html": {
+    "register_id": "2586249",
+    "register_record": "https://sredisnjikatalogrh.gov.hr/api/search/2586249?catalog=1",
+    "source": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/33322/www.nn.hr/clanci/medjunarodni/2001/141.htm",
+    "sha256": "300418ea546ea6a5ce033fce23c7ed4903c8f734bb22a5b41eb6b8eba2310f03",
+    "reason": "The government-linked archival gazette copy identifies the same NN-MU issue and item as the publisher listing."
+  },
+  "2001_12_14_131.html": {
+    "register_id": "2586342",
+    "register_record": "https://sredisnjikatalogrh.gov.hr/api/search/2586342?catalog=1",
+    "source": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/33322/www.nn.hr/clanci/medjunarodni/2001/131.htm",
+    "sha256": "5fe7dfe264ceb4feccef37f99030719768964095ab5166e9e45dd45b4c5dea91",
+    "reason": "The government-linked archival gazette copy identifies the same NN-MU issue and item as the publisher listing."
+  },
+  "2006_05_4_53.html": {
+    "register_id": "2587421",
+    "register_record": "https://sredisnjikatalogrh.gov.hr/api/search/2587421?catalog=1",
+    "source": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/33322/www.nn.hr/clanci/medjunarodni/2006/053.htm",
+    "sha256": "97953b29a55d1cc6076f66e8ae8fff2a4babf784049aaf02a471f4157fa58c96",
+    "reason": "The government-linked archival gazette copy identifies the same NN-MU issue and item as the publisher listing."
+  },
+  "2007_06_6_79.html": {
+    "register_id": "2587674",
+    "register_record": "https://sredisnjikatalogrh.gov.hr/api/search/2587674?catalog=1",
+    "source": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/33319/002610.htm",
+    "sha256": "a692a7f61933652dcd766e28fd2f5715856925a54b212a3026758ace3ea68a85",
+    "reason": "Government archive shows NN-MU issue 6, 27 June 2007, parliamentary item 79 and the full matching CEFTA ratification title. Article 5 closes the single enactment."
+  },
+  "2007_10_9_116.html": {
+    "register_id": "2587748",
+    "register_record": "https://sredisnjikatalogrh.gov.hr/api/search/2587748?catalog=1",
+    "source": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/33322/www.nn.hr/clanci/medjunarodni/2007/116.htm",
+    "sha256": "f8709233f45850e168b32cfae2c895645f9863136298817b7ce2165ee6d2e3f9",
+    "reason": "Government archive holds the complete text and domestic commencement article of the same official issue and publication."
+  },
+  "2007_11_10_140.html": {
+    "register_id": "2587776",
+    "register_record": "https://sredisnjikatalogrh.gov.hr/api/search/2587776?catalog=1",
+    "source": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/263/33322/www.nn.hr/clanci/medjunarodni/2007/140.htm",
+    "sha256": "63aa3212916020a3fefe595e7b74decc16599f61179506a0cc4fa7d644c6669f",
+    "reason": "The government-linked archival gazette copy identifies the same NN-MU issue and item as the publisher listing."
+  },
+  "2011_11_15_159.html": {
+    "register_id": "2588743",
+    "register_record": "https://sredisnjikatalogrh.gov.hr/api/search/2588743?catalog=1",
+    "source": "https://sredisnjikatalogrh.gov.hr/indigo/srce-arhiva/18/79250/narodne-novine.nn.hr/clanci/medunarodni/2011_11_15_159.html",
+    "sha256": "37d5a03961af0e43e82892b5292191774b719d26444c4418629c15432687a068",
+    "reason": "The government-linked archival gazette copy identifies the same NN-MU issue and item as the publisher listing."
+  },
+  "2019_03_3_25.html": {
+    "register_id": "2589787",
+    "register_record": "https://sredisnjikatalogrh.gov.hr/api/search/2589787?catalog=1",
+    "source": "https://narodne-novine.nn.hr/clanci/medunarodni/full/2019_03_3_25.html",
+    "sha256": "6ecd181a480b23de57924452228288b65fb1aaea4e875cd3a536b4120ab02f6e",
+    "reason": "Government domestic record links the publisher’s print version. Issue, article URL and printed title identify the Cuba political dialogue statute."
+  }
+}

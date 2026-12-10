@@ -1,0 +1,1947 @@
+{
+  "as_of": "2026-12-10",
+  "scope": "Edition-specific findings from the supplementary ordinary-series collection, with targeted follow-up in catalogue notes, original statutes and judicial decisions. A partial repeal identifies affected provisions without certifying the surviving text. A null replacement disposition preserves the existing ledger classification. Event dates are effective dates unless date_role specifies another meaning.",
+  "coverage": {
+    "primary_root_records_compared": 944,
+    "screened_supplement": 2503,
+    "expected_supplement": 2503,
+    "screened_eli_set_sha256": "3f60e9e6cc3f66181bd90f00deb8e0be93e1e0f688cd069e81c60f01d27ba96c",
+    "supplement_with_secondary_screen": 2503,
+    "secondary_eli_set_sha256": "3f60e9e6cc3f66181bd90f00deb8e0be93e1e0f688cd069e81c60f01d27ba96c",
+    "additional_original_and_amendment_publications_screened": 2654,
+    "original_and_amendment_screen_eli_set_sha256": "c083884671aa4efc3be4c9aaee62a6200dc088680eafe76be8758f8ac631bb03",
+    "method": "Read gazette HTML as article blocks. Compared named primary statutes and issue citations with nearby repeal or cessation wording, then looked for inflected title fragments before a matching publication citation and terms for deletion or invalidation. Inspected candidate identity, operative language and commencement against individual gazette publications. Additional targeted review covered original expiry clauses, official catalogue notes and related statutory or judicial sources. Each event identifies its main source by ELI and SHA-256.",
+    "limitations": "These searches can miss renamed acts, old gazette citations, unnumbered provisions, OCR errors and implicit displacement. A candidate may concern a permit, another cited law, prior text, a conditional trigger or an enactment that never entered force. Each record documents a selected finding. Complete provision histories require a separate version-by-version check."
+  },
+  "records": [
+    {
+      "id": "2600538",
+      "title": "Zakon o izvršenju krivičnih i prekršajnih sankcija",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/111/1671",
+          "source_title": "Zakon o sudovima za mladež",
+          "locator": "Arts. 131, 137",
+          "date": "1998-01-01",
+          "effect": "partial_repeal",
+          "note": "Chapters XXI–XXIV ceased to the extent the new juvenile courts statute provided differently. The 1974 statute's new title was set out in Art. 1 of NN 19/90.",
+          "html_sha256": "533f575287ea20181caad6f425bb53edac933330435a24b3b8fb508f9dd5bdd6",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/1990/19/387"
+          ]
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/128/2011",
+          "source_title": "Zakon o pravima iz mirovinskog osiguranja djelatnih vojnih osoba i ovlaštenih službenih osoba",
+          "locator": "Arts. 18 item 4, 19",
+          "date": "1999-12-08",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 69, 70 and 71(1)–(2) of the 1974 Act.",
+          "html_sha256": "405c30d9549c059bd65548e686dcdf50f1042927bdcd3d2395b0dd2163088073"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/128/2023",
+          "source_title": "Zakon o izvršavanju zaštitnog nadzora i rada za opće dobro na slobodi",
+          "locator": "Arts. 28–29",
+          "date": "1999-12-08",
+          "effect": "partial_repeal",
+          "note": "Chapter XIIa ceases on entry into force. The commencement clause separately sets the later application date.",
+          "html_sha256": "60ac2eb5f054985c0797737a9615948435eee7d08f01ac1607ec1ccf512753b0"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/128/2010",
+          "source_title": "Zakon o izvršavanju kazne zatvora",
+          "locator": "Art. 183(1), Art. 185 as amended",
+          "date": "2001-07-01",
+          "effect": "partial_repeal",
+          "note": "The 1974 Act ceased to govern execution of prison sentences when the successor entered into force. The Constitutional Court documents the postponed commencement date.",
+          "html_sha256": "a589f3c9991af508d470429b5d61f446ef173bc70e991b51e7ffd80f5fd2b0b9",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2000/129/2387",
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2022/52/679"
+          ]
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/109/1437",
+          "source_title": "Zakon o strancima",
+          "locator": "Arts. 117–118",
+          "date": "2004-01-01",
+          "effect": "partial_repeal",
+          "note": "Chapter XIX ceased on the date the Aliens Act began to apply.",
+          "html_sha256": "c2edf65e72173aacf1228ce090c94348406738f4d5994a646570dce4401099ad"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/153/3742",
+          "source_title": "Zakon o izvršavanju sankcija izrečenih maloljetnicima za kaznena djela i prekršaje",
+          "locator": "Arts. 61, 64",
+          "date": "2009-12-29",
+          "effect": "partial_repeal",
+          "note": "Repeals Chapters I, II and III. Each of these historical clauses has a limited scope.",
+          "html_sha256": "1fb2e2a460d0b8cf6a86ff00ace3483a92d23617094a8631c4f1d7f8ea3c6ef7"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/27/471",
+          "source_title": "Zakon o državnim službenicima i namještenicima",
+          "locator": "Art. 129 fifth statutory indent; implementing Regulation Art. 29",
+          "date": "2001-04-25",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 84 of the renamed 1974 Act when the government salary-coefficient regulation commenced on publication.",
+          "html_sha256": "b293e34aa3267240ccb1caa4d6b972bbd14d01c9120ff8782592ce8af89b25ac",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2001/37/644"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2600543",
+      "title": "Zakon o Tjednu solidarnosti",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/106/2027",
+          "source_title": "Zakon o doplatnim markama u poštanskom prometu",
+          "locator": "Arts. 8(1) item 5, 9",
+          "date": "1997-03-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 4 and the part of Art. 2 requiring the solidarity stamp on all postal items during Solidarity Week.",
+          "html_sha256": "9c9a65f45e1f94833bf0e7cef9f78afe283b7f67aad1dd199950fd48393fcd60"
+        }
+      ]
+    },
+    {
+      "id": "2600584",
+      "title": "Zakon o zdravstvenim mjerama za ostvarivanje prava na slobodno odlučivanje o rađanju djece",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/88/2150",
+          "source_title": "Zakon o medicinskoj oplodnji",
+          "locator": "Arts. 56–57",
+          "date": "2009-07-30",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 29–34 and Art. 42(1) point 3 of the 1978 statute on reproductive decisions.",
+          "html_sha256": "c471623ca82fe8aa52cc47d7d1329168cc685be548b34855bf7e4908c2840a0f"
+        }
+      ]
+    },
+    {
+      "id": "2600697",
+      "title": "Zakon o obnovi ugrožene spomeničke cjeline Dubrovnika",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/99/1967",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-897/2014 od 18. srpnja 2014.",
+          "locator": "Operative points I–II",
+          "date": "2014-08-13",
+          "effect": "related_amendment_invalidation",
+          "note": "The Constitutional Court invalidated Art. 36 of the amending Act NN 19/14. Point II dissolved its separate interim order the following day. The judgment targets the amending Act.",
+          "html_sha256": "ceb796a15fbd718a46ff2ef0f92c7fb459143a25469188107411a25e7dc1747f",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2003/159/2305"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2601141",
+      "title": "Zakon o financiranju javnih potreba",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/117/2276",
+          "source_title": "Zakon o financiranju jedinica lokalne samouprave i uprave",
+          "locator": "Arts. 101–102",
+          "date": "1994-01-01",
+          "effect": "partial_repeal",
+          "note": "The 1990 public-needs financing statute ceased except its provisions relating to the Republic's budget. Retention in this clause alone does not establish which budget rules still apply.",
+          "html_sha256": "5e2bd3ff7b60402e360ffa5b1cb785c33531a297c379e30747a634ab3c386743",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/1993/116/2267"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2601347",
+      "title": "Zakon o prodaji stanova na kojima postoji stanarsko pravo",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1997/11/174",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj U-I-697/1995 od 29",
+          "locator": "Operative points 1–2",
+          "date": "1997-01-31",
+          "effect": "related_amendment_invalidation",
+          "note": "Invalidates specified portions of Arts. 2, 4, 9, 15, 16, 19, 20(1)–(2), 21 and 22 of the 1995 amending Act NN 58/95. Point 1 itemises the affected baseline provisions and exceptions, including preserved wording in Art. 50(2).",
+          "html_sha256": "e7290425818d976edec587e61b2e16d05a04a90e36f1281d0826ff27a7f7f9ab",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/1991/13/366"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2601429",
+      "title": "Zakon o preuzimanju saveznih zakona iz oblasti radnih odnosa i zapošljavanja koji se u Republici Hrvatskoj primjenjuju kao republički zakoni",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1992/19/424",
+          "source_title": "Zakon o zapošljavanju stranaca",
+          "locator": "Arts. 23–24",
+          "date": "1992-04-10",
+          "effect": "partial_repeal",
+          "note": "Repeals point 2 of Art. 1 of the 1991 employment adoption act. Other adopted laws are outside this clause.",
+          "html_sha256": "9bc3c811dfe1111bad00b62fbcf25cfa4220e656c62ac766cd65539595afbfe3"
+        }
+      ]
+    },
+    {
+      "id": "2601549",
+      "title": "Zakon o hrvatskom državljanstvu",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/113/2186",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske br. U-I-206/1992, U-I-207/1992, U-I-209/1992. i U-I-222/1992. od 8. prosinca 1993.",
+          "locator": "Operative points I–II",
+          "date": "1993-12-21",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "The Constitutional Court invalidated Art. 26(3) of the Citizenship Act. Art. 21(2) of the then applicable Constitutional Act supplies the publication-day default.",
+          "html_sha256": "26b6ce00a40fd3398e1d4c4749a930867ee16951d9a3ebd473b8570bcb63a44b",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/1991/13/366"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2601556",
+      "title": "Zakon o preuzimanju saveznih zakona iz oblasti financija koji se u Republici Hrvatskoj primjenjuju kao republički zakoni",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/53/953",
+          "source_title": "Zakon o osiguranju izvoznih poslova od nekomercijalnih rizika",
+          "locator": "Arts. 18–19",
+          "date": "1994-07-16",
+          "effect": "partial_repeal",
+          "note": "Deletes Art. 1 item 24 of the Croatian finance adoption act, concerning non-commercial export risk insurance.",
+          "html_sha256": "27adc1f7604071563c7e974e3f1dd214e5d551b6c58bb4efb49576ed7aabbf68"
+        }
+      ]
+    },
+    {
+      "id": "2601560",
+      "title": "Zakon o preuzimanju saveznih zakona iz oblasti prosvjete i kulture koji se u Republici Hrvatskoj primjenjuju kao republički zakoni",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/58/1164",
+          "source_title": "Zakon o izmjenama i dopunama Zakona o autorskom pravu",
+          "locator": "Arts. 66, 68",
+          "date": "1993-06-26",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 5 of the education and culture adoption act.",
+          "html_sha256": "f34a94904804702d24799ea33c6480779c4db14a5ebcbf9a14cc369d3b4a12e0"
+        }
+      ]
+    },
+    {
+      "id": "2601577",
+      "title": "Zakon o preuzimanju Zakona o osnovnim vlasničkopravnim odnosima",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/36/722",
+          "source_title": "Zakon o zakladama i fondacijama",
+          "locator": "Arts. 46–47",
+          "date": "1995-06-09",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 18 of the 1991 property adoption statute insofar as it concerns foundations.",
+          "html_sha256": "035d6bb1a0a04c52b8b865bec3f5b870869bd382ca1df732c63eb1e1718efb55"
+        }
+      ]
+    },
+    {
+      "id": "2601970",
+      "title": "Zakon o izboru Predsjednika Republike Hrvatske",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/44/1081",
+          "source_title": "Zakon o Državnom izbornom povjerenstvu Republike Hrvatske",
+          "locator": "Arts. 27 second paragraph, 31",
+          "date": "2006-04-29",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 21(1) of the presidential elections statute.",
+          "html_sha256": "128b95ce30b69755094386bb7fce091ac83e1f96608f73ac182482d9dfee7388"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/24/495",
+          "source_title": "Zakon o financiranju političkih aktivnosti i izborne promidžbe",
+          "locator": "Arts. 52 fourth paragraph, 53",
+          "date": "2011-03-03",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 16 of the presidential elections statute.",
+          "html_sha256": "b8f3486fab8a5e5af031256f46d82d8fdfbc40d81f5d9f9305d4f822372efb8e"
+        }
+      ]
+    },
+    {
+      "id": "2602072",
+      "title": "Zakon o zaštiti vojnih i civilnih invalida rata",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/27/463",
+          "source_title": "Ukaz o proglašenju Zakona o povlasticama u unutarnjem putničkom prometu",
+          "locator": "Arts. 23 item 3, 24",
+          "date": "1993-04-14",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 49–51 of the military and civilian war-disabled persons statute.",
+          "html_sha256": "ded32866d03ff67c497a120ef09a9a4282a6bf92712114e1ee8189697c53ec2b"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/108/2090",
+          "source_title": "Zakon o pravima hrvatskih branitelja iz Domovinskog rata i članova njihovih obitelji",
+          "locator": "Arts. 77(2), 78",
+          "date": "1997-01-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 5(1) point 1 and (2). For persons within Art. 2 of the 1996 Act, predecessor rules covering matters regulated by the successor cease to apply.",
+          "html_sha256": "eafc2ce9522c0a290b6f74d1fa0b61367679c97f325b31875182785e046ddf0a"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/94/1586",
+          "source_title": "Zakon o pravima hrvatskih branitelja iz Domovinskog rata i članova njihovih obitelji",
+          "locator": "Arts. 148(1), 150",
+          "date": "2001-11-07",
+          "effect": "partial_repeal",
+          "note": "Excludes application of the old statute in the listed proceedings for recognition of the status of a deceased Homeland War veteran's family member or a disabled Homeland War veteran.",
+          "html_sha256": "2ae185259cd9e2a06aca2215f85cdb62111a787a3aeac95c8c7cdec5f1c6401d"
+        }
+      ]
+    },
+    {
+      "id": "2602649",
+      "title": "Zakon o izmjenama i dopunama zakona kojima su određene novčane kazne za privredne prijestupe i prekršaje",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/49/945",
+          "source_title": "Ukaz o proglašenju Zakona o izmjenama i dopunama Zakona o obrani",
+          "locator": "Arts. 53–54",
+          "date": "1993-05-26",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 2 of the omnibus monetary penalties statute.",
+          "html_sha256": "1e67101bae519fe2d425392c481440018bb25cf810bceb8b65a146cbacfe65f6",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/1993/74/1522"
+          ]
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/94/1803",
+          "source_title": "Zakon o bankama i štedionicama",
+          "locator": "Arts. 62–63",
+          "date": "1993-10-28",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 53 of the omnibus penalties statute.",
+          "html_sha256": "74da242164f59ca6098b39464de03e348406b557745b0eaac4fb1e32029cfc03",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/1997/46/667"
+          ]
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/95/1637",
+          "source_title": "Zakon o izmjenama i dopunama Zakona o porezu na promet nekretnina",
+          "locator": "Arts. 12–13",
+          "date": "1995-01-04",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 51 of the omnibus penalties statute.",
+          "html_sha256": "53a9698ec90ed2aec5ebc95561c6a07c26d48824a4194b43f9d03c35922f587b"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/7/69",
+          "source_title": "Zakon o izmjenama Zakona o Narodnoj banci Hrvatske",
+          "locator": "Arts. 3, 5",
+          "date": "1995-02-07",
+          "effect": "partial_repeal",
+          "note": "Deletes Art. 54 of the omnibus penalties statute. The consolidated text reproduces the change.",
+          "html_sha256": "0cd84ab5b6509082d3b616fb264ce9d97592076f90f9a9f95fbc5a7b8a211b50",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/1995/35/706"
+          ]
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/118/1771/1",
+          "source_title": "NN 91A/93 - Zakon o osnovama deviznog sustava, deviznog poslovanja i prometu zlata",
+          "locator": "Arts. 111, 113",
+          "date": "1993-10-19",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 57 of the omnibus monetary penalties statute. The gazette masthead identifies NN 91A/93 of 11 October even on the alternate ELI.",
+          "html_sha256": "28682bc25b2c2bba6e896dfe3b1cae624ca4d75cde4d6c7056a327f1af9b368e",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/1993/91/2291"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2602804",
+      "title": "Zakon o prestanku važenja Zakona o uređenju imovinskih odnosa nastalih samovlasnim zauzećem (uzurpacijom) zemljišta u općenarodnoj imovini",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/51/994",
+          "source_title": "Zakon o komasaciji poljoprivrednog zemljišta",
+          "locator": "Arts. 13(1), 79",
+          "date": "2015-05-20",
+          "effect": "historical_application_of_savings_clause",
+          "note": "Art. 13(1) invoked Art. 2 of the 1993 repealing statute for land-consolidation proceedings. That 1993 article saved pending proceedings without a final decision under the earlier land statute. The 2022 consolidation statute subsequently repealed the 2015 enactment in Art. 56.",
+          "html_sha256": "ffd5a450b5fef501d44b597d69ac5842af5c3862973b59bb0695f9314f196e3d",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/1993/58/1168",
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2022/46/574"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2602906",
+      "title": "Zakon o političkim strankama",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/1/1",
+          "source_title": "Zakon o financiranju političkih stranaka, nezavisnih lista i kandidata",
+          "locator": "Arts. 28–29",
+          "date": "2007-01-10",
+          "effect": "partial_repeal",
+          "note": "Repeals Chapter III of the 1993 Political Parties Act concerning funding.",
+          "html_sha256": "c32f58ea9e070dd6fb1c06e6397a89473e60182e22fd7f5db776302f1af80cad"
+        }
+      ]
+    },
+    {
+      "id": "2602915",
+      "title": "Zakon o javnom bilježništvu",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/162/1993",
+          "source_title": "Obiteljski zakon",
+          "locator": "Arts. 371–372",
+          "date": "1999-07-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 53(1) point 1 of the Notaries Act on the application date of the Family Act.",
+          "html_sha256": "7497a615c7b29c1e496c8bbd4166d10004dfd849bb383b0366ab5c031d7e7dd3"
+        }
+      ]
+    },
+    {
+      "id": "2603085",
+      "title": "Zakon o trgovačkim društvima",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/125/2498",
+          "source_title": "Kazneni zakon",
+          "locator": "Arts. 381(1) point 8, 387",
+          "date": "2013-01-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 627 and 629 of the Companies Act.",
+          "html_sha256": "655a46b768e6e8f930476428109df448437ff989e54225621aab19ba6bf36798"
+        }
+      ]
+    },
+    {
+      "id": "2604501",
+      "title": "Zakon o Jadroliniji, Rijeka",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/33/861",
+          "source_title": "Zakon o prijevozu u linijskom i povremenom obalnom pomorskom prometu",
+          "locator": "Arts. 70 second indent, 71",
+          "date": "2006-04-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 3–6 and 19 of the 1996 Jadrolinija Act.",
+          "html_sha256": "874278d90056bd08ce91b17cd636541a4801868efd2d1d499437abaaea8f2427"
+        }
+      ]
+    },
+    {
+      "id": "2604653",
+      "title": "Zakon o referendumu i drugim oblicima osobnog sudjelovanja u obavljanju državne vlasti i lokalne samouprave",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/44/1081",
+          "source_title": "Zakon o Državnom izbornom povjerenstvu Republike Hrvatske",
+          "locator": "Arts. 27 fourth paragraph, 31",
+          "date": "2006-04-29",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 13 of the referendum statute.",
+          "html_sha256": "128b95ce30b69755094386bb7fce091ac83e1f96608f73ac182482d9dfee7388"
+        }
+      ]
+    },
+    {
+      "id": "2604708",
+      "title": "Zakon o pravima samostalnih umjetnika i poticanju kulturnog i umjetničkog stvaralaštva",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/127/2355",
+          "source_title": "Zakon o porezu na dohodak",
+          "locator": "Arts. 54(2) item 1, 55",
+          "date": "2001-01-01",
+          "effect": "partial_repeal",
+          "note": "The published provision lists Arts. 20–22 of the independent artists' statute for cessation on the Income Tax Act's application date.",
+          "html_sha256": "3ee30aad58b09a4b6accb3f61004cf3a385a6fd6fa92903d4e49d0e3f74a6237"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/127/2356",
+          "source_title": "Zakon o porezu na dobit",
+          "locator": "Arts. 28(6), 29",
+          "date": "2001-01-01",
+          "effect": "partial_repeal",
+          "note": "The Profit Tax Act separately lists Art. 21 to the extent it concerns profit taxpayers.",
+          "html_sha256": "7957f7cd897daa405c3451543bc9b49f9d22ee93bf4170d41cc0ba0fc4a484f7"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/177/3066",
+          "source_title": "Zakon o porezu na dohodak",
+          "locator": "Arts. 69(2) item 1, 70",
+          "date": "2005-01-01",
+          "effect": "partial_repeal",
+          "note": "The succeeding income-tax statute again identifies Art. 21 in its repeal clause. The repeated reference supplies no finding of intervening revival.",
+          "html_sha256": "35241dd824d4d9a32f0da4fe3e0675f2f87c03608c435cd8a3c5ff39965d20d4"
+        }
+      ]
+    },
+    {
+      "id": "2604718",
+      "title": "Zakon o slobodnim zonama",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/78/1392",
+          "source_title": "Carinski zakon",
+          "locator": "Arts. 264 item 2, 265",
+          "date": "2000-01-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 27–32 and 34–35 of the 1996 Free Zones Act.",
+          "html_sha256": "aadafa8b1af7d670d038a7a1e47b138f06d4020c913dd281b59e4b9fde3b6ca9"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/127/2356",
+          "source_title": "Zakon o porezu na dobit",
+          "locator": "Arts. 28(6), 29",
+          "date": "2001-01-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 36–37 of the 1996 Free Zones Act.",
+          "html_sha256": "7957f7cd897daa405c3451543bc9b49f9d22ee93bf4170d41cc0ba0fc4a484f7"
+        }
+      ]
+    },
+    {
+      "id": "2604950",
+      "title": "Zakon o vlasništvu i drugim stvarnim pravima",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/68/817",
+          "source_title": "Zakon o izmjenama i dopunama Zakona o prodaji stanova na kojima postoji stanarsko pravo",
+          "locator": "Arts. 12, 14",
+          "date": "1998-05-20",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 371 of the 1996 ownership and property rights statute.",
+          "html_sha256": "3a68a84d2bc6c06efbb69c39e785615d920b721dfb00450b6fdc83825627256b"
+        }
+      ]
+    },
+    {
+      "id": "2604960",
+      "title": "Zakon o naknadi za imovinu oduzetu za vrijeme jugoslavenske komunističke vladavine",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/39/794",
+          "source_title": "Odluka i Rješenje Ustavnog suda Republike Hrvatske broj U-I-673/1996 i dr. od 21",
+          "locator": "Operative points 1(a)–(c), 3; NN 118/01 points I–II",
+          "date": "2002-07-01",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "Affects only the citizenship wording of Art. 9(1), the natural-person wording of Art. 11(1)–(2), all of Art. 29(1), and the filing deadline and consequences of late filing for former owners who were foreign natural persons in Art. 65(3)–(4). The court extended cessation to 1 July 2002. The subsequent amending Act entered force on 5 July.",
+          "html_sha256": "daba661ff69032f47db6e415cd00cd041f78e3fd446e1423ee27aa86647fa4b9",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2001/118/2001",
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2016/27/797"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2605204",
+      "title": "Zakon o usklađivanju mirovina i drugih novčanih primanja iz mirovinskog i invalidskog osiguranja, te upravljanju fondovima mirovinskog i invalidskog osiguranja",
+      "replace_disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/102/1409",
+          "source_title": "Zakon o mirovinskom osiguranju",
+          "locator": "Arts. 194 point 6, 195",
+          "date": "1999-01-01",
+          "effect": "whole_act_repeal",
+          "note": "Repeals the 1997 pension-adjustment and fund-management Act on commencement of application of the new Pension Insurance Act.",
+          "html_sha256": "7994010eb214fb677324845dfe9e2a3d4fac4b0b7947c4c863bc321fbcd50f40"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/69/843",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj U-I-283/1997. od 12. svibnja 1998.",
+          "locator": "Operative points 1–2",
+          "date": "1998-05-14",
+          "effect": "partial_repeal",
+          "note": "The Constitutional Court invalidated Arts. 1–4 and 6 of the pension adjustment statute in advance of its subsequent whole-act repeal.",
+          "html_sha256": "95cf06fd323fb02d259dd026fc3325840c423bf9593127bac2e5a70f62ce2050"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1998/161/1991",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj U-I-283/1997 od 16. prosinca 1998.",
+          "locator": "Operative points 1–2",
+          "date": "1998-12-18",
+          "effect": "judicial_savings_clarification",
+          "note": "The Constitutional Court confirmed that accrued rights to pension differences and payment on the prescribed instalment dates survived its May 1998 decision.",
+          "html_sha256": "25d87bf5f747f780c41c499362629c18aaf3f8d00d040d9f5aa877e3ba9daac3",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/1998/69/843"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2605413",
+      "title": "Zakon o pučkim otvorenim učilištima",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/109/1786",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj U-I-1253/1997 i U-I-441/1998 od 29. rujna 1999.",
+          "locator": "Operative points 1–2",
+          "date": "1999-10-22",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "Invalidates Art. 4(3) of the Act on public open universities.",
+          "html_sha256": "37562101e4519af1ed9ec52b9a5f4586b0557664622e92b0696af4c9fd5e3e37",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2003/159/2305"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2605489",
+      "title": "Zakon o iznimnim mjerama kontrole cijena",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/128/2015",
+          "source_title": "Zakon o izmjenama i dopunama Zakona o komunalnom gospodarstvu",
+          "locator": "Arts. 26, 28",
+          "date": "2000-01-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Chapter V of the price-controls statute. The later whole-act repeal remains the cutoff finding.",
+          "html_sha256": "906f7fc4ff13e59762dcc10f6fb21d04371900bbe0d01d56d0e8e0b1be7c87e1"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/66/1083",
+          "source_title": "Zakon o poljoprivredi",
+          "locator": "Arts. 63–64",
+          "date": "2001-07-28",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 10 of the price-controls statute.",
+          "html_sha256": "6c91f8a3d9740b9c71d5fe0e8ce4421e2f5cae6d8879a623ee368d988ae51b5a"
+        }
+      ]
+    },
+    {
+      "id": "2605832",
+      "title": "Zakon o osnutku Hrvatske kontrole zračne plovidbe",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/20/285",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj U-I-638/1998 od 3. veljače 2000.",
+          "locator": "Operative points I–II",
+          "date": "2000-04-16",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "Invalidates Art. 26 of the statute establishing Croatia Control. The order specifies a period of 60 days after publication.",
+          "html_sha256": "4b88021a4c7c8316ee7fc5cc6dde0ab923f4c7c79889e79d2741d5a09169fa9e",
+          "date_role": "court_outer_deadline"
+        }
+      ]
+    },
+    {
+      "id": "2606281",
+      "title": "Zakon o obvezama i pravima državnih dužnosnika",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/163/2339",
+          "source_title": "Zakon o sprječavanju sukoba interesa u obnašanju javnih dužnosti",
+          "locator": "Arts. 21(4), 22",
+          "date": "2003-10-24",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 2–10 of the statute on the duties and rights of state officials.",
+          "html_sha256": "adb8cd698a661d1a0e091823847d8051d9d94378a325a9f42b07f8e466d4d088"
+        }
+      ]
+    },
+    {
+      "id": "2606613",
+      "title": "Zakon o plaćama sudaca i drugih pravosudnih dužnosnika",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/100/1969",
+          "source_title": "Odluka i Rješenje Ustavnog suda Republike Hrvatske broj: U-I-4039/2009, U-I-25427/2009 i  U-I-195/2010 od 18. srpnja 2014.",
+          "locator": "Operative points I–II",
+          "date": "2014-12-15",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "Invalidates Arts. 4(2) and 8(2) of the judicial officeholders’ pay statute, on the date fixed by the court.",
+          "html_sha256": "02b8ba42cb53a3d3d66afa096e0a809bbe6a7a5544163d25c728660f2fb23011"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/34/1107",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj:U-I-764/2004 i dr. od 21. ožujka 2007.",
+          "locator": "Operative points I–II",
+          "date": "2007-03-30",
+          "effect": "related_amendment_invalidation",
+          "note": "The court separately invalidated Art. 1 of the 2004 amending Act NN 17/04 on judicial officeholders’ pay.",
+          "html_sha256": "f9c869377ec2301e25d2cc258148e6b758febb42ed4c21cfb75aa0100cca3233"
+        }
+      ]
+    },
+    {
+      "id": "2607051",
+      "title": "Zakon o zaštiti i očuvanju kulturnih dobara",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/100/1898",
+          "source_title": "Zakon o izmjenama i dopunama Zakona o gradnji",
+          "locator": "Arts. 82, 84",
+          "date": "2004-07-28",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 62(2) within the stated scope of works involving cultural property, Art. 62(3) and Art. 63 of the 1999 cultural heritage statute.",
+          "html_sha256": "4918fc6fe68b9c1970fc379a1afadf24d63e85301e06362bfff5235cb7bfc953"
+        }
+      ]
+    },
+    {
+      "id": "2607325",
+      "title": "Zakon o izborima zastupnika u Hrvatski državni sabor",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/44/1081",
+          "source_title": "Zakon o Državnom izbornom povjerenstvu Republike Hrvatske",
+          "locator": "Arts. 27 first paragraph, 31",
+          "date": "2006-04-29",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 45–47 of the parliamentary elections statute.",
+          "html_sha256": "128b95ce30b69755094386bb7fce091ac83e1f96608f73ac182482d9dfee7388"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/24/495",
+          "source_title": "Zakon o financiranju političkih aktivnosti i izborne promidžbe",
+          "locator": "Arts. 52 third paragraph, 53",
+          "date": "2011-03-03",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 31, 32, 33, 35 and 36 of the parliamentary elections statute.",
+          "html_sha256": "b8f3486fab8a5e5af031256f46d82d8fdfbc40d81f5d9f9305d4f822372efb8e"
+        }
+      ]
+    },
+    {
+      "id": "2607405",
+      "title": "Zakon o javnom okupljanju",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/82/1767",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske br. U-I-295/2006 i U-I-4516/2007 od 6. srpnja 2011.",
+          "locator": "Operative points I–III",
+          "date": "2012-07-15",
+          "effect": "related_amendment_invalidation",
+          "note": "Invalidates Art. 1(3)–(4) of the 2005 amending Act NN 150/05. Point II ties the date recorded here to the portion concerning the three institutions specified in the order.",
+          "html_sha256": "c98042310dfeb5fd58afda5ca9f398f221c102980da10e4ab4cbc2dab12c8a67",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2005/150/2904"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2607407",
+      "title": "Zakon o pravima iz mirovinskog osiguranja djelatnih vojnih osoba, policijskih službenika i ovlaštenih službenih osoba",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2000/129/2382",
+          "source_title": "Odluka o proglašenju Zakona o policiji",
+          "locator": "Arts. 133, 135",
+          "date": "2001-01-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 3(1) and (2) of the military and authorised-officers pensions statute. The gazette cites the law's original title and edition, NN 128/99.",
+          "html_sha256": "418f90aa587de6e4d6c92079adccb8adce5fd92ec7dbb47a67f812482585e1a5"
+        }
+      ]
+    },
+    {
+      "id": "2607879",
+      "title": "Zakon o uporabi jezika i pisma nacionalnih manjina u Republici Hrvatskoj",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/155/2532",
+          "source_title": "Ustavni zakon o pravima nacionalnih manjina",
+          "locator": "Arts. 43(1), 45",
+          "date": "2002-12-23",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 4(1) point 1 of the 2000 statute governing use of national minority languages and scripts. The Constitutional Act uses an abbreviated title and cites the original issue NN 51/00.",
+          "html_sha256": "b6a3d831d67552c7aedb328ca2439e92d43a99e300fa62cc4fcecbabcef0e270"
+        }
+      ]
+    },
+    {
+      "id": "2607913",
+      "title": "Zakon o posebnom porezu na naftne derivate",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/83/2020",
+          "source_title": "Zakon o trošarinama",
+          "locator": "Arts. 95 point 4, 98",
+          "date": "2010-01-01",
+          "effect": "partial_repeal",
+          "note": "Repeals the special petroleum-products tax statute, temporarily saving Art. 3(1) point 3 and Art. 5(1) point 4 pending the card system under Art. 77(3) and (5).",
+          "html_sha256": "3788c9eb252666f65afe89f2391f31f1acdd00d3afbe915864838578b25f8f15"
+        }
+      ]
+    },
+    {
+      "id": "2607914",
+      "title": "Zakon o pravima i dužnostima zastupnika u Hrvatskom državnom saboru",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/102/1994",
+          "source_title": "Odluka i Rješenje Ustavnog suda Republike Hrvatske br. U-I-4113/2008 i dr. od 12. kolovoza 2014.",
+          "locator": "Operative I first indent; II first and third indents",
+          "date": "2014-08-22",
+          "effect": "related_amendment_invalidation",
+          "note": "Invalidates Arts. 6 and 8 of the 2012 amending Act NN 12/12. The court directed application of Art. 2 of the 2009 amending Act NN 86/09 in place of Art. 6, subject to the reasoning specified in point II.",
+          "html_sha256": "c515c22efb2b9a398b70ddb508dfd949dcc02395353b58096edbfd9558b75620",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2012/12/332"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2609348",
+      "title": "Zakon o suzbijanju zlouporabe opojnih droga",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/80/1668",
+          "source_title": "Zakon o provedbi uredbi Europske unije iz područja prekursora za droge",
+          "locator": "Arts. 14–15",
+          "date": "2013-07-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 28–33, 47 and 63 of the 2001 drug misuse statute. Arts. 1, 3, 52 and 54 cease only within the precursor-related scope of Art. 14 point 2.",
+          "html_sha256": "ccb8c68688ccf5601eeb3e74006a217e5a833e8094b6e0d07ead34f9d2040ff9",
+          "additional_sources": [
+            "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2011051"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2609837",
+      "title": "Zakon o obrani",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/100/1898",
+          "source_title": "Zakon o izmjenama i dopunama Zakona o gradnji",
+          "locator": "Arts. 82, 84",
+          "date": "2004-07-28",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 18(4) of the 2002 Defence Act.",
+          "html_sha256": "4918fc6fe68b9c1970fc379a1afadf24d63e85301e06362bfff5235cb7bfc953"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2004/174/3011",
+          "source_title": "Zakon o zaštiti i spašavanju",
+          "locator": "Arts. 65, 67",
+          "date": "2004-12-18",
+          "effect": "partial_repeal",
+          "note": "Repeals the observation and notification service portion of Art. 148 of the Defence Act. Other provisions apply to the extent consistent with the new Act.",
+          "html_sha256": "7a201d88ce397d053ef6062cd662528666698e0c23e559ba1946e339df75eebe"
+        }
+      ]
+    },
+    {
+      "id": "2610166",
+      "title": "Zakon o pravnom položaju vjerskih zajednica",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/73/1451",
+          "source_title": "Zakon o porezu na dodanu vrijednost",
+          "locator": "Art. 141",
+          "date": "2013-07-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 17 of the religious communities statute solely as regards VAT exemptions, on EU accession.",
+          "html_sha256": "3221aef61cfb72242be8b4af3863b893e9d0660f9f175cf6180c49e0cdd50094",
+          "additional_sources": [
+            "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2011051"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2610713",
+      "title": "Ustavni zakon o pravima nacionalnih manjina",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/47/1187",
+          "source_title": "Odluka i Rješenje Ustavnog suda Republike Hrvatske broj: U-I-1029/2007, U-I-1030/2007 od 7. travnja 2010.",
+          "locator": "Operative points I–III",
+          "date": "2010-04-19",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "Invalidates Art. 38(3) of the Constitutional Act on the Rights of National Minorities.",
+          "html_sha256": "0a98e4528681d04b843fa4a3f93949659cc074d5e96ee591389c40fb52f77791",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2003/159/2305"
+          ]
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/93/1981",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj:  U-I-3597/2010 i dr. od 29. srpnja 2011.",
+          "locator": "Operative points I–III",
+          "date": "2011-08-10",
+          "effect": "related_amendment_invalidation",
+          "note": "Invalidates Art. 1 of the 2010 amending Constitutional Act. Pending new rules, the court expressly ordered application of Art. 19 of the prior text.",
+          "html_sha256": "86c3b322e47c4d9e6f5cbac823fb618dc986efca04d77aff9e80984f2d13cf40"
+        }
+      ]
+    },
+    {
+      "id": "2611319",
+      "title": "Zakon o deviznom poslovanju",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/133/3247",
+          "source_title": "Zakon o platnom prometu",
+          "locator": "Arts. 159(1), 161",
+          "date": "2011-01-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 32, 33, 63(1) point 13 and 64(1) point 6 of the 2003 foreign exchange statute.",
+          "html_sha256": "687c847df2714c115241d42dc81d5cea1e74e4def126add1cddd30e773826f40"
+        }
+      ]
+    },
+    {
+      "id": "2612639",
+      "title": "Zakon o postupku primopredaje vlasti",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/22/363",
+          "source_title": "Zakon o izmjenama i dopunama Zakona o obvezama i pravima državnih dužnosnika",
+          "locator": "Arts. 5–6",
+          "date": "2013-03-02",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 8–10 of the 2004 transition-of-government statute.",
+          "html_sha256": "718932a5dad5ac76a98dd4e29cebcb1e5dda831fe2a5831bd9173d6a83092942"
+        }
+      ]
+    },
+    {
+      "id": "2612712",
+      "title": "Zakon o posebnim pravima predsjednika Republike Hrvatske po prestanku obnašanja dužnosti",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/102/1994",
+          "source_title": "Odluka i Rješenje Ustavnog suda Republike Hrvatske br. U-I-4113/2008 i dr. od 12. kolovoza 2014.",
+          "locator": "Operative I second indent; II second indent",
+          "date": "2014-08-22",
+          "effect": "related_amendment_invalidation",
+          "note": "Invalidates Arts. 2 and 7 of the 2013 amending Act NN 22/13 in relation to the president in office at its commencement on 2 March 2013. The court ordered that Art. 17(1) of the state officeholders’ rights statute apply in place of Art. 2 for that individual.",
+          "html_sha256": "c515c22efb2b9a398b70ddb508dfd949dcc02395353b58096edbfd9558b75620"
+        }
+      ]
+    },
+    {
+      "id": "2612714",
+      "title": "Zakon o sigurnosti prometa na cestama",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/60/2034",
+          "source_title": "Zakon o radnom vremenu, obveznim odmorima mobilnih radnika i uređajima za bilježenje u cestovnom prijevozu",
+          "locator": "Arts. 52(1) first indent, 53",
+          "date": "2008-06-05",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 235–238 of the 2004 Road Traffic Safety Act before the subsequent general repeal.",
+          "html_sha256": "33df7fab87f3a426a58f3c65c4971984124ab222ae349cf78ff1e6f6b4c04dde"
+        }
+      ]
+    },
+    {
+      "id": "2613074",
+      "title": "Zakon o zaštiti prava pacijenata",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/37/1267",
+          "source_title": "Odluka i Rješenje Ustavnog suda Republike Hrvatske broj: U-I-4892/2004 i U-I-3490/2006 od 12. ožujka 2008.",
+          "locator": "Operative points I–III",
+          "date": "2008-12-31",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "Art. 35 of the Patients’ Rights Act ceased on the date fixed by the Constitutional Court. The court declined to initiate review of the Act as a whole.",
+          "html_sha256": "d538cbcff48492ef295dcbcc6c06779c194aa24ac4e86449a56cdb28ca46a21d"
+        }
+      ]
+    },
+    {
+      "id": "2613524",
+      "title": "Zakon o obveznim odnosima",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/125/2501",
+          "source_title": "Zakon o rokovima ispunjenja novčanih obveza",
+          "locator": "Arts. 9–10",
+          "date": "2012-01-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 174 of the Obligations Act.",
+          "html_sha256": "13af529c67487e4b8c23ecce87e6c61df797d491f22ac8c9e778310fc0180676"
+        }
+      ]
+    },
+    {
+      "id": "2614372",
+      "title": "Zakon o obveznim osiguranjima u prometu",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/151/2921",
+          "source_title": "Zakon o obveznim osiguranjima u prometu",
+          "locator": "Original Art. 71(3)",
+          "date": "2007-12-31",
+          "effect": "partial_repeal",
+          "note": "Art. 68 of the compulsory traffic insurance statute expired on the date fixed by the original edition. The 2009 amendment later renumbered this sentence to Art. 71(4).",
+          "html_sha256": "2641be79ef9c926460d0f1b763966485cd35a39dac6f18b6efe5765f5d45bb98",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2009/75/1793"
+          ]
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/75/1793",
+          "source_title": "Zakon o dopuni Zakona o obveznim osiguranjima u prometu",
+          "locator": "Art. 1 adding Art. 71(3)",
+          "date": "2013-07-01",
+          "effect": "partial_repeal",
+          "note": "Art. 10(2) and (3) of the compulsory traffic insurance statute ceased on accession to the EU.",
+          "html_sha256": "d09c0867ea1b5ade1757ad2d25f6fdb65392423734914915a6695ed9eeb93e0c",
+          "additional_sources": [
+            "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2011051"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2615177",
+      "title": "Zakon o područjima županija, gradova i općina u Republici Hrvatskoj",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/95/2991",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-3226/2006 od 9. srpnja 2008.",
+          "locator": "Operative points I–II",
+          "date": "2008-12-31",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "Invalidates only the place-name Prekrižje Plešivičko in Art. 4 point 3 of the territorial divisions statute.",
+          "html_sha256": "cd0e0135aa5da9e87a343b919dbc6949d98979784d17304dc8e0ebfe57ffc691"
+        }
+      ]
+    },
+    {
+      "id": "2616423",
+      "title": "Zakon o prijevozu opasnih tvari",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/70/1657",
+          "source_title": "Zakon o eksplozivnim tvarima te proizvodnji i prometu oružja",
+          "locator": "Arts. 97 fourth indent, 98",
+          "date": "2017-07-27",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 22–24 of the dangerous goods transport statute solely as regards transport of explosive substances.",
+          "html_sha256": "07f26febe4c3d65b35add1d3e4d29fed1c5c58590c38d2bcd1532c013518c1f3"
+        }
+      ]
+    },
+    {
+      "id": "2616672",
+      "title": "Zakon o pravobranitelju za osobe s invaliditetom",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/125/2499",
+          "source_title": "Zakon o pučkom pravobranitelju",
+          "locator": "Arts. 49, 52; NN 20/12 operative points I–II; NN 30/17 reasons §1.2",
+          "date": "2012-02-15",
+          "effect": "repeal_clause_never_commenced",
+          "note": "Art. 49 would have repealed the Disability Ombudsman Act on commencement. The Constitutional Court blocked commencement, and its 2017 ruling expressly confirmed that the 2011 repeal clauses never took effect. The date records the blocking decision.",
+          "html_sha256": "3a5654fe00e88fafe3c5a6b56c0f28b110b2e2bf7751bbe0abbde18d92601f30",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2012/20/552",
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2017/30/683",
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2012/76/1761"
+          ],
+          "date_role": "blocking_judgment"
+        }
+      ]
+    },
+    {
+      "id": "2616715",
+      "title": "Zakon o preuzimanju dioničkih društava",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/99/2257",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-2470/2010 i dr. od 9. srpnja 2013.",
+          "locator": "Operative points I–II",
+          "date": "2013-12-15",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "The Constitutional Court invalidated Art. 61(2) and (3) of the Takeover Act with effect on the date fixed in its order.",
+          "html_sha256": "a87781a3cdbd7fcccb49e5c185033a5ac0ee00d20e84b25efdf9b453e54fe8c1"
+        }
+      ]
+    },
+    {
+      "id": "2617917",
+      "title": "Zakon o ravnopravnosti spolova",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/125/2499",
+          "source_title": "Zakon o pučkom pravobranitelju",
+          "locator": "Arts. 49, 52; NN 20/12 operative points I–II; NN 30/17 reasons §1.2",
+          "date": "2012-02-15",
+          "effect": "repeal_clause_never_commenced",
+          "note": "Art. 49 would have repealed Arts. 19–26 and Art. 42(1) of the Gender Equality Act as regards the gender equality ombudsman on commencement. The Constitutional Court blocked commencement, and its 2017 ruling expressly confirmed that the 2011 repeal clauses never took effect. The date records the blocking decision.",
+          "html_sha256": "3a5654fe00e88fafe3c5a6b56c0f28b110b2e2bf7751bbe0abbde18d92601f30",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2012/20/552",
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2017/30/683",
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2012/76/1761"
+          ],
+          "date_role": "blocking_judgment"
+        }
+      ]
+    },
+    {
+      "id": "2617949",
+      "title": "Zakon o suzbijanju diskriminacije",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/112/2430",
+          "source_title": "Zakon o izmjenama i dopunama Zakona o suzbijanju diskriminacije",
+          "locator": "Art. 6",
+          "date": "2013-06-30",
+          "effect": "partial_repeal",
+          "note": "Art. 9(2) point 6 of the Anti-Discrimination Act expired on the date fixed by the amendment.",
+          "html_sha256": "78e9c3170b2652417394a32f9e1660adc91a1c57cfa6db5d15290352a5e7ed9c"
+        }
+      ]
+    },
+    {
+      "id": "2617993",
+      "title": "Zakon o trgovini",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/76/1857",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-642/2009 i dr. od 19. lipnja 2009.",
+          "locator": "Operative points I–II",
+          "date": "2009-06-19",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "The Constitutional Court invalidated Art. 58(1)–(5), Arts. 59–60 and Art. 62(2)–(3) of the Trade Act on the decision date.",
+          "html_sha256": "8f17f217d92ed16ace7ed8bc47d8d7d24bd39138054f5b267473fa19a258fc32"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/87/2790",
+          "source_title": "Zakon o trgovini",
+          "locator": "Art. 83",
+          "date": "2013-07-01",
+          "effect": "partial_repeal",
+          "note": "The original Trade Act prescribed cessation of Arts. 19–22, 24–25, 28–48, 51, 53 and 54, and of Arts. 52, 55 and 56 for EU Member States only. The amending Act NN 68/13 also commenced on accession. New or replacement provisions require a version-specific reading.",
+          "html_sha256": "d6672257cb55fcf6d95ce8b570b6c637790a29a65a10d68881146af7f93e3141",
+          "additional_sources": [
+            "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2011051",
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2013/68/1349"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2618577",
+      "title": "Zakon o kaznenom postupku",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/91/2096",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-448/2009 od 19. srpnja 2012.",
+          "locator": "Operative points I–V; amendment NN 145/13 Art. 261",
+          "date": "2013-12-15",
+          "effect": "court_outer_deadline",
+          "note": "Point I identifies the invalid portions of the Criminal Procedure Act provision by provision. Point II ties cessation to conforming legislation and sets 15 December 2013 as its outer deadline. The 2013 amending Act generally commenced on that date. Points IV–V govern earlier proceedings and interim recourse.",
+          "html_sha256": "68d7c304439e756e9931b9d74ef5d34cd80395cd4980e5a596741e91b92270a8",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2013/145/3090"
+          ],
+          "date_role": "court_outer_deadline"
+        }
+      ]
+    },
+    {
+      "id": "2619601",
+      "title": "Zakon o Uredu za suzbijanje korupcije i organiziranog kriminaliteta",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/145/3668",
+          "source_title": "Zakon o postupku oduzimanja imovinske koristi ostvarene kaznenim djelom i prekršajem",
+          "locator": "Arts. 34(2), 35",
+          "date": "2011-01-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 50(3), Art. 51 points 3 and 5–7, Art. 52(1), the second sentence of Art. 52(3), Art. 52(4), Art. 53(3)–(4), Art. 54(2), Art. 55(1) point 4 and (2)–(5), Art. 56(1) point 5 and (5), Art. 57(6)–(7), Art. 58 and Art. 60(1) of the anti-corruption office statute.",
+          "html_sha256": "43247c58d494ebb34fcadb53cdf10c44b78d84616ce9edc3b9d0d1124e95af67"
+        }
+      ]
+    },
+    {
+      "id": "2620316",
+      "title": "Zakon o uređenju tržišta poljoprivrednih proizvoda",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/82/1735",
+          "source_title": "Zakon o zajedničkoj organizaciji tržišta poljoprivrednih proizvoda i posebnim mjerama i pravilima vezanim za tržište poljoprivrednih proizvoda",
+          "locator": "Arts. 38–39",
+          "date": "2013-07-01",
+          "effect": "partial_repeal",
+          "note": "The 2009 agricultural markets statute ceased except Arts. 27a, 27b and 35(1), ninth indent. The Agriculture Act separately addresses regulations made under the 2009 law.",
+          "html_sha256": "a651c7483a82ec27474bc20126c4f20f8314ef3364615bb7074b7725c5e6d979",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2015/30/612"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2620369",
+      "title": "Zakon o financiranju vodnoga gospodarstva",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/90/1923",
+          "source_title": "Zakon o izmjenama i dopunama Zakona o prostornom uređenju i gradnji",
+          "locator": "Arts. 118 second indent, 119",
+          "date": "2011-08-10",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 9(3) of the 2009 water management financing statute.",
+          "html_sha256": "23c23a4dc7c33a8902db617206cb3fc96dfd9577145da8c311dda87551dca75f"
+        }
+      ]
+    },
+    {
+      "id": "2620768",
+      "title": "Zakon o plaćama u lokalnoj i područnoj (regionalnoj) samoupravi",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/28/665",
+          "source_title": "Zakon o plaćama u lokalnoj i područnoj (regionalnoj) samoupravi",
+          "locator": "Arts. 26–27",
+          "date": "2026-12-10",
+          "effect": "conditional_cessation_trigger_unverified",
+          "note": "Art. 26 calls for a single pay regime covering state and public service and local or regional administrations. The 2023 pay statute covers state and public services. Zaprešić continued to invoke the local statute for its October 2026 payroll. The recorded assessment date is the cutoff. The statutory trigger remains unverified.",
+          "html_sha256": "a492fe5892dc366d45f80cb21a55474d24783403b32bbf1566f140f4a3f607e8",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+            "https://zapresic.hr/wp-content/uploads/2026/10/Sluzbene-novine-Grada-Zapresica-broj-8-2026.pdf#page=2"
+          ],
+          "date_role": "assessment_cutoff"
+        }
+      ]
+    },
+    {
+      "id": "2621219",
+      "title": "Zakon o Hrvatskom Crvenom križu",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/136/2621",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-2282/2014 i dr. od 3. studenoga 2020.",
+          "locator": "Operative points I–II",
+          "date": "2021-05-01",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "Invalidates Art. 33(1) points 1–3 and Arts. 34, 35 and 44 of the Croatian Red Cross Act.",
+          "html_sha256": "403144e18d223bb06a5da05f1a484e6a532ac404b40ffb0c8bff645337eeb896"
+        }
+      ]
+    },
+    {
+      "id": "2621479",
+      "title": "Zakon o državnoj potpori poljoprivredi i ruralnom razvoju",
+      "replace_disposition": "excluded_repealed",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/120/2586",
+          "source_title": "Zakon o potpori poljoprivrednom i ruralnom razvoju",
+          "locator": "Arts. 71–72",
+          "date": "2012-11-08",
+          "effect": "partial_repeal",
+          "note": "Repeals the 2010 state agricultural and rural-development aid statute except Art. 83(1), reserved only until EU accession.",
+          "html_sha256": "c7d89c04d6b31733744a720c79916edabe26c528fd3c607e0065a84e5f0ebb03"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/120/2586",
+          "source_title": "Zakon o potpori poljoprivrednom i ruralnom razvoju",
+          "locator": "Art. 71",
+          "date": "2013-07-01",
+          "effect": "end_of_saved_provisions",
+          "note": "Croatia's accession to the EU ended the sole provision saved by Art. 71. Earlier claims can depend on transitional rules.",
+          "html_sha256": "c7d89c04d6b31733744a720c79916edabe26c528fd3c607e0065a84e5f0ebb03",
+          "additional_sources": [
+            "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2011051"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2621489",
+      "title": "Zakon o zaštiti od požara",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/92/2588",
+          "source_title": "Zakon o zaštiti od požara",
+          "locator": "Art. 71(1)",
+          "date": "2013-07-01",
+          "effect": "partial_repeal",
+          "note": "Arts. 5(2)–(3) and 6(7) expired on accession to the EU.",
+          "html_sha256": "1903ec02e1e6015a93f0bcf9660131dc33c73306eac275341b8f7707c62df9f3",
+          "additional_sources": [
+            "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2011051"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2624176",
+      "title": "Zakon o konačnosti namire u platnim sustavima i sustavima za namiru financijskih instrumenata",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/59/1456",
+          "source_title": "Zakon o konačnosti namire u platnim sustavima i sustavima za namiru financijskih instrumenata",
+          "locator": "Art. 16",
+          "date": "2013-07-01",
+          "effect": "partial_repeal",
+          "note": "Art. 3 point 2 subpoint 3 expired on accession to the EU.",
+          "html_sha256": "6b8ee78742e7d3329b6dba55380e0a6a5810eb5b339ce2954dc08c0db49b611c",
+          "additional_sources": [
+            "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2011051"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2624633",
+      "title": "Ovršni zakon",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/55/1440",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-2881/2014 i dr. od 1. lipnja 2016.",
+          "locator": "Operative points I–II",
+          "date": "2016-06-15",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "The Constitutional Court invalidated Art. 39(3) of the Enforcement Act.",
+          "html_sha256": "bb6989d2b3b2c6b878c8043c10a61376b89a38164aa864c0f3e5f12e6f7510ec",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2003/159/2305"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2624751",
+      "title": "Zakon o energiji",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/102/1975",
+          "source_title": "Zakon o dopuni Zakona o energiji",
+          "locator": "Art. 2; NN 100/15 Art. 57",
+          "date": "2016-01-01",
+          "effect": "partial_repeal",
+          "note": "Art. 13(3) of the Energy Act ceased on commencement of the statute regulating renewable energy.",
+          "html_sha256": "d1b046c5841266454f423f715af8e6a4ffc1c13ebe2f1c2b27cd6791e3a57dc3",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2015/100/1937"
+          ]
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/68/1397",
+          "source_title": "Zakon o izmjenama i dopunama Zakona o regulaciji energetskih djelatnosti",
+          "locator": "Arts. 11, 15",
+          "date": "2018-08-04",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 17(3) and Art. 18(6) of the Energy Act.",
+          "html_sha256": "762cb8bae4f6f681758a4da8716c5a8e3c41463e3625d7598a2a35578077c571"
+        }
+      ]
+    },
+    {
+      "id": "2625255",
+      "title": "Zakon o Hrvatskom kvalifikacijskom okviru",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/41/1090",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-351/2016 od 20. travnja 2016.",
+          "locator": "Operative points I–II",
+          "date": "2016-12-31",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "Only the specialist graduate professional studies wording of Art. 8(1), eighth indent, ceased. The Constitutional Court later confirmed that this occurred on the specified date.",
+          "html_sha256": "5e5f1d1ad0e92637e6a6696528d6780a1860f49979fb8e5f9d99c9dbfaccf24d",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2020/47/972"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2625347",
+      "title": "Zakon o sudovima",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/16/289",
+          "source_title": "Odluka i Rješenje Ustavnog suda Republike Hrvatske broj: U-I-2215/2022 i dr. od 7. veljače 2023.",
+          "locator": "Operative points I–II",
+          "date": "2023-02-13",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "Invalidates Art. 86a of the Courts Act and separately Art. 34 of its 2022 amending Act.",
+          "html_sha256": "1476e2889572703d15f2022cd72e1306ef5a5c556d2e7fd57ad3e69b9a3305b1",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2003/159/2305"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2625922",
+      "title": "Zakon o porezu na dodanu vrijednost",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/73/1451",
+          "source_title": "Zakon o porezu na dodanu vrijednost",
+          "locator": "Art. 143(3)",
+          "date": "2015-01-01",
+          "effect": "partial_repeal",
+          "note": "Art. 135 expired on the date fixed by the VAT Act.",
+          "html_sha256": "3221aef61cfb72242be8b4af3863b893e9d0660f9f175cf6180c49e0cdd50094"
+        }
+      ]
+    },
+    {
+      "id": "2626116",
+      "title": "Zakon o veterinarstvu",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/83/1248",
+          "source_title": "Zakon o higijeni hrane i mikrobiološkim kriterijima za hranu",
+          "locator": "Arts. 30 second indent, 32",
+          "date": "2022-07-26",
+          "effect": "partial_repeal",
+          "note": "Repeals the beef/meat labelling part of Art. 2(1) point 2, Art. 2(1) points 8, 11, 12, 16, 21, 26, Art. 2(2) point 4, Art. 12(1), Arts. 92, 93, 167, Art. 168 points 1–4, and Art. 170 of the Veterinary Act.",
+          "html_sha256": "fb02ef36702588d42aa4d45e2220b999e48445bebecffcf34a06960e2fc972fa"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/152/2373",
+          "source_title": "Zakon o zdravlju životinja",
+          "locator": "Arts. 115(1), 117",
+          "date": "2022-12-31",
+          "effect": "partial_repeal",
+          "note": "Repeals the listed provisions of the Veterinary Act across Arts. 2, 3, 8–20, 24–27, 35–43, 45–47, 49, 51–52, 77, 134, 158–163. Art. 115(1) specifies the applicable points and paragraphs. Art. 115(2) separately addresses subordinate regulations.",
+          "html_sha256": "7b5f5c1a8854dd8f137405bb6931cdecad91de9c41e1f6d27bab1a5443ce9878"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/18/302",
+          "source_title": "Zakon o hrani",
+          "locator": "Arts. 44 second indent, 45",
+          "date": "2023-02-23",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 2(1) points 4, 7, 14, 18, 22, 24 and 29 of the Veterinary Act and Arts. 94–97, 171–173 together with their headings.",
+          "html_sha256": "ce2afb4f712b6e8655e0967368fbb5b234f98f46dfb58c9f630eaaeb0c939a35"
+        }
+      ]
+    },
+    {
+      "id": "2627022",
+      "title": "Zakon o mirovinskom osiguranju",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/47/807",
+          "source_title": "Zakon  o izmjenama Zakona o smanjenju mirovina određenih, odnosno ostvarenih prema posebnim propisima o mirovinskom osiguranju",
+          "locator": "Art. 4(1)–(2)",
+          "date": "2023-12-31",
+          "effect": "separate_statute_cessation",
+          "note": "These paragraphs ended the separate pension-reduction statute NN 71/10 and its 2023 amending Act. The citation to NN 157/13 forms part of the reduction statute’s publication history. It supplies no cessation date for the 2013 Pension Insurance Act.",
+          "html_sha256": "20a8e91332b134b37bc43a59137ce98bf09f0e2f5853f4c60e8f98722eb7494b",
+          "date_role": "separate_statute_cessation"
+        }
+      ]
+    },
+    {
+      "id": "2628157",
+      "title": "Zakon o radu",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/64/1077",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-242/2023 i dr. od 23. svibnja 2023. i dva izdvojena mišljenja sudaca",
+          "locator": "Operative points I–II",
+          "date": "2023-06-14",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "The Constitutional Court invalidated Art. 192(4)–(6) of the Labour Act.",
+          "html_sha256": "b01247da39c223849bc2d7356bcc4308aefb93150fe592857effda245a338b2e",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2003/159/2305"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2629787",
+      "title": "Zakon o ugostiteljskoj djelatnosti",
+      "replace_disposition": "in_force_repeal_scheduled_after_cutoff",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1782",
+          "source_title": "Zakon o ugostiteljskoj djelatnosti",
+          "locator": "Arts. 91–92",
+          "date": "2027-01-01",
+          "effect": "future_whole_act_repeal",
+          "note": "The scheduled repeal of the 2015 hospitality statute falls after 10 December 2026.",
+          "html_sha256": "7f8be5c94d4ceb59c55377d3b9c92154b63added6638981c4891207bbd8581e6"
+        }
+      ]
+    },
+    {
+      "id": "2629965",
+      "title": "Obiteljski zakon",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/47/947",
+          "source_title": "Zakon o Centru za posebno skrbništvo",
+          "locator": "Arts. 35–36",
+          "date": "2020-04-25",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 544–550 of the 2015 Family Act.",
+          "html_sha256": "ae9b6f115948247a35061ec20354c781376293c508d54796032fe564f98412da"
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/49/830",
+          "source_title": "Odluka i Rješenje Ustavnog suda Republike Hrvatske broj: U-I-3941/2015 i dr. od 18. travnja 2023. i dva izdvojena mišljenja sudaca",
+          "locator": "Operative points I–II; amendment NN 156/23 Art. 48",
+          "date": "2023-12-31",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "The court invalidated Arts. 54(4), 58–59, 61(3)–(5), 84(4), 95(3), 98(2), 130(4), 160, 171 point 5, 234(2), 320(3) and 360(3), and only the wording specified in its order in Arts. 108(3), 124(2), 190(1) point 1, 258 point 5 and 418(1). The implementing amendments commenced the same day.",
+          "html_sha256": "71d1ff858351b9578723256a2b3b8706a85b933676c809a8d86b7b3d4b651dc5",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2023/156/2385"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2631387",
+      "title": "Opći porezni zakon",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2016/115/2519",
+          "source_title": "Opći porezni zakon",
+          "locator": "Art. 197(4)",
+          "date": "2018-12-31",
+          "effect": "partial_repeal",
+          "note": "Art. 108(6) expired on the date fixed by the General Tax Act.",
+          "html_sha256": "070cd1e5bfc72a0f22f880cfe8995a8013576a844e99184a51784e9110e5069b"
+        }
+      ]
+    },
+    {
+      "id": "2631401",
+      "title": "Zakon o lokalnim porezima",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/101/2321",
+          "source_title": "Zakon o izmjenama Zakona o lokalnim porezima",
+          "locator": "Arts. 14, 21",
+          "date": "2017-10-20",
+          "effect": "partial_repeal",
+          "note": "Art. 14 deleted Art. 68 of the original Local Taxes Act before the expiry it had scheduled for 1 January 2018. The original sunset clause cannot by itself establish the cessation of the listed provisions.",
+          "html_sha256": "55b3e174efd1c940835add21baa27eea8e457e5b5432bf0d020c233dab7e6732"
+        }
+      ]
+    },
+    {
+      "id": "2632578",
+      "title": "Zakon o zaštiti životinja",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/78/1334",
+          "source_title": "Odluka i Rješenje Ustavnog suda Republike Hrvatske broj: U-I-702/2018 i U-I-875/2019 od 4. lipnja 2024. i tri izdvojena mišljenja sudaca",
+          "locator": "Operative points I–II",
+          "date": "2024-07-01",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "Invalidates Art. 62(4) of the Animal Protection Act.",
+          "html_sha256": "95e547510de5090476875fd520b1be5d1be909b72bee87681b66b8e6c3cf7fde",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2003/159/2305"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2632797",
+      "title": "Zakon o financiranju jedinica lokalne i područne (regionalne) samouprave",
+      "replace_disposition": null,
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2017/127/2874",
+          "source_title": "Zakon o financiranju jedinica lokalne i područne (regionalne) samouprave",
+          "locator": "Art. 14(2), referring to Art. 3(5)–(6)",
+          "date": "2026-12-10",
+          "effect": "conditional_cessation_trigger_unverified",
+          "note": "The 2017 statute conditions cessation of its water-concession fee allocation rules on a separate statute governing the distribution. Art. 193(2) of the 2019 Water Act refers back to the local finance law, and the 2026 treasury instruction continues to address these revenues. No verified superseding allocation statute or effective date was identified.",
+          "html_sha256": "b3cca22ca9151727919c329f8f05012ab2b6198b34b75f16a0d01778b816c463",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2019/66/1285",
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2026/18/197"
+          ],
+          "date_role": "assessment_cutoff"
+        }
+      ]
+    },
+    {
+      "id": "2633249",
+      "title": "Zakon o prijevozu u cestovnom prometu",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2021/89/1640",
+          "source_title": "Odluka i Rješenje Ustavnog suda Republike Hrvatske broj: U-I-2280/2019 i dr. od 13. srpnja 2021.",
+          "locator": "Operative points I–III",
+          "date": "2022-01-15",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "Invalidates Art. 33(7) of the Road Transport Act on the date fixed by the court.",
+          "html_sha256": "5c291e1de468185e99924d29e398ca29592b62a606a12fc38087f71ac68222e6"
+        }
+      ]
+    },
+    {
+      "id": "2633554",
+      "title": "Zakon o komunalnom gospodarstvu",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/110/2138",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-3019/2018 i  U-I-3337/2018 od 30. listopada 2018. i Izdvojeno mišljenje suca",
+          "locator": "Operative points I–III",
+          "date": "2018-12-07",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "Invalidates Art. 92(5) of the Municipal Economy Act. The court rejected challenges to Art. 77(4).",
+          "html_sha256": "becdf782fe85bce5963070664813d4867961e365aa9fde1d3929e2e9873d9a31",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2003/159/2305"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2634089",
+      "title": "Zakon o poljoprivredi",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2020/127/2437",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-4220/2020 od 20. listopada 2020. i Izdvojeno mišljenje i Izdvojeno podupiruće mišljenje suca",
+          "locator": "Operative points I–II",
+          "date": "2021-03-01",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "Invalidates Arts. 15(4) and 67(2) of the Agriculture Act on the date fixed by the court.",
+          "html_sha256": "1886957bae3eaff0c9b22ce602fc49b785498da8a10987ed12aa368de3d2d9b8"
+        }
+      ]
+    },
+    {
+      "id": "2635833",
+      "title": "Zakon o službenoj statistici",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2359",
+          "source_title": "Zakon o plaćama u državnoj službi i javnim službama",
+          "locator": "Art. 52(1) item 13",
+          "date": "2024-03-01",
+          "effect": "partial_repeal",
+          "note": "Repeals Art. 14(2) of the Official Statistics Act.",
+          "html_sha256": "ca4915f2324514236d20aaa0f41c015054bec95caba73dce1626e1cda39fa53a"
+        }
+      ]
+    },
+    {
+      "id": "2639119",
+      "title": "Zakon o poticanju ulaganja",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/63/906",
+          "source_title": "Zakon o poticanju ulaganja",
+          "locator": "Art. 35",
+          "date": "2023-01-01",
+          "effect": "partial_repeal",
+          "note": "The euro changeover ended the application of the original provision(s), Art. 28.",
+          "html_sha256": "e1ca52190530026f293043b5d2d8783f741f6dea519dd8bcfa3daebc6a80ff48",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2022/85/1302"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2639120",
+      "title": "Zakon o provedbi Uredbe (EU) 2019/881 Europskog parlamenta i Vijeća od 17. travnja 2019. (Zakon o provedbi kibernetičke sigurnosne certifikacije)",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/63/908",
+          "source_title": "Zakon o provedbi Uredbe (EU) 2019/881 Europskog parlamenta i Vijeća od 17. travnja 2019. (Zakon o provedbi kibernetičke sigurnosne certifikacije)",
+          "locator": "Art. 20(3)",
+          "date": "2023-01-01",
+          "effect": "partial_repeal",
+          "note": "The euro changeover ended the application of the original provision(s), Art. 14–16.",
+          "html_sha256": "9607ff40e6bb912937b4db6fef8375d31d45a039f1181771028226a4d44d4230",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2022/85/1302"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2676915",
+      "title": "Zakon o parničnom postupku",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/88/1498",
+          "source_title": "Zakon o arbitraži",
+          "locator": "Arts. 50 first indent, 52",
+          "date": "2001-10-19",
+          "effect": "partial_repeal",
+          "note": "Repeals Arts. 468a–487 of the adopted Civil Procedure Act. The Croatian citation is NN 53/91.",
+          "html_sha256": "1eb5e0e65cfb31d156f935da618593c892395c8d7301cd3b678f9dd3b5470e29",
+          "additional_sources": [
+            "https://sredisnjikatalogrh.gov.hr/api/search/2676915"
+          ]
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/89/1807",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-885/2013 od 11. srpnja 2014.",
+          "locator": "Operative points I–II",
+          "date": "2014-07-24",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "The Constitutional Court invalidated Art. 392b(4) of the adopted Civil Procedure Act.",
+          "html_sha256": "1ebc5805cb800f58582a7b8fd4711cd28206d79ef0bd5e66a4f35d95262ee1a1",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2003/159/2305"
+          ]
+        },
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/96/3004",
+          "source_title": "Odluka Ustavnog suda Republike Hrvatske broj: U-I-1569/2004, U-I-1677/2004, U-I-1702/2004, U-I-1904/2004, U-I-2677/2004, U-I-305/2005, U-I-320/2005, U-I-464/2006, U-I-3351/2006 od 9. srpnja 2008.",
+          "locator": "Operative points I–II; NN 2/07 operative point I",
+          "date": "2008-10-01",
+          "effect": "constitutional_court_partial_invalidation",
+          "note": "The court extended cessation of Art. 382(1) points 1 and 2, Art. 382(2)–(3) and Art. 497 from 15 July to 1 October 2008.",
+          "html_sha256": "e6a7037d4e4b679f6793cee9d6f37c2abaea62d99c6274b40de8e438d12c2226",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2007/2/185",
+            "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1297"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2677011",
+      "title": "Zakon o evidenciji znanstvene, kulturne, prosvjetne i tehničke suradnje s inozemstvom",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1292",
+          "source_title": " Zakon o preuzimanju saveznih zakona iz oblasti prosvjete i kulture koji se u Republici Hrvatskoj primjenjuju kao republički zakoni",
+          "locator": "Arts. 2 point 2, 7",
+          "date": "1991-10-08",
+          "effect": "partial_repeal",
+          "note": "The Croatian adoption statute disapplies Art. 8(2) and Arts. 10 and 14 of the federal statute recording international educational, scientific, cultural and technical cooperation.",
+          "html_sha256": "38e7458b0b0c0c0066de91aa33e9863bbf77ed9afecc5a33c3789556cacb46f3"
+        }
+      ]
+    },
+    {
+      "id": "2677278",
+      "title": "Zakon o tržištu novca i tržištu kapitala",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/107/1768",
+          "source_title": "Zakon o izdavanju i prometu vrijednosnim papirima",
+          "locator": "Arts. 112(2), 114",
+          "date": "1996-01-01",
+          "effect": "partial_repeal",
+          "note": "Repeals the adopted market statute except provisions on the money market. The repealer cites the Croatian adoption publication NN 53/91, which the federal original's catalogue record links to. The retained provisions require separate tracking.",
+          "html_sha256": "a04f4f4276f2502813c39e3a6bcc15110a6dd338980d1bb4ba58b49680acf308",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/1991/53/1288",
+            "https://sredisnjikatalogrh.gov.hr/api/search/2677278"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3017567",
+      "title": "Zakon o higijeni hrane i mikrobiološkim kriterijima za hranu",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/83/1248",
+          "source_title": "Zakon o higijeni hrane i mikrobiološkim kriterijima za hranu",
+          "locator": "Art. 31",
+          "date": "2023-01-01",
+          "effect": "partial_repeal",
+          "note": "The euro changeover ended the application of the original provision(s), Art. 20–22.",
+          "html_sha256": "fb02ef36702588d42aa4d45e2220b999e48445bebecffcf34a06960e2fc972fa",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2022/85/1302"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3017572",
+      "title": "Zakon o provedbi Uredbe (EU) 2021/784 Europskog parlamenta i vijeća od 29. travnja 2021. o borbi protiv širenja terorističkog sadržaja na internetu",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/83/1246",
+          "source_title": "Zakon o provedbi Uredbe (EU) 2021/784 Europskog parlamenta i vijeća od 29. travnja 2021. o borbi protiv širenja terorističkog sadržaja na internetu",
+          "locator": "Art. 20",
+          "date": "2023-01-01",
+          "effect": "partial_repeal",
+          "note": "The euro changeover ended the application of the original provision(s), Art. 13–15.",
+          "html_sha256": "7ce60f2c5354dc9ddc9287d3982bd8bf1bd223aaeb4a02c9a0bb468881a42ca0",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2022/85/1302"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3017965",
+      "title": "Zakon o visokom obrazovanju i znanstvenoj djelatnosti",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/119/1834",
+          "source_title": "Zakon o visokom obrazovanju i znanstvenoj djelatnosti",
+          "locator": "Art. 121(3)",
+          "date": "2023-01-01",
+          "effect": "partial_repeal",
+          "note": "The euro changeover ended the application of the original provision(s), Art. 107.",
+          "html_sha256": "16f07876d99a641afe74089f43ef96d050bd39c8c9f10202222b386a26d165eb",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2022/85/1302"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3018145",
+      "title": "Zakon o strateškim robnim zalihama",
+      "replace_disposition": "published_partial_cessation_clause",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2022/141/2136",
+          "source_title": "Zakon o strateškim robnim zalihama",
+          "locator": "Art. 26",
+          "date": "2023-01-01",
+          "effect": "partial_repeal",
+          "note": "The euro changeover ended the application of the original provision(s), Art. 22.",
+          "html_sha256": "9e8ded2c520fcda147b2dc839a6e9ffd1550cbbaf47131c2bb8597d314994105",
+          "additional_sources": [
+            "https://narodne-novine.nn.hr/eli/sluzbeni/2022/85/1302"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3132130",
+      "title": "Zakon o ovlasti Vlade Republike Hrvatske da uredbama uređuje pojedina pitanja iz djelokruga Hrvatskoga sabora",
+      "replace_disposition": "in_force_repeal_scheduled_after_cutoff",
+      "evidence": [
+        {
+          "source": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1783",
+          "source_title": "Zakon o ovlasti Vlade Republike Hrvatske da uredbama uređuje pojedina pitanja iz djelokruga Hrvatskoga sabora",
+          "locator": "Arts. 5–6",
+          "date": "2026-12-15",
+          "effect": "future_whole_act_repeal",
+          "note": "The 2025 delegation statute ceases when its successor commences on 15 December, after the cutoff.",
+          "html_sha256": "0242c9c71a42c7f212df8d3fab4e6e7d9b8c34462fa91f8629706abb062201f3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "as_of": "2026-12-10",
+  "scope": "Praćenje pet povijesnih zakona čije samostalne odredbe zahtijevaju usporedbu s kasnijim pravom. Nalazi se odnose na navedene odredbe i odvojeni su od nepromijenjene oznake statusa svake objave u državnom katalogu.",
+  "records": [
+    {
+      "id": "2601789",
+      "outcome": "successor_funding_and_procedure_identified",
+      "original_provisions": "čl. 3.–6.",
+      "historical_effect": "Čl. 4. i 5. zadužili su Republički fond radnika za provedbu tadašnjeg režima i predvidjeli proračunska sredstva na temelju mjesečnog obračuna. Čl. 6. određuje primjenu od 1. siječnja 1992.",
+      "cutoff_assessment": "Iznosi i prava iz ranijih razdoblja mogu utjecati na današnje isplate. Za današnje financiranje utvrđeni su kasniji zakonski i provedbeni temelji ovisno o kategoriji korisnika. Povijesna uputa Fondu sama ne uspostavlja novo pravo na mirovinu niti današnji rok isplate.",
+      "remaining_question": "Za pojedinačnog korisnika trebaju kategorija osiguranja, razdoblje službe, datum stjecanja prava i rješenje o mirovini.",
+      "evidence": [
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/96/1885",
+          "locator": "čl. 8.–11., osobito čl. 11. t. 1.",
+          "observation": "Za skupinu obuhvaćenu tim zakonom čl. 8. čuva prethodno ostvarena prava, a čl. 9. i 10. posebno uređuju provedbu u Fondu i proračunsko financiranje prema mjesečnom obračunu. Čl. 11. ukida ugrađene čl. 3b., 3c. i 3e.",
+          "archived_html_sha256": "fb30855e5b2f8c1bde130341bc7c00707988e91d137747da828b53e818fe5749"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/1999/128/2011",
+          "locator": "čl. 13., čl. 18. t. 1. i čl. 19.",
+          "observation": "Čl. 18. izrijekom ukida prethodni zakon o vojnim osiguranicima citirajući i NN 73/1991. Izvorni čl. 13. uređuje financiranje novog režima i tada propisuje mjesečne uplate HZMO-u.",
+          "archived_html_sha256": "405c30d9549c059bd65548e686dcdf50f1042927bdcd3d2395b0dd2163088073"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/41/1377",
+          "locator": "čl. 9.",
+          "observation": "Iz čl. 13. zakona iz 1999. brisani su st. 1. i 3., uključujući tadašnji rok do 15. dana u mjesecu.",
+          "archived_html_sha256": "3461ac88a944f9f52f17b975e894acf44a5e5a723e1b132d81b0e865a389d5fd"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/96/1305",
+          "locator": "čl. 79. st. 8., čl. 151.–152.",
+          "observation": "Zakon posebno uređuje obračun vrijednosnih bodova za raniji staž vojnih osiguranika. Uređuje državno financiranje obveza nastalih povoljnijim uvjetima, financijski plan Zavoda i provedbeni pravilnik.",
+          "archived_html_sha256": "4bf0b0683923a8eb9949e22a68074835e039a03d777c09ab41949fe890f8c513"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/137/2051",
+          "locator": "čl. 6. st. 1. t. 11., 12. i 14. te st. 2. t. 1.",
+          "observation": "Pravilnik razlikuje obračun dijela državne obveze za navedene kategorije vojnih mirovina od potpunog proračunskog financiranja određenih mirovina pripadnika bivše JNA preuzetih sukcesijom."
+        }
+      ],
+      "original_edition": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1991/73/1894",
+        "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2601789",
+        "html_sha256": "03067702a0bcfbfbaafe3439865684b1a0e5ca71c7aa95c164d8d99ad8072628"
+      }
+    },
+    {
+      "id": "2602818",
+      "outcome": "conversion_completed_later_shareholder_rules_identified",
+      "original_provisions": "čl. 2.–5.",
+      "historical_effect": "Čl. 2. propisao je preoblikovanje u roku od 60 dana. Čl. 3.–5. uređivali su pohranu dionica, zastupanje države i prodaju državnih dionica. Preoblikovanje je provedeno 1993.",
+      "cutoff_assessment": "Pravno sljedništvo iz preoblikovanja i danas je relevantno za povijest vlasništva. Kasniji posebni zakon o privatizaciji izrijekom uređuje raspolaganje i ostvarivanje prava države iz dionica INA-e. Za imenovanje predstavnika postoji i noviji zakonski temelj za društva od posebnog interesa.",
+      "remaining_question": "Izvori potvrđuju nove temelje i provedenu pretvorbu. Ne daju datum izričitog ukidanja svakog od čl. 3.–5. Za pojedini pravni posao važni su vrsta posla i datum.",
+      "evidence": [
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/78/2258",
+          "locator": "U-III-3049/2007, obrazloženje t. 7.–8.",
+          "observation": "Sud utvrđuje da je preoblikovanjem 1993. INA d.d. postala sveopći pravni sljednik javnog poduzeća, a RH dioničar. Za spornu nekretninu razlikuje vlasništvo stvari poduzeća od vlasništva dionica."
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/32/696",
+          "locator": "čl. 4., 6., 8., 9. i 12.",
+          "observation": "Posebni zakon uređuje pojedine postupke prodaje i uloge Sabora i Vlade. Čl. 12. povjerava Vladi ostvarivanje državnih prava iz dionica, uz zakonom povjerene poslove Sabora.",
+          "archived_html_sha256": "c08e744900929ed6d3a68046a3502dd47fe382fc4b3d7c18c909b15cc41b806c"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2019/21/437",
+          "locator": "čl. 1.–2.",
+          "observation": "Izmijenjenim čl. 10. uređuju se pragovi stjecanja dionica s pravom glasa. Novi čl. 10.a uređuje predstavnike države na sjednicama Uprave bez prava glasa. To je druga uloga od zastupanja na glavnoj skupštini.",
+          "archived_html_sha256": "46db8a516f348226ea76505fbf67a68289e522f7d464de5d757fdeca3dedac1b"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/102/1403",
+          "locator": "čl. 34. st. 1. i 8.",
+          "observation": "Vlada imenuje predstavnika vlasničkog tijela u skupštini društva od posebnog interesa. Zakon tu odredbu proširuje i na društva u državnom vlasništvu u kojima RH nema prevladavajući utjecaj.",
+          "archived_html_sha256": "995a332d12ad5d44764703c7b668d2c44be97a0389f29ec22369a2d6b1f06e40"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/84/1045",
+          "locator": "t. II. redni br. 25",
+          "observation": "Vladina odluka poimence uvrštava INA d.d. među pravne osobe od posebnog interesa."
+        },
+        {
+          "url": "https://www.ina.hr/app/uploads/2023/11/Statut-15-pro-2023.pdf",
+          "locator": "Statut INA-e, 15. prosinca 2023., čl. 8.–9., str. 11",
+          "observation": "Društvo propisuje nematerijalizirane dionice evidentirane u središnjem depozitoriju SKDD-a te upis prijenosa u elektroničke zapise."
+        }
+      ],
+      "original_edition": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/60/1213",
+        "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2602818",
+        "html_sha256": "cef765309476ebf9f54a31b1c4f4fdc77f25179b29d98b06c4e4b635233358a3"
+      }
+    },
+    {
+      "id": "2603079",
+      "outcome": "modern_asset_rules_identified_residual_title_depends_on_specific_asset",
+      "original_provisions": "čl. 2.",
+      "historical_effect": "Čl. 2. dao je Vladi ovlast raspolaganja i određivanja korištenja imovine u društvenom vlasništvu na kojoj RH ima pravo korištenja. Izuzima imovinu kojom neposredno raspolaže Sabor i slučajeve uređene posebnim zakonom.",
+      "cutoff_assessment": "Za imovinu pretvorenu u vlasništvo utvrđuju se vlasnik i mjerodavni današnji propis. Za obuhvaćene državne nekretnine ovlasti raspodjeljuje zakon iz 2023. Staro ovlaštenje može ostati pitanje za prošli pravni posao ili iznimku od pretvorbe. Dokazi podupiru ograničenje područja primjene, bez utvrđenja općeg datuma prestanka čl. 2.",
+      "remaining_question": "Za konkretnu imovinu utvrditi povijesnog nositelja, stanje zemljišne knjige, uključivanje u kapital, poseban režim ili restitucijski zahtjev, vrijeme raspolaganja i akt o upravljanju.",
+      "evidence": [
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/91/1596",
+          "locator": "čl. 359. st. 2., čl. 360., 362. i 390.",
+          "observation": "Pravila pretvorbe određenih prava upravljanja, korištenja i raspolaganja uređuju stjecanje vlasništva i oborive predmnjeve. Zakon čuva posebna rješenja, prava iz denacionalizacije i iznimke za određene skupine imovine.",
+          "archived_html_sha256": "cd5629578d42d04c5ef55850fb23cd5ceb78a9a13fd3ddc1db10911fb20040dc"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/81/1548",
+          "locator": "službeni pročišćeni tekst, čl. 360., 362. i 390.",
+          "observation": "Upisani nositelj ima oborivu predmnjevu vlasništva. Predmnjeva u korist Republike postoji kada vlasnik nije utvrđen i druge navedene predmnjeve ne djeluju. Čl. 390. upućuje na posebne zakone za izuzete stvari.",
+          "archived_html_sha256": "f797c4fbc1358931fbba6b3fe94d0c90df69915b1ed921b2d2e4c870a8a4c643"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2023/155/2361",
+          "locator": "čl. 1., 3., 12.–13. i 66. st. 1.",
+          "observation": "Za državne nekretnine čl. 12. određuje Ministarstvo i tijela kojima se povjeravaju poslovi, uz posebne režime. Čl. 66. nabraja odredbe zakona NN 52/2018 kojima prestaje važenje. Ta odredba ne imenuje NN 109/1993.",
+          "archived_html_sha256": "16b68a38c666ae573795142085867d09b3ccef26ab1fa6a899a32be2e9b8a808"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/78/2258",
+          "locator": "U-III-3049/2007, obrazloženje t. 7.–8.",
+          "observation": "U konkretnom slučaju INA-e Sud je primjenu predmnjeve državnog vlasništva vezao uz činjenice o pravnom sljedništvu i uključivanju stvari u tadašnju bilancu poduzeća."
+        }
+      ],
+      "original_edition": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/109/2119",
+        "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2603079",
+        "html_sha256": "6420b8cfe8aadea810cf2e3d2a48b0105c2690cebc9419e270a1d4390c1bd61e"
+      }
+    },
+    {
+      "id": "2608936",
+      "outcome": "specific_teacher_grandfathering_reenacted_with_later_conditions",
+      "original_provisions": "čl. 40.–41.",
+      "historical_effect": "Čl. 40. obuhvaća predmetne učitelje s odgovarajućom višom stručnom spremom stečenom do stupanja na snagu zakona NN 59/1990 i učitelje razredne nastave koji su najkasnije 1992. upisali odgovarajući dvogodišnji studij i stekli višu stručnu spremu. Čl. 41. propisuje tadašnje organizacijske rokove škola.",
+      "cutoff_assessment": "Za obuhvaćene učitelje postoji izravan kasniji temelj u čl. 155. zakona NN 87/2008, a čl. 165. st. 1. ukida prethodni zakon uz uske iznimke za izbor ravnatelja. Čl. 155. obuhvaća nastavak rada te određene slučajeve zasnivanja radnog odnosa. Čl. 156. st. 2. je zasebna prijelazna odredba.",
+      "remaining_question": "Za pojedinu osobu provjeriti vrstu i datum stjecanja stručne spreme, upis studija, zaposlenje na dan stupanja na snagu i radno mjesto za koje se traži utvrđenje.",
+      "evidence": [
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/69/1368",
+          "locator": "U-III-3723/2004, izreka i obrazloženje t. 5.–7.",
+          "observation": "Sud odbija ustavnu tužbu škole u predmetu imenovanja ravnatelja 2004. Prihvaćena razlika uključuje pravo kandidata da obavlja predmetnu nastavu po čl. 40. i tadašnje dodatne uvjete za ravnatelja."
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/76/1480",
+          "locator": "čl. 6., novi čl. 71.a st. 2.–3., i čl. 22.",
+          "observation": "Obje povijesne obrazovne skupine unesene su u redovitu odredbu o potrebnoj spremi. Čl. 22. posebno mijenja tadašnje uvjete za izbor ravnatelja."
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/87/2789",
+          "locator": "čl. 155. st. 1.–3., 156. st. 2. i 165. st. 1.",
+          "observation": "Čl. 155. za predmetnu nastavu navodi odgovarajuću višu stručnu spremu stečenu do 7. siječnja 1991., a za razrednu nastavu završetak dvogodišnjeg studija upisanog najkasnije 1992. Stavci 1. i 2. uređuju zatečene učitelje u radnom odnosu na neodređeno, a st. 3. dopušta zasnivanje radnog odnosa obuhvaćenim učiteljima koji tada nisu bili zaposleni u osnovnoj školi.",
+          "archived_html_sha256": "4807d16de4c91448920429e4c95c1ea02f5216ad38cc31ee28a4422757ad4296"
+        }
+      ],
+      "original_edition": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/59/958",
+        "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2608936",
+        "html_sha256": "283ec86e73074b9ffaa57b48cd75d16c360e21f9d22b5e9fca04c6d56edac6e5"
+      }
+    },
+    {
+      "id": "2610030",
+      "outcome": "archival_accession_documented_ongoing_custody_has_statutory_basis",
+      "original_provisions": "čl. 1.–4.",
+      "historical_effect": "Zakon je ukinuo prethodni zakon i obustavio pokrenute postupke. Čl. 3. imenuje Hrvatski državni arhiv nositeljem evidentiranja i određivanja načina čuvanja građe Komisije. Javni popisi HDA potvrđuju provedena preuzimanja.",
+      "cutoff_assessment": "Posebna odredba objašnjava zašto je HDA zadužen baš za ovu građu. Za daljnju skrb i evidencije već preuzetoga gradiva postoji i zaseban temelj u zakonu o arhivskom gradivu i arhivima. Preuzimanja su dokumentirana, a čuvanje i vođenje evidencija trajni su poslovi.",
+      "remaining_question": "Popisi preuzimanja ne potvrđuju potpunost svake serije, pojedinačna ograničenja pristupa ili odluku o načinu čuvanja svakog predmeta. To treba utvrditi iz inventara fonda i evidencija HDA.",
+      "evidence": [
+        {
+          "url": "https://www.arhiv.hr/Portals/0/Dokumenti/Prinove/web2hdarhivloc004400.pdf?ver=8Os-y0h26gNlUo3i7d7kQQ%3D%3D",
+          "locator": "Prinove HDA, 1. listopada 2006. – 31. srpnja 2007., str. 1, preuzimanja temeljem zakonske obveze, t. 1.",
+          "observation": "HDA vodi 75 dužnih metara dokumentacije Komisije nastale od 1991. do 2001., uključujući zapise o radu i istraživanjima te fotografije i audiovizualno i elektroničko gradivo, u fondu HR-HDA-1944."
+        },
+        {
+          "url": "https://www.arhiv.hr/Portals/0/Dokumenti/Prinove/web2hdarhivloc004403.pdf?ver=KZe9q4MJL-Sd2Rh9H8qaUg%3D%3D",
+          "locator": "Prinove HDA, 1. rujna 2009. – 31. kolovoza 2010., str. 2, t. 7.",
+          "observation": "U isti fond upisano je 29 predmeta zaprimljenih kroz urudžbeni zapisnik Sabora nakon ukidanja Komisije."
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/61/1265",
+          "locator": "čl. 34. st. 1. i čl. 36.",
+          "observation": "Državni arhivi skrbe za gradivo, njegov integritet, dostupnost i iskoristivost. Propisane su knjige primljenoga i pohranjenog gradiva, inventar fondova te popisi pojedinih fondova i zbirki.",
+          "archived_html_sha256": "434ac4dda911f39e7b04acf1cc2ea4b1dddcc2253d058033df95502c7c021347"
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2024/36/573",
+          "locator": "čl. 5.",
+          "observation": "Dopunjuje odredbu čl. 36. o arhivskim evidencijama.",
+          "archived_html_sha256": "f7eb0216cc2be732f4ea168481fd7c5cce187e2fe0c4ffdc51a29507291ca0b7"
+        }
+      ],
+      "original_edition": {
+        "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2002/66/1127",
+        "catalogue_record": "https://sredisnjikatalogrh.gov.hr/api/search/2610030",
+        "html_sha256": "49eb887b6866ada52839b023a3bd1cb8f4a202f5c1b107457295b961c6b49cbf"
+      }
+    }
+  ]
+}

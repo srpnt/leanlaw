@@ -1,0 +1,42 @@
+[
+  {
+    "publication_id": "2019-17-356",
+    "id": "hr-2019-17-356-6-2-a",
+    "source": {"article": "6", "paragraph": "2"},
+    "target": {"article": "12", "paragraph": "2"},
+    "quote": "iz članka 12. stavka 2. ovoga Zakona",
+    "note": "The wording expressly names an article and paragraph in this Act."
+  },
+  {
+    "publication_id": "2022-46-572",
+    "id": "hr-2022-46-572-10-2-a",
+    "source": {"article": "10", "paragraph": "2"},
+    "target": {"article": "10", "paragraph": "1"},
+    "quote": "Odredba stavka 1. ovoga članka",
+    "note": "The opening reference inherits Article 10 from the source. Later references in the same paragraph are outside this selected occurrence."
+  },
+  {
+    "publication_id": "2024-14-254",
+    "id": "hr-2024-14-254-8-2-a",
+    "source": {"article": "8", "paragraph": "2"},
+    "target": {"article": "8", "paragraph": "1"},
+    "quote": "Zahtjevi iz stavka 1. ovoga članka",
+    "note": "The opening words refer to paragraph 1 of the same article."
+  },
+  {
+    "publication_id": "2024-152-2502",
+    "id": "hr-2024-152-2502-6-2-a",
+    "source": {"article": "6", "paragraph": "2"},
+    "target": {"article": "6", "paragraph": "1"},
+    "quote": "akta strateškog planiranja iz stavka 1. ovoga članka",
+    "note": "The paragraph number is explicit and the article number comes from the source heading."
+  },
+  {
+    "publication_id": "2024-36-567",
+    "id": "hr-2024-36-567-9-1-a",
+    "source": {"article": "9", "paragraph": "1"},
+    "target": {"article": "8", "paragraph": null},
+    "quote": "odredbama članka 8. ovoga Zakona",
+    "note": "The wording refers to Article 8 as a whole."
+  }
+]
