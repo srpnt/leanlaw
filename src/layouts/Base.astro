@@ -1,4 +1,6 @@
 ---
+import '@fontsource-variable/inter';
+import '@fontsource-variable/source-serif-4/opsz.css';
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -19,6 +21,7 @@ const canonical = page === '404' ? undefined : new URL(route(page, lang), Astro.
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#f7f5f0" />
   <title>{fullTitle}</title>
   <meta name="description" content={desc} />
   {canonical && <link rel="canonical" href={canonical} />}

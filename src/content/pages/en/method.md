@@ -1,4 +1,5 @@
 ---
+eyebrow: Methodology
 title: How it works
 description: From the official publication to a Lean check — every step, what it proves and where the limits are.
 ---
@@ -10,7 +11,7 @@ The project has a simple goal: for every statute published in the Official Gazet
 ## 1. Sources
 
 - **Narodne novine** — annual indexes of the official part, international treaties, and the original HTML or PDF of each publication.
-- **Central Catalogue of Official Documents of Croatia** — the government record of a regulation’s status (in force, ceased) and its "Amendments/supplements" links.
+- **Central Catalogue of Official Documents of Croatia** — the government record of a regulation’s status (in force, ceased) and its “Amendments/supplements” links.
 - **Historical sources** — gazettes of the former federation for statutes adopted in 1991.
 
 Every downloaded file is stored with a SHA-256 hash, so it can be shown that a check ran on exactly those bytes.
@@ -25,15 +26,15 @@ Each record carries evidence of its status at the cutoff date: a catalogue label
 
 ## 4. Article and paragraph index
 
-The list of articles and explicitly numbered paragraphs — "(1)", "(2)" and so on — is extracted from the original publication. Older statutes often have unnumbered paragraphs, which cannot be counted automatically.
+The list of articles and explicitly numbered paragraphs — “(1)”, “(2)” and so on — is extracted from the original publication. Older statutes often have unnumbered paragraphs, which cannot be counted automatically.
 
 ## 5. Recognising references
 
-Rules recognise phrases such as "from paragraph 2 of this Article" or "Article 14 of this Act". Unambiguous references go to the check. Ranges, references to other regulations and phrases with an unclear target are **deferred**, not guessed.
+Rules recognise phrases such as “from paragraph 2 of this Article” or “Article 14 of this Act”. Unambiguous references go to the check. Ranges, references to other regulations and phrases with an unclear target are **deferred**, not guessed.
 
 ## 6. The Lean check
 
-[Lean](https://lean-lang.org) is a proof assistant: a program that checks mathematical proofs. Here it receives the article/paragraph index and the list of references, and checks for each reference whether its target exists. Lean is strict: the check passes only if every claim is exactly true — no exceptions, no "roughly".
+[Lean](https://lean-lang.org) is a proof assistant: a program that checks mathematical proofs. Here it receives the article/paragraph index and the list of references, and checks for each reference whether its target exists. Lean is strict: the check passes only if every claim is exactly true — no exceptions, no “roughly”.
 
 ## 7. Review by hand
 
@@ -47,5 +48,5 @@ Lean checks what it is given. It **does not check** whether the index was extrac
 
 <!-- TODO: align with the authors' plan -->
 - **Verified extraction:** the article/paragraph index derived or checked in Lean directly from the original publication.
-- **Versions over time:** a machine-checkable answer to "which text applied on date D".
+- **Versions over time:** a machine-checkable answer to “which text applied on date D”.
 - **Content of selected statutes:** formal rules (deadlines, conditions) for a narrow set of regulations.

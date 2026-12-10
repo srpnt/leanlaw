@@ -9,7 +9,7 @@ const cfg = { lang, src: url('/data/search.json'), classes: CLASS_TABLE, groups:
   i18n: { showing: s.showing('{n}', '{m}'), loading: s.loading } };
 ---
 <div class="search" data-cfg={JSON.stringify(cfg)}>
-  <input type="search" placeholder={s.placeholder} aria-label={s.title} autofocus />
+  <div class="box"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m13 13 5 5" stroke="currentColor" stroke-width="1.6"/></svg><input type="search" placeholder={s.placeholder} aria-label={s.title} autofocus /></div>
   <div class="filters" role="group">
     <button class="pill" data-kind="" aria-pressed="true">{s.all}</button>
     <button class="pill" data-kind="b" aria-pressed="false">{kinds.b}</button>
@@ -54,15 +54,19 @@ const cfg = { lang, src: url('/data/search.json'), classes: CLASS_TABLE, groups:
   }));
 </script>
 <style>
-  input{width:100%;font:inherit;font-size:17px;padding:13px 15px;border:1px solid var(--line);border-radius:6px;margin-bottom:10px}
-  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-  .res{padding:6px 14px}
-  .search :global(table){width:100%;border-collapse:collapse;font-size:14.5px}
-  .search :global(td){padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
-  .search :global(td a){color:inherit;text-decoration:none}.search :global(td a:hover){text-decoration:underline}
-  .search :global(td.y){color:var(--mute);width:52px;font-variant-numeric:tabular-nums}
-  .search :global(td.s){width:34%;font-size:13px}
-  .search :global(td.s i){display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
-  .count{font-size:13px;color:var(--mute)}
-  @media (max-width:760px){.search :global(td.s){display:none}}
+  .box{position:relative}
+  .box svg{position:absolute;left:16px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:var(--mute)}
+  input{width:100%;font:400 18px/1.2 var(--sans);padding:16px 16px 16px 46px;border:1px solid var(--rule);border-radius:var(--radius);background:var(--white);color:var(--ink)}
+  input:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px color-mix(in srgb,var(--ink) 8%,transparent)}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin:var(--sp-3) 0 var(--sp-4)}
+  .res{padding:0 var(--sp-5)}
+  .search :global(table){width:100%;border-collapse:collapse;font-size:15px}
+  .search :global(td){padding:12px 8px 12px 0;border-top:1px solid var(--rule-2);vertical-align:baseline}
+  .search :global(tr:first-child td){border-top:0}
+  .search :global(td a){color:var(--ink);text-decoration:none}.search :global(td a:hover){text-decoration:underline;text-decoration-color:var(--accent)}
+  .search :global(td.y){color:var(--mute);width:56px;font:500 13px var(--mono)}
+  .search :global(td.s){width:32%;font-size:13px;color:var(--ink-2)}
+  .search :global(td.s i){display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;vertical-align:1px}
+  .count{font-size:13px;color:var(--mute);border-top:1px solid var(--rule-2);margin:0;padding:12px 0}
+  @media (max-width:760px){.search :global(td.s){display:none}.res{padding:0 var(--sp-4)}}
 </style>

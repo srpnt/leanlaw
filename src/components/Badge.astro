@@ -1,17 +1,24 @@
 ---
 import { type Lang, t } from '../i18n';
-/** Provenance marker. lean = mechanically checked; script/heuristic = trusted code; review = human. */
+/** Provenance marker. lean = mechanically checked; review = human; script/heuristic = trusted code. */
 interface Props { kind: 'lean' | 'script' | 'review' | 'heuristic'; lang: Lang; href?: string; label?: string }
 const { kind, lang, href, label } = Astro.props;
 const text = label ?? t(lang).badge[kind];
 const Tag = href ? 'a' : 'span';
 ---
 <Tag class={`badge ${kind}`} href={href} target={href ? '_blank' : undefined} rel={href ? 'noopener' : undefined}>
-  {kind === 'lean' ? '✓' : kind === 'review' ? '◎' : '≈'} {text}
+  <svg viewBox="0 0 12 12" aria-hidden="true">
+    {kind === 'lean' && <path d="M2.5 6.2 5 8.6l4.5-5" fill="none" stroke="currentColor" stroke-width="1.6" />}
+    {kind === 'review' && <circle cx="6" cy="6" r="3.6" fill="none" stroke="currentColor" stroke-width="1.4" />}
+    {(kind === 'script' || kind === 'heuristic') && <path d="M2 6h8" stroke="currentColor" stroke-width="1.6" stroke-dasharray={kind === 'heuristic' ? '2 1.5' : undefined} />}
+  </svg>
+  {text}
 </Tag>
 <style>
-  .badge{display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:600;border:1px solid;border-radius:20px;padding:2px 10px;text-decoration:none;white-space:nowrap}
-  .lean{border-color:var(--c-green);color:var(--c-green);background:#f1f8f3}
-  .script,.heuristic{border-color:var(--c-amber);color:#8a5c00;background:#fdf6e7}
-  .review{border-color:var(--c-blue);color:var(--c-blue);background:#eef3fb}
+  .badge{display:inline-flex;gap:5px;align-items:center;font:600 11.5px/1 var(--sans);letter-spacing:.01em;border:1px solid;border-radius:3px;padding:4px 7px;text-decoration:none;white-space:nowrap;background:var(--white)}
+  .badge svg{width:11px;height:11px}
+  .lean{border-color:color-mix(in srgb,var(--c-green) 45%,transparent);color:var(--c-green)}
+  .review{border-color:color-mix(in srgb,var(--c-blue) 40%,transparent);color:var(--c-blue)}
+  .script,.heuristic{border-color:color-mix(in srgb,var(--c-amber) 50%,transparent);color:#7d5a12}
+  a.badge:hover{border-color:currentColor}
 </style>

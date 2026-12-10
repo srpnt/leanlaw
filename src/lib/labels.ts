@@ -51,7 +51,7 @@ export const CLASS_TABLE = CLASSES; // shipped to the search page
 export const STRUCTURE: Record<string, { hr: string; en: string; severity: 0 | 1 }> = {
   jedini_stavak_bez_broja: { hr: 'Cilj ima samo jedan, neoznačen stavak', en: 'Target has a single, unnumbered paragraph', severity: 0 },
   više_neoznačenih_odlomaka: { hr: 'Cilj ima više neoznačenih odlomaka', en: 'Target has several unnumbered paragraphs', severity: 0 },
-  naveden_stavak_postoji_točka: { hr: 'Navedeni „stavak" zapravo je točka', en: 'The cited "paragraph" is actually a point', severity: 0 },
+  naveden_stavak_postoji_točka: { hr: 'Navedeni „stavak“ zapravo je točka', en: 'The cited “paragraph” is actually a point', severity: 0 },
   naveden_drugi_postoji_samo_jedan_stavak: { hr: 'Naveden 2. stavak, a postoji samo jedan', en: 'Cites paragraph 2; only one exists', severity: 1 },
   broj_izvan_niza_označenih_stavaka: { hr: 'Broj veći od zadnjeg označenog stavka', en: 'Number exceeds the last numbered paragraph', severity: 1 },
 };

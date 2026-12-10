@@ -6,25 +6,36 @@ const { lang } = Astro.props as { lang: Lang };
 const s = t(lang);
 ---
 <footer>
-  <div class="wrap cols">
-    <div>
-      <strong>{SITE.name[lang]}</strong>
-      <p>{s.footer.about}</p>
-      <p class="small">{s.disclaimer}</p>
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href={route('home', lang)}><span class="mark" aria-hidden="true"></span>{SITE.name[lang]}</a>
+        <p>{s.footer.about}</p>
+        <p class="disc">{s.disclaimer}</p>
+      </div>
+      <div><h4>{lang === 'hr' ? 'Stranice' : 'Pages'}</h4><ul>{NAV.map((k) => <li><a href={route(k, lang)}>{s.nav[k]}</a></li>)}</ul></div>
+      <div><h4>{lang === 'hr' ? 'Projekt' : 'Project'}</h4><ul>
+        <li><a href={SITE.repo}>{s.footer.code}</a></li>
+        <li><a href={SITE.issues}>{s.footer.report}</a></li>
+      </ul></div>
     </div>
-    <ul>{NAV.map((k) => <li><a href={route(k, lang)}>{s.nav[k]}</a></li>)}</ul>
-    <ul>
-      <li><a href={SITE.repo}>{s.footer.code}</a></li>
-      <li><a href={SITE.issues}>{s.footer.report}</a></li>
-      <li class="small">{s.dataAt} {fmtDate(D.meta.cutoff, lang)}</li>
-      <li class="small">{s.builtFrom} <a href={`${SITE.repo}/tree/${D.meta.sha}`}><code>{D.meta.sha.slice(0, 7)}</code></a></li>
-    </ul>
+    <div class="meta tab">
+      <span>{s.dataAt} {fmtDate(D.meta.cutoff, lang)}</span>
+      <span>{s.builtFrom} <a href={`${SITE.repo}/tree/${D.meta.sha}`}><code>{D.meta.sha.slice(0, 7)}</code></a></span>
+    </div>
   </div>
 </footer>
 <style>
-  footer{margin-top:72px;padding:36px 0 48px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
-  .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
-  ul{list-style:none;margin:0;padding:0}li{margin:3px 0}
-  a{color:var(--mute)}strong{color:var(--ink)}.small{font-size:12.5px}
-  @media (max-width:760px){.cols{grid-template-columns:1fr 1fr}.cols>div{grid-column:1/-1}}
+  footer{margin-top:var(--sp-9);border-top:1px solid var(--rule);background:var(--paper-2);font-size:14px;color:var(--ink-2)}
+  .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--sp-6);padding:var(--sp-7) 0 var(--sp-6)}
+  .brand{display:inline-flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;color:var(--ink)}
+  .mark{width:14px;height:14px;border:1px solid var(--accent);background:conic-gradient(var(--accent) 25%,#fff 0 50%,var(--accent) 0 75%,#fff 0) 0 0/6px 6px}
+  .about p{max-width:46ch;margin:12px 0 0}
+  .disc{font-size:13px;color:var(--mute)}
+  h4{font:600 12px/1 var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--mute);margin:4px 0 14px}
+  ul{list-style:none;margin:0;padding:0}li{margin:6px 0}
+  a{color:var(--ink-2);text-decoration:none}a:hover{color:var(--ink);text-decoration:underline}
+  .meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid var(--rule);padding:16px 0 28px;font-size:12.5px;color:var(--mute)}
+  .meta a{color:var(--mute)}
+  @media (max-width:760px){.cols{grid-template-columns:1fr 1fr}.about{grid-column:1/-1}}
 </style>

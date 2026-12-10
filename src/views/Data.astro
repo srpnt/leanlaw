@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
 import Section from '../components/Section.astro';
 import Badge from '../components/Badge.astro';
 import Timeline from '../components/charts/Timeline.astro';
@@ -7,7 +8,7 @@ import Donut from '../components/charts/Donut.astro';
 import HBars from '../components/charts/HBars.astro';
 import Funnel from '../components/charts/Funnel.astro';
 import ProvenCard from '../components/ProvenCard.astro';
-import { type Lang, t, fmt } from '../i18n';
+import { type Lang, t, fmt, fmtDate } from '../i18n';
 import { D, funnel, repoFile } from '../lib/data';
 import { GROUPS, GROUP_ORDER, classGroup, className, DISPOSITION } from '../lib/labels';
 import { funnelSteps } from '../lib/charts';
@@ -16,32 +17,41 @@ const s = t(lang), d = s.data;
 const c = D.census;
 const groupTotals = GROUP_ORDER.map((g) => ({ key: g, label: GROUPS[g][lang], color: GROUPS[g].color,
   n: (c?.classes ?? []).filter((x) => classGroup(x.name) === g).reduce((a, x) => a + x.n, 0) }));
+const toc = [['timeline', d.timeline], ['status', d.status], ['amended', d.amended], ['references', d.refs]];
 ---
 <Base lang={lang} page="data" title={d.title} description={d.lede}>
-  <section class="block"><h1>{d.title}</h1><p class="lede">{d.lede}</p></section>
+  <PageHead eyebrow={`${s.dataAt} ${fmtDate(D.meta.cutoff, lang)}`} title={d.title} lede={d.lede}>
+    <ol class="toc">{toc.map(([id, label], i) => <li><a href={`#${id}`}><span class="tab">{String(i + 1).padStart(2, '0')}</span>{label}</a></li>)}</ol>
+  </PageHead>
 
-  <Section lang={lang} id="timeline" title={d.timeline} lede={d.timelineLede} ready={!!c}>
+  <Section lang={lang} n="01" id="timeline" title={d.timeline} lede={d.timelineLede} ready={!!c}>
     <div class="card">{c && <Timeline lang={lang} data={c.timeline} />}</div>
     <Fragment slot="note"><Badge kind="heuristic" lang={lang} /> {d.kindNote}</Fragment>
   </Section>
 
-  <Section lang={lang} id="status" title={d.status} lede={d.statusLede} ready={!!c}>
+  <Section lang={lang} n="02" id="status" title={d.status} lede={d.statusLede} ready={!!c}>
     <div class="grid2">
       <div class="card"><Donut lang={lang} parts={groupTotals} center={fmt(groupTotals[0].n, lang)} centerLabel={GROUPS.inforce[lang].toLowerCase()} /></div>
-      <div class="card"><HBars lang={lang} items={(c?.classes ?? []).slice(0, 14).map((x) => ({ label: className(x.name, lang), n: x.n, color: GROUPS[classGroup(x.name)].color }))} /></div>
+      <div class="card"><HBars lang={lang} items={(c?.classes ?? []).slice(0, 12).map((x) => ({ label: className(x.name, lang), n: x.n, color: GROUPS[classGroup(x.name)].color }))} /></div>
     </div>
     <Fragment slot="note"><Badge kind="lean" lang={lang} href={repoFile('CroatianLaw/Cutoff.lean')} label={lang === 'hr' ? 'Popis učitan u Leanu' : 'Census parsed in Lean'} /> <Badge kind="review" lang={lang} /> {d.statusNote}</Fragment>
   </Section>
 
-  <Section lang={lang} id="amended" title={d.amended} lede={d.amendedLede} ready={!!D.mostAmended}>
-    <div class="card">{D.mostAmended && <HBars lang={lang} items={D.mostAmended.items.map((x) => ({ label: x.title, sub: `${x.year} · ${DISPOSITION[x.disposition]?.[lang] ?? x.disposition}`, n: x.n, href: x.url }))} />}</div>
+  <Section lang={lang} n="03" id="amended" title={d.amended} lede={d.amendedLede} ready={!!D.mostAmended}>
+    <div class="card">{D.mostAmended && <HBars rank lang={lang} items={D.mostAmended.items.map((x) => ({ label: x.title, sub: `${x.year} · ${DISPOSITION[x.disposition]?.[lang] ?? x.disposition}`, n: x.n, href: x.url }))} />}</div>
     <Fragment slot="note"><Badge kind="script" lang={lang} /> {d.amendedNote}</Fragment>
   </Section>
 
-  <Section lang={lang} id="references" title={d.refs} lede={d.refsLede} ready={!!funnel}>
+  <Section lang={lang} n="04" id="references" title={d.refs} lede={d.refsLede} ready={!!funnel}>
     <div class="card">{funnel && <Funnel lang={lang} steps={funnelSteps(funnel, lang)} note={d.funnelNote} />}</div>
     <Fragment slot="note"><Badge kind="lean" lang={lang} href={repoFile('CheckNational.lean')} label="CheckNational.lean" /> {d.refsSrc}</Fragment>
   </Section>
 
-  <Section lang={lang} title={s.proven.title}><ProvenCard lang={lang} /></Section>
+  <Section lang={lang} n="05" title={s.proven.title}><ProvenCard lang={lang} /></Section>
 </Base>
+<style>
+  .toc{list-style:none;margin:var(--sp-6) 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:14.5px}
+  .toc a{text-decoration:none;color:var(--ink-2);display:inline-flex;gap:8px;align-items:baseline}
+  .toc a:hover{color:var(--ink)}
+  .toc span{font:500 11px var(--mono);color:var(--accent)}
+</style>
