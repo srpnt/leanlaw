@@ -1,0 +1,22 @@
+---
+import { type Lang, fmt } from '../../i18n';
+interface Props { parts: { key: string; label: string; n: number; color: string }[]; center: string; centerLabel: string; lang: Lang }
+const { parts, center, centerLabel, lang } = Astro.props;
+const sum = parts.reduce((a, p) => a + p.n, 0);
+const cx = 150, cy = 140, R = 120, r = 74;
+let a0 = -Math.PI / 2;
+const arcs = parts.map((p) => {
+  const a1 = a0 + (p.n / sum) * 2 * Math.PI, lg = a1 - a0 > Math.PI ? 1 : 0;
+  const P = (rad: number, a: number) => `${cx + rad * Math.cos(a)},${cy + rad * Math.sin(a)}`;
+  const d = `M${P(R, a0)} A${R},${R} 0 ${lg} 1 ${P(R, a1)} L${P(r, a1)} A${r},${r} 0 ${lg} 0 ${P(r, a0)} Z`;
+  a0 = a1;
+  return { ...p, d };
+});
+---
+<svg viewBox="0 0 300 280" role="img" aria-label={centerLabel}>
+  {arcs.map((a) => <path d={a.d} fill={a.color} stroke="#fff" stroke-width="2"><title>{`${a.label}: ${fmt(a.n, lang)} (${((a.n / sum) * 100).toFixed(1)} %)`}</title></path>)}
+  <text x={cx} y={cy - 2} text-anchor="middle" class="big">{center}</text>
+  <text x={cx} y={cy + 20} text-anchor="middle" class="sm">{centerLabel}</text>
+</svg>
+<div class="legend c">{parts.map((p) => <span><i style={`background:${p.color}`}></i>{p.label} · {fmt(p.n, lang)}</span>)}</div>
+<style>svg{width:100%;max-height:300px;display:block}.big{font-size:30px;font-weight:700}.sm{font-size:13px;fill:#666}.c{justify-content:center}</style>

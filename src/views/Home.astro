@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import Kpis from '../components/Kpis.astro';
+import Section from '../components/Section.astro';
+import Funnel from '../components/charts/Funnel.astro';
+import FindingsList from '../components/FindingsList.astro';
+import ProvenCard from '../components/ProvenCard.astro';
+import { type Lang, t, route } from '../i18n';
+import { D, funnel, missing } from '../lib/data';
+import { funnelSteps } from '../lib/charts';
+const { lang } = Astro.props as { lang: Lang };
+const s = t(lang), h = s.home;
+---
+<Base lang={lang} page="home" hero>
+  <div slot="hero" class="hero">
+    <div class="chk" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="eyebrow">{h.eyebrow}</div>
+      <h1>{h.title}</h1>
+      <p class="lede">{h.lede}</p>
+      <p class="ctas"><a class="btn" href={route('data', lang)}>{h.ctaData}</a> <a class="btn ghost" href={route('method', lang)}>{h.ctaMethod}</a></p>
+      <Kpis lang={lang} items={[
+        { n: D.census?.records, label: h.kpi.records },
+        { n: funnel?.checked, label: h.kpi.checked },
+        { n: funnel ? missing.length : null, label: h.kpi.missing },
+        { n: D.lean?.theorems, label: h.kpi.theorems },
+      ]} />
+    </div>
+  </div>
+
+  <Section lang={lang} title={h.whyTitle}>
+    <div class="grid3">{h.why.map(([a, b]) => <div class="card"><h3>{a}</h3><p>{b}</p></div>)}</div>
+  </Section>
+
+  <Section lang={lang} title={s.data.refs} lede={s.data.refsLede} ready={!!funnel}>
+    <div class="card">{funnel && <Funnel lang={lang} steps={funnelSteps(funnel, lang)} note={s.data.funnelNote} />}</div>
+  </Section>
+
+  <Section lang={lang} title={h.highlights} ready={missing.length > 0}>
+    <FindingsList lang={lang} items={D.findings ?? []} limit={4} filters={false} />
+    <p><a href={route('findings', lang)}>{s.nav.findings} →</a></p>
+  </Section>
+
+  <Section lang={lang} title={s.proven.title}><ProvenCard lang={lang} /></Section>
+</Base>
+<style>
+  .hero{background:var(--dark);color:#fff;padding:36px 0 44px;position:relative;overflow:hidden}
+  .hero .lede{color:#c9ccd3}
+  .hero h1{max-width:820px}
+  .ctas{margin:24px 0 30px;display:flex;gap:10px;flex-wrap:wrap}
+  .chk{position:absolute;right:-60px;top:-60px;width:300px;height:300px;opacity:.12;background:conic-gradient(var(--c-red) 25%,#fff 0 50%,var(--c-red) 0 75%,#fff 0) 0 0/60px 60px;transform:rotate(12deg)}
+</style>

@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import SearchApp from '../components/SearchApp.astro';
+import { type Lang, t } from '../i18n';
+const { lang } = Astro.props as { lang: Lang };
+const s = t(lang).search;
+---
+<Base lang={lang} page="search" title={s.title} description={s.lede}>
+  <section class="block"><h1>{s.title}</h1><p class="lede">{s.lede}</p><SearchApp lang={lang} /></section>
+</Base>

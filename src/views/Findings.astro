@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import Section from '../components/Section.astro';
+import Badge from '../components/Badge.astro';
+import FindingsList from '../components/FindingsList.astro';
+import { type Lang, t } from '../i18n';
+import { D, repoFile } from '../lib/data';
+const { lang } = Astro.props as { lang: Lang };
+const s = t(lang).findings;
+---
+<Base lang={lang} page="findings" title={s.title} description={s.lede}>
+  <section class="block"><h1>{s.title}</h1><p class="lede">{s.lede}</p></section>
+  <Section lang={lang} title="" ready={!!D.findings}>
+    <FindingsList lang={lang} items={D.findings ?? []} />
+    <Fragment slot="note"><Badge kind="review" lang={lang} href={repoFile('data/national/reference-followup.json')} /> {s.note}</Fragment>
+  </Section>
+</Base>

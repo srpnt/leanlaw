@@ -1,0 +1,29 @@
+---
+import { SITE } from '../config';
+import { type Lang, type RouteKey, NAV, route, t } from '../i18n';
+interface Props { lang: Lang; page: RouteKey | '404'; hero: boolean }
+const { lang, page, hero } = Astro.props;
+const s = t(lang);
+const other: Lang = lang === 'hr' ? 'en' : 'hr';
+const switchHref = page === '404' ? route('home', other) : route(page, other);
+---
+<header class:list={['site', { hero }]}>
+  <div class="wrap bar">
+    <a class="brand" href={route('home', lang)}><span class="chk" aria-hidden="true"></span>{SITE.name[lang]}</a>
+    <nav aria-label="Main">
+      {NAV.map((k) => <a href={route(k, lang)} aria-current={k === page ? 'page' : undefined}>{s.nav[k]}</a>)}
+      <a class="lang" href={switchHref} hreflang={other} lang={other}>{s.switchTo}</a>
+    </nav>
+  </div>
+</header>
+<style>
+  .site{background:var(--dark);color:#fff}
+  .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .brand{color:#fff;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px;white-space:nowrap}
+  .chk{width:18px;height:18px;border-radius:3px;background:conic-gradient(var(--c-red) 25%,#fff 0 50%,var(--c-red) 0 75%,#fff 0) 0 0/9px 9px}
+  nav{display:flex;gap:4px 16px;flex-wrap:wrap;font-size:14.5px}
+  nav a{color:#c9ccd3;text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+  nav a:hover{color:#fff}
+  nav a[aria-current=page]{color:#fff;border-color:var(--c-red)}
+  .lang{border:1px solid #59606d!important;border-radius:4px;padding:2px 9px!important}
+</style>

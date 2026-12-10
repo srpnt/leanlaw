@@ -1,0 +1,16 @@
+---
+/** Renders src/content/pages/<lang>/<slug>.md inside the site layout. */
+import Base from '../layouts/Base.astro';
+import ProvenCard from '../components/ProvenCard.astro';
+import { type Lang, type RouteKey } from '../i18n';
+interface Props { lang: Lang; page: RouteKey; slug: string; proven?: boolean }
+const { lang, page, slug, proven = false } = Astro.props;
+const docs = import.meta.glob<{ frontmatter: { title: string; description?: string }; Content: any }>('../content/pages/*/*.md', { eager: true });
+const doc = docs[`../content/pages/${lang}/${slug}.md`];
+if (!doc) throw new Error(`missing content/pages/${lang}/${slug}.md`);
+const { Content, frontmatter } = doc;
+---
+<Base lang={lang} page={page} title={frontmatter.title} description={frontmatter.description}>
+  <article class="block prose"><h1>{frontmatter.title}</h1><Content /></article>
+  {proven && <section class="block"><ProvenCard lang={lang} /></section>}
+</Base>
