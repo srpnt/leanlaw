@@ -59,7 +59,6 @@ Lean checks what it is given. It **does not check** whether the index was extrac
 
 ## 10. What comes next
 
-<!-- TODO: align with the authors' plan -->
 - **Verified extraction:** the article/paragraph index derived or checked in Lean directly from the original publication.
 - **Versions over time:** a machine-checkable answer to “which text applied on date D”.
 - **Content of selected statutes:** formal rules (deadlines, conditions) for a narrow set of regulations.

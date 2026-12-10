@@ -6,7 +6,6 @@ Private working repository. Three parts:
 |---|---|
 | [`lean/`](lean/) | The Lean 4.36 project: the corpus of Croatian legislation at the 10 December 2026 cutoff, the citation index, kernel-checked theorems (exact list of broken references per edition, no axioms), text checks over the full Official Gazette, and the judgments with reasons. Based on [sime443/lean-croatian-law](https://github.com/sime443/lean-croatian-law), history kept. Start with [`lean/README.md`](lean/README.md). |
 | [`site/`](site/) | The public website (Astro, HR/EN): data, findings register, search, method, FAQ, corrections, downloads. Start with [`site/README.md`](site/README.md). |
-| [`prototype/`](prototype/) | The first single-file dashboard. Superseded by `site/`. |
 
 ## Quick start
 
@@ -19,8 +18,9 @@ cd site && python3 pipeline/build_data.py --repo ../lean --strict && npm ci && n
 ```
 
 Not in the repository: the gazette database used by the text checks
-(`narodne-novine.sqlite`, from the 10 December 2026 handoff archive). The result files built from it
-are committed under `lean/results/`.
+(`narodne-novine.sqlite`, a snapshot of the Narodne novine official and international parts, built from
+the gazette's public sources up to the 10 December 2026 cutoff). The result files built from it are
+committed under `lean/results/`.
 
 ## What is proved, and what is not
 

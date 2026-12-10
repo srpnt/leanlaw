@@ -31,7 +31,6 @@ const canonical = page === '404' ? undefined : new URL(route(page, lang), Astro.
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={desc} />
   <meta property="og:locale" content={lang === 'hr' ? 'hr_HR' : 'en_GB'} />
-  <!-- TODO: og:image (1200x630) once the visual identity is final -->
   <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
 </head>
 <body>
