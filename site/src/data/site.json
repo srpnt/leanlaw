@@ -1,10 +1,10 @@
 {
  "meta": {
-  "sha": "bcd558eabd2ee6c6979ae13f494fc6f8c634d977",
-  "commitDate": "2026-12-10T19:16:30+01:00",
+  "sha": "974a5b32cce8f3d523abf8bf2f6d14db73f74212",
+  "commitDate": "2026-12-10T19:38:00+01:00",
   "cutoff": "2026-12-10",
-  "builtAt": "2026-12-10T18:36:49+00:00",
-  "blob": "https://github.com/srpnt/leanlaw/blob/bcd558eabd2ee6c6979ae13f494fc6f8c634d977/lean/",
+  "builtAt": "2026-12-10T18:51:14+00:00",
+  "blob": "https://github.com/srpnt/leanlaw/blob/974a5b32cce8f3d523abf8bf2f6d14db73f74212/lean/",
   "warnings": []
  },
  "census": {
@@ -1303,8 +1303,8 @@
     "found": 11,
     "judged": {
      "uncertain": 3,
-     "yes": 6,
-     "no": 2
+     "yes": 5,
+     "no": 3
     }
    }
   },
@@ -2268,20 +2268,6 @@
    "match": "najkasnije do 31. svibnja 1992.",
    "context": "ela društvenog kapitala koja podliježe pretvorbi prema Zakonu o pretvorbi društvenih poduzeća mora se obaviti ⟦najkasnije do 31. svibnja 1992.⟧ godine, nakon tog roka odluku o pretvorbi donosi Hrvatski fond za privatizaciju. Članak 7. Skupština Grada Za",
    "reason": "conversion due 31 May 1992, statute published 31 Dec 1992"
-  },
-  {
-   "id": "dead-0002",
-   "family": "deadline",
-   "tier": "reading",
-   "law": "Zakon o posebnom porezu na naftne derivate",
-   "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/51/899",
-   "documentType": "zakon",
-   "cohort": "statute",
-   "published": "1994-07-11",
-   "article": "22",
-   "match": "najkasnije do 4. srpnja 1994.",
-   "context": "ba dostaviti nadležnoj ispostavi Porezne uprave na području koje se nalazi sjedište poduzeća ili radnje, i to ⟦najkasnije do 4. srpnja 1994.⟧ godine. (2) Porezni obveznici moraju nabaviti, ovjeriti i ugraditi volumetre za mjerenje isporučenih količina",
-   "reason": "return due 4 July 1994, statute published 11 July 1994"
   },
   {
    "id": "dead-0006",
